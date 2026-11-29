@@ -25,6 +25,7 @@ Wall Street Journal,feed,https://feeds.content.dowjones.io/public/rss/RSSWSJD,us
 New York Times,feed,https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml,us,sì
 Washington Post,feed,https://feeds.washingtonpost.com/rss/business/technology,us,sì
 Reuters,gnews,reuters.com,us,sì
+AP News,gnews,apnews.com/article,us,sì
 Axios,gnews,axios.com,us,sì
 CNBC,gnews,cnbc.com,us,sì
 ANSA,feed,https://www.ansa.it/canale_tecnologia/notizie/tecnologia_rss.xml,it,sì
