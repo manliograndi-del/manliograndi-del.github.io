@@ -1,274 +1,331 @@
-(function(){
-  function start(D){
-    var N=D.news, CATS=D.cats, WD=D.wd, DN=D.dn||{}, TODAY=D.today, GG=!!D.giorno, CH=!!D.chiuso;
-    var PER=GG?'quel giorno':'nella settimana', BACK=GG?'× torna a tutto il giorno':'× torna a tutta la settimana';
-    var vista=document.getElementById('vista'), home=document.getElementById('home');
-    var BYP={}; N.forEach(function(x){BYP[x.p]=x;});
-    function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-    function word(n){return n+(n===1?' notizia':' notizie');}
-    function leaf(d,sm){return '<span class="leaf'+(sm?' sm':'')+'"><b>'+WD[d]+'</b><i>'+(DN[d]||d)+'</i></span>';}
-    function ago(d){var k=TODAY-d;if(CH)return k===0?'quel giorno':k===1?'il giorno prima':k+' giorni prima';return k===0?'oggi':k===1?'ieri':k+' giorni fa';}
-    function week(d){var s='<span class="week" aria-hidden="true">';for(var k=TODAY-6;k<=TODAY;k++)s+='<i'+(k===d?' class="on"':'')+'></i>';return s+'</span>';}
-    function srcs(f,n){return f.length<=n+1?f.join(' · '):f.slice(0,n).join(' · ')+' e altre '+(f.length-n);}
-    function a(x){return '<a href="'+esc(x.u)+'" data-p="'+x.p+'" target="_blank" rel="noopener">'+esc(x.t)+'</a>'+(x.g?'<span class="gr">gratis</span>':'');}
+/* AIgregatore · quello che la pagina fa nel browser. Questo file finisce nel sito così com'è (app.js).
 
-    /* a story with several articles opens in place and lists them all */
-    function nart(x){var sv=(x.sv||[]).length;return (x.ar.length?x.ar.length+' articoli di '+x.n+' testate':'')+(sv?(x.ar.length?' e ':'')+sv+(sv===1?' sviluppo':' sviluppi'):'');}
-    function svHtml(x){
-      if(!x.sv||!x.sv.length) return '';
-      return '<div class="svil"><p class="svl">Sviluppi</p><ol>'+x.sv.map(function(r){
-        return '<li><a href="'+esc(r[1])+'" target="_blank" rel="noopener"><span class="at">'+esc(r[0])+'</span><span class="ad">'+WD[r[2]]+' '+(DN[r[2]]||r[2])+(r[3]>1?' · '+r[3]+' testate':'')+(r[4]?' <span class="gr">gratis</span>':'')+'</span></a></li>';
-      }).join('')+'</ol></div>';
+   1. il menù in alto: Home · Modelli + · Temi + · Elenco e, a destra, Tutte | Oggi
+   2. le notizie con più articoli: il titolo apre sul posto l'elenco degli articoli e degli sviluppi
+   3. le pillole «per testata» in fondo: la nuvoletta della testata si allarga
+   4. la vista filtrata: le notizie di un modello, di un tema o di un giorno, al posto della prima pagina
+   5. le cose che non hanno bisogno dei dati: l'elenco giorno per giorno e il calendario delle pagine del giorno
+
+   I dati arrivano da dati.json (per la pagina di un giorno da giorno-AAAA-MM-GG.json), scritti da pagine.py. Ogni notizia ha:
+   p posizione · t titolo · u link · g gratis (1/0) · d giorno di nascita · n quante testate · f le testate · s le loro sigle
+   c tema · a modelli · v vicenda · ar articoli [testata, titolo, link, giorno, accesso] · sv sviluppi [titolo, link, giorno, testate, gratis]
+   I giorni sono numeri progressivi (come date.toordinal di Python); wd e dn dicono giorno della settimana e del mese.
+
+   Le pagine dei giorni già chiusi restano con l'HTML di quando sono state scritte, ma caricano questo stesso file
+   (e lo stesso stile.css): chi cambia una classe o un attributo qui deve pensare anche a loro. */
+(function () {
+  function tutti(sel, dove) { return [].slice.call((dove || document).querySelectorAll(sel)); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var vista = document.getElementById('vista'), casa = document.getElementById('home');
+  var filtrabile = !!(vista && casa);   // la prima pagina e le pagine del giorno; l'elenco (tutte.html) no
+  var filtri = null;                    // i comandi della vista filtrata (parte 4): ci sono quando sono arrivati i dati
+
+  /* ------------------------------------------------------------ 1. il menù in alto */
+  var tasti = tutti('.nastro .apri'), linkHome = document.querySelector('.nastro a[data-s]'), logo = document.querySelector('.nastro .logo');
+  var MODO = null;   // 'mod' = la pagina con una nuvoletta per modello, 'tem' = quella dei temi, null = la prima pagina
+  function tendina(tasto) { return document.getElementById('r-' + tasto.getAttribute('data-r')); }
+  function pillolaAccesa() { return document.querySelector('#r-mod [aria-pressed="true"],#r-tem [aria-pressed="true"]'); }
+  function premi(pillola) { if (pillola && filtri) filtri.premi(pillola); }
+
+  function modo(m) {
+    MODO = m;
+    document.body.classList.toggle('m-mod', m === 'mod'); document.body.classList.toggle('m-tem', m === 'tem');
+    tasti.forEach(function (b) {
+      var acceso = b.getAttribute('data-r') === m, segno = b.querySelector('i'), riga = tendina(b);
+      b.setAttribute('aria-expanded', String(acceso)); b.classList.toggle('qui', acceso);
+      if (segno) segno.textContent = acceso ? '−' : '+';
+      if (riga) riga.hidden = !acceso;
+    });
+    if (linkHome && filtrabile) linkHome.classList.toggle('qui', !m);
+  }
+
+  /* Tutte | Oggi e la riga dei giorni seguono il giorno scritto nell'indirizzo (#g=oggi, #g=2026-11-27) */
+  function segnaGiorno() {
+    var m = /(?:^|[#&])g=([a-z0-9-]+)/.exec(location.hash), g = m ? m[1] : '';
+    tutti('.og [data-og]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-og') === '' ? !g : !!g)); });
+    var riga = document.getElementById('r-gio'); if (riga) riga.hidden = !g;
+    tutti('[data-gg]').forEach(function (p) { p.setAttribute('aria-pressed', String(p.getAttribute('data-gg') === g)); });
+  }
+
+  /* Modelli + e Temi +: aprono la loro pagina d'insieme e la riga di pillole; un secondo clic richiude */
+  tasti.forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      var m = b.getAttribute('data-r');
+      if (!filtrabile) { location.href = 'index.html#' + m; return; }
+      var scelta = tendina(b).querySelector('[aria-pressed="true"]');
+      if (MODO === m && !scelta) modo(null);
+      else {
+        if (MODO && MODO !== m) premi(pillolaAccesa());   // si cambia tendina: il filtro dell'altra si spegne
+        modo(m);
+        if (!vista.hidden && scelta) premi(scelta);       // c'era una pillola accesa: si torna alla pagina d'insieme
+      }
+      window.scrollTo(0, 0);
+    });
+  });
+
+  /* Home (la prima voce del menù) e il logo: via il filtro per modello o tema, si torna in cima alla prima pagina */
+  function aCasa(e) {
+    if (!filtrabile) return;
+    e.preventDefault();
+    premi(pillolaAccesa()); modo(null); window.scrollTo(0, 0);
+  }
+  if (linkHome) linkHome.addEventListener('click', aCasa);
+  if (logo && filtrabile) logo.addEventListener('click', aCasa);
+
+  /* «Tutte le notizie di … →» in fondo alla nuvoletta di un modello */
+  tutti('[data-vai]').forEach(function (l) {
+    l.addEventListener('click', function (e) { e.preventDefault(); premi(document.querySelector('#r-mod [data-fv="' + l.getAttribute('data-vai') + '"]')); });
+  });
+  /* Tutte | Oggi e le pillole dei giorni */
+  tutti('.og [data-og]').forEach(function (b) { b.addEventListener('click', function () { if (filtri) filtri.giorno(b.getAttribute('data-og')); }); });
+  tutti('[data-gg]').forEach(function (p) { p.addEventListener('click', function (e) { e.preventDefault(); if (filtri) filtri.giorno(p.getAttribute('data-gg')); }); });
+
+  /* all'apertura: #mod e #tem (dall'elenco) aprono la pagina d'insieme; #a=… e #c=… anche la loro tendina */
+  var indirizzo = location.hash;
+  modo(/(^|[#&])(a=|mod$)/.test(indirizzo) ? 'mod' : /(^|[#&])(c=|tem$)/.test(indirizzo) ? 'tem' : null);
+  if (/^#(mod|tem)$/.test(indirizzo)) { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
+  segnaGiorno(); window.addEventListener('hashchange', segnaGiorno);
+
+  /* La voce del menù «si accende» (classe on) quando la sua sezione passa a metà schermo. Con il menù di oggi c'è solo Home,
+     e lo stile tiene Home verde finché la prima pagina non si è vista (classe qui senza on): succede quando si arriva con un filtro. */
+  (function () {
+    var voci = tutti('.nastro a[data-s]'); if (!voci.length || !('IntersectionObserver' in window)) return;
+    var occhio = new IntersectionObserver(function (viste) {
+      viste.forEach(function (v) { if (v.isIntersecting) voci.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-s') === v.target.id); }); });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    voci.forEach(function (a) { var sezione = document.getElementById(a.getAttribute('data-s')); if (sezione) occhio.observe(sezione); });
+  })();
+
+  /* ------------------------------------------------------------ con i dati: parti 2, 3 e 4 */
+  function avvia(D) {
+    var N = D.news, TEMI = D.cats, GIORNO = D.wd, DEL_MESE = D.dn || {}, OGGI = D.today, DI_UN_GIORNO = !!D.giorno, CHIUSO = !!D.chiuso;
+    var PERIODO = DI_UN_GIORNO ? 'quel giorno' : 'nella settimana';
+    var perPosizione = {}; N.forEach(function (x) { perPosizione[x.p] = x; });
+
+    /* i mattoncini di una notizia */
+    function foglietto(d, piccolo) { return '<span class="leaf' + (piccolo ? ' sm' : '') + '"><b>' + GIORNO[d] + '</b><i>' + (DEL_MESE[d] || d) + '</i></span>'; }
+    function quando(d) {
+      var k = OGGI - d;
+      if (CHIUSO) return k === 0 ? 'quel giorno' : k === 1 ? 'il giorno prima' : k + ' giorni prima';
+      return k === 0 ? 'oggi' : k === 1 ? 'ieri' : k + ' giorni fa';
     }
-    function listHtml(x){
-      return svHtml(x)+'<ol class="arts">'+x.ar.map(function(r){
-        return '<li><a href="'+esc(r[2])+'" target="_blank" rel="noopener"><span class="af">'+esc(r[0])+(r[4]==='L'?' <span class="gr">gratis</span>':'')+'</span><span class="at">'+esc(r[1])+'</span><span class="ad">'+WD[r[3]]+' '+(DN[r[3]]||r[3])+'</span></a></li>';
-      }).join('')+'</ol>';
+    function settimana(d) { var s = '<span class="week" aria-hidden="true">'; for (var k = OGGI - 6; k <= OGGI; k++) s += '<i' + (k === d ? ' class="on"' : '') + '></i>'; return s + '</span>'; }
+    function fonti(f, n) { return f.length <= n + 1 ? f.join(' · ') : f.slice(0, n).join(' · ') + ' e altre ' + (f.length - n); }
+    function titolo(x) { return '<a href="' + esc(x.u) + '" data-p="' + x.p + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>' + (x.g ? '<span class="gr">gratis</span>' : ''); }
+    function giornoCorto(d) { return GIORNO[d] + ' ' + (DEL_MESE[d] || d); }
+
+    /* ---------------------------------------------------------- 2. una notizia con più articoli si apre sul posto */
+    function quanti(x) {
+      var sv = (x.sv || []).length;
+      return (x.ar.length ? x.ar.length + ' articoli di ' + x.n + ' testate' : '') + (sv ? (x.ar.length ? ' e ' : '') + sv + (sv === 1 ? ' sviluppo' : ' sviluppi') : '');
     }
-    function decorate(root){
-      [].slice.call(root.querySelectorAll('a[data-p]')).forEach(function(l){
-        var x=BYP[l.getAttribute('data-p')]; if(!x||!(x.ar.length||x.sv)||l.classList.contains('multi')) return;
-        l.classList.add('multi'); l.setAttribute('role','button'); l.setAttribute('aria-expanded','false');
-        var box=l.closest('.card,.mcard');
-        if(box&&!box.querySelector('.more')){
-          var b=document.createElement('button'); b.type='button'; b.className='more'; b.setAttribute('data-p',x.p);
-          b.textContent='Apri i '+nart(x); (box.querySelector('.src')||l.parentNode).insertAdjacentElement('afterend',b);
+    function sviluppi(x) {
+      if (!x.sv || !x.sv.length) return '';
+      return '<div class="svil"><p class="svl">Sviluppi</p><ol>' + x.sv.map(function (r) {
+        return '<li><a href="' + esc(r[1]) + '" target="_blank" rel="noopener"><span class="at">' + esc(r[0]) + '</span><span class="ad">' + giornoCorto(r[2]) +
+          (r[3] > 1 ? ' · ' + r[3] + ' testate' : '') + (r[4] ? ' <span class="gr">gratis</span>' : '') + '</span></a></li>';
+      }).join('') + '</ol></div>';
+    }
+    function articoli(x) {
+      return sviluppi(x) + '<ol class="arts">' + x.ar.map(function (r) {
+        return '<li><a href="' + esc(r[2]) + '" target="_blank" rel="noopener"><span class="af">' + esc(r[0]) + (r[4] === 'L' ? ' <span class="gr">gratis</span>' : '') +
+          '</span><span class="at">' + esc(r[1]) + '</span><span class="ad">' + giornoCorto(r[3]) + '</span></a></li>';
+      }).join('') + '</ol>';
+    }
+    /* i titoli che si possono aprire diventano tasti; nelle nuvolette grandi compare anche il tasto «Apri i … articoli» */
+    function prepara(dove) {
+      tutti('a[data-p]', dove).forEach(function (l) {
+        var x = perPosizione[l.getAttribute('data-p')]; if (!x || !(x.ar.length || x.sv) || l.classList.contains('multi')) return;
+        l.classList.add('multi'); l.setAttribute('role', 'button'); l.setAttribute('aria-expanded', 'false');
+        var nuvola = l.closest('.card,.mcard');
+        if (nuvola && !nuvola.querySelector('.more')) {
+          var b = document.createElement('button'); b.type = 'button'; b.className = 'more'; b.setAttribute('data-p', x.p);
+          b.textContent = 'Apri i ' + quanti(x); (nuvola.querySelector('.src') || l.parentNode).insertAdjacentElement('afterend', b);
         }
       });
     }
-    function toggle(p,from){
-      var x=BYP[p]; if(!x||!(x.ar.length||x.sv)) return false;
-      var box=from.closest('.card,.mcard'), host=box||from.closest('li')||from.parentNode;
-      var open=host.classList.toggle('open');
-      [].slice.call(host.querySelectorAll('.arts,.svil')).forEach(function(o){o.parentNode.removeChild(o);});
-      if(open){
-        var target=box?(box.querySelector('.more')||box.lastElementChild):(host.querySelector('.gt')||host.querySelector('div')||host);
-        target.insertAdjacentHTML(box?'afterend':'beforeend',listHtml(x));
+    function apriChiudi(p, da) {
+      var x = perPosizione[p]; if (!x || !(x.ar.length || x.sv)) return false;
+      var nuvola = da.closest('.card,.mcard'), posto = nuvola || da.closest('li') || da.parentNode;
+      var aperta = posto.classList.toggle('open');
+      tutti('.arts,.svil', posto).forEach(function (o) { o.parentNode.removeChild(o); });
+      if (aperta) {
+        var dopo = nuvola ? (nuvola.querySelector('.more') || nuvola.lastElementChild) : (posto.querySelector('div') || posto);
+        dopo.insertAdjacentHTML(nuvola ? 'afterend' : 'beforeend', articoli(x));
       }
-      var m=host.querySelector('.more'); if(m) m.textContent=open?'× chiudi':'Apri i '+nart(x);
-      [].slice.call(host.querySelectorAll('a.multi')).forEach(function(l){l.setAttribute('aria-expanded',String(open));});
-      if(open) setTimeout(function(){
-        var r=host.getBoundingClientRect(); if(r.top<0||r.top>window.innerHeight*0.6) window.scrollTo(0,r.top+window.pageYOffset-90);
-      },60);
+      var tasto = posto.querySelector('.more'); if (tasto) tasto.textContent = aperta ? '× chiudi' : 'Apri i ' + quanti(x);
+      tutti('a.multi', posto).forEach(function (l) { l.setAttribute('aria-expanded', String(aperta)); });
+      if (aperta) setTimeout(function () {
+        var r = posto.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollTo(0, r.top + window.pageYOffset - 90);
+      }, 60);
       return true;
     }
-    document.addEventListener('click',function(e){
-      var t=e.target.closest?e.target.closest('a.multi,button.more'):null; if(!t) return;
-      if(toggle(t.getAttribute('data-p'),t)) e.preventDefault();
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest ? e.target.closest('a.multi,button.more') : null; if (!t) return;
+      if (apriChiudi(t.getAttribute('data-p'), t)) e.preventDefault();
     });
-    decorate(document);
+    prepara(document);
 
-    /* an outlet's bubble grows: its numbers, the stories it shared with others, a link to its site */
-    var fbox=document.querySelector('.mg.dark'), fpills=[].slice.call(document.querySelectorAll('[data-fk="f"]'));
-    function closeSrc(){
-      if(!fbox) return; var o=fbox.querySelector('.fpanel'); if(o) o.parentNode.removeChild(o);
-      fbox.classList.remove('grown'); fpills.forEach(function(p){p.setAttribute('aria-pressed','false');});
+    /* ---------------------------------------------------------- 3. «per testata»: la nuvoletta nera si allarga
+       con i numeri della testata, le notizie che ha dato insieme ad altre e il link al suo sito */
+    var nera = document.querySelector('.mg.dark'), testate = tutti('[data-fk="f"]');
+    function chiudiTestata() {
+      if (!nera) return; var o = nera.querySelector('.fpanel'); if (o) o.parentNode.removeChild(o);
+      nera.classList.remove('grown'); testate.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
     }
-    function openSrc(key,label){
-      closeSrc();
-      var L=N.filter(function(x){return x.s.indexOf(key)>-1;});
-      var sh=L.filter(function(x){return x.n>=2;}).sort(function(p,q){return q.n-p.n||q.d-p.d||p.p-q.p;});
-      var solo=L.filter(function(x){return x.n<2;}).sort(function(p,q){return q.d-p.d||p.p-q.p;});
-      var show=sh.slice(0,8); if(show.length<3) show=show.concat(solo.slice(0,3-show.length));
-      var site='';
-      L.some(function(x){
-        var u=''; if(x.ar.length){x.ar.some(function(r){if(r[0]===label){u=r[2];return true;}return false;});} else if(x.f[0]===label) u=x.u;
-        if(u){try{site=new URL(u).origin;}catch(e){} } return !!site;
+    function apriTestata(sigla, nome) {
+      chiudiTestata();
+      var sue = N.filter(function (x) { return x.s.indexOf(sigla) > -1; });
+      var insieme = sue.filter(function (x) { return x.n >= 2; }).sort(function (p, q) { return q.n - p.n || q.d - p.d || p.p - q.p; });
+      var sole = sue.filter(function (x) { return x.n < 2; }).sort(function (p, q) { return q.d - p.d || p.p - q.p; });
+      var mostra = insieme.slice(0, 8); if (mostra.length < 3) mostra = mostra.concat(sole.slice(0, 3 - mostra.length));
+      var sito = '';   // l'indirizzo del sito della testata, preso da un suo articolo
+      sue.some(function (x) {
+        var u = ''; if (x.ar.length) { x.ar.some(function (r) { if (r[0] === nome) { u = r[2]; return true; } return false; }); } else if (x.f[0] === nome) u = x.u;
+        if (u) { try { sito = new URL(u).origin; } catch (e) {} } return !!sito;
       });
-      var h='<div class="fpanel"><div class="fhead"><h3>'+esc(label)+'</h3><button type="button" class="fclose">× chiudi</button></div>'+
-        '<div class="fnums"><span><b>'+L.length+'</b>'+(L.length===1?'notizia':'notizie')+' '+PER+'</span><span><b>'+sh.length+'</b>date anche da altre testate</span><span><b>'+solo.length+'</b>date solo da lei</span></div>'+
-        '<ol class="rows">'+show.map(function(x){
-          return '<li>'+leaf(x.d,true)+'<div>'+a(x)+'<span class="src">'+(x.n>1?'<b>'+x.n+' testate</b> · ':'')+CATS[x.c]+'</span></div></li>';
-        }).join('')+'</ol>'+
-        (site?'<a class="all fgo" href="'+esc(site)+'" target="_blank" rel="noopener">Vai al sito di '+esc(label)+' <i>→</i></a>':'')+'</div>';
-      fbox.insertAdjacentHTML('beforeend',h); fbox.classList.add('grown'); decorate(fbox);
-      fpills.forEach(function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-fv')===key));});
-      fbox.querySelector('.fclose').addEventListener('click',closeSrc);
-      var pn=fbox.querySelector('.fpanel'); setTimeout(function(){var r=pn.getBoundingClientRect(); if(r.top>window.innerHeight*0.5||r.top<0) window.scrollTo(0,r.top+window.pageYOffset-110);},60);
+      var h = '<div class="fpanel"><div class="fhead"><h3>' + esc(nome) + '</h3><button type="button" class="fclose">× chiudi</button></div>' +
+        '<div class="fnums"><span><b>' + sue.length + '</b>' + (sue.length === 1 ? 'notizia' : 'notizie') + ' ' + PERIODO + '</span><span><b>' + insieme.length + '</b>date anche da altre testate</span><span><b>' + sole.length + '</b>date solo da lei</span></div>' +
+        '<ol class="rows">' + mostra.map(function (x) {
+          return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src">' + (x.n > 1 ? '<b>' + x.n + ' testate</b> · ' : '') + TEMI[x.c] + '</span></div></li>';
+        }).join('') + '</ol>' +
+        (sito ? '<a class="all fgo" href="' + esc(sito) + '" target="_blank" rel="noopener">Vai al sito di ' + esc(nome) + ' <i>→</i></a>' : '') + '</div>';
+      nera.insertAdjacentHTML('beforeend', h); nera.classList.add('grown'); prepara(nera);
+      testate.forEach(function (p) { p.setAttribute('aria-pressed', String(p.getAttribute('data-fv') === sigla)); });
+      nera.querySelector('.fclose').addEventListener('click', chiudiTestata);
+      var pannello = nera.querySelector('.fpanel');
+      setTimeout(function () { var r = pannello.getBoundingClientRect(); if (r.top > window.innerHeight * 0.5 || r.top < 0) window.scrollTo(0, r.top + window.pageYOffset - 110); }, 60);
     }
-    fpills.forEach(function(p){
-      p.addEventListener('click',function(e){
+    testate.forEach(function (p) {
+      p.addEventListener('click', function (e) {
         e.preventDefault();
-        if(p.getAttribute('aria-pressed')==='true') closeSrc(); else openSrc(p.getAttribute('data-fv'),p.getAttribute('data-fl'));
+        if (p.getAttribute('aria-pressed') === 'true') chiudiTestata(); else apriTestata(p.getAttribute('data-fv'), p.getAttribute('data-fl'));
       });
     });
 
-    /* choosing an assistant or a theme: its top stories first, big, then the rest */
-    if(!vista||!home) return;
-    var pills=[].slice.call(document.querySelectorAll('[data-fk="a"],[data-fk="c"]'));
-    var LAY={1:['s8'],2:['s7','s5'],3:['s5','s3','s4'],4:['s7','s5','s5','s7'],5:['s5','s3','s4','s6','s6']};
-    var SHP=['','blob','ticket','tail','blob2'], ROT=[-1.4,2,1.1,-1.2,1.5], OFF=[0,36,8,0,28];
-    function big(x,i,k){
-      var sp=LAY[k][i], size=(sp==='s8'||sp==='s7')?'xl':(sp==='s3'?'m':'l'), d=58+x.n*6;
-      return '<article class="card c-'+x.c+' '+sp+' '+SHP[i%5]+' '+size+'" style="--r:'+ROT[i%5]+'deg;--y:'+OFF[i%5]+'px">'+
-        '<span class="n" style="--d:'+d+'px"><b>'+x.n+'</b><i>'+(x.n===1?'testata':'testate')+'</i></span>'+
-        '<div class="when">'+leaf(x.d)+'<span class="whentxt">uscita<br><strong>'+ago(x.d)+'</strong></span>'+week(x.d)+'</div>'+
-        '<p class="cat">'+CATS[x.c]+'</p>'+(x.j?'<span class="jb">cercata ×'+x.j+'</span>':'')+
-        '<h3>'+a(x)+'</h3><p class="src">'+esc(srcs(x.f,3))+'</p>'+
-        '<svg class="ill" viewBox="0 0 96 96" aria-hidden="true"><use href="#i-'+x.c+'"/></svg></article>';
+    /* ---------------------------------------------------------- 4. la vista filtrata
+       F = il modello o il tema scelto: ['a', sigla] o ['c', tema]; G = il giorno scelto (numero), solo sulla prima pagina.
+       I due filtri si sommano. Con un giorno scelto restano le notizie con almeno un articolo uscito quel giorno,
+       contate con le sole testate di quel giorno. In cima le più raccontate, grandi; poi le medie; poi le righe. */
+    if (!filtrabile) return;
+    var pillole = tutti('[data-fk="a"],[data-fk="c"]');
+    var F = null, G = null;
+    var LARGHEZZE = { 1: ['s8'], 2: ['s7', 's5'], 3: ['s5', 's3', 's4'], 4: ['s7', 's5', 's5', 's7'], 5: ['s5', 's3', 's4', 's6', 's6'] };
+    var FORME = ['', 'blob', 'ticket', 'tail', 'blob2'], ROTAZIONI = [-1.4, 2, 1.1, -1.2, 1.5], DISCESE = [0, 36, 8, 0, 28];
+    function dataScritta(g) { return new Date((g - 719163) * 864e5).toISOString().slice(0, 10); }   // numero del giorno -> AAAA-MM-GG
+    function nomeGiorno(g) { return g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
+
+    function grande(x, i, quante) {
+      var larga = LARGHEZZE[quante][i], misura = (larga === 's8' || larga === 's7') ? 'xl' : (larga === 's3' ? 'm' : 'l');
+      return '<article class="card c-' + x.c + ' ' + larga + ' ' + FORME[i % 5] + ' ' + misura + '" style="--r:' + ROTAZIONI[i % 5] + 'deg;--y:' + DISCESE[i % 5] + 'px">' +
+        '<span class="n" style="--d:' + (58 + x.n * 6) + 'px"><b>' + x.n + '</b><i>' + (x.n === 1 ? 'testata' : 'testate') + '</i></span>' +
+        '<div class="when">' + foglietto(x.d) + '<span class="whentxt">uscita<br><strong>' + quando(x.d) + '</strong></span>' + settimana(x.d) + '</div>' +
+        '<p class="cat">' + TEMI[x.c] + '</p>' +
+        '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p>' +
+        '<svg class="ill" viewBox="0 0 96 96" aria-hidden="true"><use href="#i-' + x.c + '"/></svg></article>';
     }
-    function mid(x,i){
-      return '<article class="mcard c-'+x.c+'" style="--r:'+[-.7,.6,-.4,.8][i%4]+'deg"><div class="mh">'+leaf(x.d,true)+'<span class="cat">'+CATS[x.c]+'</span><b class="mn">'+x.n+' testate</b></div>'+
-        '<h3>'+a(x)+'</h3><p class="src">'+esc(srcs(x.f,3))+'</p></article>';
+    function media(x, i) {
+      return '<article class="mcard c-' + x.c + '" style="--r:' + [-.7, .6, -.4, .8][i % 4] + 'deg"><div class="mh">' + foglietto(x.d, true) + '<span class="cat">' + TEMI[x.c] + '</span><b class="mn">' + x.n + ' testate</b></div>' +
+        '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p></article>';
     }
-    function row(x){return '<li class="ar vr">'+leaf(x.d,true)+'<div>'+a(x)+'<span class="src"><i class="dot c-'+x.c+'"></i>'+CATS[x.c]+' · '+esc(x.f[0])+'</span></div></li>';}
-    /* filtro del giorno (25/11, Manlio): G = giorno scelto (numero), le notizie con almeno un articolo uscito quel giorno,
-       contate con le testate di quel giorno; si somma al filtro per azienda o tema (F) */
-    var G=null, F=null, GDAY=function(g){return new Date((g-719163)*864e5).toISOString().slice(0,10);};
-    function nGiorno(x){if(!x.ar.length)return x.d===G?x.n:0;var s={},k=0;x.ar.forEach(function(r){if(r[3]===G&&!s[r[0]]){s[r[0]]=1;k++;}});return k;}
-    function base(){if(G===null)return N;var o=[];N.forEach(function(x){var k=nGiorno(x);if(k){var y={};for(var q in x)y[q]=x[q];y.n=k;o.push(y);}});return o;}
-    function pick(kind,key){
-      var L=base().filter(function(x){return !kind?true:kind==='c'?x.c===key:x.a.indexOf(key)>-1;});
-      L.sort(function(p,q){return q.n-p.n||q.j-p.j||q.d-p.d||p.p-q.p;});
-      var cnt={},B=L.filter(function(x){if(x.n<3)return false;if(x.v){cnt[x.v]=(cnt[x.v]||0)+1;if(cnt[x.v]>2)return false;}return true;}).slice(0,5); /* al massimo 2 della stessa vicenda (24/11) */
-      if(!B.length) B=L.slice(0,L.length>=8?2:1);
-      var R=L.filter(function(x){return B.indexOf(x)<0;});
-      return {all:L,big:B,mid:R.filter(function(x){return x.n>=2;}),rest:R.filter(function(x){return x.n<2;}).sort(function(p,q){return q.d-p.d||p.p-q.p;})};
+    function riga(x) { return '<li class="ar vr">' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><i class="dot c-' + x.c + '"></i>' + TEMI[x.c] + ' · ' + esc(x.f[0]) + '</span></div></li>'; }
+
+    function testateDelGiorno(x) {
+      if (!x.ar.length) return x.d === G ? x.n : 0;
+      var viste = {}, k = 0; x.ar.forEach(function (r) { if (r[3] === G && !viste[r[0]]) { viste[r[0]] = 1; k++; } }); return k;
     }
-    function title(l){var i=l.lastIndexOf(' ');return i<0?'<em>'+esc(l)+'</em>':esc(l.slice(0,i))+' <em>'+esc(l.slice(i+1))+'</em>';}
-    function gnome(g){return g===TODAY?'oggi':g===TODAY-1?'ieri':WD[g]+' '+DN[g];}
-    function vediSync(){
-      [].slice.call(document.querySelectorAll('.vedi .vg')).forEach(function(b){var v=b.getAttribute('data-g'),on=G===null?v==='':(v==='oggi'&&G===TODAY);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});
-      var s=document.getElementById('vedi-giorno'); if(s) s.value=(G!==null&&G!==TODAY)?GDAY(G):'';
+    function delGiorno() {
+      if (G === null) return N;
+      var o = []; N.forEach(function (x) { var k = testateDelGiorno(x); if (k) { var y = {}; for (var q in x) y[q] = x[q]; y.n = k; o.push(y); } }); return o;
     }
-    function render(scroll){
-      if(G===null&&!F){clear(scroll);return;}
-      if(F) show(F[0],F[1],F[2],scroll); else show('', '', G===TODAY?'Le notizie di oggi':'Le notizie di '+gnome(G),scroll);
+    function scegliNotizie(tipo, chiave) {
+      var L = delGiorno().filter(function (x) { return !tipo ? true : tipo === 'c' ? x.c === chiave : x.a.indexOf(chiave) > -1; });
+      L.sort(function (p, q) { return q.n - p.n || q.d - p.d || p.p - q.p; });
+      var perVicenda = {};   // fra le grandi al massimo 2 della stessa vicenda
+      var grandi = L.filter(function (x) { if (x.n < 3) return false; if (x.v) { perVicenda[x.v] = (perVicenda[x.v] || 0) + 1; if (perVicenda[x.v] > 2) return false; } return true; }).slice(0, 5);
+      if (!grandi.length) grandi = L.slice(0, L.length >= 8 ? 2 : 1);
+      var resto = L.filter(function (x) { return grandi.indexOf(x) < 0; });
+      return { tutte: L, grandi: grandi, medie: resto.filter(function (x) { return x.n >= 2; }), righe: resto.filter(function (x) { return x.n < 2; }).sort(function (p, q) { return q.d - p.d || p.p - q.p; }) };
     }
-    function show(kind,key,label,scroll){
-      F=kind?[kind,key,label]:null;
-      var S=pick(kind,key), k=S.big.length, h='', per=G===null?PER:'('+gnome(G)+')';
-      var back=F?(G===null?BACK:'× togli '+label):'× torna a tutte le notizie';
-      h+='<header class="sec"><p class="lab"><span class="pill">★</span> '+word(S.all.length)+' '+per+'</p><h2>'+title(F&&G!==null?label+' · '+gnome(G):label)+'</h2>'+
-         '<button id="vreset" type="button">'+back+'</button></header>';
-      if(!S.all.length) h+='<p class="vvuota">Nessuna notizia '+(G===null?'':gnome(G)==='oggi'||gnome(G)==='ieri'?gnome(G)+' ':'quel giorno ')+'per questa scelta.</p>';
-      h+='<div class="g12 mosaic vtop">'+S.big.map(function(x,i){return big(x,i,k);}).join('')+
-         (k===1?'<div class="vstat" style="--r:5deg"><b>'+S.all.length+'</b><span>'+(S.all.length===1?'notizia':'notizie')+'<br>'+(G===null?PER:gnome(G))+'</span></div>':'')+'</div>';
-      if(S.mid.length) h+='<div class="vmid">'+S.mid.map(mid).join('')+'</div>';
-      if(S.rest.length) h+='<ol class="vrest">'+S.rest.map(row).join('')+'</ol>';
-      vista.innerHTML=h; vista.hidden=false; home.hidden=true; decorate(vista);
-      document.getElementById('vreset').addEventListener('click',function(){if(F&&G!==null){F=null;render(true);}else clear(true);});
-      pills.forEach(function(p){p.setAttribute('aria-pressed',String(!!kind&&p.getAttribute('data-fk')===kind&&p.getAttribute('data-fv')===key));});
-      var hs=[];if(G!==null)hs.push('g='+(G===TODAY?'oggi':GDAY(G)));if(F)hs.push(kind+'='+key);
-      try{history.replaceState(null,'','#'+hs.join('&'));}catch(e){}
-      vediSync();
-      if(scroll!==false) window.scrollTo(0,Math.max(0,vista.getBoundingClientRect().top+window.pageYOffset-150));
+
+    function mostra(tipo, chiave, scorri) {
+      F = tipo ? [tipo, chiave] : null;
+      var S = scegliNotizie(tipo, chiave), k = S.grandi.length, h = '';
+      if (!S.tutte.length) h += '<p class="vvuota">Nessuna notizia ' + (G === null ? '' : nomeGiorno(G) === 'oggi' || nomeGiorno(G) === 'ieri' ? nomeGiorno(G) + ' ' : 'quel giorno ') + 'per questa scelta.</p>';
+      h += '<div class="g12 mosaic vtop">' + S.grandi.map(function (x, i) { return grande(x, i, k); }).join('') +
+        (k === 1 ? '<div class="vstat" style="--r:5deg"><b>' + S.tutte.length + '</b><span>' + (S.tutte.length === 1 ? 'notizia' : 'notizie') + '<br>' + (G === null ? PERIODO : nomeGiorno(G)) + '</span></div>' : '') + '</div>';
+      if (S.medie.length) h += '<div class="vmid">' + S.medie.map(media).join('') + '</div>';
+      if (S.righe.length) h += '<ol class="vrest">' + S.righe.map(riga).join('') + '</ol>';
+      vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista);
+      pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tipo && p.getAttribute('data-fk') === tipo && p.getAttribute('data-fv') === chiave)); });
+      var pezzi = []; if (G !== null) pezzi.push('g=' + (G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
+      try { history.replaceState(null, '', '#' + pezzi.join('&')); } catch (e) {}
+      if (scorri !== false) window.scrollTo(0, Math.max(0, vista.getBoundingClientRect().top + window.pageYOffset - 150));
+      segnaGiorno();
     }
-    function clear(scroll){
-      G=null; F=null; vediSync();
-      vista.hidden=true; vista.innerHTML=''; home.hidden=false;
-      pills.forEach(function(p){p.setAttribute('aria-pressed','false');});
-      try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
-      if(scroll) window.scrollTo(0,0);
+    function tornaATutto(scorri) {
+      G = null; F = null;
+      vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
+      pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+      if (scorri) window.scrollTo(0, 0);
+      segnaGiorno();
     }
-    pills.forEach(function(p){
-      p.addEventListener('click',function(e){
-        e.preventDefault();
-        if(p.getAttribute('aria-pressed')==='true'){F=null;render(true);}
-        else show(p.getAttribute('data-fk'),p.getAttribute('data-fv'),p.getAttribute('data-fl'));
-      });
-    });
-    [].slice.call(document.querySelectorAll('.nastro a[data-s]')).forEach(function(l){
-      l.addEventListener('click',function(){ if(home.hidden) clear(false); });
-    });
-    /* la casella «Tutte / Oggi / Altro giorno» */
-    function scegli(v){
-      if(!v){G=null;} else if(v==='oggi'){G=TODAY;} else {var t=Date.parse(v+'T00:00:00Z');if(isNaN(t))return;G=Math.round(t/864e5)+719163;if(G>TODAY||G<TODAY-6)G=null;}
-      render(true);
+    function ridisegna(scorri) { if (G === null && !F) tornaATutto(scorri); else mostra(F ? F[0] : '', F ? F[1] : '', scorri); }
+    function premiPillola(p) {   // una pillola di modello o di tema accende il suo filtro; se era già accesa lo spegne
+      if (p.getAttribute('aria-pressed') === 'true') { F = null; ridisegna(true); }
+      else mostra(p.getAttribute('data-fk'), p.getAttribute('data-fv'));
     }
-    if(!GG){
-      [].slice.call(document.querySelectorAll('.vedi .vg')).forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();scegli(b.getAttribute('data-g'));});});
-      var vs=document.getElementById('vedi-giorno'); if(vs) vs.addEventListener('change',function(){scegli(vs.value);});
+    function giornoDaTesto(v) {   // '' = tutti, 'oggi', oppure AAAA-MM-GG (solo gli ultimi 7 giorni); undefined se non è una data
+      if (!v) return null; if (v === 'oggi') return OGGI;
+      var t = Date.parse(v + 'T00:00:00Z'); if (isNaN(t)) return undefined;
+      var g = Math.round(t / 864e5) + 719163; return (g > OGGI || g < OGGI - 6) ? null : g;
     }
-    var hm=(location.hash||'').slice(1).split('&'), hg=null, hf=null;
-    hm.forEach(function(s){var m=/^([gac])=([a-z0-9-]+)$/.exec(s);if(!m)return;if(m[1]==='g')hg=m[2];else hf=m;});
-    if(hg&&!GG){if(hg==='oggi')G=TODAY;else{var t0=Date.parse(hg+'T00:00:00Z');if(!isNaN(t0)){G=Math.round(t0/864e5)+719163;if(G>TODAY||G<TODAY-6)G=null;}}}
-    var p0=hf&&document.querySelector('[data-fk="'+hf[1]+'"][data-fv="'+hf[2]+'"]');
-    if(p0) show(hf[1],hf[2],p0.getAttribute('data-fl')); else if(G!==null) render(true);
+
+    pillole.forEach(function (p) { p.addEventListener('click', function (e) { e.preventDefault(); premiPillola(p); }); });
+    /* le voci del menù che portano a una sezione della prima pagina (Home): se c'è una vista filtrata, prima si toglie */
+    tutti('.nastro a[data-s]').forEach(function (l) { l.addEventListener('click', function () { if (casa.hidden) tornaATutto(false); }); });
+    filtri = {
+      premi: premiPillola,
+      giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); }
+    };
+
+    /* all'apertura: l'indirizzo può già chiedere un giorno (#g=oggi), un modello (#a=openai) o un tema (#c=mod) */
+    var chiesto = null, giornoChiesto = null;
+    (location.hash || '').slice(1).split('&').forEach(function (s) { var m = /^([gac])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') giornoChiesto = m[2]; else chiesto = m; });
+    if (giornoChiesto && !DI_UN_GIORNO) { var g0 = giornoDaTesto(giornoChiesto); if (g0 !== undefined) G = g0; }
+    var pillola = chiesto && document.querySelector('[data-fk="' + chiesto[1] + '"][data-fv="' + chiesto[2] + '"]');
+    if (pillola) mostra(chiesto[1], chiesto[2]); else if (G !== null) ridisegna(true);
   }
-  var el=document.getElementById('dati');
-  if(el) start(JSON.parse(el.textContent));
-  else if(window.fetch) fetch(document.body.getAttribute('data-dati')||'dati.json').then(function(r){return r.json();}).then(start).catch(function(){});
-  /* ultim'ora: controllata ogni ora da un programma a parte (ultimora.json) */
-  function uo(U){
-    var hm=function(t){try{return new Date(t.replace(' ','T')+':00Z').toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'});}catch(e){return '';}};
-    var o=document.getElementById('agg-ora'); if(o&&U.ora&&U.ora>(o.getAttribute('data-t')||'')){ o.textContent=hm(U.ora);
-      var gg=document.getElementById('agg-giorno'); try{ if(gg) gg.textContent=new Date(U.ora.replace(' ','T')+':00Z').toLocaleDateString('it-IT',{timeZone:'Europe/Rome',weekday:'long'}); }catch(e){} }
-    return; /* striscia «Breaking News» tolta il 25/11 (Manlio): resta solo l'ora dell'ultimo controllo */
-    var home=document.getElementById('home'), top=document.querySelector('.eds'); if(!home||!top||!U.notizie||!U.notizie.length) return;
-    var gg=function(t){try{return new Date(t.replace(' ','T')+':00Z').toLocaleDateString('it-IT',{timeZone:'Europe/Rome',weekday:'long'});}catch(e){return '';}};
-    var E=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
-    var h='<section class="uo" aria-label="Breaking News"><p class="uo-lab"><i></i>Breaking News</p><ol>'+U.notizie.map(function(n,k){
-      var f=[];n.ar.forEach(function(a){if(f.indexOf(a[0])<0)f.push(a[0]);});
-      return '<li><button type="button" class="uo-t" aria-expanded="false" data-k="'+k+'">'+E(n.t)+'</button>'+
-        '<span class="uo-f">'+f.length+' testate · '+E(f.join(' · '))+'</span>'+
-        '<ol class="uo-arts" hidden>'+n.ar.map(function(a){
-          return '<li><a href="'+E(a[2])+'" target="_blank" rel="noopener"><span class="af">'+E(a[0])+(a[3]?' <span class="gr">gratis</span>':'')+(a[4]?' · '+hm(a[4]):'')+'</span><span class="at">'+E(a[1])+'</span></a></li>';
-        }).join('')+'</ol></li>';
-    }).join('')+'</ol><p class="uo-nota">La notizia più importante del momento: resta qui finché non ne arriva una più importante. Si controlla ogni ora.</p></section>';
-    top.insertAdjacentHTML('afterend',h);
-    [].slice.call(document.querySelectorAll('.uo-t')).forEach(function(b){
-      b.addEventListener('click',function(){
-        var l=b.parentNode.querySelector('.uo-arts'), op=l.hidden; l.hidden=!op; b.setAttribute('aria-expanded',String(op)); b.parentNode.classList.toggle('open',op);
-      });
+  if (window.fetch) fetch(document.body.getAttribute('data-dati') || 'dati.json').then(function (r) { return r.json(); }).then(avvia).catch(function () {});
+
+  /* ------------------------------------------------------------ 5. senza dati */
+  /* l'elenco giorno per giorno: al massimo 10 notizie per giorno, poi un tasto per vederle tutte */
+  tutti('.days .day').forEach(function (giorno) {
+    var voci = tutti('ol>li', giorno), n = voci.length; if (n <= 10) return;
+    voci.slice(10).forEach(function (x) { x.hidden = true; });
+    var tasto = document.createElement('button'); tasto.type = 'button'; tasto.className = 'giu'; tasto.textContent = 'Mostra tutte le ' + n + ' notizie';
+    tasto.addEventListener('click', function () {
+      var chiuso = voci[10].hidden; voci.slice(10).forEach(function (x) { x.hidden = !chiuso; });
+      tasto.textContent = chiuso ? 'Mostra solo le prime 10' : 'Mostra tutte le ' + n + ' notizie';
+      if (!chiuso) giorno.scrollIntoView({ block: 'start' });
     });
-  }
-  if(window.fetch&&!document.body.hasAttribute('data-giorno')) fetch('ultimora.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(U){if(U)uo(U);}).catch(function(){});
-  /* menù: si accende la sezione in cui ti trovi */
-  (function(){var ls=[].slice.call(document.querySelectorAll('.nastro a[data-s]'));if(!ls.length||!('IntersectionObserver' in window))return;
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(a){a.classList.toggle('on',a.getAttribute('data-s')===e.target.id);});});},{rootMargin:'-40% 0px -55% 0px'});
-    ls.forEach(function(a){var x=document.getElementById(a.getAttribute('data-s'));if(x)io.observe(x);});})();
-  (function(){var s=document.getElementById('vedi-giorno');if(!s||document.getElementById('home'))return;
-    s.addEventListener('change',function(){location.href='index.html'+(s.value?'#g='+s.value:'');});})();
-  /* pagine del giorno (24/11): il calendario porta al giorno scelto; la freccia «dopo» si accende quando il giorno dopo esiste */
-  (function(){var c=document.getElementById('scegli-giorno');if(!c)return;
-    c.addEventListener('change',function(){if(/^\d{4}-\d\d-\d\d$/.test(c.value)&&c.value!==document.body.getAttribute('data-giorno'))location.href='giorno-'+c.value+'.html';});
-    if(window.fetch) fetch('giorni.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(G){
-      if(!G||!G.giorni||!G.giorni.length)return; c.min=G.giorni[0]; c.max=G.giorni[G.giorni.length-1];
-      var x=document.getElementById('g-dopo'); if(x&&G.giorni.indexOf(x.getAttribute('data-href').slice(7,17))>-1){
-        var a=document.createElement('a');a.className='gfr';a.href=x.getAttribute('data-href');a.textContent=x.getAttribute('data-l');a.title='Il giorno dopo';x.parentNode.replaceChild(a,x);}
-    }).catch(function(){});
+    giorno.appendChild(tasto);
+  });
+
+  /* le pagine del giorno: il calendario porta al giorno scelto; la freccia «dopo» si accende quando il giorno dopo esiste (giorni.json) */
+  (function () {
+    var cal = document.getElementById('scegli-giorno'); if (!cal) return;
+    cal.addEventListener('change', function () { if (/^\d{4}-\d\d-\d\d$/.test(cal.value) && cal.value !== document.body.getAttribute('data-giorno')) location.href = 'giorno-' + cal.value + '.html'; });
+    if (window.fetch) fetch('giorni.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (J) {
+      if (!J || !J.giorni || !J.giorni.length) return; cal.min = J.giorni[0]; cal.max = J.giorni[J.giorni.length - 1];
+      var spenta = document.getElementById('g-dopo');
+      if (spenta && J.giorni.indexOf(spenta.getAttribute('data-href').slice(7, 17)) > -1) {
+        var a = document.createElement('a'); a.className = 'gfr'; a.href = spenta.getAttribute('data-href'); a.textContent = spenta.getAttribute('data-l'); a.title = 'Il giorno dopo';
+        spenta.parentNode.replaceChild(a, spenta);
+      }
+    }).catch(function () {});
   })();
-})();
-
-/* menù 29/11 (Manlio): Home · Modelli + · Temi + · Elenco, e a destra Tutte | Oggi.
-   Modelli e Temi aprono prima la pagina d'insieme e una riga di pillole subito sotto il menù; il menù non cambia, la scelta resta evidenziata.
-   Con Oggi compare la riga dei giorni. Elenco: 10 notizie per giorno. */
-(function(){var bs=[].slice.call(document.querySelectorAll('.nastro .apri')),B=document.body,MODO=null;
- var home=document.querySelector('.nastro a[data-s]'),logo=document.querySelector('.nastro .logo'),filtro=!!document.getElementById('vista');
- function rr(b){return document.getElementById('r-'+b.getAttribute('data-r'));}
- function modo(m){MODO=m;B.classList.toggle('m-mod',m==='mod');B.classList.toggle('m-tem',m==='tem');
-  bs.forEach(function(o){var on=o.getAttribute('data-r')===m;o.setAttribute('aria-expanded',String(on));o.classList.toggle('qui',on);var i=o.querySelector('i');if(i)i.textContent=on?'−':'+';var r=rr(o);if(r)r.hidden=!on;});
-  if(home&&filtro)home.classList.toggle('qui',!m);}
- function giorno(){var m=/(?:^|[#&])g=([a-z0-9-]+)/.exec(location.hash);return m?m[1]:'';}
- function sync(){var g=giorno();
-  [].slice.call(document.querySelectorAll('.og [data-og]')).forEach(function(b){var on=b.getAttribute('data-og')===''?!g:!!g;b.setAttribute('aria-pressed',String(on));});
-  var rg=document.getElementById('r-gio');if(rg)rg.hidden=!g;
-  [].slice.call(document.querySelectorAll('[data-gg]')).forEach(function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-gg')===g));});
- }
- function vai(v){if(!v){var t=document.querySelector('.vedi .vg[data-g=""]');if(t)t.click();}
-  else if(v==='oggi'){var o=document.querySelector('.vedi .vg[data-g="oggi"]');if(o)o.click();}
-  else{var s=document.getElementById('vedi-giorno');if(s){s.value=v;s.dispatchEvent(new Event('change'));}}
-  setTimeout(sync,0);}
- bs.forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var m=b.getAttribute('data-r');
-   if(!filtro){location.href='index.html#'+m;return;}
-   var sc=rr(b).querySelector('[aria-pressed="true"]');
-   if(MODO===m&&!sc){modo(null);}else{ if(MODO&&MODO!==m){var x=document.querySelector('#r-mod [aria-pressed="true"],#r-tem [aria-pressed="true"]');if(x)x.click();} modo(m);var v=document.getElementById('vista');if(v&&!v.hidden&&sc)sc.click(); }
-   window.scrollTo(0,0);setTimeout(sync,0);});});
- function aCasa(e){if(!filtro)return;e.preventDefault();var x=document.querySelector('#r-mod [aria-pressed="true"],#r-tem [aria-pressed="true"]');if(x)x.click();modo(null);window.scrollTo(0,0);setTimeout(sync,0);}
- if(home)home.addEventListener('click',aCasa);
- if(logo&&filtro){logo.style.cursor='pointer';logo.addEventListener('click',aCasa);}
- [].slice.call(document.querySelectorAll('[data-vai]')).forEach(function(l){l.addEventListener('click',function(e){e.preventDefault();var p=document.querySelector('#r-mod [data-fv="'+l.getAttribute('data-vai')+'"]');if(p)p.click();});});
- [].slice.call(document.querySelectorAll('.og [data-og]')).forEach(function(b){b.addEventListener('click',function(){vai(b.getAttribute('data-og'));});});
- [].slice.call(document.querySelectorAll('[data-gg]')).forEach(function(p){p.addEventListener('click',function(e){e.preventDefault();vai(p.getAttribute('data-gg'));});});
- document.addEventListener('click',function(){setTimeout(sync,0);});
- var hs=location.hash;modo(/(^|[#&])(a=|mod$)/.test(hs)?'mod':/(^|[#&])(c=|tem$)/.test(hs)?'tem':null);
- if(/^#(mod|tem)$/.test(hs)){try{history.replaceState(null,'',location.pathname);}catch(e){}}
- window.addEventListener('hashchange',sync);setTimeout(sync,300);setTimeout(sync,1200);
- /* Elenco: al massimo 10 notizie per giorno, poi un tasto per vederle tutte */
- [].slice.call(document.querySelectorAll('.days .day')).forEach(function(d){var li=[].slice.call(d.querySelectorAll('ol>li'));if(li.length<=10)return;
-  li.slice(10).forEach(function(x){x.hidden=true;});
-  var t=document.createElement('button');t.type='button';t.className='giu';var n=li.length;t.textContent='Mostra tutte le '+n+' notizie';
-  t.addEventListener('click',function(){var chiuso=li[10].hidden;li.slice(10).forEach(function(x){x.hidden=!chiuso;});t.textContent=chiuso?'Mostra solo le prime 10':'Mostra tutte le '+n+' notizie';if(!chiuso)d.scrollIntoView({block:'start'});});
-  d.appendChild(t);});
 })();
