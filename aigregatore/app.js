@@ -203,6 +203,51 @@
     });
     prepara(document);
 
+    /* il tasto indietro (Manlio, 29/11): ogni passo fatto dentro la pagina (Modelli +, Temi +, un modello o un tema, Tutte | Oggi,
+       una notizia aperta, una testata) diventa un passo della cronologia; «indietro» del telefono o del browser lo disfa invece di uscire */
+    var dentro = false, y0 = 0;
+    function aperte() {
+      return tutti('.card.open,.mcard.open,li.open').map(function (o) { var t = o.querySelector('a.multi') || o.querySelector('[data-p]'); return t ? t.getAttribute('data-p') : ''; }).filter(Boolean).join(',');
+    }
+    function adesso() {
+      var tp = document.querySelector('[data-fk="f"][aria-pressed="true"]');
+      return { aig: 1, m: MODO || '', f: location.hash, a: aperte(), t: tp ? tp.getAttribute('data-fv') : '', u: location.href, y: window.pageYOffset };
+    }
+    function uguale(s, q) { return !!q && q.aig && s.m === q.m && s.f === q.f && s.a === q.a && s.t === q.t; }
+    function ricorda() {
+      if (dentro) return;
+      var s = adesso(), q = history.state;
+      if (uguale(s, q)) return;
+      try {
+        if (q && q.aig) { q.y = y0; history.replaceState(q, '', q.u); history.pushState(s, '', s.u); }
+        else history.replaceState(s, '', s.u);   // un passo che il browser ha già messo in cronologia da solo (un link #…)
+      } catch (e) {}
+    }
+    function rimetti(s) {
+      dentro = true;
+      if (filtri) filtri.applica(s.f);
+      modo(s.m || null);
+      if (s.t) { var tp = document.querySelector('[data-fk="f"][data-fv="' + s.t + '"]'); if (tp && tp.getAttribute('aria-pressed') !== 'true') apriTestata(s.t, tp.getAttribute('data-fl')); }
+      else chiudiTestata();
+      tutti('.card.open,.mcard.open,li.open').forEach(function (o) { var t = o.querySelector('a.multi') || o.querySelector('[data-p]'); if (t) apriChiudi(t.getAttribute('data-p'), t); o.classList.remove('rs'); });
+      (s.a ? s.a.split(',') : []).forEach(function (p) {
+        var dove = (vista && !vista.hidden) ? vista : document, t = dove.querySelector('a.multi[data-p="' + p + '"]'); if (!t) return;
+        var o = t.closest('.card,.mcard,li'); if (o && o.classList.contains('open')) return;
+        apriChiudi(p, t); if (o) o.classList.add('rs');
+      });
+      setTimeout(function () { window.scrollTo(0, s.y || 0); dentro = false; presto(); }, 90);
+    }
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+    document.addEventListener('click', function () { y0 = window.pageYOffset; }, true);
+    document.addEventListener('click', function () { setTimeout(ricorda, 0); });
+    window.addEventListener('popstate', function (e) {
+      var s = e.state && e.state.aig ? e.state : { aig: 1, m: '', f: location.hash, a: '', t: '', y: 0 };
+      rimetti(s);
+    });
+    setTimeout(function () {   // all'apertura: se la pagina torna con un passo già in cronologia (ricaricata), lo rimette; se no segna dove si è
+      var q = history.state; if (q && q.aig && q.u === location.href) rimetti(q); else ricorda();
+    }, 0);
+
     /* ---------------------------------------------------------- 3. «per testata»: la nuvoletta nera si allarga
        con i numeri della testata, le notizie che ha dato insieme ad altre e il link al suo sito */
     var nera = document.querySelector('.mg.dark'), testate = tutti('[data-fk="f"]');
@@ -296,7 +341,7 @@
       vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista);
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tipo && p.getAttribute('data-fk') === tipo && p.getAttribute('data-fv') === chiave)); });
       var pezzi = []; if (G !== null) pezzi.push('g=' + (G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
-      try { history.replaceState(null, '', '#' + pezzi.join('&')); } catch (e) {}
+      try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
       if (scorri !== false) window.scrollTo(0, Math.max(0, vista.getBoundingClientRect().top + window.pageYOffset - 150));
       segnaGiorno();
     }
@@ -304,7 +349,7 @@
       G = null; F = null;
       vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
-      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+      try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
     }
@@ -324,7 +369,14 @@
     tutti('.nastro a[data-s]').forEach(function (l) { l.addEventListener('click', function () { if (casa.hidden) tornaATutto(false); }); });
     filtri = {
       premi: premiPillola,
-      giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); }
+      giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); },
+      applica: function (h) {   // rimette giorno e filtro scritti in un indirizzo (#g=oggi&a=openai): serve al tasto indietro
+        var g = null, f = null;
+        (h || '').slice(1).split('&').forEach(function (s) { var m = /^([gac])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') g = m[2]; else f = [m[1], m[2]]; });
+        if (!DI_UN_GIORNO) { var g1 = g ? giornoDaTesto(g) : null; G = g1 === undefined ? null : g1; }
+        F = f && document.querySelector('[data-fk="' + f[0] + '"][data-fv="' + f[1] + '"]') ? f : null;
+        ridisegna(false);
+      }
     };
 
     /* all'apertura: l'indirizzo può già chiedere un giorno (#g=oggi), un modello (#a=openai) o un tema (#c=mod) */
