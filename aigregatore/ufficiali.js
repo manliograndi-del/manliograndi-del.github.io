@@ -1,5 +1,5 @@
 /* Pagine ufficiali dei modelli (Manlio, 29/11/2026): quando nel menu «Modelli +» si sceglie un modello,
-   accanto alla sua pillola compaiono «Usa X ↗», «Novità ufficiali ↗» e, dove c'è, «Aggiornamenti ↗».
+   accanto alla sua pillola compaiono «Usa ↗», «Blog ↗» e, dove c'è, «Release ↗» (Manlio, 29/11 14:41).
    File a parte: app.js non cambia. Elenco e controlli dei link: aigregatore/pagine-ufficiali/pagine-ufficiali.csv */
 (function () {
   var U = {
@@ -17,14 +17,14 @@
   };
   var menu = document.getElementById('r-mod');
   if (!menu || !window.MutationObserver) return;
-  function a(href, testo, cls) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' href="' + href + '" target="_blank" rel="noopener">' + testo + ' <span aria-hidden="true">↗</span></a>'; }
+  function a(href, testo, cls, tit) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' title="' + tit + '" href="' + href + '" target="_blank" rel="noopener">' + testo + ' <span aria-hidden="true">↗</span></a>'; }
   function metti() {
     var p = menu.querySelector('[data-fk="a"][aria-pressed="true"]'), sigla = p && p.getAttribute('data-fv'), c = menu.querySelector('.uff');
     if (c && c.getAttribute('data-per') === sigla && c.previousElementSibling === p) return;
     if (c) c.parentNode.removeChild(c);
     var x = sigla && U[sigla];
     if (!x) return;
-    p.insertAdjacentHTML('afterend', '<span class="uff" data-per="' + sigla + '">' + a(x[1], 'Usa ' + x[0], 'uff-usa') + a(x[2], 'Novità ufficiali') + (x[3] ? a(x[3], 'Aggiornamenti') : '') + '</span>');
+    p.insertAdjacentHTML('afterend', '<span class="uff" data-per="' + sigla + '">' + a(x[1], 'Usa', 'uff-usa', 'Usa ' + x[0]) + a(x[2], 'Blog', '', 'Novità ufficiali di ' + x[0]) + (x[3] ? a(x[3], 'Release', '', 'Note di rilascio di ' + x[0]) : '') + '</span>');
     // sul telefono la fila delle pillole scorre di lato: la si porta a far vedere i link appena aperti
     var fila = p.parentNode, nuovo = p.nextElementSibling;
     if (fila.scrollWidth > fila.clientWidth) {
