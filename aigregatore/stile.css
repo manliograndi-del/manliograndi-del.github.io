@@ -20,7 +20,7 @@
 
 /* ---------- 1. la base */
 :root{--cream:#F4EEDC; --paper:#FFFCF2; --ink:#15120E; --ink2:#4b463d;
-  --lime:#D4F23F; --yellow:#FFD338; --pink:#FF9FCB; --tomato:#FF5B35; --lilac:#C7B6FF; --sky:#8ED4FF;
+  --lime:#D4F23F; --yellow:#FFD338; --pink:#FF9FCB; --tomato:#FF5B35; --lilac:#C7B6FF; --sky:#8ED4FF; --mint:#7FE3C0; --apricot:#FFB27A;
   --serif:"Fraunces", "Iowan Old Style", Georgia, serif;
   --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"DM Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -48,6 +48,8 @@ h1 em,h2 em,h3 em{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;
 .c-mod{--bg:var(--lime);--fg:var(--ink);--i3:var(--tomato)}
 .c-app{--bg:var(--yellow);--fg:var(--ink);--i3:var(--tomato)}
 .c-age{--bg:var(--pink);--fg:var(--ink);--i3:var(--yellow)}
+.c-rob{--bg:var(--mint);--fg:var(--ink);--i3:var(--pink)}
+.c-gui{--bg:var(--apricot);--fg:var(--ink);--i3:var(--sky)}
 .c-sic{--bg:var(--tomato);--fg:var(--ink);--i3:var(--yellow)}
 .c-ric{--bg:var(--lilac);--fg:var(--ink);--i3:var(--lime)}
 .c-reg{--bg:var(--sky);--fg:var(--ink);--i3:var(--yellow)}
