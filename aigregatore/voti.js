@@ -13,7 +13,7 @@
 
   var V={}; try{V=JSON.parse(get(KV)||'{}')||{};}catch(e){V={};}
   function save(){set(KV,JSON.stringify(V));}
-  function key(l){return (l.textContent||'').replace(/\s+/g,' ').trim();}
+  function key(l){var t=l.textContent||'',g=l.querySelector&&l.querySelector('.gr');if(g&&t.slice(-g.textContent.length)===g.textContent)t=t.slice(0,-g.textContent.length);return t.replace(/\s+/g,' ').trim();}  /* «gratis» dentro il titolo (29/11) non fa parte della chiave */
 
   var css=document.createElement('style');
   css.textContent='.vt{display:inline-flex;gap:4px;margin-left:8px;vertical-align:middle}'+

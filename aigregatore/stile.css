@@ -254,6 +254,8 @@ body.m-mod #modelli,body.m-tem #temi{padding-top:28px}
 .ar a{font-family:var(--serif);font-weight:700;font-variation-settings:"SOFT" 100;font-size:18px;line-height:1.2;text-decoration:none;display:block}
 .ar a:hover{text-decoration:underline;text-underline-offset:3px}
 .ar .src{display:block;margin-top:5px}
+/* il bollino «gratis» resta sulla riga del titolo, non va a capo da solo (Manlio, 29/11) */
+.nw{white-space:nowrap}
 .ar .src b{font-weight:500;background:var(--ink);color:var(--cream);border-radius:99px;padding:1px 8px;margin-right:4px}
 .giu{display:block;margin:14px 0 4px;cursor:pointer;font:700 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cream);background:var(--ink);border:0;border-radius:99px;padding:11px 18px}
 .giu:hover{background:#2c2822}
@@ -268,6 +270,10 @@ a.multi{cursor:pointer}
 .more:hover{transform:rotate(-1.5deg)}
 .card:not(.arch):not(.open){padding-bottom:30px}
 .card:not(.arch) .more{margin-right:100px}
+/* il «× chiudi» che galleggia in basso quando una notizia aperta è lunga (app.js, parte 2) */
+.galla{position:fixed;z-index:70;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));font:500 13px var(--mono);letter-spacing:.07em;text-transform:uppercase;background:var(--ink);color:var(--cream);border:2px solid var(--cream);border-radius:99px;padding:12px 22px;cursor:pointer;box-shadow:0 6px 18px rgba(21,18,14,.28)}
+.galla:hover{background:#000}
+.galla:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
 .card.open,.mcard.open{transform:none!important;z-index:2}
 .card.open{grid-column:1 / -1;margin-top:0;border-radius:34px;text-align:left;padding:30px 30px 34px}
 .card.open.arch .n{float:right;shape-outside:circle(50%);margin:-44px -40px 6px 12px;transform:rotate(9deg)}

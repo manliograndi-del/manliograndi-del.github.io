@@ -136,6 +136,13 @@
     }
     /* i titoli che si possono aprire diventano tasti; nelle nuvolette grandi compare anche il tasto «Apri i … articoli» */
     function prepara(dove) {
+      // il bollino «gratis» non va a capo da solo: entra nel titolo, legato all'ultima parola (Manlio, 29/11)
+      tutti('.gr', dove).forEach(function (g) {
+        var a = g.previousElementSibling; if (!a || a.tagName !== 'A' || !a.lastChild || a.lastChild.nodeType !== 3) return;
+        var t = a.lastChild.nodeValue, k = t.replace(/\s+$/, '').search(/\S+$/); if (k < 0) return;
+        var nw = document.createElement('span'); nw.className = 'nw'; nw.textContent = t.slice(k).replace(/\s+$/, '');
+        a.lastChild.nodeValue = t.slice(0, k); nw.appendChild(g); a.appendChild(nw);
+      });
       tutti('a[data-p]', dove).forEach(function (l) {
         var x = perPosizione[l.getAttribute('data-p')]; if (!x || !(x.ar.length || x.sv) || l.classList.contains('multi')) return;
         l.classList.add('multi'); l.setAttribute('role', 'button'); l.setAttribute('aria-expanded', 'false');
@@ -152,7 +159,8 @@
       var aperta = posto.classList.toggle('open');
       tutti('.arts,.svil', posto).forEach(function (o) { o.parentNode.removeChild(o); });
       if (aperta) {
-        var dopo = nuvola ? (nuvola.querySelector('.more') || nuvola.lastElementChild) : (posto.querySelector('div') || posto);
+        // nelle nuvolette con il riassunto AI la lista degli articoli va dopo il riassunto (Manlio, 29/11)
+        var dopo = nuvola ? (nuvola.querySelector('.rias') || nuvola.querySelector('.more') || nuvola.lastElementChild) : (posto.querySelector('div') || posto);
         dopo.insertAdjacentHTML(nuvola ? 'afterend' : 'beforeend', articoli(x));
       }
       var tasto = posto.querySelector('.more'); if (tasto) tasto.textContent = aperta ? '× chiudi' : 'Apri i ' + quanti(x);
@@ -165,6 +173,33 @@
     document.addEventListener('click', function (e) {
       var t = e.target.closest ? e.target.closest('a.multi,button.more') : null; if (!t) return;
       if (apriChiudi(t.getAttribute('data-p'), t)) e.preventDefault();
+    });
+
+    /* il «× chiudi» che galleggia (Manlio, 29/11): quando una notizia aperta è lunga e il suo tasto è uscito dallo schermo,
+       in basso compare un «× chiudi» che resta sempre visibile; chiude la notizia e riporta in cima a lei */
+    var galla = document.createElement('button'); galla.type = 'button'; galla.className = 'galla'; galla.textContent = '× chiudi'; galla.hidden = true;
+    document.body.appendChild(galla);
+    var sotto = null, inAttesa = false;
+    function guardaGalla() {
+      inAttesa = false; sotto = null;
+      var alto = 70, basso = window.innerHeight;
+      tutti('.card.open,.mcard.open,li.open').forEach(function (o) {
+        if (sotto) return;
+        var r = o.getBoundingClientRect(); if (r.bottom < alto + 40 || r.top > basso - 40) return;   // la notizia aperta non si vede
+        var t = o.querySelector('.more') || o.querySelector('a.multi'); if (!t) return;
+        var q = t.getBoundingClientRect(); if (q.bottom > alto && q.top < basso) return;              // il suo tasto si vede già
+        sotto = o;
+      });
+      galla.hidden = !sotto;
+    }
+    function presto() { if (!inAttesa) { inAttesa = true; requestAnimationFrame(guardaGalla); } }
+    window.addEventListener('scroll', presto, { passive: true }); window.addEventListener('resize', presto);
+    document.addEventListener('click', function () { setTimeout(presto, 80); });
+    galla.addEventListener('click', function (e) {
+      e.stopPropagation(); if (!sotto) return;
+      var o = sotto, t = o.querySelector('.more') || o.querySelector('a.multi');
+      apriChiudi(t.getAttribute('data-p'), t); o.classList.remove('rs');
+      var r = o.getBoundingClientRect(); window.scrollTo(0, r.top + window.pageYOffset - 90); presto();
     });
     prepara(document);
 

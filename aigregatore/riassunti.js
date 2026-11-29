@@ -1,4 +1,4 @@
-/* Riassunto AI (29/11, Manlio): sempre in fondo alla nuvoletta, dopo la lista degli articoli */
+/* Riassunto AI (29/11, Manlio): subito sotto il tasto «Apri», prima della lista degli articoli (app.js la mette dopo il riassunto) */
 (function(){
   function giu(c){var r=c.querySelector('.rias');if(!r)return;var m=c.querySelector('button.more');
     if(m&&m.parentNode){m.parentNode.insertBefore(r,m.nextSibling);} else c.appendChild(r);}
