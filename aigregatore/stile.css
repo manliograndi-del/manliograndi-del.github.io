@@ -486,3 +486,44 @@ a.multi{cursor:pointer}
 .eds{flex-wrap:nowrap}
 @media (max-width:480px){.eds .ed2{padding:7px 8px;font-size:9.5px}.vedi .vg{padding:6px 7px}.vedi select{max-width:none}}
 @media (max-width:360px){.vedi select{max-width:6.2em}.eds .ed2{font-size:8.5px}}
+
+/* menù 29/11 (Manlio): tendine a pillole, tasto Oggi/Tutte */
+.barra .ditte{display:none}
+.nastro .apri i{font-style:normal;font-size:10px;margin-left:2px;display:inline-block;transition:transform .2s}
+.nastro .scorri .apri[aria-expanded="true"]{background:var(--cream);color:var(--ink)}
+.nastro .scorri a[data-s].on{background:none;color:var(--cream)}
+.nastro .apri[aria-expanded="true"] i{transform:rotate(180deg)}
+.nastro .scorri .apri.scelto{background:var(--lime);color:var(--ink)}
+.oggi{flex:none;margin-left:auto;display:inline-flex;align-items:center;gap:7px;cursor:pointer;font:700 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--lime);border:2px solid var(--cream);border-radius:99px;padding:9px 16px 9px 12px;box-shadow:3px 3px 0 var(--cream)}
+.oggi::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.oggi:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--cream)}
+.oggi:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cream)}
+.oggi[aria-pressed="true"]{background:var(--cream)}
+.oggi[aria-pressed="true"]::before{background:var(--lime);box-shadow:0 0 0 2px var(--ink)}
+.oggi:focus-visible,.nastro a:focus-visible,.tendina .lg:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.tendina{background:var(--cream);border-bottom:2px solid var(--ink);box-shadow:0 10px 24px rgba(0,0,0,.18);padding:16px max(16px,calc(50vw - 664px)) 20px}
+.tendina[hidden]{display:none}
+.tendina .tin{max-width:1360px;margin:0 auto}
+.tendina p{margin:0 0 12px;font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.tendina .pp{display:flex;flex-wrap:wrap;gap:10px 8px}
+.tendina .lg{font-size:13px;padding:9px 15px;cursor:pointer}
+.tendina .lg[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:700px){.nastro .scorri{flex:1;-webkit-mask-image:none;mask-image:none;padding-right:0}.nastro .scorri a{padding:7px 5px}.oggi{font-size:11.5px;padding:8px 12px 8px 10px;box-shadow:2px 2px 0 var(--cream)}.tendina .lg{font-size:12px;padding:8px 12px}}
+/* v4: Modelli e Temi mostrano subito la pagina d'insieme */
+#modelli{display:none}
+body.m-mod #raccontate,body.m-mod #temi,body.m-mod #numeri,body.m-mod #menu,body.m-tem #raccontate,body.m-tem #numeri,body.m-tem #menu{display:none}
+body.m-mod #modelli{display:block}
+body.m-mod #modelli,body.m-tem #temi{padding-top:28px}
+.nastro .scorri a.qui{background:var(--lime);color:var(--ink)}
+.theme .tutto{display:inline-block;margin-top:16px;font:700 12px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:inherit}
+/* v3: niente titoli di sezione; tendina = riga subito sotto il menù */
+.page header.sec,#vista header.sec{display:none}
+.blk.first,#vista{padding-top:28px}
+.tendina{box-shadow:none;border-bottom:0;padding-top:10px;padding-bottom:10px}
+.tendina .lg{transform:none!important}
+.tendina .lg[aria-pressed="true"]::after{content:" \00d7";font-weight:700}
+.giu{display:block;margin:14px 0 4px;cursor:pointer;font:700 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--cream);background:var(--ink);border:0;border-radius:99px;padding:11px 18px}
+.giu:hover{background:#2c2822}
+@media (max-width:700px){.tendina .pp{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);padding-right:24px}.tendina .pp::-webkit-scrollbar{display:none}.tendina .lg{flex:none;white-space:nowrap}}
+/* niente bande nere ai lati della tendina (29/11, Manlio): la tendina va da bordo a bordo */
+.tendina{margin:0 calc(-1 * max(16px,calc(50vw - 664px)));padding-left:max(16px,calc(50vw - 664px));padding-right:max(16px,calc(50vw - 664px))}

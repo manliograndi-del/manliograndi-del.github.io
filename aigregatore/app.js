@@ -230,3 +230,35 @@
     }).catch(function(){});
   })();
 })();
+
+/* menù 29/11 (Manlio): Modelli e Temi aprono una riga di pillole subito sotto il menù; il menù non cambia;
+   la scelta resta evidenziata e la riga resta aperta; tasto unico Oggi/Tutte; Elenco: 10 notizie per giorno */
+(function(){var bs=[].slice.call(document.querySelectorAll('.nastro .apri')),B=document.body,MODO=null;
+ var home=document.querySelector('.nastro a[data-s]'),filtro=!!document.getElementById('vista');
+ function rr(b){return document.getElementById('r-'+b.getAttribute('data-r'));}
+ function modo(m){MODO=m;B.classList.toggle('m-mod',m==='mod');B.classList.toggle('m-tem',m==='tem');
+  bs.forEach(function(o){var on=o.getAttribute('data-r')===m;o.setAttribute('aria-expanded',String(on));o.classList.toggle('qui',on);var r=rr(o);if(r)r.hidden=!on;});
+  if(home&&filtro)home.classList.toggle('qui',!m);}
+ function sync(){
+  var o=document.getElementById('oggi');if(o){var v=/(^|[#&])g=oggi/.test(location.hash);o.setAttribute('aria-pressed',String(v));o.querySelector('span').textContent=v?'Tutte':'Oggi';o.title=v?'Torna a tutte le notizie della settimana':'Solo le notizie di oggi';}
+ }
+ bs.forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var m=b.getAttribute('data-r');
+   if(!filtro){location.href='index.html#'+m;return;}
+   var sc=rr(b).querySelector('[aria-pressed="true"]');
+   if(MODO===m&&!sc){modo(null);}else{ if(MODO&&MODO!==m){var x=document.querySelector('.tendina [aria-pressed="true"]');if(x)x.click();} modo(m);var v=document.getElementById('vista');if(v&&!v.hidden&&sc)sc.click(); }
+   window.scrollTo(0,0);setTimeout(sync,0);});});
+ if(home)home.addEventListener('click',function(e){if(!filtro)return;e.preventDefault();var x=document.querySelector('.tendina [aria-pressed="true"]');if(x)x.click();modo(null);window.scrollTo(0,0);});
+ [].slice.call(document.querySelectorAll('[data-vai]')).forEach(function(l){l.addEventListener('click',function(e){e.preventDefault();var p=document.querySelector('#r-mod [data-fv="'+l.getAttribute('data-vai')+'"]');if(p)p.click();});});
+ var o=document.getElementById('oggi');
+ if(o)o.addEventListener('click',function(){var v=o.getAttribute('aria-pressed')==='true';var t=document.querySelector('.vedi .vg[data-g="'+(v?'':'oggi')+'"]');if(t)t.click();setTimeout(sync,0);});
+ document.addEventListener('click',function(){setTimeout(sync,0);});
+ var hs=location.hash;modo(/(^|[#&])(a=|mod$)/.test(hs)?'mod':/(^|[#&])(c=|tem$)/.test(hs)?'tem':null);
+ if(/^#(mod|tem)$/.test(hs)){try{history.replaceState(null,'',location.pathname);}catch(e){}}
+ window.addEventListener('hashchange',sync);setTimeout(sync,300);setTimeout(sync,1200);
+ /* Elenco: al massimo 10 notizie per giorno, poi un tasto per vederle tutte */
+ [].slice.call(document.querySelectorAll('.days .day')).forEach(function(d){var li=[].slice.call(d.querySelectorAll('ol>li'));if(li.length<=10)return;
+  li.slice(10).forEach(function(x){x.hidden=true;});
+  var t=document.createElement('button');t.type='button';t.className='giu';var n=li.length;t.textContent='Mostra tutte le '+n+' notizie';
+  t.addEventListener('click',function(){var chiuso=li[10].hidden;li.slice(10).forEach(function(x){x.hidden=!chiuso;});t.textContent=chiuso?'Mostra solo le prime 10':'Mostra tutte le '+n+' notizie';if(!chiuso)d.scrollIntoView({block:'start'});});
+  d.appendChild(t);});
+})();
