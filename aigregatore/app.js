@@ -298,9 +298,11 @@
     function nomeGiorno(g) { return g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
 
     function grande(x, i, quante) {
+      // nel tondo nero gli articoli, non le testate (Manlio, 29/11); con un giorno scelto, solo quelli di quel giorno
+      var na = Math.max(1, G === null ? x.ar.length : x.ar.filter(function (r) { return r[3] === G; }).length);
       var larga = LARGHEZZE[quante][i], misura = (larga === 's8' || larga === 's7') ? 'xl' : (larga === 's3' ? 'm' : 'l');
       return '<article class="card c-' + x.c + ' ' + larga + ' ' + FORME[i % 5] + ' ' + misura + '" style="--r:' + ROTAZIONI[i % 5] + 'deg;--y:' + DISCESE[i % 5] + 'px">' +
-        '<span class="n" style="--d:' + (58 + x.n * 6) + 'px"><b>' + x.n + '</b><i>' + (x.n === 1 ? 'testata' : 'testate') + '</i></span>' +
+        '<span class="n" style="--d:' + (58 + Math.min(na, 12) * 6) + 'px"><b>' + na + '</b><i>' + (na === 1 ? 'articolo' : 'articoli') + '</i></span>' +
         '<div class="when">' + foglietto(x.d) + '<span class="whentxt">uscita<br><strong>' + quando(x.d) + '</strong></span>' + settimana(x.d) + '</div>' +
         '<p class="cat">' + TEMI[x.c] + '</p>' +
         '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p>' +

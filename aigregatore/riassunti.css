@@ -10,5 +10,13 @@
 }
 @media not ((hover:hover) and (pointer:fine)){
   .card.rs .rias{display:block}
-  .card.rs .ill{display:none}
+}
+/* il disegnino del tema (Manlio, 29/11): quando si vede il riassunto non sparisce e non copre il testo, diventa uno sfondo chiaro dietro le parole */
+.card .ill{transition:opacity .2s}
+.card:has(.rias) .rias{z-index:2}
+.card.open:has(.rias) .ill,.card.rs .ill{display:block;opacity:.16;z-index:0}
+.card.arch.open:has(.rias) .ill,.card.arch.rs .ill{position:absolute;margin:0;right:20px;bottom:18px}
+@media (hover:hover) and (pointer:fine){
+  .card:hover:has(.rias) .ill{opacity:.16}
+  .card.arch:hover:has(.rias) .ill{position:absolute;margin:0;right:20px;bottom:18px}
 }
