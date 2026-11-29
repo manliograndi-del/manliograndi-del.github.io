@@ -353,7 +353,8 @@ a.multi{cursor:pointer}
   .mg{padding:22px 18px 24px;border-radius:30px}
   .mg.dark{border-radius:26px 60px 26px 60px;padding:26px 30px 30px 20px}
   /* la vista filtrata e l'elenco */
-  .vtop{margin-top:44px}
+  .vtop{margin-top:12px}
+  #vista.blk.first{padding-top:8px}   /* telefono: meno spazio fra il menu e le notizie filtrate (Manlio, 29/11) */
   .vmid{grid-template-columns:1fr;margin-top:44px}
   .vstat{width:200px}
   .vstat b{font-size:72px}
