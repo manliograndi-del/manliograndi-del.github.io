@@ -12,8 +12,8 @@ US,chatgpt,10,chatgpt dots,512
 US,openai,1,openai,512.433.131
 US,openai,2,openai chat gpt,512.433
 US,openai,3,openai careers,512.433
-US,openai,4,openai stock,512.433
-US,openai,5,openai api,512.433
+US,openai,4,openai api,512.433
+US,openai,5,openai stock,512.433
 US,openai,6,openai ipo,512.433
 US,openai,7,openai dots,512.433
 US,openai,8,openai api key,512.433
@@ -30,12 +30,12 @@ US,claude,8,claude download,512.433
 US,claude,9,claude chrome extension,512.433
 US,claude,10,claude design,512.433
 US,anthropic,1,anthropic stock,512.433.131
-US,anthropic,2,anthropic,512.433
+US,anthropic,2,anthropic,512.433.131
 US,anthropic,3,anthropic stock price,512.433.131
 US,anthropic,4,anthropic ipo,512.433
 US,anthropic,5,anthropic ipo date,512
-US,anthropic,6,anthropic careers,512.433
-US,anthropic,7,anthropic ceo,512.433
+US,anthropic,6,anthropic ceo,512.433
+US,anthropic,7,anthropic careers,512.433
 US,anthropic,8,anthropic news,512.433.131
 US,anthropic,9,anthropic ai,512.433
 US,anthropic,10,anthropic claude,512.433
@@ -65,10 +65,10 @@ US,grok,3,grok ai,512.433
 US,grok,4,grok imagine,512.433.131
 US,grok,5,grok login,512.433.131
 US,grok,6,grok bot pricing,512.433.131
-US,grok,7,grok build,512.433.131
-US,grok,8,grok bot login,512.433.131
-US,grok,9,grokvoxus,512
-US,grok,10,grok 4.8,512.433.131
+US,grok,7,grok bot download,512.433.131
+US,grok,8,grok build,512.433.131
+US,grok,9,grok bot login,512.433.131
+US,grok,10,grokvoxus,512
 US,copilot,1,copilot,512.433
 US,copilot,2,copilot ai,512.433
 US,copilot,3,copilot studio,512.433
@@ -86,9 +86,9 @@ US,meta ai,4,meta ai agent,512.433
 US,meta ai,5,meta ai muse,512.433
 US,meta ai,6,meta ai assistant,512.433
 US,meta ai,7,meta ai login,512.433.131
-US,meta ai,8,meta ai video generator,512.433
+US,meta ai,8,meta ai glasses gen 2,512.433
 US,meta ai,9,meta ai chat,512.433.131
-US,meta ai,10,meta ai glasses gen 2,512.433
+US,meta ai,10,meta ai glasses price,512.433
 US,nvidia,1,nvidia stock,512.433.131
 US,nvidia,2,nvidia stock price,512.433.131
 US,nvidia,3,nvidia,512.433
@@ -106,9 +106,9 @@ US,deepseek,4,deepseek v4.1 flash,512.433
 US,deepseek,5,deepseek harness desktop,512.433
 US,deepseek,6,deepseek chat,512.433.131
 US,deepseek,7,deepseek login,512.433.131
-US,deepseek,8,deepseek harness github,512.433
-US,deepseek,9,deepseek v4.1,512
-US,deepseek,10,deepseek platform,512.433.131
+US,deepseek,8,deepseek v4 flash,512
+US,deepseek,9,deepseek harness github,512.433
+US,deepseek,10,deepseek v4.1,512
 US,perplexity,1,perplexity,512.433
 US,perplexity,2,perplexity ai,512.433
 US,perplexity,3,perplexity computer,512.433
@@ -151,20 +151,20 @@ US,mistral,9,mistral restaurant,512
 US,mistral,10,mistralton cave,512
 US,sam altman,1,sam altman,512.433
 US,sam altman,2,sam altman husband,512.433
-US,sam altman,3,sam altman movie,512.433
-US,sam altman,4,sam altman wife,512.433
+US,sam altman,3,sam altman movie,512.433.131
+US,sam altman,4,sam altman ram comment,512.433
 US,sam altman,5,sam altman ram,512.433
 US,sam altman,6,sam altman age,512.433
-US,sam altman,7,sam altman fried,512.650.433.131
-US,sam altman,8,sam altman net worth,512.433
-US,sam altman,9,sam altman height,512
-US,sam altman,10,sam altman religion,512.433
+US,sam altman,7,sam altman wife,512.433
+US,sam altman,8,sam altman fried,512.650.433.131
+US,sam altman,9,sam altman net worth,512.433
+US,sam altman,10,sam altman height,512
 US,ai,1,airbnb,512.433
 US,ai,2,ai detector,512.433.131
 US,ai,3,ai,512.433.131
 US,ai,4,ai checker,512.433.131
-US,ai,5,airpods,512.433.131
-US,ai,6,airpods pro 3,512.433.131
+US,ai,5,airpods pro 3,512.433.131
+US,ai,6,airpods,512.433.131
 US,ai,7,ai mode,512.433.131
 US,ai,8,aileen wuornos,512.433
 US,ai,9,ai humanizer,512.433.131
@@ -172,9 +172,9 @@ US,ai,10,aidvantage,512.433
 US,ai news,1,ai news,512.433.131
 US,ai news,2,ai news today,512.433
 US,ai news,3,ai news this week,512.433
-US,ai news,4,ai news warning,512.433.131
-US,ai news,5,ai newsletter,512
-US,ai news,6,ai news reddit,512.433.131
+US,ai news,4,ai newsletter,512
+US,ai news,5,ai news warning,512.433.131
+US,ai news,6,ai news reddit,512
 US,ai news,7,ai news articles,512
 US,ai news,8,ai news today live,512
 US,ai news,9,ai news anthropic,512.433
@@ -194,7 +194,7 @@ US,gpt,2,gptzero,512.433.131
 US,gpt,3,gpt chat,512.433.131
 US,gpt,4,gpt0,512.433.131
 US,gpt,5,gpt astra,512
-US,gpt,6,gpt 6 astra,512
+US,gpt,6,gpt 6 astra,512.433
 US,gpt,7,gpt 6,512
 US,gpt,8,gpthuman ai,512.433.131
 US,gpt,9,gpt meaning,512.433
@@ -210,15 +210,15 @@ IT,chatgpt,8,chatgpt app,512.433
 IT,chatgpt,9,chatgpt free,512.433.131
 IT,chatgpt,10,chatgpt online italiano,512.433
 IT,openai,1,openai,512.433
-IT,openai,2,openai api,512
-IT,openai,3,openai status,512.433
-IT,openai,4,openai chatgpt,512.433
+IT,openai,2,openai chatgpt,512.433
+IT,openai,3,openai api,512
+IT,openai,4,openai status,512.433
 IT,openai,5,openai italiano gratis,512
-IT,openai,6,openai platform,512.433
-IT,openai,7,openai azioni,512
+IT,openai,6,openai azioni,512
+IT,openai,7,openai platform,512.433
 IT,openai,8,openai whisper,512
 IT,openai,9,openai api key,512
-IT,openai,10,openai login,512.433.131
+IT,openai,10,openai stock,512
 IT,claude,1,claude,512.433.131
 IT,claude,2,claude ai,512.433.131
 IT,claude,3,claude code,512.433
@@ -242,8 +242,8 @@ IT,gemini,10,gemini google gratis,512.433.131
 IT,intelligenza artificiale,1,intelligenza artificiale,512.433
 IT,intelligenza artificiale,2,intelligenza artificiale gratis,512.433.131
 IT,intelligenza artificiale,3,intelligenza artificiale google,512.433
-IT,intelligenza artificiale,4,intelligenza artificiale claude,512
-IT,intelligenza artificiale,5,intelligenza artificiale gratis chatgpt,512
+IT,intelligenza artificiale,4,intelligenza artificiale gratis chatgpt,512
+IT,intelligenza artificiale,5,intelligenza artificiale claude,512
 IT,intelligenza artificiale,6,intelligenza artificiale gpt,512.433.131
 IT,intelligenza artificiale,7,intelligenza artificiale siti,512
 IT,intelligenza artificiale,8,intelligenza artificiale foto,512
@@ -252,8 +252,8 @@ IT,intelligenza artificiale,10,intelligenza artificiale google gratis,512
 IT,ia,1,ia,512.433.131
 IT,ia,2,iacchite,512.433.131
 IT,ia,3,iacopini davide,512
-IT,ia,4,ia gemini,512.433.131
-IT,ia,5,ian somerhalder,512.433
+IT,ia,4,ian somerhalder,512.433
+IT,ia,5,ia gemini,512.433.131
 IT,ia,6,ian mckellen,512.433
 IT,ia,7,ia gratis,512.433
 IT,ia,8,iacopini,512
@@ -290,8 +290,8 @@ IT,deepseek,8,deepseek download,512.433
 IT,deepseek,9,deepseek app,512.433.131
 IT,deepseek,10,deepseek harness github,512
 IT,nvidia,1,nvidia azioni,512.433.131
-IT,nvidia,2,nvidia,512.433
-IT,nvidia,3,nvidia stock,512.433.131
+IT,nvidia,2,nvidia stock,512.433.131
+IT,nvidia,3,nvidia,512.433
 IT,nvidia,4,nvidia quotazione,512.433.131
 IT,nvidia,5,nvidia nasdaq,512.433.131
 IT,nvidia,6,nvidia driver,512.433
@@ -304,11 +304,11 @@ IT,meta ai,2,meta ai cos'è,512
 IT,meta ai,3,meta ai gratis,512.433
 IT,meta ai,4,meta ai è gratis,512
 IT,meta ai,5,meta ai occhiali,512
-IT,meta ai,6,meta ai app,512
-IT,meta ai,7,meta ai italia,512
-IT,meta ai,8,meta ai è pericoloso,512
+IT,meta ai,6,meta ai è pericoloso,512
+IT,meta ai,7,meta ai app,512
+IT,meta ai,8,meta ai italia,512
 IT,meta ai,9,meta ai app gratis,512
-IT,meta ai,10,meta ai whatsapp è sicuro,512
+IT,meta ai,10,meta ai google,512
 IT,perplexity,1,perplexity,512.433
 IT,perplexity,2,perplexity ai,512.433.131
 IT,perplexity,3,perplexity pro,512.433
