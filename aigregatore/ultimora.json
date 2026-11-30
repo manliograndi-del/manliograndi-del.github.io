@@ -1,53 +1,74 @@
 {
-"ora": "2026-11-30 16:26",
+"ora": "2026-11-30 17:26",
 "notizie": [
 {
-"t": "Amazon lancia app AI per documenti e fogli di calcolo contro Microsoft",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
+"t": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
 "gratis": true,
-"it": true,
-"primo": "2026-11-30 10:05",
-"n2": 3,
-"n6": 4,
+"it": false,
+"primo": "2026-11-30 13:15",
+"n2": 5,
+"n6": 6,
 "ar": [
 [
-"The Decoder",
-"Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
-"https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+"Reuters",
+"Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
 false,
-"2026-11-30 13:57"
+"2026-11-30 16:57"
+],
+[
+"CNBC",
+"Nvidia announces expanded national security export controls and compliance program",
+"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmtJU19WSWxYT0FLU2hzcld6LWlYajFWTmpucy1jZG93Qk9vbFFDQ2ZUWmlrRmpuM3ZMY3dlZ0ptQTZIZTlndFg3LWRTOWFZdG0zSUtSaHBXbTJmYUdLaXdfVDFfNl96TzI5VWJucktLekpWYk9BdVNXaFM3dzRQb0FGb3ZoT19RVE1yT1MzZVBLUncyenVuajJYd3EzUWxiSFlIZjJpN1VhdWlQNzRCVU5MTFRVWk5FUVBIbzZUNXBSOVU?oc=5",
+true,
+"2026-11-30 16:21"
 ],
 [
 "TechCrunch",
-"Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-"https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+"Nvidia tightens chip controls with new hires and tracking requirements",
+"https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
 true,
-"2026-11-30 13:47"
+"2026-11-30 16:15"
+],
+[
+"Bloomberg",
+"Pressure on Nvidia CEO Huang Is Bipartisan, Chkaiban Says",
+"https://www.bloomberg.com/news/videos/2026-11-30/could-export-controls-slow-nvidia-video",
+false,
+"2026-11-30 16:15"
+],
+[
+"New York Times",
+"Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+"https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+false,
+"2026-11-30 16:08"
+],
+[
+"CNBC",
+"Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
+true,
+"2026-11-30 15:57"
 ],
 [
 "The Verge",
-"Amazon launches AI office apps to challenge Microsoft and Google",
-"https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+"Now Jensen Huang says Nvidia will get tough on AI export controls",
+"https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
 false,
-"2026-11-30 13:14"
+"2026-11-30 15:06"
 ],
 [
-"HDblog",
-"Amazon sfida Microsoft e Google con la sua suite per l'ufficio basata sull'AI",
-"https://www.hdblog.it/hp/articoli/n678737/amazon-sfida-microsoft-google-suite-ufficio/",
-true,
-"2026-11-30 10:40"
-],
-[
-"Analytics Insight",
-"Amazon AWS Launches AI Office Apps to Challenge Microsoft & Google",
-"https://www.analyticsinsight.net/news/amazon-aws-launches-ai-office-apps-to-challenge-microsoft-google",
-true,
-"2026-11-30 10:05"
+"Reuters",
+"China imposes export controls on certain robots and related technology",
+"https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZIREpLQmpWOXkyU2cyTUhIUVZYOFFVNDQ3a09XaVp3V1ZRUUNtX2dEZFRESHVKVXFhXzNMX3MwZ2hLX2R3Y2ZUQWt3SjBlOWlDS3draTVKV2k1Q0hQVGJrOWtadGJRSW9xT0F3NlZjVFNlcWpZYXplRy1HZ0tXX2hlNjJiNElWdkI2RlNFRHFIS0F6NjYwcDBpeHlRZ3B5TFhDUVBR?oc=5",
+false,
+"2026-11-30 13:15"
 ]
 ],
-"picco": 5,
-"picco_ora": "2026-11-30 14:11"
+"picco": 6,
+"picco_ora": "2026-11-30 17:26"
 }
 ]
 }
