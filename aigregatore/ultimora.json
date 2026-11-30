@@ -1,74 +1,53 @@
 {
-"ora": "2026-11-30 13:11",
+"ora": "2026-11-30 14:11",
 "notizie": [
 {
-"t": "OpenAI fa causa ad Apple: «ci ha rubato segreti industriali»",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanQycFJEajNxdE50c0xGTkpDeGlsaUFUdDJZaXhWZU1vTEJSRS1Zc1pPZ3RrX19oUFRCMVhPdHkxWF9QYnl3YV9uZExBOExFWXk2SUpzNmFGd01hM3ZMUWNyckhTdzc4d1Rpb2g0NURNZjZMWTAzTlF2QjRCZW1qbzFqbHNnblh6LVFjUjlJdUVVSE5oN3NZcXJmN3FGR0t00gGmAUFVX3lxTE54U0ZaVnhJdGtVLTYwTmxSSzRqY2dRdFRxZE1jc0xYdFVzRWNmMDgxZ2tvSkNzMUI1T2pFaGNEVmxVQXBTTm1YczNKU1hjMG1KTTBmbUM5SjhxMmZ2UVA5SU85NHd6ZGZSQU1Qcl9PelVDNFdNVXVXdlNsdHZkcl9mZkxRVDRIejJlcGtmVENUS2pBVkduZEVHcGJTUkp2M1RKZlJ5R1E?oc=5",
+"t": "Amazon lancia app AI per documenti e fogli di calcolo contro Microsoft",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5",
 "gratis": true,
-"it": false,
-"primo": "2026-11-27 18:56",
-"n2": 2,
-"n6": 7,
+"it": true,
+"primo": "2026-11-30 10:05",
+"n2": 3,
+"n6": 5,
 "ar": [
 [
-"Financial Times",
-"OpenAI countersues Apple for stealing trade secrets",
-"https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-false,
-"2026-11-27 23:00"
-],
-[
-"Reuters",
-"OpenAI countersues Apple for stealing trade secrets",
-"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
-false,
-"2026-11-27 23:00"
-],
-[
-"Los Angeles Times",
-"OpenAI accuses Apple of pressuring suppliers to block its new devices",
-"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW14dzN0R2xYSXZxOXNmVXI5VHFwSUJQZG1GQTJON1BBRjl4MWxMejFqNFI4YnE1SmFlR0FwR1hXal9rZndYSHRIX29yRnlVaV9rbHJxX2lCYkdRU1Z1eVdNNWU3S0ZsbTU1aUtXYzZEQTY4LW43SVdLcUZObDktWlpMSFA5STJRU0o1cU0tNDV4ZTk0MXd4VGxNYUh1Yzk3SXJtcW9xV3p3Q20xdURmZWRXUnN0MzVJOVRn",
-false,
-"2026-11-27 22:03"
-],
-[
-"Al Jazeera",
-"OpenAI countersues Apple over trade secrets as AI race heats up",
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxON1UyNzVUM1VWYllDUVB5Rl9LVDYwZExiMWt2WFp4eWVUckVjdDhqbFFfSXR1b2NiRm9LbFZQZ2xlZTNkRmtaSkZnb2M4ekJwVkVxbE1jdmNlazc2QUMxallwb1JpTWRvVk9ZOW12SVM5MTZ4RS1CQkNGcW5qZlMySWJZTjBkNXBtZXByR0NuVWdJZWVXWW8zcWRsTUF1ZUJXMlNVNWxEM2l0VThn0gGyAUFVX3lxTE16T05QbEdEbTdCUklBU3kyX05YX2RxaTZrVl9yWTEtWDF4dThXOFAyODNDTjFHTy1LRmJkZEJpd1E0eTBOaWxkS0NXV1BIWFo0V1ZTU01JMzd5bVpkMHFWTEhSNEVBT3E1cXd1NVJFbEJtSXFURGpxMzlKOWtNTXg1amFKZDhEOWttUlhkU1Y2UmVnSUgwRWZqWmJmTzdRaVBNM01pczFxTnh0RzYxRk02MFE",
-false,
-"2026-11-27 20:46"
-],
-[
 "The Decoder",
-"OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-"https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+"Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+"https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
 false,
-"2026-11-27 19:38"
+"2026-11-30 13:57"
 ],
 [
-"The Information",
-"OpenAI Countersues Apple In Trade Secrets Battle",
-"https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle",
-false,
-"2026-11-27 19:06"
-],
-[
-"Bloomberg",
-"OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
-"https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-false,
-"2026-11-27 19:02"
-],
-[
-"CNBC",
-"OpenAI countersues Apple for stealing trade secrets",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxOanQycFJEajNxdE50c0xGTkpDeGlsaUFUdDJZaXhWZU1vTEJSRS1Zc1pPZ3RrX19oUFRCMVhPdHkxWF9QYnl3YV9uZExBOExFWXk2SUpzNmFGd01hM3ZMUWNyckhTdzc4d1Rpb2g0NURNZjZMWTAzTlF2QjRCZW1qbzFqbHNnblh6LVFjUjlJdUVVSE5oN3NZcXJmN3FGR0t00gGmAUFVX3lxTE54U0ZaVnhJdGtVLTYwTmxSSzRqY2dRdFRxZE1jc0xYdFVzRWNmMDgxZ2tvSkNzMUI1T2pFaGNEVmxVQXBTTm1YczNKU1hjMG1KTTBmbUM5SjhxMmZ2UVA5SU85NHd6ZGZSQU1Qcl9PelVDNFdNVXVXdlNsdHZkcl9mZkxRVDRIejJlcGtmVENUS2pBVkduZEVHcGJTUkp2M1RKZlJ5R1E?oc=5",
+"TechCrunch",
+"Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+"https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
 true,
-"2026-11-27 18:56"
+"2026-11-30 13:47"
+],
+[
+"The Verge",
+"Amazon launches AI office apps to challenge Microsoft and Google",
+"https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+false,
+"2026-11-30 13:14"
+],
+[
+"HDblog",
+"Amazon sfida Microsoft e Google con la sua suite per l'ufficio basata sull'AI",
+"https://www.hdblog.it/hp/articoli/n678737/amazon-sfida-microsoft-google-suite-ufficio/",
+true,
+"2026-11-30 10:40"
+],
+[
+"Analytics Insight",
+"Amazon AWS Launches AI Office Apps to Challenge Microsoft & Google",
+"https://www.analyticsinsight.net/news/amazon-aws-launches-ai-office-apps-to-challenge-microsoft-google",
+true,
+"2026-11-30 10:05"
 ]
 ],
-"picco": 8,
-"picco_ora": "2026-11-27 22:09"
+"picco": 5,
+"picco_ora": "2026-11-30 14:11"
 }
 ]
 }
