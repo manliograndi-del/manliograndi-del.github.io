@@ -7,6 +7,7 @@
     google:     ['Gemini', 'https://gemini.google.com/', 'https://blog.google/products/gemini/',   'https://gemini.google/release-notes/'],
     anthropic:  ['Claude', 'https://claude.ai/', 'https://www.anthropic.com/news',         'https://support.claude.com/en/articles/12138966-release-notes'],
     nvidia:     ['i modelli Nvidia', 'https://build.nvidia.com/', 'https://blogs.nvidia.com/',              ''],
+    amazon:     ['Alexa', 'https://www.amazon.it/alexaplus', 'https://www.aboutamazon.com/news/innovation-at-amazon', 'https://aws.amazon.com/new/'],
     meta:       ['Meta AI', 'https://www.meta.ai/', 'https://ai.meta.com/blog/',              ''],
     microsoft:  ['Copilot', 'https://copilot.microsoft.com/', 'https://microsoft.ai/blog/',             ''],
     apple:      ['Apple Intelligence', 'https://www.apple.com/it/apple-intelligence/', 'https://www.apple.com/it/newsroom/',     ''],
