@@ -23,8 +23,8 @@ US,claude,1,claude,512.433.131
 US,claude,2,claude ai,512.433.131
 US,claude,3,claude code,512.433
 US,claude,4,claude login,512.433.131
-US,claude,5,claude desktop,512.433
-US,claude,6,claude duet,512.433.131
+US,claude,5,claude duet,512.433.131
+US,claude,6,claude desktop,512.433
 US,claude,7,claude ai login,512.433.131
 US,claude,8,claude download,512.433
 US,claude,9,claude design,512.433
@@ -56,8 +56,8 @@ US,google ai,4,google ai pro,512.433.131
 US,google ai,5,google ai plans,512.433.131
 US,google ai,6,google ai image generator,512
 US,google ai,7,google air,512.433
-US,google ai,8,google ai ultra,512.433.131
-US,google ai,9,google ai plus,512.433.131
+US,google ai,8,google ai plus,512.433.131
+US,google ai,9,google ai ultra,512.433.131
 US,google ai,10,google ai pro student,512.433.131
 US,grok,1,grok,512.433.131
 US,grok,2,grok bot,512.433.131
@@ -66,9 +66,9 @@ US,grok,4,grok imagine,512.433.131
 US,grok,5,grok login,512.433.131
 US,grok,6,grok bot pricing,512.433
 US,grok,7,grokvoxus,512
-US,grok,8,grok 4.8,512.433.131
-US,grok,9,grok vortex,512
-US,grok,10,grok bot login,512.433.131
+US,grok,8,grok bot login,512.433.131
+US,grok,9,grok 4.8,512.433.131
+US,grok,10,grok vortex,512
 US,copilot,1,copilot,512.433
 US,copilot,2,copilot ai,512.433
 US,copilot,3,copilot studio,512.433
@@ -85,9 +85,9 @@ US,meta ai,3,meta ai app,512.433
 US,meta ai,4,meta ai agent,512.433
 US,meta ai,5,meta ai muse,512.433
 US,meta ai,6,meta ai assistant,512.433
-US,meta ai,7,meta ai login,512.433.131
-US,meta ai,8,meta ai chat,512.433.131
-US,meta ai,9,meta ai glasses gen 2,512
+US,meta ai,7,meta ai chat,512.433.131
+US,meta ai,8,meta ai glasses gen 2,512
+US,meta ai,9,meta ai login,512.433.131
 US,meta ai,10,meta ai glasses price,512.433
 US,nvidia,1,nvidia stock,512.433.131
 US,nvidia,2,nvidia,512.433
@@ -140,14 +140,14 @@ US,llama,8,llama tama,512.433.131
 US,llama,9,llamageddon,512.433
 US,llama,10,llama llama books,512.433
 US,mistral,1,mistral,512.433
-US,mistral,2,mistral meaning,512.433
+US,mistral,2,mistral meaning,512.433.131
 US,mistral,3,mistral ai,512.433
 US,mistral,4,mistral boston,512.433
 US,mistral,5,mistral princeton,512
-US,mistral,6,mistral definition,512
+US,mistral,6,mistral definition,512.433
 US,mistral,7,mistral cologne,512.433.131
-US,mistral,8,mistral vibe,512.433.131
-US,mistral,9,mistral restaurant,512
+US,mistral,8,mistral restaurant,512
+US,mistral,9,mistral vibe,512.433.131
 US,mistral,10,mistralton cave,512
 US,sam altman,1,sam altman,512.433
 US,sam altman,2,sam altman husband,512.433
@@ -193,7 +193,7 @@ US,gpt,1,gpt,512.433.131
 US,gpt,2,gptzero,512.433.131
 US,gpt,3,gpt chat,512.433.131
 US,gpt,4,gpt0,512.433.131
-US,gpt,5,gpt astra,512.433
+US,gpt,5,gpt astra,512
 US,gpt,6,gpt 6 astra,512.433
 US,gpt,7,gpt 6,512
 US,gpt,8,gpthuman ai,512.433.131
@@ -216,7 +216,7 @@ IT,openai,4,openai italiano gratis,512
 IT,openai,5,openai platform,512
 IT,openai,6,openai azioni,512
 IT,openai,7,openai whisper,512
-IT,openai,8,openai chatgpt,512.433
+IT,openai,8,openai chatgpt,512.433.131
 IT,openai,9,openai api key,512.433
 IT,openai,10,openai login,512.433.131
 IT,claude,1,claude,512.433.131
@@ -252,13 +252,13 @@ IT,intelligenza artificiale,10,intelligenza artificiale chat,512
 IT,ia,1,ia,512.433.131
 IT,ia,2,iacchite,512.433.131
 IT,ia,3,iacopini davide,512
-IT,ia,4,ia gemini,512.433.131
-IT,ia,5,ian somerhalder,512.433
+IT,ia,4,ian somerhalder,512.433
+IT,ia,5,ia gemini,512.433.131
 IT,ia,6,ian mckellen,512.433
 IT,ia,7,ia gratis,512.433
 IT,ia,8,iacopini,512
-IT,ia,9,ialoclean,512.433
-IT,ia,10,ai mode,512.650.433.131.10
+IT,ia,9,ai mode,512.650.433.131.10
+IT,ia,10,ialoclean,512.433
 IT,grok,1,grok,512.433.131
 IT,grok,2,grok ai,512.433
 IT,grok,3,grok bot,512.433.131
