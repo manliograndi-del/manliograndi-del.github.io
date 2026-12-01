@@ -398,3 +398,8 @@ a.multi{cursor:pointer}
   .og button,.og a{padding:7px 6px;letter-spacing:.02em}
   .nastro .scorri a{padding:7px 4px}
 }
+
+/* la fonte originale: per prima, sottolineata, col bollino (Manlio, 1/12) */
+.arts li.orig .at{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.arts .bo{display:inline-block;margin-right:8px;padding:1px 8px;border-radius:99px;background:currentColor;font-weight:700}
+.arts .bo{color:inherit;background:color-mix(in srgb,currentColor 14%,transparent);border:1.5px solid currentColor}

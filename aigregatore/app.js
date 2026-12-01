@@ -130,7 +130,10 @@
     }
     function articoli(x) {
       return sviluppi(x) + '<ol class="arts">' + x.ar.map(function (r) {
-        return '<li><a href="' + esc(r[2]) + '" target="_blank" rel="noopener"><span class="af">' + esc(r[0]) + (r[4] === 'L' ? ' <span class="gr">gratis</span>' : '') +
+        // la fonte originale va per prima, sottolineata, col bollino; l'esclusiva dice chi l'ha data (Manlio, 1/12)
+        var o = r[5] === 'O' ? ' class="orig"' : r[5] === 'E' ? ' class="escl"' : '';
+        var bol = r[5] === 'O' ? '<span class="bo">📌 fonte originale</span>' : r[5] === 'E' ? '<span class="bo">esclusiva di ' + esc(r[0]) + '</span>' : '';
+        return '<li' + o + '><a href="' + esc(r[2]) + '" target="_blank" rel="noopener"><span class="af">' + bol + esc(r[0]) + (r[4] === 'L' ? ' <span class="gr">gratis</span>' : '') +
           '</span><span class="at">' + esc(r[1]) + '</span><span class="ad">' + giornoCorto(r[3]) + '</span></a></li>';
       }).join('') + '</ol>';
     }
