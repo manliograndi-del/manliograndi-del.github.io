@@ -385,3 +385,16 @@ a.multi{cursor:pointer}
   .card,.theme{transition:none}
   html{scroll-behavior:auto}
 }
+
+/* la lente nel menù, a destra (01/12, Manlio): porta a cerca.html */
+.nastro .lente{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--cream);text-decoration:none}
+.nastro .lente svg{width:21px;height:21px}
+.nastro .lente:hover{background:#2c2822}
+.nastro .lente.on{background:var(--lime);color:var(--ink)}
+@media (max-width:700px){
+  .nastro{gap:6px}
+  .nastro .lente{width:30px;height:30px;margin:0 -4px 0 -2px}
+  .nastro .lente svg{width:19px;height:19px}
+  .og button,.og a{padding:7px 6px;letter-spacing:.02em}
+  .nastro .scorri a{padding:7px 4px}
+}

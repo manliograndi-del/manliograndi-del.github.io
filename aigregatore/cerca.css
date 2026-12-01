@@ -1,0 +1,49 @@
+/* la pagina della ricerca (cerca.html, 01/12, Manlio): la carica solo lei */
+#cerca{max-width:980px}
+.cform{margin:6px 0 0}
+.clab{display:block;font-family:var(--serif);font-weight:900;font-variation-settings:"SOFT" 100;font-size:clamp(30px,4.4vw,52px);line-height:1;margin:0 0 18px}
+.cbox{display:flex;align-items:center;gap:8px;background:var(--paper);border:2.5px solid var(--ink);border-radius:99px;padding:6px 6px 6px 18px;box-shadow:5px 5px 0 var(--ink)}
+.cbox:focus-within{box-shadow:5px 5px 0 var(--lime),5px 5px 0 2.5px var(--ink)}
+.clen{flex:none;display:inline-grid;color:var(--ink)}
+.clen svg{width:22px;height:22px}
+.cbox input{flex:1;min-width:0;border:0;background:none;outline:0;font:500 20px/1.2 var(--sans);color:var(--ink);padding:10px 4px}
+.cbox input::placeholder{color:var(--ink2);opacity:.6}
+.cbox input::-webkit-search-cancel-button{cursor:pointer}
+.cbox button{flex:none;cursor:pointer;font:700 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--cream);border:0;border-radius:99px;padding:14px 20px}
+.cbox button:hover{background:#2c2822}
+.cbox button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.cnota{font-size:14px;color:var(--ink2);margin:16px 4px 0;max-width:60em}
+#trovate{margin-top:26px}
+.cconta{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2.5px solid var(--ink);padding-bottom:12px;font-family:var(--serif);font-weight:800;font-variation-settings:"SOFT" 100;font-size:clamp(20px,2.4vw,28px)}
+.cconta span{margin-left:auto;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;background:var(--yellow);border-radius:99px;padding:6px 12px;transform:rotate(-2deg)}
+.crs{list-style:none;margin:0;padding:0}
+.ar.cr{display:flex;gap:14px;align-items:flex-start}
+.ar.cr>div{flex:1;min-width:0}
+.ar.cr .leaf{margin-top:3px}
+.ar.cr a.ct{font-size:19px}
+.ar a.cx{cursor:pointer}
+.ar a.cx::after{content:" ▾";font-family:var(--sans);font-size:.8em;opacity:.7}
+.ar.aperta a.cx::after{content:" ▴"}
+.ar.cr .src .dot{margin-left:2px}
+.cra{background:var(--lime);border-radius:99px;padding:1px 7px}
+mark{background:var(--lime);color:inherit;border-radius:3px;padding:0 1px;box-shadow:0 0 0 1px var(--lime)}
+.cdove{display:block;margin-top:6px;font-size:14px;line-height:1.4;color:var(--ink2)}
+.cdentro{margin-top:10px}
+.crias{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:12px 16px;box-shadow:4px 4px 0 var(--ink);margin-bottom:12px}
+.crias p{margin:.4rem 0 0;font-size:15px;line-height:1.5;max-width:68ch}
+.crias .rl{margin:0;font:500 11.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.cdentro .arts{margin-top:0}
+.cvuota{font-size:17px;margin:20px 0}
+.csug{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.csug p{margin:0 6px 0 0;font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.csug button{cursor:pointer;font:600 15px/1 var(--sans);background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:9px 15px}
+.csug button:hover{background:var(--lime)}
+.cpiu{margin-top:18px}
+@media (max-width:700px){
+  .clab{margin-bottom:14px}
+  .cbox{padding:4px 4px 4px 14px;box-shadow:4px 4px 0 var(--ink)}
+  .cbox input{font-size:17px;padding:9px 2px}
+  .cbox button{padding:12px 14px;font-size:12px}
+  .ar.cr{gap:11px}
+  .ar.cr a.ct{font-size:17.5px}
+}
