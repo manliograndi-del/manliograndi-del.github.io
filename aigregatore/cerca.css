@@ -39,6 +39,8 @@ mark{background:var(--lime);color:inherit;border-radius:3px;padding:0 1px;box-sh
 .csug button{cursor:pointer;font:600 15px/1 var(--sans);background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:9px 15px}
 .csug button:hover{background:var(--lime)}
 .cpiu{margin-top:18px}
+.cconta.cpost{margin-top:44px}
+.cpiup{margin-top:18px}
 @media (max-width:700px){
   .clab{margin-bottom:14px}
   .cbox{padding:4px 4px 4px 14px;box-shadow:4px 4px 0 var(--ink)}
@@ -47,3 +49,4 @@ mark{background:var(--lime);color:inherit;border-radius:3px;padding:0 1px;box-sh
   .ar.cr{gap:11px}
   .ar.cr a.ct{font-size:17.5px}
 }
+.ar.cr .src b mark{color:var(--ink)}
