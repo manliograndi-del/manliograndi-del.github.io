@@ -1,60 +1,109 @@
 {
-"ora": "2026-12-01 15:27",
+"ora": "2026-12-01 16:27",
 "notizie": [
 {
-"t": "Anthropic rinvia di almeno sei settimane il prossimo modello per la sicurezza",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
-"gratis": true,
+"t": "Nvidia, Huang si difende al Congresso: «Mai pensato che Alice fosse una spia». Trump: lo Stato avrà una quota della società",
+"u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMDhLdlZhRWpWRDJNY25OTTRRQzd5UU04VFpieGQ1bUxtNWdoX0NaYW42eVE2Skh2NnJKZkMxZVM4SHFOYW8tR3JSRjZhVFA0UjJhY1FsNDBhaG5rUURrX1F6bmozaUFaTUN1MHdVQS1VV2xqcVltMzFGMG1BeHoyM2hKbnhMczdtVEd2dVFyb3BHakphQmVlREhIRFpvTkRhVVB3ZGJKZWt0UnhmT3FYUFpZbGw3YW9DZmFJU1U1TDg2aFZpNlVzQ2tnZlhKdnBJckx4UVRHcUZDcmZ0ZFoyZ2lIclJVWThXeWQ5aDVBVmIxeFhsMllqeXBFR2FuMS1iSEN1RtIBigJBVV95cUxON2RBMldUelVEM0J6UW1vNngwNGFQR21fMlFwVVNvUGlJOTgzRlNNTk9XRlZyS21OTjBDVUs0RWFaejRNOUE2R1hycHcyM0YzMjJOSjZja05RSVpqQzQ1MVFDLVVydzA5Y3Z0RzhYcXp4NG5jQ3BEQVpTTmJmT3NXQUg3TUxfbF8yekEyYUhrNmlhdUhpVTBKQngwVlFRa0NFMkdqRmdiS1pyZjkzaVpKNm5jaHNWWnhGaTIwVjNTVlpZUHVOSjFPNUJyQ3BSODRSYjdSVGVLLVlKc2N6UEczbk9uYUxMRHdNWVVpNE91UXR2Zm1zNWNqc3ltLUJLSk5TdlFGZWpQNWl4QQ?oc=5",
+"gratis": false,
 "it": true,
-"primo": "2026-11-30 15:56",
-"n2": 0,
-"n6": 5,
+"primo": "2026-12-01 11:00",
+"n2": 8,
+"n6": 9,
 "ar": [
 [
-"Bloomberg",
-"Anthropic CEO Amodei Calls for Federal AI Regulation",
-"https://www.bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video",
+"The Verge",
+"Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+"https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
 false,
-"2026-11-30 19:03"
+"2026-12-01 15:55"
 ],
 [
-"Reuters",
-"Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
+"New York Times",
+"Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill",
+"https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
 false,
-"2026-11-30 17:25"
-],
-[
-"Wall Street Journal",
-"Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
-"https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology",
-false,
-"2026-11-30 16:06"
-],
-[
-"TechCrunch",
-"Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-"https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-true,
-"2026-11-30 15:59"
+"2026-12-01 15:49"
 ],
 [
 "The Information",
-"Anthropic CEO Dario Amodei Calls for a ‘Speed Limit’ to AI Development",
-"https://www.theinformation.com/briefings/anthropic-ceo-dario-amodei-calls-speed-limit-ai-development",
+"Nvidia CEO Jensen Huang Admits to Mistakes but Denies Smuggling in House Testimony",
+"https://www.theinformation.com/briefings/nvidia-ceo-jensen-huang-admits-mistakes-denies-smuggling-house-testimony",
 false,
-"2026-11-30 15:56"
+"2026-12-01 15:45"
+],
+[
+"Wall Street Journal",
+"Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+"https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
+false,
+"2026-12-01 15:23"
+],
+[
+"Corriere della Sera",
+"Nvidia, Huang si difende al Congresso: «Mai pensato che Alice fosse una spia». Trump: lo Stato avrà una quota della società",
+"https://news.google.com/rss/articles/CBMihAJBVV95cUxOMDhLdlZhRWpWRDJNY25OTTRRQzd5UU04VFpieGQ1bUxtNWdoX0NaYW42eVE2Skh2NnJKZkMxZVM4SHFOYW8tR3JSRjZhVFA0UjJhY1FsNDBhaG5rUURrX1F6bmozaUFaTUN1MHdVQS1VV2xqcVltMzFGMG1BeHoyM2hKbnhMczdtVEd2dVFyb3BHakphQmVlREhIRFpvTkRhVVB3ZGJKZWt0UnhmT3FYUFpZbGw3YW9DZmFJU1U1TDg2aFZpNlVzQ2tnZlhKdnBJckx4UVRHcUZDcmZ0ZFoyZ2lIclJVWThXeWQ5aDVBVmIxeFhsMllqeXBFR2FuMS1iSEN1RtIBigJBVV95cUxON2RBMldUelVEM0J6UW1vNngwNGFQR21fMlFwVVNvUGlJOTgzRlNNTk9XRlZyS21OTjBDVUs0RWFaejRNOUE2R1hycHcyM0YzMjJOSjZja05RSVpqQzQ1MVFDLVVydzA5Y3Z0RzhYcXp4NG5jQ3BEQVpTTmJmT3NXQUg3TUxfbF8yekEyYUhrNmlhdUhpVTBKQngwVlFRa0NFMkdqRmdiS1pyZjkzaVpKNm5jaHNWWnhGaTIwVjNTVlpZUHVOSjFPNUJyQ3BSODRSYjdSVGVLLVlKc2N6UEczbk9uYUxMRHdNWVVpNE91UXR2Zm1zNWNqc3ltLUJLSk5TdlFGZWpQNWl4QQ?oc=5",
+false,
+"2026-12-01 15:14"
+],
+[
+"The Guardian",
+"Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
+"https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
+true,
+"2026-12-01 14:52"
+],
+[
+"Washington Post",
+"Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
+"https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/",
+false,
+"2026-12-01 14:43"
 ],
 [
 "CNBC",
-"Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
+"Nvidia CEO Jensen Huang: I believe Nvidia has complied with all national security laws",
+"https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVY1R2h0QzNPM3BaSjFpRVVaLWFXOF9ycnU1YVd6SGRyWUdrOHNmQmxzNGZoUUk3dnNBN3pkZmdDMUJwTDZ6R0FjeUY2OHZJdUFSVkp6NzJucjQ0eFdDNk5IdnNMalNIMmE4TzBkQ0lZZDdDQmhMcmN4b1ZsWWh0QzJ4dUUxT3Jrd0l4S3hfR0tJa2RrSXBKb2dQWU85eTE2N0NPS05YSHlzbFhCaml1c3hOVVBmQWtrbUw4RFM2VHJRTU5pUDFr?oc=5",
 true,
-"2026-11-30 15:32"
+"2026-12-01 14:27"
+],
+[
+"Bloomberg",
+"Nvidia CEO Jensen Huang Addresses Alice Huang Relationship: Read His Statement",
+"https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement",
+false,
+"2026-12-01 14:12"
+],
+[
+"Bloomberg",
+"Nvidia’s Jensen Huang Arrives on Capitol Hill",
+"https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-video",
+false,
+"2026-12-01 14:11"
+],
+[
+"CNBC",
+"Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFJqQ05qVkVKMEtBdTB2ZGJheGhSLTNNSFBnZ2JNbUNSV212d0hDSmJ6OUVyMGJ1cTh6c2Z2M2t4NnpFS21GR1B2azQ2OEpsVl83Q0JvWk45WXNGQWxpbV9UR0Z4WFBoak9PWHNCclRNbXhnUkwtRHJiVkc1OWR4bTJuY1hUTi1Q0gGOAUFVX3lxTE5xRlJJdzJQdjdCcHdzbFdicTZZeDlYeGstQ3V3TXBGcWstdWx3R2pVcEFmNFFyU0s1VUpEcUNTc1RqRWpEdGdrLTVjeVk4Ql9UR1R5Sng1UUtyOUcyMFI0MGdReHFnNzA3b21yNzZVR0U1ckhMMmV2ZUxIbE9Gc25CQTBqMmdLcEVDRW9VWHc?oc=5",
+true,
+"2026-12-01 13:53"
+],
+[
+"CNBC",
+"Nvidia CEO Jensen Huang arrives on Capitol Hill to testify",
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFByazhGZVZ3VWNPVndXSzJpR0ZGSEdCSXVLcmNsYTJSWDI5aFhiTHR2bENrU2hlS0Q2OTF4eFlYNllWS1BUWHo2MGdNQURCUWdDQmY5N2Y3TFlCZjZqaDNiVWFxNHVIdVF2LUZPeHhPZWEyd25zZUkxVGxWMXRNTzJZV2ZGblAwY203bHpoVjBDWW1ud2ZGVVR5dE1BUHAtQnVV?oc=5",
+true,
+"2026-12-01 13:39"
+],
+[
+"CNBC",
+"Here’s how experts would prepare Nvidia's Jensen Huang for his congressional testimony",
+"https://news.google.com/rss/articles/CBMie0FVX3lxTE9zQXBrX3ozbl9CLTdXSmhISFlrZEViR242SVRKclBrdXJVUHNDRzFKdzczZEd4Znl4XzFieFFCeFpiemZBWU12cFhTR3NBMmFwZlhsZGVJM3lGV1dSTDlMMDhSNjBWUmN4bWVBbjNlaW5KTnc4VFBuWDVmWdIBgAFBVV95cUxNY3E4OWNMNVBHb3ZEcElqWVVVeWpQcVczTmN5MHR3VjdsRUdsSVJaTEJQcjNjUVVGNHpfdUFwLTM1Y3BNZmZSMkZDMHM2MVI3T2IzcEExVjdKd3ZqSmtwWGVxX0VySFZZLVdVX05ON2N1ak4tTjhwVXJwNDY5ZnZWaQ?oc=5",
+true,
+"2026-12-01 11:00"
 ]
 ],
-"picco": 6,
-"picco_ora": "2026-11-30 21:26"
+"picco": 9,
+"picco_ora": "2026-12-01 16:27"
 }
 ]
 }
