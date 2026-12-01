@@ -1,15 +1,36 @@
 {
-"ora": "2026-12-01 16:27",
+"ora": "2026-12-01 17:27",
 "notizie": [
 {
 "t": "Nvidia, Huang si difende al Congresso: «Mai pensato che Alice fosse una spia». Trump: lo Stato avrà una quota della società",
 "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMDhLdlZhRWpWRDJNY25OTTRRQzd5UU04VFpieGQ1bUxtNWdoX0NaYW42eVE2Skh2NnJKZkMxZVM4SHFOYW8tR3JSRjZhVFA0UjJhY1FsNDBhaG5rUURrX1F6bmozaUFaTUN1MHdVQS1VV2xqcVltMzFGMG1BeHoyM2hKbnhMczdtVEd2dVFyb3BHakphQmVlREhIRFpvTkRhVVB3ZGJKZWt0UnhmT3FYUFpZbGw3YW9DZmFJU1U1TDg2aFZpNlVzQ2tnZlhKdnBJckx4UVRHcUZDcmZ0ZFoyZ2lIclJVWThXeWQ5aDVBVmIxeFhsMllqeXBFR2FuMS1iSEN1RtIBigJBVV95cUxON2RBMldUelVEM0J6UW1vNngwNGFQR21fMlFwVVNvUGlJOTgzRlNNTk9XRlZyS21OTjBDVUs0RWFaejRNOUE2R1hycHcyM0YzMjJOSjZja05RSVpqQzQ1MVFDLVVydzA5Y3Z0RzhYcXp4NG5jQ3BEQVpTTmJmT3NXQUg3TUxfbF8yekEyYUhrNmlhdUhpVTBKQngwVlFRa0NFMkdqRmdiS1pyZjkzaVpKNm5jaHNWWnhGaTIwVjNTVlpZUHVOSjFPNUJyQ3BSODRSYjdSVGVLLVlKc2N6UEczbk9uYUxMRHdNWVVpNE91UXR2Zm1zNWNqc3ltLUJLSk5TdlFGZWpQNWl4QQ?oc=5",
 "gratis": false,
 "it": true,
-"primo": "2026-12-01 11:00",
-"n2": 8,
-"n6": 9,
+"primo": "2026-12-01 14:07",
+"n2": 4,
+"n6": 7,
 "ar": [
+[
+"Wall Street Journal",
+"Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+"https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
+false,
+"2026-12-01 17:21"
+],
+[
+"AP News",
+"Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+true,
+"2026-12-01 16:59"
+],
+[
+"Reuters",
+"Nvidia's Huang says he did not share 'sensitive' information with suspected Chinese spy",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+false,
+"2026-12-01 16:09"
+],
 [
 "The Verge",
 "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
@@ -19,7 +40,7 @@ false,
 ],
 [
 "New York Times",
-"Nvidia’s Jensen Huang to Face Questions From Lawmakers in Hearing on Capitol Hill",
+"Jensen Huang Tells Lawmakers Nvidia Broke No Laws",
 "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
 false,
 "2026-12-01 15:49"
@@ -30,13 +51,6 @@ false,
 "https://www.theinformation.com/briefings/nvidia-ceo-jensen-huang-admits-mistakes-denies-smuggling-house-testimony",
 false,
 "2026-12-01 15:45"
-],
-[
-"Wall Street Journal",
-"Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
-"https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
-false,
-"2026-12-01 15:23"
 ],
 [
 "Corriere della Sera",
@@ -60,6 +74,13 @@ false,
 "2026-12-01 14:43"
 ],
 [
+"Bloomberg",
+"Nvidia’s Huang Tells Lawmakers He Did Not Share Sensitive Info With Alice Huang",
+"https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
+false,
+"2026-12-01 14:37"
+],
+[
 "CNBC",
 "Nvidia CEO Jensen Huang: I believe Nvidia has complied with all national security laws",
 "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVY1R2h0QzNPM3BaSjFpRVVaLWFXOF9ycnU1YVd6SGRyWUdrOHNmQmxzNGZoUUk3dnNBN3pkZmdDMUJwTDZ6R0FjeUY2OHZJdUFSVkp6NzJucjQ0eFdDNk5IdnNMalNIMmE4TzBkQ0lZZDdDQmhMcmN4b1ZsWWh0QzJ4dUUxT3Jrd0l4S3hfR0tJa2RrSXBKb2dQWU85eTE2N0NPS05YSHlzbFhCaml1c3hOVVBmQWtrbUw4RFM2VHJRTU5pUDFr?oc=5",
@@ -79,6 +100,13 @@ false,
 "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-video",
 false,
 "2026-12-01 14:11"
+],
+[
+"Reuters",
+"Nvidia's Huang says he did not believe Alice Huang was a Chinese spy during interactions",
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnRSUi1xaXZXS3IybDZiMTlDYW1Xb3I4MDE5S21JMHllSUhwRkg0aFpXNW5qTWcxNXJWQ01sVGtqazBoZ29hdkNSOXQ2UVJ2TG9ManIxUjE2UEZ4WW51blg3QTd2QVQ3ejd0RzhabUJmMG1DWUpFTGZqVno2eVRuUy1xT0ZjdGdGRTFoenJfaWJQbGJleUFZbk1sVDdSSEYtV1JUTkV4dzk1Y3FCUVNVYW9jNGwzd216?oc=5",
+false,
+"2026-12-01 14:07"
 ],
 [
 "CNBC",
