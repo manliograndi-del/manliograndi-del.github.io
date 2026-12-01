@@ -1,15 +1,43 @@
 {
-"ora": "2026-12-01 22:42",
+"ora": "2026-12-01 23:42",
 "notizie": [
 {
-"t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFJqQ05qVkVKMEtBdTB2ZGJheGhSLTNNSFBnZ2JNbUNSV212d0hDSmJ6OUVyMGJ1cTh6c2Z2M2t4NnpFS21GR1B2azQ2OEpsVl83Q0JvWk45WXNGQWxpbV9UR0Z4WFBoak9PWHNCclRNbXhnUkwtRHJiVkc1OWR4bTJuY1hUTi1Q0gGOAUFVX3lxTE5xRlJJdzJQdjdCcHdzbFdicTZZeDlYeGstQ3V3TXBGcWstdWx3R2pVcEFmNFFyU0s1VUpEcUNTc1RqRWpEdGdrLTVjeVk4Ql9UR1R5Sng1UUtyOUcyMFI0MGdReHFnNzA3b21yNzZVR0U1ckhMMmV2ZUxIbE9Gc25CQTBqMmdLcEVDRW9VWHc?oc=5",
+"t": "Huang sentito dal Congresso sotto giuramento",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-01 13:53",
-"n2": 4,
-"n6": 10,
+"primo": "2026-12-01 17:52",
+"n2": 3,
+"n6": 6,
 "ar": [
+[
+"New York Times",
+"Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+"https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+false,
+"2026-12-01 23:23"
+],
+[
+"Bloomberg",
+"Alondra Nelson on Jensen Huang Testimony, AI Regulation",
+"https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video",
+false,
+"2026-12-01 23:20"
+],
+[
+"AP News",
+"Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+true,
+"2026-12-01 22:49"
+],
+[
+"CNBC",
+"It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYms5eFRIY05JNTJId1hhdWszRnBKcm9GdExpazZhWFgyMXh3VlZUeHhXM25LbFExYzExWEJHNDIxOWU2aDRPSzU2d2ZZLXN6TXliaTZjRXB1MXNDakZ1UUJXZUFpbnBZY0tHOGZ2dWV5NThaVU4tRy1UU3dWejBEdWdidERhYlNiUDdKYnJseUpMNGxEbmw1VVpUR3BaOUhiQU5IM0Z4U0V6QzJ3RUJqRmhXYkpwUUZUTFV2emlSTFZQUVBYVVNQTHZyU0F2YThvMThiZ3pJTmpVUQ?oc=5",
+true,
+"2026-12-01 20:48"
+],
 [
 "Bloomberg",
 "Nvidia's Huang Faces Congress",
@@ -39,18 +67,18 @@ false,
 "2026-12-01 17:57"
 ],
 [
+"Axios",
+"Nvidia GTC clouded as Jensen Huang faces Congress",
+"https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGxHWG13Ny1GR2xEdkxfNmRpeFg0czFKeTZ2c1Z4SktLQmtvek93akYtRUdsclFtZm5jY0pXSm9Xdk9rWl8xc1htbU81dk85dTZ2VlBQSFg5QXdudUM4ZFdaRnF2V3ZEYmV0M0xfMno4LUJzTnBERVRiYi0xM0tMNQ?oc=5",
+true,
+"2026-12-01 17:52"
+],
+[
 "Wall Street Journal",
 "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
 "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
 false,
 "2026-12-01 17:21"
-],
-[
-"AP News",
-"Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
-true,
-"2026-12-01 16:59"
 ],
 [
 "CNBC",
@@ -65,13 +93,6 @@ true,
 "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
 false,
 "2026-12-01 15:55"
-],
-[
-"New York Times",
-"Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-"https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
-false,
-"2026-12-01 15:49"
 ],
 [
 "The Information",
