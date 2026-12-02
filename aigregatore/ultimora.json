@@ -1,15 +1,50 @@
 {
-"ora": "2026-12-02 15:42",
+"ora": "2026-12-02 16:42",
 "notizie": [
 {
 "t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
 "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFJqQ05qVkVKMEtBdTB2ZGJheGhSLTNNSFBnZ2JNbUNSV212d0hDSmJ6OUVyMGJ1cTh6c2Z2M2t4NnpFS21GR1B2azQ2OEpsVl83Q0JvWk45WXNGQWxpbV9UR0Z4WFBoak9PWHNCclRNbXhnUkwtRHJiVkc1OWR4bTJuY1hUTi1Q0gGOAUFVX3lxTE5xRlJJdzJQdjdCcHdzbFdicTZZeDlYeGstQ3V3TXBGcWstdWx3R2pVcEFmNFFyU0s1VUpEcUNTc1RqRWpEdGdrLTVjeVk4Ql9UR1R5Sng1UUtyOUcyMFI0MGdReHFnNzA3b21yNzZVR0U1ckhMMmV2ZUxIbE9Gc25CQTBqMmdLcEVDRW9VWHc?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-02 10:11",
+"primo": "2026-12-02 11:00",
 "n2": 5,
-"n6": 8,
+"n6": 9,
 "ar": [
+[
+"Wall Street Journal",
+"Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+"https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
+false,
+"2026-12-02 16:30"
+],
+[
+"CNBC",
+"Jensen Huang speaks at Nvidia's GTC conference after Capitol Hill visit",
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxPUm04UU1aMzNXYWdUN1FzV3pEc2VRV1I3QllTZTlRT3NDNEt3c19xOVdGSmlON1BhaWNkSnhjdlNlSjVxM1pFSERBazdRN0dNSzJ0bVJKRk1UUGs3cndMc2ZkV3lLNVF0dll6aXVfWDJqeXJIWi05eWdheDN4WloxLTdDaHQ3LUUzTkh2bHJuMVQ0aHBwbzNQYkwtS253X1BydGJLSGlUcVlCYmFsTllZeFVMbw?oc=5",
+true,
+"2026-12-02 16:00"
+],
+[
+"Bloomberg",
+"Jensen Huang at Nvidia GTC: Live Updates on CEO Speech, NVDA Stock",
+"https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates",
+false,
+"2026-12-02 15:46"
+],
+[
+"Reuters",
+"Jensen Huang attends Nvidia GTC conference, Fox Business reports",
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFPaFV3cUtsdzBqUmZ5QTNra1VHVGstSUlDUERXMkp1Sy1vMEZuc0pyaFNJMVZTcThNS3RjY2oxd0RQcEtTT3prVzV0R0FVQ1JhdG5QRHNVSWtSOFAzcHpibzJZVnIwMHpWV2o2YkhGdW41aHJzSkpaZXVNNE1EODF0Ml9EV1JjdHFhQllUc0ZuYnNEeVFXbWJIS2JMaGdkdUtrREtLWktYTlV6UkY4?oc=5",
+false,
+"2026-12-02 15:44"
+],
+[
+"CNBC",
+"Sen. Warner criticizes President Trump's role in getting Jensen Huang reinstated as Nvidia CEO",
+"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY1Q0VlJwYkRtWWVEbjdKRGJRSmFNM01xd1NiTzVza3Vmdkd5RFh2MFlaRUItd09FajNDNmJISXMxOWw5b0JPclFuY2tpcUJwWWFGZmdaSDZNZlZLc292TFpTMXVDUUc2ZTBGaW5CZlM5YWpKUVhmdWdOdWVQTGl5Ry1jS2FNNHlZMHRac19EU3ZQSTdMZG1vNk5kT2dCaVVFUDctOGNJVnpob0VWZE5LS0phRVA4c2xWaGFGdVQycGlhTEZrdlNJWVFYZmxDWDlz?oc=5",
+true,
+"2026-12-02 15:38"
+],
 [
 "New York Times",
 "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
@@ -37,13 +72,6 @@ true,
 "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
 false,
 "2026-12-02 14:58"
-],
-[
-"Wall Street Journal",
-"Nvidia’s General Counsel Briefs Lawmakers on Chip-Smuggling Allegations",
-"https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
-false,
-"2026-12-02 14:51"
 ],
 [
 "Reuters",
@@ -95,6 +123,13 @@ true,
 "2026-12-02 11:27"
 ],
 [
+"Axios",
+"\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+"https://news.google.com/rss/articles/CBMihgFBVV95cUxQd00yTHZObW9vSGVCSFlkcnM1Ym9IRzgwdWN0NExycGNhNDdDZVBvZFdtQkktOVRlU3MzUmxpbm5sdUpobUJJSzYtX3RrZkpHVkdmb21GSVpDRWlDbkdrU0tZUWMxRnRCOG9yOTlQNkpid0NULWNMRjV4NjhyRnFwQ2hYSnE4dw?oc=5",
+true,
+"2026-12-02 11:00"
+],
+[
 "HDblog",
 "NVIDIA, Jensen Huang ha ammesso al Congresso che alcuni chip AI sono finiti in Cina",
 "https://www.hdblog.it/nvidia/articoli/n679046/nvidia-jensen-huang-congresso-chip-ai/",
@@ -142,13 +177,6 @@ false,
 "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
 false,
 "2026-12-02 03:52"
-],
-[
-"Axios",
-"\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxQd00yTHZObW9vSGVCSFlkcnM1Ym9IRzgwdWN0NExycGNhNDdDZVBvZFdtQkktOVRlU3MzUmxpbm5sdUpobUJJSzYtX3RrZkpHVkdmb21GSVpDRWlDbkdrU0tZUWMxRnRCOG9yOTlQNkpid0NULWNMRjV4NjhyRnFwQ2hYSnE4dw?oc=5",
-true,
-"2026-12-02 03:37"
 ],
 [
 "CNBC",
