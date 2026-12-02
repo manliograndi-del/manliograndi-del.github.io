@@ -66,9 +66,9 @@ US,grok,4,grok build,512.433.131
 US,grok,5,grok imagine,512.433.131
 US,grok,6,grok login,512.433.131
 US,grok,7,grok bot pricing,512.433
-US,grok,8,groklexus,3
-US,grok,9,grok bot login,512.433.131
-US,grok,10,grok 4.8,512.433.131
+US,grok,8,grok bot login,512.433.131
+US,grok,9,grok bot download,512.433.131
+US,grok,10,groklexus,3
 US,copilot,1,copilot,512.433.131
 US,copilot,2,copilot ai,512.433
 US,copilot,3,copilot studio,512.433
@@ -204,7 +204,7 @@ IT,chatgpt,2,chatgpt gratis,512.433.131
 IT,chatgpt,3,chatgpt login,512.433.131
 IT,chatgpt,4,chatgpt italiano,512.433.131
 IT,chatgpt,5,chatgpt download,512.433
-IT,chatgpt,6,chatgpt online,512.433
+IT,chatgpt,6,chatgpt online,512.433.131
 IT,chatgpt,7,chatgpt app,512.433
 IT,chatgpt,8,chatgpt down,512.433.131
 IT,chatgpt,9,chatgpt free,512.433.131
@@ -294,11 +294,11 @@ IT,nvidia,2,nvidia azioni,512.433.131
 IT,nvidia,3,nvidia stock,512.433.131
 IT,nvidia,4,nvidia quotazione,512.433.131
 IT,nvidia,5,nvidia nasdaq,512.433.131
-IT,nvidia,6,nvidia driver,512.433
-IT,nvidia,7,nvidia app,512.433
-IT,nvidia,8,nvidia borsa,512.433.131
-IT,nvidia,9,nvidia investing,512.433.131
-IT,nvidia,10,nvidia stock price,512.433.131
+IT,nvidia,6,nvidia app,512.433
+IT,nvidia,7,nvidia borsa,512.433.131
+IT,nvidia,8,nvidia investing,512.433.131
+IT,nvidia,9,nvidia stock price,512.433.131
+IT,nvidia,10,nvidia azioni forum,512.433.131
 IT,meta ai,1,meta ai,512.433.131
 IT,meta ai,2,meta ai cos'è,512
 IT,meta ai,3,meta ai glasses,512
