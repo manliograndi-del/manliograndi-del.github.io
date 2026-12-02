@@ -1,8 +1,7 @@
-/* i link alle pagine ufficiali accanto al modello scelto (ufficiali.js) */
+/* i link alle pagine ufficiali in fondo alla fila dei modelli (ufficiali.js); Manlio 2/12: niente pillola, solo freccetta */
 #r-mod .pp{align-items:center}
-.uff{display:inline-flex;max-width:100%;min-width:0;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-left:8px;font-size:15px}
-.uff a{color:var(--ink);text-decoration:none;font-weight:600;border-bottom:2px solid currentColor;padding-bottom:1px;white-space:nowrap}
-.uff a:hover{opacity:.7}
+.uff{display:flex;align-items:center;gap:6px 18px;margin:6px 0 0 10px;font-size:15px;white-space:nowrap}
+.uff a{color:var(--ink);text-decoration:none;font-weight:600}
+.uff a span{font-size:.9em}
+.uff a:hover{opacity:.6}
 .uff a:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
-.uff a.uff-usa{background:var(--ink);color:var(--cream);border:0;padding:7px 15px;border-radius:99px}
-@media (max-width:700px){.uff{flex-wrap:nowrap;flex:none;max-width:none}}

@@ -1,5 +1,5 @@
 /* Pagine ufficiali dei modelli (Manlio, 29/11/2026): quando nel menu «Modelli +» si sceglie un modello,
-   accanto alla sua pillola compaiono «Usa ↗», «Blog ↗» e, dove c'è, «Release ↗» (Manlio, 29/11 14:41).
+   in fondo alla fila delle pillole (Manlio 2/12) compaiono «Usa ↗», «Blog ↗» e, dove c'è, «Release ↗» (Manlio, 29/11 14:41).
    File a parte: app.js non cambia. Elenco e controlli dei link: aigregatore/pagine-ufficiali/pagine-ufficiali.csv */
 (function () {
   var U = {
@@ -7,7 +7,7 @@
     google:     ['Gemini', 'https://gemini.google.com/', 'https://blog.google/products/gemini/',   'https://gemini.google/release-notes/'],
     anthropic:  ['Claude', 'https://claude.ai/', 'https://www.anthropic.com/news',         'https://support.claude.com/en/articles/12138966-release-notes'],
     nvidia:     ['i modelli Nvidia', 'https://build.nvidia.com/', 'https://blogs.nvidia.com/',              ''],
-    amazon:     ['Alexa', 'https://www.amazon.it/alexaplus', 'https://www.aboutamazon.com/news/innovation-at-amazon', 'https://aws.amazon.com/new/'],
+    amazon:     ['Amazon (Alexa+)', 'https://www.amazon.it/alexaplus', 'https://www.aboutamazon.com/news/innovation-at-amazon', 'https://aws.amazon.com/new/'],
     meta:       ['Meta AI', 'https://www.meta.ai/', 'https://ai.meta.com/blog/',              ''],
     microsoft:  ['Copilot', 'https://copilot.microsoft.com/', 'https://microsoft.ai/blog/',             ''],
     apple:      ['Apple Intelligence', 'https://www.apple.com/it/apple-intelligence/', 'https://www.apple.com/it/newsroom/',     ''],
@@ -21,17 +21,13 @@
   function a(href, testo, cls, tit) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' title="' + tit + '" href="' + href + '" target="_blank" rel="noopener">' + testo + ' <span aria-hidden="true">↗</span></a>'; }
   function metti() {
     var p = menu.querySelector('[data-fk="a"][aria-pressed="true"]'), sigla = p && p.getAttribute('data-fv'), c = menu.querySelector('.uff');
-    if (c && c.getAttribute('data-per') === sigla && c.previousElementSibling === p) return;
+    if (c && c.getAttribute('data-per') === sigla && c.previousElementSibling === p.parentNode) return;
     if (c) c.parentNode.removeChild(c);
     var x = sigla && U[sigla];
     if (!x) return;
-    p.insertAdjacentHTML('afterend', '<span class="uff" data-per="' + sigla + '">' + a(x[1], 'Usa', 'uff-usa', 'Usa ' + x[0]) + a(x[2], 'Blog', '', 'Novità ufficiali di ' + x[0]) + (x[3] ? a(x[3], 'Release', '', 'Note di rilascio di ' + x[0]) : '') + '</span>');
-    // sul telefono la fila delle pillole scorre di lato: la si porta a far vedere i link appena aperti
-    var fila = p.parentNode, nuovo = p.nextElementSibling;
-    if (fila.scrollWidth > fila.clientWidth) {
-      var fine = nuovo.offsetLeft + nuovo.offsetWidth - fila.offsetLeft + 28;
-      if (fine > fila.scrollLeft + fila.clientWidth) fila.scrollLeft = Math.min(p.offsetLeft - fila.offsetLeft - 8, fine - fila.clientWidth);
-    }
+    // Manlio 2/12: sotto la fila delle pillole (in fondo, anche sul telefono dove la fila scorre), senza pillola, solo testo con la freccetta
+    var fila = p.parentNode;
+    fila.insertAdjacentHTML('afterend', '<span class="uff" data-per="' + sigla + '">' + a(x[1], 'Usa', '', 'Usa ' + x[0]) + a(x[2], 'Blog', '', 'Novità ufficiali di ' + x[0]) + (x[3] ? a(x[3], 'Release', '', 'Note di rilascio di ' + x[0]) : '') + '</span>');
   }
   new MutationObserver(metti).observe(menu, { subtree: true, attributes: true, attributeFilter: ['aria-pressed'] });
   metti();
