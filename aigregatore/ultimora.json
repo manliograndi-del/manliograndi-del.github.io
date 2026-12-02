@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-02 15:27",
+"ora": "2026-12-02 15:42",
 "notizie": [
 {
 "t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
@@ -7,15 +7,36 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-02 10:11",
-"n2": 4,
+"n2": 5,
 "n6": 8,
 "ar": [
+[
+"New York Times",
+"Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
+"https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+false,
+"2026-12-02 15:32"
+],
+[
+"CNBC",
+"Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
+"https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRVJUakJKQ1JMTFVIbUx4dkpJcndqaEtRdHVwTnBxbjduNGxsa0hScjdpcG41N3k1MGFyWGUtQnA1OFJreG9Jb09Od0pMaGgteml0MVVXQmVGa0RqYXRHNXZIcUlNLVpVVXlzd9IBckFVX3lxTE9xbUZ5dG85RTRRSl9JaHRyVGk1Q05DV0ZCNDFvTEYtNVRDQWFKbG5YZG9ha3BUSldSRHNTYVY0MTJ1eWtBMmc2OHdfM3l0R01iSjdNZ2syUDNhc0VjZ1pzSkhyc0VvV3A5UE1ZYXhjU3MxUQ?oc=5",
+true,
+"2026-12-02 15:26"
+],
 [
 "Analytics Insight",
 "US Stock Market Today: Nasdaq, S&P 500 Futures Fall as NVIDIA Drops After Huang Hearing",
 "https://www.analyticsinsight.net/stocks/us-stock-market-today-nasdaq-sp-500-futures-fall-as-nvidia-drops-after-huang-hearing",
 true,
 "2026-12-02 15:00"
+],
+[
+"The Verge",
+"Will Congress hunt Jensen Huang for sport?",
+"https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+false,
+"2026-12-02 14:58"
 ],
 [
 "Wall Street Journal",
@@ -32,11 +53,11 @@ false,
 "2026-12-02 14:49"
 ],
 [
-"The Verge",
-"Will Congress hunt Jensen Huang for sport?",
-"https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+"Reuters",
+"Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkltTjZENHpmT1hicXNSak55aktFNkdaMWlHcjJTZDA2YjduanpjSE5vMUZHUkRuM2FwSVpVSjVvUm1sSkRCbWozUjN1cUZhcE1IeFBycTF0VEJLRnNNbEJWOUktMVp2TUd3b082Q0tpejl0QU1CWTREeGl6RFFiZ05sMGYyRWpSc282MERfc0dYWkZxRWVEVF9BYldTYldUR1RwV3pIV2g?oc=5",
 false,
-"2026-12-02 14:28"
+"2026-12-02 14:39"
 ],
 [
 "The Verge",
