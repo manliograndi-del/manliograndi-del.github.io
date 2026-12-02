@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-02 13:27",
+"ora": "2026-12-02 14:27",
 "notizie": [
 {
 "t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
@@ -7,9 +7,30 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-02 10:11",
-"n2": 3,
-"n6": 6,
+"n2": 2,
+"n6": 7,
 "ar": [
+[
+"The Verge",
+"Will Congress hunt Jensen Huang for sport?",
+"https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+false,
+"2026-12-02 14:26"
+],
+[
+"The Verge",
+"Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+"https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+false,
+"2026-12-02 14:24"
+],
+[
+"Reuters",
+"US lawmakers to question Nvidia general counsel over chip smuggling to China",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+false,
+"2026-12-02 14:21"
+],
 [
 "DDay.it",
 "Jensen Huang ha ammesso sotto giuramento alla Camera che alcuni chip Nvidia sono stati dirottati in Cina",
@@ -30,13 +51,6 @@ false,
 "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDFNTmIxNHRWc21NU0VHVHhLbnhaUWdFaWY1TVdWWEFlR284N2ZmSlBNM3hpd01ubjZjQUppUVhJVjl1YXNyMFpBWUV5cU5CajIyVC1SR29jSVE0YjRfZTNCS3AxOEJwNFlVUjdMTkMtSmtqeV9JeUhmN2FCOFd6dFZnRHc2VjZYaUlRbnVQRk9fRFBfSHpIZlJ5Q0RFWUNCOHc?oc=5",
 true,
 "2026-12-02 11:27"
-],
-[
-"The Verge",
-"Will Congress hunt Jensen Huang for sport?",
-"https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-false,
-"2026-12-02 11:19"
 ],
 [
 "HDblog",
@@ -163,13 +177,6 @@ false,
 "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGNOczJ6a2k0VTczQnR3VDd1VDlCeXRDSW5EcU4zaTFwOHI5RjdUUmtQdVBnSF9yMzh4emZFZDVLTUlhbzRNU2RIVXdWZFRORlJVWHJSZkVvUF84My1XZFp5UjRUeURnNkN6SHVKa2lyb1RsQkdBbFRFUTNFQ3VSeWJoenhkQ0xMbDVwYXpGQy1POWtpMHFMeVFUdERkbmZ0VlVLY1dHRFQtRktWZERnNWhSa0t1ZVNwTjBz?oc=5",
 true,
 "2026-12-01 16:44"
-],
-[
-"The Verge",
-"Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-"https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-false,
-"2026-12-01 15:55"
 ],
 [
 "The Information",
