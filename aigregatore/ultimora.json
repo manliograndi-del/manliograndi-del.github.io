@@ -1,21 +1,42 @@
 {
-"ora": "2026-12-02 18:42",
+"ora": "2026-12-02 19:42",
 "notizie": [
 {
-"t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFJqQ05qVkVKMEtBdTB2ZGJheGhSLTNNSFBnZ2JNbUNSV212d0hDSmJ6OUVyMGJ1cTh6c2Z2M2t4NnpFS21GR1B2azQ2OEpsVl83Q0JvWk45WXNGQWxpbV9UR0Z4WFBoak9PWHNCclRNbXhnUkwtRHJiVkc1OWR4bTJuY1hUTi1Q0gGOAUFVX3lxTE5xRlJJdzJQdjdCcHdzbFdicTZZeDlYeGstQ3V3TXBGcWstdWx3R2pVcEFmNFFyU0s1VUpEcUNTc1RqRWpEdGdrLTVjeVk4Ql9UR1R5Sng1UUtyOUcyMFI0MGdReHFnNzA3b21yNzZVR0U1ckhMMmV2ZUxIbE9Gc25CQTBqMmdLcEVDRW9VWHc?oc=5",
+"t": "GTC di Nvidia in ombra mentre Huang va al Congresso",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGxHWG13Ny1GR2xEdkxfNmRpeFg0czFKeTZ2c1Z4SktLQmtvek93akYtRUdsclFtZm5jY0pXSm9Xdk9rWl8xc1htbU81dk85dTZ2VlBQSFg5QXdudUM4ZFdaRnF2V3ZEYmV0M0xfMno4LUJzTnBERVRiYi0xM0tMNQ?oc=5",
 "gratis": true,
-"it": false,
-"primo": "2026-12-02 14:27",
+"it": true,
+"primo": "2026-12-02 14:24",
 "n2": 4,
-"n6": 4,
+"n6": 8,
 "ar": [
+[
+"Washington Post",
+"Nvidia executive who allegedly had affair with Jensen Huang is on leave",
+"https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/",
+false,
+"2026-12-02 19:24"
+],
+[
+"Reuters",
+"Jensen Huang attends Nvidia GTC conference, Fox Business reports",
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFPaFV3cUtsdzBqUmZ5QTNra1VHVGstSUlDUERXMkp1Sy1vMEZuc0pyaFNJMVZTcThNS3RjY2oxd0RQcEtTT3prVzV0R0FVQ1JhdG5QRHNVSWtSOFAzcHpibzJZVnIwMHpWV2o2YkhGdW41aHJzSkpaZXVNNE1EODF0Ml9EV1JjdHFhQllUc0ZuYnNEeVFXbWJIS2JMaGdkdUtrREtLWktYTlV6UkY4?oc=5",
+false,
+"2026-12-02 19:02"
+],
 [
 "New York Times",
 "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
 "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
 false,
-"2026-12-02 17:37"
+"2026-12-02 18:55"
+],
+[
+"AP News",
+"Nvidia’s Jensen Huang faces a widening probe as livid lawmakers demand answers",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
+true,
+"2026-12-02 18:19"
 ],
 [
 "Wall Street Journal",
@@ -25,11 +46,11 @@ false,
 "2026-12-02 17:21"
 ],
 [
-"Reuters",
-"Jensen Huang attends Nvidia GTC conference, Fox Business reports",
-"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFPaFV3cUtsdzBqUmZ5QTNra1VHVGstSUlDUERXMkp1Sy1vMEZuc0pyaFNJMVZTcThNS3RjY2oxd0RQcEtTT3prVzV0R0FVQ1JhdG5QRHNVSWtSOFAzcHpibzJZVnIwMHpWV2o2YkhGdW41aHJzSkpaZXVNNE1EODF0Ml9EV1JjdHFhQllUc0ZuYnNEeVFXbWJIS2JMaGdkdUtrREtLWktYTlV6UkY4?oc=5",
-false,
-"2026-12-02 16:25"
+"TechCrunch",
+"Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+"https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+true,
+"2026-12-02 16:55"
 ],
 [
 "CNBC",
