@@ -1,21 +1,35 @@
 {
-"ora": "2026-12-02 16:42",
+"ora": "2026-12-02 17:42",
 "notizie": [
 {
-"t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFJqQ05qVkVKMEtBdTB2ZGJheGhSLTNNSFBnZ2JNbUNSV212d0hDSmJ6OUVyMGJ1cTh6c2Z2M2t4NnpFS21GR1B2azQ2OEpsVl83Q0JvWk45WXNGQWxpbV9UR0Z4WFBoak9PWHNCclRNbXhnUkwtRHJiVkc1OWR4bTJuY1hUTi1Q0gGOAUFVX3lxTE5xRlJJdzJQdjdCcHdzbFdicTZZeDlYeGstQ3V3TXBGcWstdWx3R2pVcEFmNFFyU0s1VUpEcUNTc1RqRWpEdGdrLTVjeVk4Ql9UR1R5Sng1UUtyOUcyMFI0MGdReHFnNzA3b21yNzZVR0U1ckhMMmV2ZUxIbE9Gc25CQTBqMmdLcEVDRW9VWHc?oc=5",
+"t": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDY3enMwQTUtY2hMTWU1UllKZjlMYnhtbVhFWm83aE1iczRMNTMtaUMwZXZiUkRzNF9sT21OZUxNblpjUjN3SDJFR3JGLWgxSDlhRHExRkNPZGtCSHNodTJ0NDNaY1daX2c5X1ZBTEFlZ29fbnFpTHZ0bVNmeWZZMNIBhgFBVV95cUxPMVY1Ni1xaFZlYzJrVXR3czdDczA2N2l5c0xXZEU3aGtyRFdLYUZCTGxNdklsd2ozSUlreUd4bXJGZlM3Vy1DVktvQm1HQVQ2cFdpa0sxWUJqTXNsZTdjN1lfWGdjeXFPSHJ6RU1aanpSaXpSZ3dnbWpIN0RRRnhXcG5TTzZEdw?oc=5",
 "gratis": true,
-"it": true,
-"primo": "2026-12-02 11:00",
-"n2": 5,
-"n6": 9,
+"it": false,
+"primo": "2026-12-02 14:27",
+"n2": 4,
+"n6": 4,
 "ar": [
+[
+"New York Times",
+"Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
+"https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+false,
+"2026-12-02 17:37"
+],
 [
 "Wall Street Journal",
 "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
 "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
 false,
-"2026-12-02 16:30"
+"2026-12-02 17:21"
+],
+[
+"Reuters",
+"Jensen Huang attends Nvidia GTC conference, Fox Business reports",
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFPaFV3cUtsdzBqUmZ5QTNra1VHVGstSUlDUERXMkp1Sy1vMEZuc0pyaFNJMVZTcThNS3RjY2oxd0RQcEtTT3prVzV0R0FVQ1JhdG5QRHNVSWtSOFAzcHpibzJZVnIwMHpWV2o2YkhGdW41aHJzSkpaZXVNNE1EODF0Ml9EV1JjdHFhQllUc0ZuYnNEeVFXbWJIS2JMaGdkdUtrREtLWktYTlV6UkY4?oc=5",
+false,
+"2026-12-02 16:25"
 ],
 [
 "CNBC",
@@ -32,18 +46,18 @@ false,
 "2026-12-02 15:46"
 ],
 [
-"Reuters",
-"Jensen Huang attends Nvidia GTC conference, Fox Business reports",
-"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFPaFV3cUtsdzBqUmZ5QTNra1VHVGstSUlDUERXMkp1Sy1vMEZuc0pyaFNJMVZTcThNS3RjY2oxd0RQcEtTT3prVzV0R0FVQ1JhdG5QRHNVSWtSOFAzcHpibzJZVnIwMHpWV2o2YkhGdW41aHJzSkpaZXVNNE1EODF0Ml9EV1JjdHFhQllUc0ZuYnNEeVFXbWJIS2JMaGdkdUtrREtLWktYTlV6UkY4?oc=5",
-false,
-"2026-12-02 15:44"
-],
-[
 "CNBC",
 "Sen. Warner criticizes President Trump's role in getting Jensen Huang reinstated as Nvidia CEO",
 "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY1Q0VlJwYkRtWWVEbjdKRGJRSmFNM01xd1NiTzVza3Vmdkd5RFh2MFlaRUItd09FajNDNmJISXMxOWw5b0JPclFuY2tpcUJwWWFGZmdaSDZNZlZLc292TFpTMXVDUUc2ZTBGaW5CZlM5YWpKUVhmdWdOdWVQTGl5Ry1jS2FNNHlZMHRac19EU3ZQSTdMZG1vNk5kT2dCaVVFUDctOGNJVnpob0VWZE5LS0phRVA4c2xWaGFGdVQycGlhTEZrdlNJWVFYZmxDWDlz?oc=5",
 true,
 "2026-12-02 15:38"
+],
+[
+"CNBC",
+"Jensen Huang heads to Nvidia's GTC conference after Capitol Hill visit",
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxNeExiYzdZaUtUbDBEeXdrT1Bua1ZzOUU0UVo1UnpUNnN1a3djdkxSVXhxOG1Ba0xqdmg3U3NIdmhiX0tyLXRwZDhtTU93T1FVR2IydTcydkdMQ3d1SXZ4Q2ZIcjhELTdHdkQyT2NpbUZ6RXFfSGVLd1JNWGJYcFhsN0I3UTFYZlZHcllHMkdHXy1lTmlwNGpSMWplZktFQ0dhWXBna1pqOW92b2tnbEw4Wldn?oc=5",
+true,
+"2026-12-02 15:36"
 ],
 [
 "New York Times",
@@ -86,6 +100,13 @@ false,
 "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkltTjZENHpmT1hicXNSak55aktFNkdaMWlHcjJTZDA2YjduanpjSE5vMUZHUkRuM2FwSVpVSjVvUm1sSkRCbWozUjN1cUZhcE1IeFBycTF0VEJLRnNNbEJWOUktMVp2TUd3b082Q0tpejl0QU1CWTREeGl6RFFiZ05sMGYyRWpSc282MERfc0dYWkZxRWVEVF9BYldTYldUR1RwV3pIV2g?oc=5",
 false,
 "2026-12-02 14:39"
+],
+[
+"CNBC",
+"Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+"https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDY3enMwQTUtY2hMTWU1UllKZjlMYnhtbVhFWm83aE1iczRMNTMtaUMwZXZiUkRzNF9sT21OZUxNblpjUjN3SDJFR3JGLWgxSDlhRHExRkNPZGtCSHNodTJ0NDNaY1daX2c5X1ZBTEFlZ29fbnFpTHZ0bVNmeWZZMNIBhgFBVV95cUxPMVY1Ni1xaFZlYzJrVXR3czdDczA2N2l5c0xXZEU3aGtyRFdLYUZCTGxNdklsd2ozSUlreUd4bXJGZlM3Vy1DVktvQm1HQVQ2cFdpa0sxWUJqTXNsZTdjN1lfWGdjeXFPSHJ6RU1aanpSaXpSZ3dnbWpIN0RRRnhXcG5TTzZEdw?oc=5",
+true,
+"2026-12-02 14:27"
 ],
 [
 "The Verge",
