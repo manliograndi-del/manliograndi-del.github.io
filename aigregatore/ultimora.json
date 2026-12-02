@@ -1,14 +1,14 @@
 {
-"ora": "2026-12-02 21:58",
+"ora": "2026-12-02 22:58",
 "notizie": [
 {
-"t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
-"u": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
-"gratis": false,
+"t": "GTC di Nvidia in ombra mentre Huang va al Congresso",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMGxHWG13Ny1GR2xEdkxfNmRpeFg0czFKeTZ2c1Z4SktLQmtvek93akYtRUdsclFtZm5jY0pXSm9Xdk9rWl8xc1htbU81dk85dTZ2VlBQSFg5QXdudUM4ZFdaRnF2V3ZEYmV0M0xfMno4LUJzTnBERVRiYi0xM0tMNQ?oc=5",
+"gratis": true,
 "it": true,
-"primo": "2026-12-02 14:58",
-"n2": 3,
-"n6": 9,
+"primo": "2026-12-02 17:21",
+"n2": 0,
+"n6": 6,
 "ar": [
 [
 "The Guardian",
@@ -16,6 +16,13 @@
 "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
 true,
 "2026-12-02 19:57"
+],
+[
+"AP News",
+"Nvidia’s Jensen Huang faces a widening inquiry as livid lawmakers demand answers",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
+true,
+"2026-12-02 19:56"
 ],
 [
 "Washington Post",
@@ -37,13 +44,6 @@ false,
 "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
 false,
 "2026-12-02 18:55"
-],
-[
-"AP News",
-"Nvidia’s Jensen Huang faces a widening probe as livid lawmakers demand answers",
-"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
-true,
-"2026-12-02 18:19"
 ],
 [
 "Wall Street Journal",
