@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-02 14:27",
+"ora": "2026-12-02 15:27",
 "notizie": [
 {
 "t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
@@ -7,15 +7,36 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-02 10:11",
-"n2": 2,
-"n6": 7,
+"n2": 4,
+"n6": 8,
 "ar": [
+[
+"Analytics Insight",
+"US Stock Market Today: Nasdaq, S&P 500 Futures Fall as NVIDIA Drops After Huang Hearing",
+"https://www.analyticsinsight.net/stocks/us-stock-market-today-nasdaq-sp-500-futures-fall-as-nvidia-drops-after-huang-hearing",
+true,
+"2026-12-02 15:00"
+],
+[
+"Wall Street Journal",
+"Nvidia’s General Counsel Briefs Lawmakers on Chip-Smuggling Allegations",
+"https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
+false,
+"2026-12-02 14:51"
+],
+[
+"Reuters",
+"US lawmakers to question Nvidia general counsel over chip smuggling to China",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+false,
+"2026-12-02 14:49"
+],
 [
 "The Verge",
 "Will Congress hunt Jensen Huang for sport?",
 "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
 false,
-"2026-12-02 14:26"
+"2026-12-02 14:28"
 ],
 [
 "The Verge",
@@ -25,11 +46,11 @@ false,
 "2026-12-02 14:24"
 ],
 [
-"Reuters",
-"US lawmakers to question Nvidia general counsel over chip smuggling to China",
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
-false,
-"2026-12-02 14:21"
+"CNBC",
+"CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
+"https://news.google.com/rss/articles/CBMiekFVX3lxTE4zMDcwOHZob2U2QUdEeVR4OXRuc0VCMUdKNEF1eVJmU2JaLWMxeW1uakpJUmdicG5udXFqYnhBcWRuNzZ6WXhrRHRDVEFoc1d4eV96TFdYTmdZS1NrVzE5Qi1SWlROTDByMmppU08tWjhMakszaFl3em9n0gF_QVVfeXFMTXFrQUx3bzhmNmtWdWtUa3hnWnRKTVVFbjRzeGtQR043eFIxNU1mSVZZMUh3cFJWUi1MOGU0WVFTM1c2RmtPLTd2M00yakFMZHhsR1dnenlBU0VCSnh0M1pxai1UN1pUcllJZjdNQ2ROdDYyemxqSEozaWs1N1Y2QQ",
+true,
+"2026-12-02 13:15"
 ],
 [
 "DDay.it",
