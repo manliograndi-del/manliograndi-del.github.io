@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-03 22:58",
+"ora": "2026-12-03 23:14",
 "notizie": [
 {
 "t": "Warren contro Huang al Senato: «Ha mentito al pubblico e agli investitori»",
@@ -10,6 +10,13 @@
 "n2": 3,
 "n6": 3,
 "ar": [
+[
+"BBC News",
+"Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-03 23:02"
+],
 [
 "New York Times",
 "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
@@ -23,13 +30,6 @@ false,
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
 true,
 "2026-12-03 22:00"
-],
-[
-"BBC News",
-"Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-03 21:35"
 ],
 [
 "AP News",
