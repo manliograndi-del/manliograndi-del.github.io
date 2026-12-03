@@ -1,74 +1,81 @@
 {
-"ora": "2026-12-03 15:43",
+"ora": "2026-12-03 16:43",
 "notizie": [
 {
-"t": "Big tech e laboratori AI chiedono di passare subito alla crittografia post-quantistica",
-"u": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+"t": "Il legale di Nvidia atteso al Congresso guidò la campagna per vendere chip alla Cina",
+"u": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
 "gratis": false,
 "it": true,
-"primo": "2026-12-03 09:59",
-"n2": 4,
-"n6": 6,
+"primo": "2026-12-03 11:51",
+"n2": 6,
+"n6": 8,
 "ar": [
 [
-"Financial Times",
-"Tech firms and US warn of urgent encryption threat",
-"https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-false,
-"2026-12-03 15:20"
+"CNBC",
+"Jensen Huang: Made aware of Megaspeed diverting chips to China in 2025",
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkFiNTc3NnpJVFZOUFMzbEhTNkhCcG1JVGJzZ3dNWVZaZTFBdVgxWE1jNFF6dHphbzVGMGdZMVhFRWFydGpUMTVFYzBlOUtrWWJ4SFhMMXU4a2ZhZExua2s1SENMVktNLVpkNVpYQ3k3SUtEdGVpSC10dXJtY1c3ZUdZYWxhSUZ5aGRad2hMcHB2S2R0ekVNSXAtMnFoSnFMdHhsalFXQjJGenRGRF9YcURB?oc=5",
+true,
+"2026-12-03 16:16"
 ],
 [
 "Bloomberg",
-"AI Fears Prompt Joint Call to Overhaul Encryption",
-"https://www.bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video",
+"Odd Lots: Ezra Klein on Jensen Huang’s Vision for AI Self-Regulation",
+"https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-jensen-huang-s-vision-for-ai-regulation-video",
 false,
-"2026-12-03 15:13"
+"2026-12-03 16:11"
 ],
 [
-"BBC News",
-"Tech companies issue urgent call for advanced security over AI threat",
-"https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+"CNBC",
+"Nvidia CEO Jensen Huang: Did not discuss Alice Huang with President Trump until it came to light",
+"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDlXWFA4UklIQzVCZ2xUblVmVmdabU5QeFhRTWZzc0xZZnRPSzZ6LWJ5NDFOTXZsbUVYU21Zckl6YWNaSlZDVWZGaE1Cc2YxUEM3RjJZeXRBYW1VM0g1NnVUb21nWGV0MzdIZDNjQ2xWbXFUdFkyRklQOGZZS0cwZE14Vkd0UG1jNWtQM0tmdmQ5LWJNSDViRE9qUS1RYjhIcEljWFlVTEt5UTN1cmxpRlQwTzBJZWZMblUyVTQ1TDdnUTI5RzhUTUFGVC1oUi1KMTExRA?oc=5",
 true,
-"2026-12-03 14:55"
+"2026-12-03 15:58"
 ],
 [
-"New York Times",
-"Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-"https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+"AP News",
+"Jensen Huang concedes that computers with Nvidia’s chips have been improperly diverted",
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+true,
+"2026-12-03 15:55"
+],
+[
+"Axios",
+"Jensen Huang testimony: \"Possible\" chips were diverted to China",
+"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
+true,
+"2026-12-03 15:52"
+],
+[
+"Reuters",
+"US senators grill Nvidia CEO Jensen Huang over China",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
 false,
-"2026-12-03 14:47"
+"2026-12-03 15:29"
 ],
 [
 "Analytics Insight",
-"Anthropic, Google & Microsoft Back Quantum Security Push as Crypto Stocks Plunge",
-"https://www.analyticsinsight.net/news/anthropic-google-microsoft-back-quantum-security-push-as-crypto-stocks-plunge",
+"Nasdaq & S&P 500 Futures Fall as NVIDIA Drops Ahead of Jensen Huang’s Senate Testimony",
+"https://www.analyticsinsight.net/stocks/nasdaq-sp-500-futures-fall-as-nvidia-drops-ahead-of-jensen-huangs-senate-testimony",
 true,
-"2026-12-03 14:15"
+"2026-12-03 15:00"
 ],
 [
-"The Verge",
-"Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-"https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+"Financial Times",
+"Nvidia’s Jensen Huang grilled by US lawmakers",
+"https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
 false,
-"2026-12-03 10:28"
+"2026-12-03 12:37"
 ],
 [
-"HDblog",
-"AWS re:Invent 2026: nuovi chip, modelli AI e partnership ampliate con OpenAI e Anthropic",
-"https://www.hdblog.it/amazon/articoli/n679187/aws-reinvent-2026-amazon-openai-anthropic/",
-true,
-"2026-12-03 10:05"
-],
-[
-"The Guardian",
-"‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-"https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-true,
-"2026-12-03 09:59"
+"New York Times",
+"Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+"https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+false,
+"2026-12-03 11:51"
 ]
 ],
-"picco": 7,
-"picco_ora": "2026-12-03 14:43"
+"picco": 8,
+"picco_ora": "2026-12-03 16:43"
 }
 ]
 }
