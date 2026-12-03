@@ -1,15 +1,43 @@
 {
-"ora": "2026-12-03 21:58",
+"ora": "2026-12-03 22:58",
 "notizie": [
 {
 "t": "Warren contro Huang al Senato: «Ha mentito al pubblico e agli investitori»",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUJBa0F3aVpiMkwzbFF2R1gySzNIMm95dUZBQTIzZUVaNTF6bHZvOFFBYUcyYVQ3Q1JCdGo5cHh0ODZRWXhKOFFYYVFuZUFNUjBVVnlqaHBwU3dJR01FYTIzSHJIOEZpcmxwOE9NNDI4bWtJWnd6WWVNMXV6UUwxWjA0VzBVRl9DWlpQODhTVHMwM01RTGMwOU80d1Nua2hPWE1Ca3E5bWVrdjUyMk1jdURpVFpIZlBoVjdCT1pTbmZfbWVHRnRpQXRDTzlHWG8xT04yMw?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-03 18:12",
+"primo": "2026-12-03 20:49",
 "n2": 3,
-"n6": 4,
+"n6": 3,
 "ar": [
+[
+"New York Times",
+"Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+false,
+"2026-12-03 22:43"
+],
+[
+"AP News",
+"Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+true,
+"2026-12-03 22:00"
+],
+[
+"BBC News",
+"Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-03 21:35"
+],
+[
+"AP News",
+"Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
+true,
+"2026-12-03 21:01"
+],
 [
 "New York Times",
 "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
@@ -23,13 +51,6 @@ false,
 "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
 true,
 "2026-12-03 19:52"
-],
-[
-"AP News",
-"Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-true,
-"2026-12-03 19:16"
 ],
 [
 "Washington Post",
