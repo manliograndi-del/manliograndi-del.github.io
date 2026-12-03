@@ -1,13 +1,13 @@
 {
-"ora": "2026-12-03 17:43",
+"ora": "2026-12-03 17:58",
 "notizie": [
 {
-"t": "Il legale di Nvidia atteso al Congresso guidò la campagna per vendere chip alla Cina",
-"u": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
-"gratis": false,
-"it": true,
-"primo": "2026-12-03 11:51",
-"n2": 8,
+"t": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
+"gratis": true,
+"it": false,
+"primo": "2026-12-03 12:33",
+"n2": 7,
 "n6": 9,
 "ar": [
 [
@@ -88,6 +88,13 @@ true,
 "2026-12-03 15:00"
 ],
 [
+"CNBC",
+"Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
+"https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
+true,
+"2026-12-03 12:33"
+],
+[
 "New York Times",
 "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
 "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
@@ -96,7 +103,7 @@ false,
 ]
 ],
 "picco": 9,
-"picco_ora": "2026-12-03 17:43"
+"picco_ora": "2026-12-03 17:58"
 }
 ]
 }
