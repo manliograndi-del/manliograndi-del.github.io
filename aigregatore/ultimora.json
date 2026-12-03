@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-03 14:43",
+"ora": "2026-12-03 15:43",
 "notizie": [
 {
 "t": "Big tech e laboratori AI chiedono di passare subito alla crittografia post-quantistica",
@@ -7,36 +7,43 @@
 "gratis": false,
 "it": true,
 "primo": "2026-12-03 09:59",
-"n2": 3,
-"n6": 7,
+"n2": 4,
+"n6": 6,
 "ar": [
 [
-"Analytics Insight",
-"Anthropic, Google & Microsoft Back Quantum Security Push as Crypto Stocks Plunge",
-"https://www.analyticsinsight.net/news/anthropic-google-microsoft-back-quantum-security-push-as-crypto-stocks-plunge",
-true,
-"2026-12-03 14:15"
+"Financial Times",
+"Tech firms and US warn of urgent encryption threat",
+"https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+false,
+"2026-12-03 15:20"
+],
+[
+"Bloomberg",
+"AI Fears Prompt Joint Call to Overhaul Encryption",
+"https://www.bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video",
+false,
+"2026-12-03 15:13"
 ],
 [
 "BBC News",
 "Tech companies issue urgent call for advanced security over AI threat",
 "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
 true,
-"2026-12-03 13:58"
-],
-[
-"Financial Times",
-"Tech firms and US warn of urgent encryption threat",
-"https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-false,
-"2026-12-03 13:46"
+"2026-12-03 14:55"
 ],
 [
 "New York Times",
 "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
 "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
 false,
-"2026-12-03 12:23"
+"2026-12-03 14:47"
+],
+[
+"Analytics Insight",
+"Anthropic, Google & Microsoft Back Quantum Security Push as Crypto Stocks Plunge",
+"https://www.analyticsinsight.net/news/anthropic-google-microsoft-back-quantum-security-push-as-crypto-stocks-plunge",
+true,
+"2026-12-03 14:15"
 ],
 [
 "The Verge",
