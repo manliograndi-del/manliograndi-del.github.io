@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-03 12:43",
+"ora": "2026-12-03 13:43",
 "notizie": [
 {
-"t": "Huang difende la strategia sui chip in Cina e nega violazioni",
-"u": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-"gratis": true,
+"t": "Lo scandalo di Jensen Huang si allarga",
+"u": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+"gratis": false,
 "it": true,
-"primo": "2026-12-03 06:43",
+"primo": "2026-12-03 10:00",
 "n2": 3,
-"n6": 5,
+"n6": 4,
 "ar": [
+[
+"Bloomberg",
+"Jensen Huang Testimony Live Updates: Nvidia (NVDA) CEO Speaks at Public Hearing",
+"https://www.bloomberg.com/news/live-blog/2026-12-03/nvidia-ceo-jensen-huang-testifies-before-senate-live-updates",
+false,
+"2026-12-03 12:54"
+],
 [
 "Bloomberg",
 "Bitcoin Hits Two-Year Low on AI Security Fears; Huang Faces Public Senate Hearing",
