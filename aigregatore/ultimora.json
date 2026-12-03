@@ -1,21 +1,35 @@
 {
-"ora": "2026-12-03 19:58",
+"ora": "2026-12-03 20:58",
 "notizie": [
 {
-"t": "Warren contro Huang al Senato: «Ha mentito al pubblico e agli investitori»",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUJBa0F3aVpiMkwzbFF2R1gySzNIMm95dUZBQTIzZUVaNTF6bHZvOFFBYUcyYVQ3Q1JCdGo5cHh0ODZRWXhKOFFYYVFuZUFNUjBVVnlqaHBwU3dJR01FYTIzSHJIOEZpcmxwOE9NNDI4bWtJWnd6WWVNMXV6UUwxWjA0VzBVRl9DWlpQODhTVHMwM01RTGMwOU80d1Nua2hPWE1Ca3E5bWVrdjUyMk1jdURpVFpIZlBoVjdCT1pTbmZfbWVHRnRpQXRDTzlHWG8xT04yMw?oc=5",
+"t": "Huang al Senato nella prima audizione pubblica",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-03 15:00",
-"n2": 4,
-"n6": 9,
+"primo": "2026-12-03 18:12",
+"n2": 3,
+"n6": 4,
 "ar": [
+[
+"New York Times",
+"Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+false,
+"2026-12-03 20:49"
+],
+[
+"TechCrunch",
+"Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+true,
+"2026-12-03 19:52"
+],
 [
 "AP News",
 "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
 true,
-"2026-12-03 18:24"
+"2026-12-03 19:16"
 ],
 [
 "Washington Post",
@@ -23,6 +37,13 @@ true,
 "https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/",
 false,
 "2026-12-03 18:16"
+],
+[
+"Financial Times",
+"Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
+"https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+false,
+"2026-12-03 18:12"
 ],
 [
 "TechCrunch",
@@ -37,20 +58,6 @@ true,
 "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
 false,
 "2026-12-03 17:20"
-],
-[
-"Financial Times",
-"Jensen Huang admits affair with Nvidia employee in fiery Senate hearing",
-"https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
-false,
-"2026-12-03 16:59"
-],
-[
-"New York Times",
-"Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
-false,
-"2026-12-03 16:50"
 ],
 [
 "CNBC",
