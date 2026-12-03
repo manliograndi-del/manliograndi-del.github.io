@@ -1,28 +1,35 @@
 {
-"ora": "2026-12-03 17:58",
+"ora": "2026-12-03 18:58",
 "notizie": [
 {
-"t": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
+"t": "Huang al Senato nella prima audizione pubblica",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
 "gratis": true,
-"it": false,
-"primo": "2026-12-03 12:33",
-"n2": 7,
+"it": true,
+"primo": "2026-12-03 15:00",
+"n2": 4,
 "n6": 9,
 "ar": [
+[
+"AP News",
+"Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+true,
+"2026-12-03 18:24"
+],
+[
+"Washington Post",
+"Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’",
+"https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/",
+false,
+"2026-12-03 18:16"
+],
 [
 "TechCrunch",
 "‘The board did not ask me to leave,’ Jensen Huang says",
 "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
 true,
 "2026-12-03 17:36"
-],
-[
-"AP News",
-"Jensen Huang concedes that Nvidia chips have been smuggled during bruising, combative Senate hearing",
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-true,
-"2026-12-03 17:35"
 ],
 [
 "Reuters",
@@ -103,7 +110,7 @@ false,
 ]
 ],
 "picco": 9,
-"picco_ora": "2026-12-03 17:58"
+"picco_ora": "2026-12-03 18:58"
 }
 ]
 }
