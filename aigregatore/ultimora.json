@@ -1,21 +1,63 @@
 {
-"ora": "2026-12-03 07:28",
+"ora": "2026-12-03 08:28",
 "notizie": [
 {
-"t": "Huang al Congresso: «Non pensavo che Alice Huang fosse una spia»",
-"u": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
-"gratis": false,
+"t": "Huang difende la strategia sui chip in Cina e nega violazioni",
+"u": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+"gratis": true,
 "it": true,
-"primo": "2026-12-02 19:02",
+"primo": "2026-12-03 02:36",
 "n2": 2,
-"n6": 6,
+"n6": 7,
 "ar": [
 [
+"The Information",
+"Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing",
+"https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing",
+false,
+"2026-12-03 06:43"
+],
+[
+"Bloomberg",
+"What Nvidia’s Top Counsel Revealed About Jensen Huang",
+"https://www.bloomberg.com/news/videos/2026-12-03/what-nvidia-s-top-counsel-revealed-about-jensen-huang-video",
+false,
+"2026-12-03 06:33"
+],
+[
+"BBC News",
+"US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+"https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-03 05:14"
+],
+[
+"AP News",
+"Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill",
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+true,
+"2026-12-03 05:04"
+],
+[
+"CNBC",
+"'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+"https://news.google.com/rss/articles/CBMigAFBVV95cUxNejgtYVFWT2syTlJhV0hqWDNBa3VIdXBGb2tCSVhJQUNvZzJ3d29PNTFfb0pFWDhRY19QdTJqaEZmNkxfU3dMczZMQnN0Rk1FMWpjbjZVTURCQUNsRHpDRGgwQzVreU9CVHlDcmlmSTgyZkFoWk02TlliaWhlNERBQtIBhgFBVV95cUxNSlN0MDFiUWkxWl8xRVhnejliLW02UEVvNFVpVTRLN2ZuRjZVQTVrd1JxaXlJcmlWcW8xRnE3YUNoYlI0bHpwS3dhMzI0ZzgyVzFFUlRtQ0NXRXB4aGlyOFlhVVNSUGJUV1pkTEYzeThXek94WGNVMmtuRGtjaldGcjRzb0tEQQ?oc=5",
+true,
+"2026-12-03 03:42"
+],
+[
 "Wall Street Journal",
-"Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+"Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
 "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
 false,
-"2026-12-02 23:54"
+"2026-12-03 02:47"
+],
+[
+"New York Times",
+"Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+"https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+false,
+"2026-12-03 02:36"
 ],
 [
 "CNBC",
@@ -93,13 +135,6 @@ true,
 "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeExiYzdZaUtUbDBEeXdrT1Bua1ZzOUU0UVo1UnpUNnN1a3djdkxSVXhxOG1Ba0xqdmg3U3NIdmhiX0tyLXRwZDhtTU93T1FVR2IydTcydkdMQ3d1SXZ4Q2ZIcjhELTdHdkQyT2NpbUZ6RXFfSGVLd1JNWGJYcFhsN0I3UTFYZlZHcllHMkdHXy1lTmlwNGpSMWplZktFQ0dhWXBna1pqOW92b2tnbEw4Wldn?oc=5",
 true,
 "2026-12-02 15:36"
-],
-[
-"New York Times",
-"Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
-"https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-false,
-"2026-12-02 15:32"
 ],
 [
 "CNBC",
