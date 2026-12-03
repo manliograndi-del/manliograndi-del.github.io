@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-03 16:43",
+"ora": "2026-12-03 17:43",
 "notizie": [
 {
 "t": "Il legale di Nvidia atteso al Congresso guidò la campagna per vendere chip alla Cina",
@@ -7,9 +7,44 @@
 "gratis": false,
 "it": true,
 "primo": "2026-12-03 11:51",
-"n2": 6,
-"n6": 8,
+"n2": 8,
+"n6": 9,
 "ar": [
+[
+"TechCrunch",
+"‘The board did not ask me to leave,’ Jensen Huang says",
+"https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+true,
+"2026-12-03 17:36"
+],
+[
+"AP News",
+"Jensen Huang concedes that Nvidia chips have been smuggled during bruising, combative Senate hearing",
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+true,
+"2026-12-03 17:35"
+],
+[
+"Reuters",
+"Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
+"https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+false,
+"2026-12-03 17:20"
+],
+[
+"Financial Times",
+"Jensen Huang admits affair with Nvidia employee in fiery Senate hearing",
+"https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+false,
+"2026-12-03 16:59"
+],
+[
+"New York Times",
+"Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+false,
+"2026-12-03 16:50"
+],
 [
 "CNBC",
 "Jensen Huang: Made aware of Megaspeed diverting chips to China in 2025",
@@ -32,18 +67,11 @@ true,
 "2026-12-03 15:58"
 ],
 [
-"AP News",
-"Jensen Huang concedes that computers with Nvidia’s chips have been improperly diverted",
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-true,
-"2026-12-03 15:55"
-],
-[
 "Axios",
 "Jensen Huang testimony: \"Possible\" chips were diverted to China",
 "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
 true,
-"2026-12-03 15:52"
+"2026-12-03 15:53"
 ],
 [
 "Reuters",
@@ -60,13 +88,6 @@ true,
 "2026-12-03 15:00"
 ],
 [
-"Financial Times",
-"Nvidia’s Jensen Huang grilled by US lawmakers",
-"https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
-false,
-"2026-12-03 12:37"
-],
-[
 "New York Times",
 "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
 "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
@@ -74,8 +95,8 @@ false,
 "2026-12-03 11:51"
 ]
 ],
-"picco": 8,
-"picco_ora": "2026-12-03 16:43"
+"picco": 9,
+"picco_ora": "2026-12-03 17:43"
 }
 ]
 }
