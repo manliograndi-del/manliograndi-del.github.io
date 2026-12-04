@@ -1,21 +1,63 @@
 {
-"ora": "2026-12-04 04:29",
+"ora": "2026-12-04 05:29",
 "notizie": [
 {
-"t": "Warren contro Huang al Senato: «Ha mentito al pubblico e agli investitori»",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUJBa0F3aVpiMkwzbFF2R1gySzNIMm95dUZBQTIzZUVaNTF6bHZvOFFBYUcyYVQ3Q1JCdGo5cHh0ODZRWXhKOFFYYVFuZUFNUjBVVnlqaHBwU3dJR01FYTIzSHJIOEZpcmxwOE9NNDI4bWtJWnd6WWVNMXV6UUwxWjA0VzBVRl9DWlpQODhTVHMwM01RTGMwOU80d1Nua2hPWE1Ca3E5bWVrdjUyMk1jdURpVFpIZlBoVjdCT1pTbmZfbWVHRnRpQXRDTzlHWG8xT04yMw?oc=5",
+"t": "Huang al Senato nella prima audizione pubblica",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-03 20:49",
+"primo": "2026-12-04 00:02",
 "n2": 1,
 "n6": 5,
 "ar": [
+[
+"Bloomberg",
+"What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
+"https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
+false,
+"2026-12-04 05:07"
+],
+[
+"CNBC",
+"Jensen Huang testimony shows national security commitment, Nvidia says",
+"https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5",
+true,
+"2026-12-04 01:57"
+],
 [
 "AP News",
 "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
 "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
 true,
 "2026-12-04 01:42"
+],
+[
+"Bloomberg",
+"The Legal Exposure for Jensen Huang and Nvidia",
+"https://www.bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video",
+false,
+"2026-12-04 00:56"
+],
+[
+"TechCrunch",
+"Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+true,
+"2026-12-04 00:35"
+],
+[
+"TechCrunch",
+"Jensen Huang lied to Congress and should be prosecuted, Warren says",
+"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+true,
+"2026-12-04 00:14"
+],
+[
+"The Information",
+"Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
+"https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
+false,
+"2026-12-04 00:02"
 ],
 [
 "AP News",
