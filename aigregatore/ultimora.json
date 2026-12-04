@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-04 22:14",
+"ora": "2026-12-04 23:14",
 "notizie": [
 {
 "t": "Guardian: Trump lascia volentieri il comando alla «banda Huang»",
@@ -10,6 +10,13 @@
 "n2": 2,
 "n6": 6,
 "ar": [
+[
+"Reuters",
+"Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+false,
+"2026-12-04 22:42"
+],
 [
 "Financial Times",
 "Trump says he ‘saw nothing criminal’ in Huang testimony",
@@ -23,13 +30,6 @@ false,
 "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
 true,
 "2026-12-04 21:07"
-],
-[
-"Reuters",
-"Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-false,
-"2026-12-04 20:16"
 ],
 [
 "TechCrunch",
