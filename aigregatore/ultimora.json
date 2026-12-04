@@ -1,15 +1,29 @@
 {
-"ora": "2026-12-04 13:44",
+"ora": "2026-12-04 14:44",
 "notizie": [
 {
 "t": "Huang al Senato nella prima audizione pubblica",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWtxT0RUUjFzMF9Jd2ZZazFJd1IxTjhXYXVLQ3ZTVmV2VjdzNi1wQ1RVdWI2LVNlNEdsT2ZuRy1jX2d3OE5HN0YzcVQzZG5rLVRCQ3pfUFd3NndqVFFNaG9HM0xudEg5bXZzYlJUTTFUWTZ3TGljd1RwT1J2ZlRrbHJlQUJYa0Nla2dSZVhpUFVxYnliUUxobzhYYWVnYS1aRDFFQl9LRXd5VVR1dEticzdNUnR1YWNVeTRFRVYyQVc5c1dXQnU1dQ?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-04 10:46",
-"n2": 4,
+"primo": "2026-12-04 12:00",
+"n2": 3,
 "n6": 5,
 "ar": [
+[
+"Reuters",
+"Under fire in Washington, Nvidia's Huang finds sympathy in China",
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
+false,
+"2026-12-04 14:01"
+],
+[
+"CNBC",
+"Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+"https://news.google.com/rss/articles/CBMihgFBVV95cUxPVTE5aWx1ZTNZeHZmeDhFX0FVLVZGeEVjbnpwTEpjX3hwOWpmRFpZSExaRXI4R0ZlQ2V6ckFxZVE5V0ZZbFBQeFNmMjZzZlhtQzFiS3p1LVBDVE5zbzl6YjYxZm42WFdkZjRKdmRZS29FMzFVeFJkbWNNRjNwTXhHRjFESU5CZ9IBiwFBVV95cUxOd1lNVFpOaHpFWE5vZjJaSlNMUTc3NmVmQ1ppbW92bGVOT09BV0NjWnFDcm9FZWNLN3U2dUthaHFNVXJyTGFETDB6NHFfdERISHNhSjlnQVJkOXJuNUdIdzB3elVSNGpqVW9pTFpxbHZOWTRUVlZ4SWxpWjNkOEVQc1E4T2U2aFRxMWhr?oc=5",
+true,
+"2026-12-04 13:34"
+],
 [
 "The Guardian",
 "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
@@ -37,13 +51,6 @@ false,
 "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1uLXV3dEtJUG5VRk1waHVKcEFvNVprUmtoQUZfdjZjSUJTVE9QXzkybU9nT3BlWjA0cVhLWTh4bHFES3JRdmx5SXFNdVJXcmdZX1JFOW45aDNsN0UtMmhibkg1VGtyZno3TkZSckVMTXdIcmEyT25lcFdyaXVIbGRSbUHSAYoBQVVfeXFMTmhPWGkzNHVOU0RhOUROOV9ZLWRVSVhwa1VsbFg2S3JMS2RadDJWaXczZERiNndody1BVnNxZnVUdG8tM3NaTXlSNmdyb0s0UlN0dmdITmlBdmVLRnBTS3VJYnBKUVR2Nl9BbHJTZDRxdlY4bmVLS3NIVnU0MjNxU0FHdGpqd3h3NWFR?oc=5",
 true,
 "2026-12-04 12:00"
-],
-[
-"Reuters",
-"Under fire in Washington, Nvidia's Huang finds sympathy in China",
-"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
-false,
-"2026-12-04 10:46"
 ],
 [
 "Reuters",
