@@ -1,21 +1,49 @@
 {
-"ora": "2026-12-04 11:44",
+"ora": "2026-12-04 12:44",
 "notizie": [
 {
-"t": "Huang al Senato nella prima audizione pubblica",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWtxT0RUUjFzMF9Jd2ZZazFJd1IxTjhXYXVLQ3ZTVmV2VjdzNi1wQ1RVdWI2LVNlNEdsT2ZuRy1jX2d3OE5HN0YzcVQzZG5rLVRCQ3pfUFd3NndqVFFNaG9HM0xudEg5bXZzYlJUTTFUWTZ3TGljd1RwT1J2ZlRrbHJlQUJYa0Nla2dSZVhpUFVxYnliUUxobzhYYWVnYS1aRDFFQl9LRXd5VVR1dEticzdNUnR1YWNVeTRFRVYyQVc5c1dXQnU1dQ?oc=5",
+"t": "Il legale di Nvidia contraddice Huang davanti ai deputati",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-04 01:42",
-"n2": 2,
-"n6": 5,
+"primo": "2026-12-04 07:36",
+"n2": 4,
+"n6": 4,
 "ar": [
 [
 "BBC News",
 "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
 "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
 true,
-"2026-12-04 07:16"
+"2026-12-04 12:41"
+],
+[
+"Bloomberg",
+"Nvidia’s Jensen Huang Ripped by Congress on Chip Smuggling, Extramarital Affairs",
+"https://www.bloomberg.com/news/newsletters/2026-12-04/nvidia-s-jensen-huang-ripped-by-congress-on-chip-smuggling-extramarital-affairs",
+false,
+"2026-12-04 12:02"
+],
+[
+"CNBC",
+"Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+"https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1uLXV3dEtJUG5VRk1waHVKcEFvNVprUmtoQUZfdjZjSUJTVE9QXzkybU9nT3BlWjA0cVhLWTh4bHFES3JRdmx5SXFNdVJXcmdZX1JFOW45aDNsN0UtMmhibkg1VGtyZno3TkZSckVMTXdIcmEyT25lcFdyaXVIbGRSbUHSAYoBQVVfeXFMTmhPWGkzNHVOU0RhOUROOV9ZLWRVSVhwa1VsbFg2S3JMS2RadDJWaXczZERiNndody1BVnNxZnVUdG8tM3NaTXlSNmdyb0s0UlN0dmdITmlBdmVLRnBTS3VJYnBKUVR2Nl9BbHJTZDRxdlY4bmVLS3NIVnU0MjNxU0FHdGpqd3h3NWFR?oc=5",
+true,
+"2026-12-04 12:00"
+],
+[
+"Reuters",
+"Under fire in Washington, Nvidia's Huang finds sympathy in China",
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
+false,
+"2026-12-04 10:46"
+],
+[
+"Reuters",
+"Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+false,
+"2026-12-04 07:36"
 ],
 [
 "Analytics Insight",
