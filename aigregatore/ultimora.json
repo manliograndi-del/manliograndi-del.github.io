@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-04 01:14",
+"ora": "2026-12-04 02:14",
 "notizie": [
 {
 "t": "Warren contro Huang al Senato: «Ha mentito al pubblico e agli investitori»",
@@ -7,15 +7,36 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-03 20:49",
-"n2": 3,
-"n6": 3,
+"n2": 1,
+"n6": 5,
 "ar": [
+[
+"AP News",
+"Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
+"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+true,
+"2026-12-04 01:42"
+],
+[
+"AP News",
+"Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
+true,
+"2026-12-03 23:23"
+],
 [
 "BBC News",
 "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
 "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
 true,
 "2026-12-03 23:02"
+],
+[
+"NBC News",
+"6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3JfR2FFLVN4ZXk4ZkdSNTZ5ZmNHdlhKSENsOHlWY2xSNV9SNkEzN3pZSnFFTW95NDAwMUJuTUc2eUZINjUyem04cEtGX2kzT0Z5b19xeC1OVzlrWjhQaDJyMExnTDNDcTNaNURFYTB1Z2R1SVlWVGZmaHRWOXIzUVdzWkQ2emF3QWlSOUs1TWZRTkhVaVNUeExnbw",
+false,
+"2026-12-03 22:50"
 ],
 [
 "New York Times",
@@ -25,18 +46,11 @@ false,
 "2026-12-03 22:43"
 ],
 [
-"AP News",
-"Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+"CNBC",
+"‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+"https://news.google.com/rss/articles/CBMiggFBVV95cUxPSTBhOG9pbVN6dVhMdEdzcWZBUE5XeG1oZElwRWkyOEt2QXhSUUZ4MF9ENjg1R3o2WHI4bmZVeDZ3LS1Sa21Id2F5eF9tdkJqMGZPdGxxNUVhRWVHMlFEbGlYdEp2X056N0tFek92T1BDMTB1UFRkZzhNZ1BCT1FTcUdB0gGHAUFVX3lxTE9OZTMzRGdHdGN0bUJiMXJheEVvWTZvaXBVSml1NXFlcjFXbjY5aFB5dEhKT2pEbEh2VWt0WHJqOFZsX19jVkd2dXJuTEgzRzF0ajlCQUF4VFdoRTQ5a1hrU3VOU0VsU3phc3Y5bG0wN1NZSWJqTGtIMFJ0QkRYMGVNenhQNFBxOA?oc=5",
 true,
-"2026-12-03 22:00"
-],
-[
-"AP News",
-"Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-"https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
-true,
-"2026-12-03 21:01"
+"2026-12-03 20:55"
 ],
 [
 "New York Times",
