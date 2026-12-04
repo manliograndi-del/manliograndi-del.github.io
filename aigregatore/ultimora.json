@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-04 05:29",
+"ora": "2026-12-04 06:29",
 "notizie": [
 {
 "t": "Huang al Senato nella prima audizione pubblica",
 "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-04 00:02",
-"n2": 1,
+"primo": "2026-12-04 00:35",
+"n2": 2,
 "n6": 5,
 "ar": [
+[
+"Analytics Insight",
+"NVIDIA CEO Jensen Huang Grilled by US Senators Over China Chip Row",
+"https://www.analyticsinsight.net/news/nvidia-ceo-jensen-huang-grilled-by-us-senators-over-china-chip-row",
+true,
+"2026-12-04 05:32"
+],
 [
 "Bloomberg",
 "What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
