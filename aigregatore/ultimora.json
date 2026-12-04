@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-04 06:29",
+"ora": "2026-12-04 07:29",
 "notizie": [
 {
 "t": "Huang al Senato nella prima audizione pubblica",
-"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWtxT0RUUjFzMF9Jd2ZZazFJd1IxTjhXYXVLQ3ZTVmV2VjdzNi1wQ1RVdWI2LVNlNEdsT2ZuRy1jX2d3OE5HN0YzcVQzZG5rLVRCQ3pfUFd3NndqVFFNaG9HM0xudEg5bXZzYlJUTTFUWTZ3TGljd1RwT1J2ZlRrbHJlQUJYa0Nla2dSZVhpUFVxYnliUUxobzhYYWVnYS1aRDFFQl9LRXd5VVR1dEticzdNUnR1YWNVeTRFRVYyQVc5c1dXQnU1dQ?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-04 00:35",
+"primo": "2026-12-04 01:42",
 "n2": 2,
 "n6": 5,
 "ar": [
+[
+"BBC News",
+"Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-04 07:16"
+],
 [
 "Analytics Insight",
 "NVIDIA CEO Jensen Huang Grilled by US Senators Over China Chip Row",
@@ -72,13 +79,6 @@ false,
 "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
 true,
 "2026-12-03 23:23"
-],
-[
-"BBC News",
-"Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-03 23:02"
 ],
 [
 "NBC News",
