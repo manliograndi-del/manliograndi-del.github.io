@@ -1,14 +1,14 @@
 {
-"ora": "2026-12-04 18:59",
+"ora": "2026-12-04 19:59",
 "notizie": [
 {
-"t": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-"u": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+"t": "Guardian: Trump lascia volentieri il comando alla «banda Huang»",
+"u": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
 "gratis": true,
-"it": false,
-"primo": "2026-12-04 13:15",
-"n2": 5,
-"n6": 6,
+"it": true,
+"primo": "2026-12-04 17:37",
+"n2": 3,
+"n6": 4,
 "ar": [
 [
 "TechCrunch",
@@ -44,6 +44,13 @@ false,
 "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
 true,
 "2026-12-04 18:11"
+],
+[
+"Financial Times",
+"Trump says he ‘saw nothing criminal’ in Huang testimony",
+"https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+false,
+"2026-12-04 17:37"
 ],
 [
 "Reuters",
