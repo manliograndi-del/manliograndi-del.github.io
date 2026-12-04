@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-04 20:14",
+"ora": "2026-12-04 21:14",
 "notizie": [
 {
 "t": "Guardian: Trump lascia volentieri il comando alla «banda Huang»",
@@ -7,9 +7,16 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-04 17:37",
-"n2": 3,
-"n6": 4,
+"n2": 1,
+"n6": 5,
 "ar": [
+[
+"The Guardian",
+"Why Nvidia and Jensen Huang should brace for further barrage of investigations",
+"https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+true,
+"2026-12-04 21:07"
+],
 [
 "TechCrunch",
 "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -86,13 +93,6 @@ true,
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1hqWGR2ODdHRXh6YXpWMW9LemMxa1JDOWo5VmtQeXZnb21HV016QnQxaVkzRWQtUzhySW5ZTnd4OTlmeUZpQUIzWWpCME5kQzd6ejRQYUpBSWExTlZtdVZjMER3UHlROG14OHhYNFR1SzFXZXNZVjJnOWd5Z1FfWFd0WFJHaHo3dS1rbnFfY1BGOGxobVpURFJJQWo",
 true,
 "2026-12-04 13:17"
-],
-[
-"The Guardian",
-"What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-"https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-true,
-"2026-12-04 13:15"
 ],
 [
 "BBC News",
