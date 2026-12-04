@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-04 16:59",
+"ora": "2026-12-04 17:59",
 "notizie": [
 {
 "t": "Huang al Senato nella prima audizione pubblica",
@@ -7,9 +7,16 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-04 12:00",
-"n2": 3,
-"n6": 5,
+"n2": 1,
+"n6": 6,
 "ar": [
+[
+"Reuters",
+"Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+false,
+"2026-12-04 16:40"
+],
 [
 "Reuters",
 "Under fire in Washington, Nvidia's Huang finds sympathy in China",
@@ -25,11 +32,32 @@ true,
 "2026-12-04 13:34"
 ],
 [
+"AP News",
+"Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
+true,
+"2026-12-04 13:22"
+],
+[
+"CNBC",
+"Sen. Lankford on Jensen Huang hearing: A very real risk to every other company if Nvidia messes up",
+"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUszS1JyYURBSjNiV3NUOGJaaUFyY2hiZC1nQlFqRUR6R0VTMWlRbGF3dWIwU0hkSGhZMTlhOFdHWERuREZqa3lWVEVORVVaSGQwNEJnTDVKSzBpUHJiejdhT3AtMXpkOEFoOURGVUNhazVJRFhFTzRnRlRsbXNvbHFGXzJiM1BvZV9YdXpfNDZfM0lBWWY0djhzRmg4ZkRBOXo1SzVJZ0E2bUY5aHJUTHlCVWhrcUdETlZPYWtvSnhOb0o2VDZpTjNjTlBUWDlORWxKZERn?oc=5",
+true,
+"2026-12-04 13:20"
+],
+[
 "The Guardian",
 "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1hqWGR2ODdHRXh6YXpWMW9LemMxa1JDOWo5VmtQeXZnb21HV016QnQxaVkzRWQtUzhySW5ZTnd4OTlmeUZpQUIzWWpCME5kQzd6ejRQYUpBSWExTlZtdVZjMER3UHlROG14OHhYNFR1SzFXZXNZVjJnOWd5Z1FfWFd0WFJHaHo3dS1rbnFfY1BGOGxobVpURFJJQWo",
 true,
 "2026-12-04 13:17"
+],
+[
+"The Guardian",
+"What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+"https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+true,
+"2026-12-04 13:15"
 ],
 [
 "BBC News",
