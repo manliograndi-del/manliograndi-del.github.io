@@ -1,5 +1,6 @@
 name: AIgregatore breaking news
 # Ogni ora (Manlio, 23/11 17:05; prima ogni 10 minuti) legge i feed delle testate (solo titoli e link) e aggiorna aigregatore/ultimora.json.
+# Dal 5/12/2026 tiene un registro delle notizie segnalate: .github/ultimora/registro.csv (solo aggiunte).
 # Nessuna intelligenza artificiale, nessun token. Il programma sta in .github/ultimora/.
 # Dal 25/11/2026 raccoglie anche cosa cerca la gente nelle ultime ore (Wikipedia ora per ora, suggerimenti di Google): .github/ricerche/.
 # Dal 27/11/2026 legge anche la ricerca generale di Google News (USA «artificial intelligence», Italia «intelligenza artificiale»): .github/ricerche/google/.
@@ -30,8 +31,9 @@ jobs:
             inizio=$(date +%s)
             git pull -q --rebase origin main || git rebase --abort || true
             python3 .github/ultimora/ultimora.py aigregatore || true
+            python3 .github/ultimora/registro.py aigregatore || true
             timeout 900 python3 .github/ricerche/ricerche_ore.py .github/ricerche || true
-            git add aigregatore/ultimora.json .github/ricerche
+            git add aigregatore/ultimora.json .github/ricerche .github/ultimora/registro.csv
             if ! git diff --cached --quiet; then
               git commit -q -m "AIgregatore: breaking news e ricerche delle ultime ore"
               for i in 1 2 3 4; do git push -q origin HEAD:main && break; sleep $((i*5)); git pull -q --rebase origin main; done
