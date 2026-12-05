@@ -1,67 +1,60 @@
 {
-"ora": "2026-12-05 18:55",
+"ora": "2026-12-05 19:55",
 "notizie": [
 {
-"t": "Il capo dell'MI6 chiede linee di crisi sull'AI fra Occidente e Cina",
-"u": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-"gratis": true,
+"t": "Gemini di Google diventa il bersaglio preferito della distillazione in Cina",
+"u": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+"gratis": false,
 "it": true,
-"primo": "2026-12-05 13:31",
-"n2": 1,
+"primo": "2026-12-05 16:07",
+"n2": 4,
 "n6": 6,
 "ar": [
 [
-"AP News",
-"British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
-"https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
-true,
-"2026-12-05 17:20"
-],
-[
-"Al Jazeera",
-"UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RWNZOXFzNm5EcGFvZ1pVa2lqMXNaY2laZFRtYjFlOFFZcDNxSkpVNmQwNFUzUDRQa1lNdVNHZk11WC1HVTRyYkhfOWZyaTh3c0lvazk1T3hNYTJTUjJ1ODY4eVYtX2tuQ1JiMHpTZ0txYkl1Rk5Lek1USjRPbkV0QWRRRFBiOTcyY1pZQjV4d29KMWhjSzhrMHdPV2RsNW9JelZYZGszVnF2OXQtb04",
+"The Verge",
+"OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+"https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
 false,
-"2026-12-05 15:04"
+"2026-12-05 19:52"
 ],
 [
-"CNBC",
-"British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-"https://news.google.com/rss/articles/CBMipAFBVV95cUxQN002SkozMml3TkRLYV9reWt0YkdpdHkzSmtsdWVMNTA5RmtmMl8tWkpwVGZ0OGdBeEdaV196UVQ2c0c5cktNeWdjTzdXb2ticEkzSUJlUnF1ME5Hc3BlNDhyYWwtMnFFR0RxZXA3dERlT3RuRVR3SC1tRXRnWXVqVjdrdDJVV3oxN1FrSzlRVXFiTk5tdG1qVXZRMFdjZWZ0SUN4UNIBqgFBVV95cUxQSk1MWC1ndHlLWi01dExJcDk3UlY1VUQwcUsyYWxsTU5UWFFqUy1RaWdGTGRYdlA1QncyS2pBelg0aC1PRHpnem51MWdSTDBwYlIwNlhWSThZVjJCaWZtWW43aURtRDdJaWF3aVNkMVl6VUFPbDkzNEZpWk5qQll5ZDBValp4NTRMS2dfeHNfUmM2RElycUVlVmdJd1huS1JHUldQSlZXZHF3QQ?oc=5",
-true,
-"2026-12-05 14:45"
-],
-[
-"CBS News",
-"British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\"",
-"https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM",
+"The Information",
+"Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
+"https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
 false,
-"2026-12-05 14:23"
-],
-[
-"Reuters",
-"UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-"https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-false,
-"2026-12-05 14:03"
+"2026-12-05 19:28"
 ],
 [
 "The Guardian",
-"MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-"https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+"Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+"https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
 true,
-"2026-12-05 13:49"
+"2026-12-05 19:15"
 ],
 [
-"The Guardian",
-"How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
-"https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
-true,
-"2026-12-05 13:31"
+"Il Sole 24 Ore",
+"OpenAI e Anthropic scoprono vulnerabilità nella crittografia. Scatta la corsa a nuovi sistemi di sicurezza",
+"https://news.google.com/rss/articles/CBMizAFBVV95cUxOa01Va0taZXdpMHg0eENTZHV5bHpiUHJzMjRkTmk2cWFNdjZ3d0J4akhhWnVWQldnVFRhdm84eDlORG5vSllQMUp0amVLSnRGMmRfc3d1Z3pUVXNFYmZWYXZ6UTBXS2o5UzVLWGJsUk9HcnpoRV9NU1Rmbms4UnBKd1VCaFdNS3d4bzlybmFWS20tRE9GN2JFMlA2NWp2eWdLMmdFaTNRdDloY0VkVHlMTTJuNDhGN0FXWC1BTXhlLTU0SlhuTWRMekJpdmg",
+false,
+"2026-12-05 18:26"
+],
+[
+"Bloomberg",
+"Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+"https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+false,
+"2026-12-05 17:38"
+],
+[
+"The Decoder",
+"Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+"https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+false,
+"2026-12-05 16:07"
 ]
 ],
 "picco": 6,
-"picco_ora": "2026-12-05 18:55"
+"picco_ora": "2026-12-05 19:55"
 }
 ]
 }
