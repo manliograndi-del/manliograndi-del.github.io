@@ -54,11 +54,11 @@
     if (linkHome && filtrabile) linkHome.classList.toggle('qui', !m);
   }
 
-  /* Tutte | Oggi e la riga dei giorni seguono il giorno scritto nell'indirizzo (#g=oggi, #g=2026-11-27) */
+  /* Tutte | 24 ore e la riga dei giorni seguono il giorno scritto nell'indirizzo (#g=24h, #g=oggi, #g=2026-11-27) */
   function segnaGiorno() {
     var m = /(?:^|[#&])g=([a-z0-9-]+)/.exec(location.hash), g = m ? m[1] : '';
-    tutti('.og [data-og]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-og') === '' ? !g : !!g)); });
-    var riga = document.getElementById('r-gio'); if (riga) riga.hidden = !g;
+    tutti('.og [data-og]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-og') === '' ? !g : g === b.getAttribute('data-og'))); });
+    var riga = document.getElementById('r-gio'); if (riga) riga.hidden = !g || g === '24h';
     tutti('[data-gg]').forEach(function (p) { p.setAttribute('aria-pressed', String(p.getAttribute('data-gg') === g)); });
   }
 
@@ -303,7 +303,8 @@
     });
 
     /* ---------------------------------------------------------- 4. la vista filtrata
-       F = il modello o il tema scelto: ['a', sigla] o ['c', tema]; G = il giorno scelto (numero), solo sulla prima pagina.
+       F = il modello o il tema scelto: ['a', sigla] o ['c', tema]; G = il giorno scelto (numero), oppure 'h' = le ultime 24 ore
+       (Manlio 5/12: prima dell'ora dell'aggiornamento, D.ora, contando gli articoli usciti in quelle 24 ore), solo sulla prima pagina.
        I due filtri si sommano. Con un giorno scelto restano le notizie con almeno un articolo uscito quel giorno,
        contate con le sole testate di quel giorno. In cima le più raccontate, grandi; poi le medie; poi le righe. */
     if (!filtrabile) return;
@@ -312,15 +313,18 @@
     var LARGHEZZE = { 1: ['s8'], 2: ['s7', 's5'], 3: ['s5', 's3', 's4'], 4: ['s7', 's5', 's5', 's7'], 5: ['s5', 's3', 's4', 's6', 's6'] };
     var FORME = ['', 'blob', 'ticket', 'tail', 'blob2'], ROTAZIONI = [-1.4, 2, 1.1, -1.2, 1.5], DISCESE = [0, 36, 8, 0, 28];
     function dataScritta(g) { return new Date((g - 719163) * 864e5).toISOString().slice(0, 10); }   // numero del giorno -> AAAA-MM-GG
-    function nomeGiorno(g) { return g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
+    function nomeGiorno(g) { return g === 'h' ? 'ultime 24 ore' : g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
+    function oreFa(m) { var k = Math.round((Math.max(D.ora || 0, Date.now() / 6e4) - m) / 60); return k < 1 ? 'da poco' : k === 1 ? '1 ora fa' : k + ' ore fa'; }
+    var DA = (D.ora || 0) - 1440;   // le ultime 24 ore: i minuti da cui partono
+    function nelG(r) { return G === 'h' ? (r[6] || 0) >= DA : r[3] === G; }   // un articolo (riga di x.ar) cade nel giorno scelto?
 
     function grande(x, i, quante) {
       // nel tondo nero gli articoli, non le testate (Manlio, 29/11); con un giorno scelto, solo quelli di quel giorno
-      var na = Math.max(1, G === null ? x.ar.length : x.ar.filter(function (r) { return r[3] === G; }).length);
+      var na = Math.max(1, G === null ? x.ar.length : x.ar.filter(nelG).length);
       var larga = LARGHEZZE[quante][i], misura = (larga === 's8' || larga === 's7') ? 'xl' : (larga === 's3' ? 'm' : 'l');
       return '<article class="card c-' + x.c + ' ' + larga + ' ' + FORME[i % 5] + ' ' + misura + '" style="--r:' + ROTAZIONI[i % 5] + 'deg;--y:' + DISCESE[i % 5] + 'px">' +
         '<span class="n" style="--d:' + (58 + Math.min(na, 12) * 6) + 'px"><b>' + na + '</b><i>' + (na === 1 ? 'articolo' : 'articoli') + '</i></span>' +
-        '<div class="when">' + foglietto(x.d) + '<span class="whentxt">uscita<br><strong>' + quando(x.d) + '</strong></span>' + settimana(x.d) + '</div>' +
+        '<div class="when">' + foglietto(x.d) + '<span class="whentxt">' + (G === 'h' && x.h ? 'ultimo articolo<br><strong>' + oreFa(x.h) : 'uscita<br><strong>' + quando(x.d)) + '</strong></span>' + settimana(x.d) + '</div>' +
         '<p class="cat">' + TEMI[x.c] + '</p>' +
         '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p>' +
         '<svg class="ill" viewBox="0 0 96 96" aria-hidden="true"><use href="#i-' + x.c + '"/></svg></article>';
@@ -332,8 +336,8 @@
     function riga(x) { return '<li class="ar vr">' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><i class="dot c-' + x.c + '"></i>' + TEMI[x.c] + ' · ' + esc(x.f[0]) + '</span></div></li>'; }
 
     function testateDelGiorno(x) {
-      if (!x.ar.length) return x.d === G ? x.n : 0;
-      var viste = {}, k = 0; x.ar.forEach(function (r) { if (r[3] === G && !viste[r[0]]) { viste[r[0]] = 1; k++; } }); return k;
+      if (!x.ar.length) return (G === 'h' ? (x.h || 0) >= DA : x.d === G) ? x.n : 0;
+      var viste = {}, k = 0; x.ar.forEach(function (r) { if (nelG(r) && !viste[r[0]]) { viste[r[0]] = 1; k++; } }); return k;
     }
     function delGiorno() {
       if (G === null) return N;
@@ -352,14 +356,14 @@
     function mostra(tipo, chiave, scorri) {
       F = tipo ? [tipo, chiave] : null;
       var S = scegliNotizie(tipo, chiave), k = S.grandi.length, h = '';
-      if (!S.tutte.length) h += '<p class="vvuota">Nessuna notizia ' + (G === null ? '' : nomeGiorno(G) === 'oggi' || nomeGiorno(G) === 'ieri' ? nomeGiorno(G) + ' ' : 'quel giorno ') + 'per questa scelta.</p>';
+      if (!S.tutte.length) h += '<p class="vvuota">Nessuna notizia ' + (G === null ? '' : G === 'h' ? 'nelle ultime 24 ore ' : nomeGiorno(G) === 'oggi' || nomeGiorno(G) === 'ieri' ? nomeGiorno(G) + ' ' : 'quel giorno ') + 'per questa scelta.</p>';
       h += '<div class="g12 mosaic vtop">' + S.grandi.map(function (x, i) { return grande(x, i, k); }).join('') +
         (k === 1 ? '<div class="vstat" style="--r:5deg"><b>' + S.tutte.length + '</b><span>' + (S.tutte.length === 1 ? 'notizia' : 'notizie') + '<br>' + (G === null ? PERIODO : nomeGiorno(G)) + '</span></div>' : '') + '</div>';
       if (S.medie.length) h += '<div class="vmid">' + S.medie.map(media).join('') + '</div>';
       if (S.righe.length) h += '<ol class="vrest">' + S.righe.map(riga).join('') + '</ol>';
       vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista);
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tipo && p.getAttribute('data-fk') === tipo && p.getAttribute('data-fv') === chiave)); });
-      var pezzi = []; if (G !== null) pezzi.push('g=' + (G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
+      var pezzi = []; if (G !== null) pezzi.push('g=' + (G === 'h' ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
       try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
       if (scorri !== false) window.scrollTo(0, Math.max(0, vista.getBoundingClientRect().top + window.pageYOffset - 150));
       segnaGiorno();
@@ -378,7 +382,7 @@
       else mostra(p.getAttribute('data-fk'), p.getAttribute('data-fv'));
     }
     function giornoDaTesto(v) {   // '' = tutti, 'oggi', oppure AAAA-MM-GG (solo gli ultimi 7 giorni); undefined se non è una data
-      if (!v) return null; if (v === 'oggi') return OGGI;
+      if (!v) return null; if (v === '24h') return 'h'; if (v === 'oggi') return OGGI;
       var t = Date.parse(v + 'T00:00:00Z'); if (isNaN(t)) return undefined;
       var g = Math.round(t / 864e5) + 719163; return (g > OGGI || g < OGGI - 6) ? null : g;
     }

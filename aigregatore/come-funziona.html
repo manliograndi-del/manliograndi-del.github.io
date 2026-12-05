@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Come funziona · AIgregatore</title>
+<meta name="description" content="Come AIgregatore sceglie e mette in fila le notizie sull&#x27;intelligenza artificiale: 191 testate, le fonti originali prima, i riassunti AI.">
+<meta property="og:title" content="AIgregatore">
+<meta property="og:description" content="Come AIgregatore sceglie e mette in fila le notizie sull&#x27;intelligenza artificiale: 191 testate, le fonti originali prima, i riassunti AI.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F4EEDC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2315120E'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23D4F23F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stile.css?v=75d2affc">
+<link rel="stylesheet" href="riassunti.css?v=8985dc3f">
+<link rel="stylesheet" href="ufficiali.css?v=f7f56bd6">
+<script src="app.js?v=fcb2da31" defer></script>
+<script src="voti.js?v=f01b550d" defer></script>
+<script src="riassunti.js?v=8b853203" defer></script>
+<script src="ufficiali.js?v=da86378a" defer></script>
+</head>
+<body>
+<div class="barra"><nav class="nastro" aria-label="Menù"><a class="logo" href="index.html"><i></i><span class="w">AIgregatore</span></a><div class="scorri"><a href="index.html" data-s="raccontate">Home</a><a href="#" class="apri" data-r="mod" role="button" aria-expanded="false"><span>Modelli</span> <i>+</i></a><a href="#" class="apri" data-r="tem" role="button" aria-expanded="false"><span>Temi</span> <i>+</i></a><a href="tutte.html">Elenco</a></div><div class="og" role="group" aria-label="Quali notizie"><a href="index.html">Tutte</a><a href="index.html#g=24h">24 ore</a></div><a class="lente" href="cerca.html" title="Cerca nelle notizie" aria-label="Cerca nelle notizie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></a></nav><div class="tendina" id="r-mod" hidden><div class="tin"><div class="pp"><a class="lg c-mod" href="index.html#a=openai" title="ChatGPT e OpenAI">ChatGPT</a><a class="lg c-app" href="index.html#a=google" title="Gemini e Google">Gemini</a><a class="lg c-age" href="index.html#a=anthropic" title="Claude e Anthropic">Claude</a><a class="lg c-sic" href="index.html#a=nvidia" title="Nvidia">Nvidia</a><a class="lg c-ric" href="index.html#a=meta" title="Meta">Meta</a><a class="lg c-reg" href="index.html#a=amazon" title="Amazon e Alexa">Amazon</a><a class="lg c-aff" href="index.html#a=microsoft" title="Copilot e Microsoft">Copilot</a><a class="lg c-mod" href="index.html#a=apple" title="Apple e Siri">Apple</a><a class="lg c-app" href="index.html#a=qwen" title="Qwen e Alibaba">Qwen</a><a class="lg c-age" href="index.html#a=perplexity" title="Perplexity">Perplexity</a><a class="lg c-sic" href="index.html#a=mistral" title="Mistral">Mistral</a><a class="lg c-ric" href="index.html#a=grok" title="Grok e xAI">Grok</a><a class="lg c-reg" href="index.html#a=deepseek" title="DeepSeek">DeepSeek</a></div></div></div><div class="tendina" id="r-tem" hidden><div class="tin"><div class="pp"><a class="lg c-mod" href="index.html#c=mod" title="Modelli nuovi">Modelli nuovi</a><a class="lg c-app" href="index.html#c=app" title="Da provare">Da provare</a><a class="lg c-age" href="index.html#c=age" title="Agenti">Agenti</a><a class="lg c-rob" href="index.html#c=rob" title="Robotica">Robotica</a><a class="lg c-gui" href="index.html#c=gui" title="Guida autonoma">Guida autonoma</a><a class="lg c-sic" href="index.html#c=sic" title="Sicurezza e privacy">Sicurezza e privacy</a><a class="lg c-ric" href="index.html#c=ric" title="Ricerca e scienza">Ricerca e scienza</a><a class="lg c-reg" href="index.html#c=reg" title="Regole e tribunali">Regole e tribunali</a><a class="lg c-aff" href="index.html#c=aff" title="Affari e Borsa">Affari e Borsa</a></div></div></div></div>
+<div class="page" id="page">
+<section id="come" class="blk first come">
+<h2 class="come-t">Come funziona AIgregatore</h2>
+<p>AIgregatore mette in fila le notizie sull'intelligenza artificiale degli ultimi 7 giorni. Non scrive articoli: conta chi ne parla e porta all'articolo originale.</p>
+<h3>Da dove prende le notizie</h3>
+<p>Legge 191 testate, italiane e straniere: agenzie, quotidiani, siti di tecnologia, le pagine ufficiali dei laboratori di AI e i post dei loro capi. Il riepilogo completo si rifà tre volte al giorno; ogni ora un controllo cerca le notizie che si stanno diffondendo in fretta.</p>
+<h3>Come le mette in fila</h3>
+<p>Gli articoli che raccontano lo stesso fatto diventano una notizia sola. Più testate diverse ne scrivono, più la notizia sale. Contano anche quanto la gente la cerca (Google, Wikipedia, Hacker News) e quanto in fretta si diffonde. Le notizie su modelli, app e cose da provare pesano un po' di più; soldi e Borsa un po' di meno. Una notizia resta in alto finché interessa, anche per più giorni.</p>
+<p><b>Attenzione:</b> tante testate vogliono dire che di una cosa si parla molto, non che sia vera o confermata. Per i fatti fa fede l'articolo originale.</p>
+<h3>La fonte originale prima di tutto</h3>
+<p>Se la notizia nasce da un annuncio ufficiale o dal post di chi l'ha fatta (per esempio il capo di un laboratorio), quel link compare per primo, prima dei giornali.</p>
+<h3>Cosa vogliono dire i segni</h3>
+<ul>
+<li><b>Il cerchio nero</b>: quanti articoli raccontano la notizia.</li>
+<li><b>I sette pallini</b>: i sette giorni della settimana; quello pieno è il giorno in cui la notizia è uscita.</li>
+<li><b>GRATIS</b>: l'articolo si legge per intero senza abbonamento.</li>
+<li><b>Tutte / 24 ore</b>: tutte le notizie della settimana, oppure solo quelle con articoli usciti nelle ultime 24 ore.</li>
+<li><b>Riassunto AI</b>: circa 100 parole scritte da un'intelligenza artificiale leggendo più testate. Entrano solo i fatti che riportano almeno due testate. Se la notizia è solo un annuncio dell'azienda o un'indiscrezione, il riassunto lo dice. Può contenere errori: l'articolo originale fa fede.</li>
+</ul>
+<h3>Titoli e diritti</h3>
+<p>I titoli in italiano sono scritti da noi. Gli articoli restano dei loro giornali: ogni link porta alla pagina originale. Dei giornali a pagamento mostriamo solo il titolo.</p>
+<h3>Chi lo fa</h3>
+<p>AIgregatore è un progetto personale. Le regole le decide una persona; il lavoro di tutti i giorni lo fa Claude, un'intelligenza artificiale di Anthropic.</p>
+</section>
+<a class="all back" href="index.html" style="--r:-1.5deg">Torna alla prima pagina <i>←</i></a>
+<footer class="foot"><p><b>AIgregatore.</b> Le notizie sull'intelligenza artificiale dal 29 novembre al 5 dicembre 2026, lette su 191 testate; aggiornato sab 5 dic, ore 13:10. Le notizie appena uscite si controllano ogni ora; il riepilogo completo, in italiano, si rifà tre volte al giorno. Ogni link porta all'articolo originale. <a href="come-funziona.html">Come funziona</a>.</p></footer>
+</div>
+</body>
+</html>
