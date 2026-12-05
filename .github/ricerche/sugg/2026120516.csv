@@ -20,7 +20,7 @@ US,openai,8,openai ipo,512.433
 US,openai,9,openai dots,512.433
 US,openai,10,openai api key,512.433
 US,claude,1,claude,512.433.131
-US,claude,2,claude ai,512.433.131
+US,claude,2,claude ai,512.433
 US,claude,3,claude code,512.433
 US,claude,4,claude login,512.433
 US,claude,5,claude duet,512.433.131
@@ -57,7 +57,7 @@ US,google ai,5,google ai plans,512.433.131
 US,google ai,6,google ai image generator,512
 US,google ai,7,google air,512.433
 US,google ai,8,google ai ultra,512.433.131
-US,google ai,9,google ai plus,512.433.131
+US,google ai,9,google ai plus,512.433
 US,google ai,10,google ai pro student,512.433.131
 US,grok,1,grok,512.433.131
 US,grok,2,grok bot,512.433
@@ -68,7 +68,7 @@ US,grok,6,groklexus,3
 US,grok,7,grok bot pricing,512.433
 US,grok,8,grok login,512.433.131
 US,grok,9,grok bot download,512.433
-US,grok,10,grok 4.8,512.433.131
+US,grok,10,grokvoxus,512
 US,copilot,1,copilot,512.433
 US,copilot,2,copilot ai,512.433
 US,copilot,3,copilot studio,512.433
@@ -79,7 +79,7 @@ US,copilot,7,copilot 365,512.433
 US,copilot,8,copilot app,512.433
 US,copilot,9,copilot money,512.433
 US,copilot,10,copilot cowork,512.433
-US,meta ai,1,meta ai,512.433.131
+US,meta ai,1,meta ai,512.433
 US,meta ai,2,meta ai glasses,512.433
 US,meta ai,3,meta ai app,512.433
 US,meta ai,4,meta ai agent,512.433
@@ -232,8 +232,8 @@ IT,claude,10,claude blue baker,512
 IT,gemini,1,gemini,512.433
 IT,gemini,2,gemini ai,512.433.131
 IT,gemini,3,gemini ia,512.433.131
-IT,gemini,4,gemini google,512.433.131
-IT,gemini,5,gemini notebook,512.433
+IT,gemini,4,gemini notebook,512.433
+IT,gemini,5,gemini google,512.433.131
 IT,gemini,6,gemini pro,512.433
 IT,gemini,7,gemini gratis,512.433
 IT,gemini,8,gemini studenti,512.433
@@ -254,8 +254,8 @@ IT,ia,2,iacchite,512.433.131
 IT,ia,3,iacopini davide,512
 IT,ia,4,ian somerhalder,512.433
 IT,ia,5,ia gemini,512.433.131
-IT,ia,6,ian mckellen,512.433
-IT,ia,7,ia gratis,512.433
+IT,ia,6,ia gratis,512.433
+IT,ia,7,ian mckellen,512.433
 IT,ia,8,ialoclean,512.433
 IT,ia,9,iacopini,512
 IT,ia,10,ai mode,512.650.433.131.10
@@ -286,8 +286,8 @@ IT,deepseek,4,deepseek api,512.433
 IT,deepseek,5,deepseek chat,512.433
 IT,deepseek,6,deepseek download,512
 IT,deepseek,7,deepseek v4,512
-IT,deepseek,8,deepseek platform,512.433.131
-IT,deepseek,9,deepseek v4.1,512
+IT,deepseek,8,deepseek v4.1,512
+IT,deepseek,9,deepseek platform,512.433.131
 IT,deepseek,10,deepseek v4.1 flash,512
 IT,nvidia,1,nvidia,512.433.131
 IT,nvidia,2,nvidia azioni,512.433.131
