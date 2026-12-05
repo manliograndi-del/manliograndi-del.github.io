@@ -1,312 +1,67 @@
 {
-"ora": "2026-12-05 16:55",
+"ora": "2026-12-05 17:55",
 "notizie": [
 {
-"t": "Huang al Senato nella prima audizione pubblica",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWtxT0RUUjFzMF9Jd2ZZazFJd1IxTjhXYXVLQ3ZTVmV2VjdzNi1wQ1RVdWI2LVNlNEdsT2ZuRy1jX2d3OE5HN0YzcVQzZG5rLVRCQ3pfUFd3NndqVFFNaG9HM0xudEg5bXZzYlJUTTFUWTZ3TGljd1RwT1J2ZlRrbHJlQUJYa0Nla2dSZVhpUFVxYnliUUxobzhYYWVnYS1aRDFFQl9LRXd5VVR1dEticzdNUnR1YWNVeTRFRVYyQVc5c1dXQnU1dQ?oc=5",
+"t": "Il capo dell'MI6 chiede linee di crisi sull'AI fra Occidente e Cina",
+"u": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
 "gratis": true,
 "it": true,
-"primo": "2026-12-04 18:14",
-"n2": 2,
+"primo": "2026-12-05 13:31",
+"n2": 1,
 "n6": 6,
 "ar": [
 [
-"Reuters",
-"Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-false,
-"2026-12-04 22:42"
+"AP News",
+"British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+"https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+true,
+"2026-12-05 17:20"
 ],
 [
-"Financial Times",
-"Trump says he ‘saw nothing criminal’ in Huang testimony",
-"https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+"Al Jazeera",
+"UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RWNZOXFzNm5EcGFvZ1pVa2lqMXNaY2laZFRtYjFlOFFZcDNxSkpVNmQwNFUzUDRQa1lNdVNHZk11WC1HVTRyYkhfOWZyaTh3c0lvazk1T3hNYTJTUjJ1ODY4eVYtX2tuQ1JiMHpTZ0txYkl1Rk5Lek1USjRPbkV0QWRRRFBiOTcyY1pZQjV4d29KMWhjSzhrMHdPV2RsNW9JelZYZGszVnF2OXQtb04",
 false,
-"2026-12-04 21:15"
+"2026-12-05 15:04"
+],
+[
+"CNBC",
+"British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxQN002SkozMml3TkRLYV9reWt0YkdpdHkzSmtsdWVMNTA5RmtmMl8tWkpwVGZ0OGdBeEdaV196UVQ2c0c5cktNeWdjTzdXb2ticEkzSUJlUnF1ME5Hc3BlNDhyYWwtMnFFR0RxZXA3dERlT3RuRVR3SC1tRXRnWXVqVjdrdDJVV3oxN1FrSzlRVXFiTk5tdG1qVXZRMFdjZWZ0SUN4UNIBqgFBVV95cUxQSk1MWC1ndHlLWi01dExJcDk3UlY1VUQwcUsyYWxsTU5UWFFqUy1RaWdGTGRYdlA1QncyS2pBelg0aC1PRHpnem51MWdSTDBwYlIwNlhWSThZVjJCaWZtWW43aURtRDdJaWF3aVNkMVl6VUFPbDkzNEZpWk5qQll5ZDBValp4NTRMS2dfeHNfUmM2RElycUVlVmdJd1huS1JHUldQSlZXZHF3QQ?oc=5",
+true,
+"2026-12-05 14:45"
+],
+[
+"CBS News",
+"British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\"",
+"https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM",
+false,
+"2026-12-05 14:23"
+],
+[
+"Reuters",
+"UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+false,
+"2026-12-05 14:03"
 ],
 [
 "The Guardian",
-"Why Nvidia and Jensen Huang should brace for further barrage of investigations",
-"https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+"MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+"https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
 true,
-"2026-12-04 21:07"
-],
-[
-"TechCrunch",
-"Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-"https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-true,
-"2026-12-04 18:52"
-],
-[
-"The Verge",
-"Trump is flip-flopping on Jensen Huang — or is he?",
-"https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-false,
-"2026-12-04 18:45"
-],
-[
-"Bloomberg",
-"Nvidia's Export Controls Face Scrutiny After Huang Testimony",
-"https://www.bloomberg.com/news/videos/2026-12-04/nvidia-s-export-controls-face-scrutiny-after-testimony-video",
-false,
-"2026-12-04 18:25"
-],
-[
-"AP News",
-"Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
-"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
-true,
-"2026-12-04 18:21"
-],
-[
-"CNBC",
-"Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-"https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZ2WkxfTWlFVjNlLWc0U1dndHRhVGJnVmdyYi1MNjJpYzVQM1ZMOGxVVmJXRFhCcWVhVE5OTTJyWW9fdW5JSDVzWFNWMlR1R1VHNWFNdlc2cktlSUVuQ3hUVlQtUmkxWTR4ZjRTQ2VyaW9EeVlyVlhheWZwUDRITEJJYlNlemYzRTdsX1Jkb29BcF9oelB0V2JGUk3SAaIBQVVfeXFMTlVITlA4Zk9ubVVPTTYtYXhLQ3JHb0VURHBqUHoteVRvdl9WOEVrTE5qci1vV0hOS2phbUdMaHRvZUVEMW5hRXBuZ2lYUHN6WG1rdVN5SWVERWNpZ3pKRlpxdlpaVVZ5MUJKRW1mQnVWRVl2WTU3Nl9ocENsRnpxankzaExlV2pabG5Cd1U4UGlNZnFvNDFXdHZ1dHFrb0I1V19B?oc=5",
-true,
-"2026-12-04 18:14"
-],
-[
-"Reuters",
-"Under fire in Washington, Nvidia's Huang finds sympathy in China",
-"https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
-false,
-"2026-12-04 14:01"
-],
-[
-"CNBC",
-"Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxPVTE5aWx1ZTNZeHZmeDhFX0FVLVZGeEVjbnpwTEpjX3hwOWpmRFpZSExaRXI4R0ZlQ2V6ckFxZVE5V0ZZbFBQeFNmMjZzZlhtQzFiS3p1LVBDVE5zbzl6YjYxZm42WFdkZjRKdmRZS29FMzFVeFJkbWNNRjNwTXhHRjFESU5CZ9IBiwFBVV95cUxOd1lNVFpOaHpFWE5vZjJaSlNMUTc3NmVmQ1ppbW92bGVOT09BV0NjWnFDcm9FZWNLN3U2dUthaHFNVXJyTGFETDB6NHFfdERISHNhSjlnQVJkOXJuNUdIdzB3elVSNGpqVW9pTFpxbHZOWTRUVlZ4SWxpWjNkOEVQc1E4T2U2aFRxMWhr?oc=5",
-true,
-"2026-12-04 13:34"
-],
-[
-"CNBC",
-"Sen. Lankford on Jensen Huang hearing: A very real risk to every other company if Nvidia messes up",
-"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUszS1JyYURBSjNiV3NUOGJaaUFyY2hiZC1nQlFqRUR6R0VTMWlRbGF3dWIwU0hkSGhZMTlhOFdHWERuREZqa3lWVEVORVVaSGQwNEJnTDVKSzBpUHJiejdhT3AtMXpkOEFoOURGVUNhazVJRFhFTzRnRlRsbXNvbHFGXzJiM1BvZV9YdXpfNDZfM0lBWWY0djhzRmg4ZkRBOXo1SzVJZ0E2bUY5aHJUTHlCVWhrcUdETlZPYWtvSnhOb0o2VDZpTjNjTlBUWDlORWxKZERn?oc=5",
-true,
-"2026-12-04 13:22"
+"2026-12-05 13:49"
 ],
 [
 "The Guardian",
-"What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-"https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1hqWGR2ODdHRXh6YXpWMW9LemMxa1JDOWo5VmtQeXZnb21HV016QnQxaVkzRWQtUzhySW5ZTnd4OTlmeUZpQUIzWWpCME5kQzd6ejRQYUpBSWExTlZtdVZjMER3UHlROG14OHhYNFR1SzFXZXNZVjJnOWd5Z1FfWFd0WFJHaHo3dS1rbnFfY1BGOGxobVpURFJJQWo",
+"How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+"https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
 true,
-"2026-12-04 13:17"
-],
-[
-"BBC News",
-"Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-04 12:41"
-],
-[
-"Bloomberg",
-"Nvidia’s Jensen Huang Ripped by Congress on Chip Smuggling, Extramarital Affairs",
-"https://www.bloomberg.com/news/newsletters/2026-12-04/nvidia-s-jensen-huang-ripped-by-congress-on-chip-smuggling-extramarital-affairs",
-false,
-"2026-12-04 12:02"
-],
-[
-"CNBC",
-"Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-"https://news.google.com/rss/articles/CBMihAFBVV95cUxOLS1uLXV3dEtJUG5VRk1waHVKcEFvNVprUmtoQUZfdjZjSUJTVE9QXzkybU9nT3BlWjA0cVhLWTh4bHFES3JRdmx5SXFNdVJXcmdZX1JFOW45aDNsN0UtMmhibkg1VGtyZno3TkZSckVMTXdIcmEyT25lcFdyaXVIbGRSbUHSAYoBQVVfeXFMTmhPWGkzNHVOU0RhOUROOV9ZLWRVSVhwa1VsbFg2S3JMS2RadDJWaXczZERiNndody1BVnNxZnVUdG8tM3NaTXlSNmdyb0s0UlN0dmdITmlBdmVLRnBTS3VJYnBKUVR2Nl9BbHJTZDRxdlY4bmVLS3NIVnU0MjNxU0FHdGpqd3h3NWFR?oc=5",
-true,
-"2026-12-04 12:00"
-],
-[
-"Reuters",
-"Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-false,
-"2026-12-04 07:36"
-],
-[
-"Analytics Insight",
-"NVIDIA CEO Jensen Huang Grilled by US Senators Over China Chip Row",
-"https://www.analyticsinsight.net/news/nvidia-ceo-jensen-huang-grilled-by-us-senators-over-china-chip-row",
-true,
-"2026-12-04 05:32"
-],
-[
-"Bloomberg",
-"What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
-"https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
-false,
-"2026-12-04 05:07"
-],
-[
-"CNBC",
-"Jensen Huang testimony shows national security commitment, Nvidia says",
-"https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5",
-true,
-"2026-12-04 01:57"
-],
-[
-"AP News",
-"Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-true,
-"2026-12-04 01:42"
-],
-[
-"Bloomberg",
-"The Legal Exposure for Jensen Huang and Nvidia",
-"https://www.bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video",
-false,
-"2026-12-04 00:56"
-],
-[
-"TechCrunch",
-"Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-true,
-"2026-12-04 00:35"
-],
-[
-"TechCrunch",
-"Jensen Huang lied to Congress and should be prosecuted, Warren says",
-"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-true,
-"2026-12-04 00:14"
-],
-[
-"The Information",
-"Bipartisan Jensen Huang Pile-On Undermines Nvidia Conspiracy Theories",
-"https://www.theinformation.com/articles/bipartisan-jensen-huang-pile-on-undermines-nvidia-conspiracy-theories",
-false,
-"2026-12-04 00:02"
-],
-[
-"AP News",
-"Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-"https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
-true,
-"2026-12-03 23:23"
-],
-[
-"NBC News",
-"6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
-"https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3JfR2FFLVN4ZXk4ZkdSNTZ5ZmNHdlhKSENsOHlWY2xSNV9SNkEzN3pZSnFFTW95NDAwMUJuTUc2eUZINjUyem04cEtGX2kzT0Z5b19xeC1OVzlrWjhQaDJyMExnTDNDcTNaNURFYTB1Z2R1SVlWVGZmaHRWOXIzUVdzWkQ2emF3QWlSOUs1TWZRTkhVaVNUeExnbw",
-false,
-"2026-12-03 22:50"
-],
-[
-"New York Times",
-"Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
-"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
-false,
-"2026-12-03 22:43"
-],
-[
-"CNBC",
-"‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-"https://news.google.com/rss/articles/CBMiggFBVV95cUxPSTBhOG9pbVN6dVhMdEdzcWZBUE5XeG1oZElwRWkyOEt2QXhSUUZ4MF9ENjg1R3o2WHI4bmZVeDZ3LS1Sa21Id2F5eF9tdkJqMGZPdGxxNUVhRWVHMlFEbGlYdEp2X056N0tFek92T1BDMTB1UFRkZzhNZ1BCT1FTcUdB0gGHAUFVX3lxTE9OZTMzRGdHdGN0bUJiMXJheEVvWTZvaXBVSml1NXFlcjFXbjY5aFB5dEhKT2pEbEh2VWt0WHJqOFZsX19jVkd2dXJuTEgzRzF0ajlCQUF4VFdoRTQ5a1hrU3VOU0VsU3phc3Y5bG0wN1NZSWJqTGtIMFJ0QkRYMGVNenhQNFBxOA?oc=5",
-true,
-"2026-12-03 20:55"
-],
-[
-"New York Times",
-"Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-"https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
-false,
-"2026-12-03 20:49"
-],
-[
-"TechCrunch",
-"Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-true,
-"2026-12-03 19:52"
-],
-[
-"Washington Post",
-"Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’",
-"https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/",
-false,
-"2026-12-03 18:16"
-],
-[
-"Financial Times",
-"Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
-"https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
-false,
-"2026-12-03 18:12"
-],
-[
-"TechCrunch",
-"‘The board did not ask me to leave,’ Jensen Huang says",
-"https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-true,
-"2026-12-03 17:36"
-],
-[
-"Reuters",
-"Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
-"https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-false,
-"2026-12-03 17:20"
-],
-[
-"CNBC",
-"Jensen Huang: Made aware of Megaspeed diverting chips to China in 2025",
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxOYkFiNTc3NnpJVFZOUFMzbEhTNkhCcG1JVGJzZ3dNWVZaZTFBdVgxWE1jNFF6dHphbzVGMGdZMVhFRWFydGpUMTVFYzBlOUtrWWJ4SFhMMXU4a2ZhZExua2s1SENMVktNLVpkNVpYQ3k3SUtEdGVpSC10dXJtY1c3ZUdZYWxhSUZ5aGRad2hMcHB2S2R0ekVNSXAtMnFoSnFMdHhsalFXQjJGenRGRF9YcURB?oc=5",
-true,
-"2026-12-03 16:16"
-],
-[
-"Bloomberg",
-"Odd Lots: Ezra Klein on Jensen Huang’s Vision for AI Self-Regulation",
-"https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-jensen-huang-s-vision-for-ai-regulation-video",
-false,
-"2026-12-03 16:11"
-],
-[
-"CNBC",
-"Nvidia CEO Jensen Huang: Did not discuss Alice Huang with President Trump until it came to light",
-"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDlXWFA4UklIQzVCZ2xUblVmVmdabU5QeFhRTWZzc0xZZnRPSzZ6LWJ5NDFOTXZsbUVYU21Zckl6YWNaSlZDVWZGaE1Cc2YxUEM3RjJZeXRBYW1VM0g1NnVUb21nWGV0MzdIZDNjQ2xWbXFUdFkyRklQOGZZS0cwZE14Vkd0UG1jNWtQM0tmdmQ5LWJNSDViRE9qUS1RYjhIcEljWFlVTEt5UTN1cmxpRlQwTzBJZWZMblUyVTQ1TDdnUTI5RzhUTUFGVC1oUi1KMTExRA?oc=5",
-true,
-"2026-12-03 15:58"
-],
-[
-"Axios",
-"Jensen Huang testimony: \"Possible\" chips were diverted to China",
-"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
-true,
-"2026-12-03 15:53"
-],
-[
-"Reuters",
-"US senators grill Nvidia CEO Jensen Huang over China",
-"https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
-false,
-"2026-12-03 15:29"
-],
-[
-"Analytics Insight",
-"Nasdaq & S&P 500 Futures Fall as NVIDIA Drops Ahead of Jensen Huang’s Senate Testimony",
-"https://www.analyticsinsight.net/stocks/nasdaq-sp-500-futures-fall-as-nvidia-drops-ahead-of-jensen-huangs-senate-testimony",
-true,
-"2026-12-03 15:00"
-],
-[
-"CNBC",
-"Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
-true,
-"2026-12-03 12:33"
-],
-[
-"New York Times",
-"Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
-"https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-false,
-"2026-12-03 11:51"
+"2026-12-05 13:31"
 ]
 ],
-"picco": 9,
-"picco_ora": "2026-12-03 18:58"
+"picco": 6,
+"picco_ora": "2026-12-05 17:55"
 }
 ]
 }
