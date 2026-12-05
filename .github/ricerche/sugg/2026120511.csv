@@ -39,16 +39,16 @@ US,anthropic,7,anthropic careers,512.433
 US,anthropic,8,anthropic ai,512.433
 US,anthropic,9,anthropic stock price today,512.650.433.131
 US,anthropic,10,anthropic claude,512.433
-US,gemini,1,gemini,512.433.131.457
+US,gemini,1,gemini,512.433.131
 US,gemini,2,gemini ai,512.433.131
 US,gemini,3,gemini google,512.433.131
-US,gemini,4,gemini washington,512.650.402
-US,gemini,5,gemini virginia,512.650.402
-US,gemini,6,gemini notebook,512.433
-US,gemini,7,geminids,512.650.433.131
-US,gemini,8,gemini dates,512.433
-US,gemini,9,gemini horoscope,512.433.131
-US,gemini,10,gemini sign,512.433
+US,gemini,4,gemini notebook,512.433
+US,gemini,5,geminids,512.650.433.131
+US,gemini,6,gemini dates,512.433
+US,gemini,7,gemini horoscope,512.433.131
+US,gemini,8,gemini sign,512.433
+US,gemini,9,gemini neon,512.650.433.131
+US,gemini,10,gemini zodiac sign,512.433
 US,google ai,1,google ai,512.433.131
 US,google ai,2,google ai studio,512.433.131
 US,google ai,3,google ai mode,512.433.131
@@ -158,7 +158,7 @@ US,sam altman,6,sam altman ram,512.433
 US,sam altman,7,sam altman wife,512.433
 US,sam altman,8,sam altman age,512.433
 US,sam altman,9,sam altman height,512
-US,sam altman,10,sam altman fried,512.650.433.131
+US,sam altman,10,sam altman religion,512.433
 US,ai,1,airbnb,512.433
 US,ai,2,ai detector,512.433.131
 US,ai,3,ai,512.433.131
