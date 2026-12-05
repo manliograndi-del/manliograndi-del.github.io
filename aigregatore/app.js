@@ -13,6 +13,20 @@
 
    Le pagine dei giorni già chiusi restano con l'HTML di quando sono state scritte, ma caricano questo stesso file
    (e lo stesso stile.css): chi cambia una classe o un attributo qui deve pensare anche a loro. */
+/* sul telefono (Manlio, scelto il 5/12): un articolo si apre nella stessa scheda, così «indietro» riporta qui e non su un'altra finestra.
+   Sul computer resta la scheda nuova. Vale per tutte le pagine (anche cerca.html), perché tutte caricano questo file.
+   Stessa prova di riassunti.js: niente mouse = telefono o tablet. */
+(function () {
+  if (window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[target="_blank"]') : null;
+    if (!a) return;
+    a.removeAttribute('target');
+    try {   // al ritorno la pagina riparte da dove si era (lo rimette il tasto indietro più sotto, con q.y)
+      var q = history.state; if (q && q.aig) { q.y = window.pageYOffset; history.replaceState(q, '', location.href); }
+    } catch (x) {}
+  }, true);
+})();
 (function () {
   function tutti(sel, dove) { return [].slice.call((dove || document).querySelectorAll(sel)); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
