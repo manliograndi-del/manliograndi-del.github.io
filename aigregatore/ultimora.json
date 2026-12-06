@@ -1,60 +1,60 @@
 {
-"ora": "2026-12-06 09:41",
+"ora": "2026-12-06 10:41",
 "notizie": [
 {
-"t": "OpenAI e Anthropic confermano punti deboli in parte della crittografia di Internet",
-"u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-"gratis": false,
+"t": "OpenAI e Anthropic hanno molto accelerato sulla crittografia",
+"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4dEFwVHRRdm4yVW1PT19feTJ2Ty1SYkQ2UVo4bWRQMGhLNjVTVzM4aUFFdGR4NkFpa3MzX2Y2WUlzWm4yd0FsQUZRcTlydU05Q2tFTWh5NHJJdU1nSmNtUnJNWFpJNXJualA3a2s4a00yU2piRldRbHJMYw",
+"gratis": true,
 "it": true,
-"primo": "2026-12-05 16:07",
+"primo": "2026-12-06 07:04",
 "n2": 4,
 "n6": 6,
 "ar": [
 [
-"The Verge",
-"OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-"https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-false,
-"2026-12-05 19:52"
-],
-[
-"The Information",
-"Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-"https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
-false,
-"2026-12-05 19:28"
-],
-[
-"The Guardian",
-"Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-"https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+"CNBC",
+"OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
 true,
-"2026-12-05 19:15"
+"2026-12-06 10:24"
 ],
 [
-"Il Sole 24 Ore",
-"OpenAI e Anthropic scoprono vulnerabilità nella crittografia. Scatta la corsa a nuovi sistemi di sicurezza",
-"https://news.google.com/rss/articles/CBMizAFBVV95cUxOa01Va0taZXdpMHg0eENTZHV5bHpiUHJzMjRkTmk2cWFNdjZ3d0J4akhhWnVWQldnVFRhdm84eDlORG5vSllQMUp0amVLSnRGMmRfc3d1Z3pUVXNFYmZWYXZ6UTBXS2o5UzVLWGJsUk9HcnpoRV9NU1Rmbms4UnBKd1VCaFdNS3d4bzlybmFWS20tRE9GN2JFMlA2NWp2eWdLMmdFaTNRdDloY0VkVHlMTTJuNDhGN0FXWC1BTXhlLTU0SlhuTWRMekJpdmg",
-false,
-"2026-12-05 18:26"
+"AI4Business",
+"Crittografia, OpenAI e Anthropic scoprono debolezze, stretta sui modelli",
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEFRb3JCWFd4b0kxYm9FTVJMNG1FR0ItQkVuc0lqV2hnYWowN1lGUE9YWDg0Mm91WnRnMzRhSC03OXJEbi1mTFJkak5iOHhuNU5nVHJoWlNQa3JUY2VRMXFwRmU0SWkxS1lIRVRlRTExRXdWd3RTczNETWFmUnJVaUZNdzFZVlRNQXptOWRwNG1MZWxJWVpFcWRKeEZkZE4wWkpqdFpNX0dTdGtYdU5RZkUtUjFuSUNESHlGVDlXWDg",
+true,
+"2026-12-06 09:37"
 ],
 [
-"Bloomberg",
-"Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
-"https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+"Al Jazeera",
+"OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXk5TlRNeE9JN0VKNXQ5MDBiYldoam9BMTZVY1NxcG1wWHgyWTBwNGEzTzlsSmtzN0g3LUVuemdkeVpSdGM2MGtva3cyTC11MlZwWUpvWTYxMlZjdFZOY21sczVlU1V2RHN4eDdNSzhjNmpOT3ZUNV9uTzNORmVlMFY0bXdHejE0TWplV1pJZFBYWldSM0Nic3pfMDY2dmRWM0l3VS1pYm1PWXREQ2hBONIBtgFBVV95cUxQX0dSZTQ5RFdwLUJwT2g3T1p5OVVQTUxaemFKVjVxX1pYdjIwX2NzbW5NN3pMVXR5UzVKcjVjYkd0RERNbVFneXdya3hVd19UZ21vQTZ0SGtuaS1WY2RLT2lQUTY1dkU3VHJMOElvTnBkZlFLaXdhd1JpRXlSamczX0NfLTAxSU4yZWx0M1J6c2F1UUZ4WHFkYl8tcnQzaU5EaGVmUlVZVW10YWFxUno2cDI3VWVfZw",
 false,
-"2026-12-05 17:38"
+"2026-12-06 09:22"
 ],
 [
-"The Decoder",
-"Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-"https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+"DDay.it",
+"Allerta crittografia, sono state OpenAI e Anthropic ad avvisare il governo USA",
+"https://www.dday.it/redazione/59768/allerta-crittografia-sono-state-openai-e-anthropic-ad-avvisare-il-governo-usa-",
+true,
+"2026-12-06 08:59"
+],
+[
+"Corriere della Sera",
+"Crittografia, la nota di Anthropic e OpenAI: «Nessun rischio immediato». Ma Chrome e Firefox cambiano i «lucchetti»",
+"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcXpSeC1PTlhKR09fS0pxV0VOaTM5SGs2UXdONERZZGRMQzdHQ2pmSE5XUjlweUNTTUgxOU82cDlsRU5MWmZSRHZfVDhiRnp2ZUNpZjM4cGkyVXlkNk5QYzhkM2FVQ1BGeHJHdndHdGdodHpRUUdCNGxPRlB6VWtfeEpzNnlYbkEtVVV1VFdwbTVJalpMeW1Lc19BS3JGQTA3c1lRUExJN1ZKZy15MFJaTHBId0ZJTHNWdVpZR0MzMlRFeERnamhXLVNWVDg2eTIxcWZLQkNOYVh6bUZuZkRLTFpPS2FmQ0duQW1Ub0trM25qYzJXRHVRdHJMUFpuQ3h5cWJaOF9xX0NqRzJ1NVp6LUVJWUNfWWFSTWFPMzJnYjA3VG1jbXM1ctIBrgJBVV95cUxOWWJuNHg4bk9SUHlkTnNpRFRlakVPYkU0ODBQS1l4a2d5S0poQS1pby01Z1JMUnk4djZHenJQbm9wLUJFVFJHRDBvVDg1cU1ZRDZmcThrVXd1d09OdFNoTXlJeGFPSEdGam9ReUV6UnN4cWNPTUVBNkZlbW9oS3F0ZXdUbG9WOUhLTnM2NnVoN0l2RzZsdE50cVJHOEdHYVJRMzBMSS1wLVhzdzBfc2VldkljamFqbVI1M2FhbGN6MEsxTnkxUGF3a29KYUdNRkQ0ZnZyQlp3TWFpRmwyOVlTRDVHUnZ4djhyeWlFVms0dnBJWnFFQW1iV001WVkzYm1waFVjeDFPeS0xUk1CV2V3ZzlScFNPc0luTUlsdWMtMUoyVFlSTmtoMFBBLTk3UQ?oc=5",
 false,
-"2026-12-05 16:07"
+"2026-12-06 08:24"
+],
+[
+"Il Post",
+"OpenAI e Anthropic hanno molto accelerato sulla crittografia",
+"https://news.google.com/rss/articles/CBMie0FVX3lxTFB4dEFwVHRRdm4yVW1PT19feTJ2Ty1SYkQ2UVo4bWRQMGhLNjVTVzM4aUFFdGR4NkFpa3MzX2Y2WUlzWm4yd0FsQUZRcTlydU05Q2tFTWh5NHJJdU1nSmNtUnJNWFpJNXJualA3a2s4a00yU2piRldRbHJMYw",
+true,
+"2026-12-06 07:04"
 ]
 ],
 "picco": 6,
-"picco_ora": "2026-12-05 19:55"
+"picco_ora": "2026-12-06 10:41"
 }
 ]
 }
