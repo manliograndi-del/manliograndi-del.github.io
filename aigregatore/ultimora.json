@@ -1,60 +1,53 @@
 {
-"ora": "2026-12-07 13:57",
+"ora": "2026-12-07 14:57",
 "notizie": [
 {
-"t": "OpenAI e Anthropic confermano punti deboli in parte della crittografia di Internet",
-"u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-"gratis": false,
+"t": "Meta porta in Italia Muse, l'agente AI che lavora per te",
+"u": "https://www.dday.it/redazione/59777/meta-risponde-a-chatgpt-muse-arriva-a-sorpresa-in-italia-e-lia-che-lavora-al-posto-nostro",
+"gratis": true,
 "it": true,
-"primo": "2026-12-06 08:24",
-"n2": 0,
+"primo": "2026-12-07 11:27",
+"n2": 3,
 "n6": 5,
 "ar": [
 [
-"CNBC",
-"OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
+"ANSA",
+"Arriva in Italia Muse, l'agente IA personale di Meta",
+"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
 true,
-"2026-12-06 10:24"
+"2026-12-07 14:02"
 ],
 [
-"AI4Business",
-"Crittografia, OpenAI e Anthropic scoprono debolezze, stretta sui modelli",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEFRb3JCWFd4b0kxYm9FTVJMNG1FR0ItQkVuc0lqV2hnYWowN1lGUE9YWDg0Mm91WnRnMzRhSC03OXJEbi1mTFJkak5iOHhuNU5nVHJoWlNQa3JUY2VRMXFwRmU0SWkxS1lIRVRlRTExRXdWd3RTczNETWFmUnJVaUZNdzFZVlRNQXptOWRwNG1MZWxJWVpFcWRKeEZkZE4wWkpqdFpNX0dTdGtYdU5RZkUtUjFuSUNESHlGVDlXWDg",
-true,
-"2026-12-06 09:37"
-],
-[
-"Al Jazeera",
-"OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-"https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXk5TlRNeE9JN0VKNXQ5MDBiYldoam9BMTZVY1NxcG1wWHgyWTBwNGEzTzlsSmtzN0g3LUVuemdkeVpSdGM2MGtva3cyTC11MlZwWUpvWTYxMlZjdFZOY21sczVlU1V2RHN4eDdNSzhjNmpOT3ZUNV9uTzNORmVlMFY0bXdHejE0TWplV1pJZFBYWldSM0Nic3pfMDY2dmRWM0l3VS1pYm1PWXREQ2hBONIBtgFBVV95cUxQX0dSZTQ5RFdwLUJwT2g3T1p5OVVQTUxaemFKVjVxX1pYdjIwX2NzbW5NN3pMVXR5UzVKcjVjYkd0RERNbVFneXdya3hVd19UZ21vQTZ0SGtuaS1WY2RLT2lQUTY1dkU3VHJMOElvTnBkZlFLaXdhd1JpRXlSamczX0NfLTAxSU4yZWx0M1J6c2F1UUZ4WHFkYl8tcnQzaU5EaGVmUlVZVW10YWFxUno2cDI3VWVfZw",
+"Il Sole 24 Ore",
+"Dopo Dots di OpenAI, Meta porta Muse in Italia. L’agente AI lavora anche su WhatsApp",
+"https://www.ilsole24ore.com/art/dopo-dots-openai-meta-porta-muse-italia-l-agente-lavora-anche-whatsapp-AJYZpKeC",
 false,
-"2026-12-06 09:22"
-],
-[
-"DDay.it",
-"Allerta crittografia, sono state OpenAI e Anthropic ad avvisare il governo USA",
-"https://www.dday.it/redazione/59768/allerta-crittografia-sono-state-openai-e-anthropic-ad-avvisare-il-governo-usa-",
-true,
-"2026-12-06 08:59"
+"2026-12-07 14:00"
 ],
 [
 "Corriere della Sera",
-"Crittografia, la nota di Anthropic e OpenAI: «Nessun rischio immediato». Ma Chrome e Firefox cambiano i «lucchetti»",
-"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcXpSeC1PTlhKR09fS0pxV0VOaTM5SGs2UXdONERZZGRMQzdHQ2pmSE5XUjlweUNTTUgxOU82cDlsRU5MWmZSRHZfVDhiRnp2ZUNpZjM4cGkyVXlkNk5QYzhkM2FVQ1BGeHJHdndHdGdodHpRUUdCNGxPRlB6VWtfeEpzNnlYbkEtVVV1VFdwbTVJalpMeW1Lc19BS3JGQTA3c1lRUExJN1ZKZy15MFJaTHBId0ZJTHNWdVpZR0MzMlRFeERnamhXLVNWVDg2eTIxcWZLQkNOYVh6bUZuZkRLTFpPS2FmQ0duQW1Ub0trM25qYzJXRHVRdHJMUFpuQ3h5cWJaOF9xX0NqRzJ1NVp6LUVJWUNfWWFSTWFPMzJnYjA3VG1jbXM1ctIBrgJBVV95cUxOWWJuNHg4bk9SUHlkTnNpRFRlakVPYkU0ODBQS1l4a2d5S0poQS1pby01Z1JMUnk4djZHenJQbm9wLUJFVFJHRDBvVDg1cU1ZRDZmcThrVXd1d09OdFNoTXlJeGFPSEdGam9ReUV6UnN4cWNPTUVBNkZlbW9oS3F0ZXdUbG9WOUhLTnM2NnVoN0l2RzZsdE50cVJHOEdHYVJRMzBMSS1wLVhzdzBfc2VldkljamFqbVI1M2FhbGN6MEsxTnkxUGF3a29KYUdNRkQ0ZnZyQlp3TWFpRmwyOVlTRDVHUnZ4djhyeWlFVms0dnBJWnFFQW1iV001WVkzYm1waFVjeDFPeS0xUk1CV2V3ZzlScFNPc0luTUlsdWMtMUoyVFlSTmtoMFBBLTk3UQ?oc=5",
+"Arriva in Italia Muse, l'AI di Meta che fa prenotazioni e acquisti al posto nostro. Quanto è affidabile?",
+"https://news.google.com/rss/articles/CBMinwJBVV95cUxNRWZIaVRmMmx6M3d6MDJfUHZOR2hHR3FhUEtUSXdMU05IUmNqMUMtN2F4SzBIQ0xqUEJyVnc3MXVRcHlHTlFhWjI4ZnB2NzJKY1hjYmcxRjh1VDZ2RUw1NUNfNTMxUzYtVGhLamIyTGJmRzZETkdaa2RGbHRRdUI2c0xVZjFrcExydURzQm9DcmNFVzRTSHRsUkNyV01DS05mc0xXMGwza2NvU0pmc0NHeGlTaExOZ3B4Wko5ZVE1NGlkN1djTTB0SU9uYXZwVmQ0SGgyZF82VmZINkF3NklhMGlWS0w3cUplX25kOVBtTXdDNzhOeWNtYUhrR1NvSHRKZkR2NlVjQUVFVmJxVEo3dzdLY1VwSEZSUlUzRWZYc9IBpAJBVV95cUxQelFEbFI4ZkRzLVJxcFlHQ2pzWjVrMkNQUE5HaHp6WFRRTXF5dDlELVJLcDJmMjA1dldjMWs0YzF2eDY3am5fYlZhektkRGFkNW5JUWFkc2FobU5OaFVpclp2SFZDR2lBWk1fYXhOZGp5M1g2b2YwSWxBaS1WZjVidlA4VFJHbGtDaVkyUE1qRzB2ZDY5b2RmUk9MTEFDZlAzeE8wM1FuWERlb3ZDVnhpMGpIQ2VQMTlXYjdleXJoTV9EVTktTFhIU3BiYU1nRXJrZWJHaFhNT25nQzd3TjlZNEJhby1jNHloclNhRFdPM2pxT0NmcmFtaEFlQ2ZRdkZMaHhmLXRwenA5SXJjdkNSanNVbTRBMXRqS0c2Y3FPc1JpdWVn?oc=5",
 false,
-"2026-12-06 08:24"
+"2026-12-07 14:00"
 ],
 [
-"Il Post",
-"OpenAI e Anthropic hanno molto accelerato sulla crittografia",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTFB4dEFwVHRRdm4yVW1PT19feTJ2Ty1SYkQ2UVo4bWRQMGhLNjVTVzM4aUFFdGR4NkFpa3MzX2Y2WUlzWm4yd0FsQUZRcTlydU05Q2tFTWh5NHJJdU1nSmNtUnJNWFpJNXJualA3a2s4a00yU2piRldRbHJMYw",
+"HDblog",
+"Meta porta in Italia Muse, l'AI che lavora al posto tuo, anche quando chiudi l'app",
+"https://www.hdblog.it/android/articoli/n679539/meta-muse-agente-ai-cosa-fa-prezzi/",
 true,
-"2026-12-06 07:04"
+"2026-12-07 11:35"
+],
+[
+"DDay.it",
+"Meta risponde a ChatGPT: Muse arriva a sorpresa in Italia. È l'IA che lavora al posto nostro",
+"https://www.dday.it/redazione/59777/meta-risponde-a-chatgpt-muse-arriva-a-sorpresa-in-italia-e-lia-che-lavora-al-posto-nostro",
+true,
+"2026-12-07 11:27"
 ]
 ],
-"picco": 6,
-"picco_ora": "2026-12-06 10:41"
+"picco": 5,
+"picco_ora": "2026-12-07 14:57"
 }
 ]
 }
