@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-07 18:12",
+"ora": "2026-12-07 19:12",
 "notizie": [
 {
-"t": "Arriva in Italia Muse, l'agente IA personale di Meta",
-"u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
-"gratis": true,
+"t": "Meta porta in Italia Muse, l'agente AI che lavora per te",
+"u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+"gratis": false,
 "it": true,
 "primo": "2026-12-07 14:00",
-"n2": 3,
-"n6": 6,
+"n2": 2,
+"n6": 7,
 "ar": [
+[
+"Sky TG24",
+"Muse, l'IA di Meta arriva in Italia: cosa può fare e come funziona",
+"https://news.google.com/rss/articles/CBMifEFVX3lxTFBQbnAwUTE0aUpKVnZQSTBRUDZYQmJWLXlKTWlJSWlDdjBKX0xuMzF6SDBWVWdiTjI4R0tpV242R2xZS21zTTB1ZWpkMGNpaklORVVzb2dycW5iM3FfZ21rLXlNR1Q1VFFOYXpCa1Q1UHp0Yk91RExEY05nQTA",
+false,
+"2026-12-07 18:54"
+],
 [
 "Corriere della Sera",
 "Prenotare al ristorante per Natale o Capodanno, arriva l'Agente Ai che risponde e dà info sul menù",
@@ -74,8 +81,8 @@ true,
 "2026-12-07 11:27"
 ]
 ],
-"picco": 6,
-"picco_ora": "2026-12-07 18:12"
+"picco": 7,
+"picco_ora": "2026-12-07 19:12"
 }
 ]
 }
