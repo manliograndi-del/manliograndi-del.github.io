@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-07 16:12",
+"ora": "2026-12-07 17:12",
 "notizie": [
 {
 "t": "Meta porta in Italia Muse, l'agente AI che lavora per te",
@@ -10,6 +10,13 @@
 "n2": 1,
 "n6": 6,
 "ar": [
+[
+"AI4Business",
+"Meta Muse arriva in Italia: come gli agenti AI cambiano gli acquisti",
+"https://www.ai4business.it/intelligenza-artificiale/agenti-ai/meta-muse-arriva-in-italia-come-gli-agenti-ai-cambiano-gli-acquisti/",
+true,
+"2026-12-07 16:23"
+],
 [
 "Reuters",
 "Meta launches Muse AI agent in EU",
@@ -54,7 +61,7 @@ true,
 ]
 ],
 "picco": 6,
-"picco_ora": "2026-12-07 16:12"
+"picco_ora": "2026-12-07 17:12"
 }
 ]
 }
