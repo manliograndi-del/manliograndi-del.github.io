@@ -31,24 +31,24 @@ US,claude,9,claude chrome extension,512.433
 US,claude,10,claude design,512.433
 US,anthropic,1,anthropic,512.433
 US,anthropic,2,anthropic ipo,512.433
-US,anthropic,3,anthropic stock price,512.433.131
-US,anthropic,4,anthropic stock,512.433
+US,anthropic,3,anthropic stock,512.433
+US,anthropic,4,anthropic stock price,512.433.131
 US,anthropic,5,anthropic ipo date,512
 US,anthropic,6,anthropic ceo,512.433
 US,anthropic,7,anthropic careers,512.433
 US,anthropic,8,anthropic ai,512.433
 US,anthropic,9,anthropic claude,512.433
 US,anthropic,10,anthropic meaning,512
-US,gemini,1,gemini,512.433.131.457
+US,gemini,1,gemini,512.433.131
 US,gemini,2,gemini ai,512.433.131
 US,gemini,3,gemini google,512.433.131
-US,gemini,4,gemini iowa,512.650.402
-US,gemini,5,gemini chicago,512.433.131.402
-US,gemini,6,gemini notebook,512.433.131
-US,gemini,7,gemini dates,512.433
-US,gemini,8,gemini horoscope,512.433.131
-US,gemini,9,gemini sign,512.433
-US,gemini,10,geminids,512.650.433.131
+US,gemini,4,gemini notebook,512.433.131
+US,gemini,5,gemini dates,512.433
+US,gemini,6,gemini horoscope,512.433.131
+US,gemini,7,gemini sign,512.433
+US,gemini,8,geminids,512.650.433.131
+US,gemini,9,gemini zodiac sign,512.433
+US,gemini,10,gemini neon,512.650.433.131
 US,google ai,1,google ai,512.433.131
 US,google ai,2,google ai studio,512.433.131
 US,google ai,3,google ai mode,512.433.131
@@ -87,8 +87,8 @@ US,meta ai,5,meta ai muse,512.433
 US,meta ai,6,meta ai assistant,512.433
 US,meta ai,7,meta ai video generator,512
 US,meta ai,8,meta ai login,512.433.131
-US,meta ai,9,meta ai glasses gen 2,512
-US,meta ai,10,meta ai glasses price,512
+US,meta ai,9,meta ai glasses price,512
+US,meta ai,10,meta ai glasses gen 2,512
 US,nvidia,1,nvidia stock,512.433.131
 US,nvidia,2,nvidia,512.433
 US,nvidia,3,nvidia stock price,512.433.131
@@ -111,8 +111,8 @@ US,deepseek,9,deepseek platform,512.433.131
 US,deepseek,10,deepseek v4 flash,512
 US,perplexity,1,perplexity,512.433
 US,perplexity,2,perplexity ai,512.433
-US,perplexity,3,perplexity computer,512.433
-US,perplexity,4,perplexity careers,512.433
+US,perplexity,3,perplexity careers,512.433
+US,perplexity,4,perplexity computer,512.433
 US,perplexity,5,perplexity pro,512.433
 US,perplexity,6,perplexity login,512.433
 US,perplexity,7,perplexity app,512.433
@@ -147,8 +147,8 @@ US,mistral,5,mistral princeton,512
 US,mistral,6,mistral definition,512
 US,mistral,7,mistral cologne,512.433.131
 US,mistral,8,mistral restaurant,512
-US,mistral,9,mistralton cave,512.433
-US,mistral,10,mistral vibe,512.433
+US,mistral,9,mistral vibe,512.433
+US,mistral,10,mistralton cave,512.433.131
 US,sam altman,1,sam altman,512.433
 US,sam altman,2,sam altman net worth,512.433
 US,sam altman,3,sam altman singularity,512.650.433.131
@@ -177,8 +177,8 @@ US,ai news,5,ai news reddit,512
 US,ai news,6,ai news today live,512
 US,ai news,7,ai news articles,512
 US,ai news,8,ai news anthropic,512
-US,ai news,9,ai news story,512
-US,ai news,10,ai news warning,512
+US,ai news,9,ai news warning,512
+US,ai news,10,ai news story,512
 US,ai model,1,ai models,512.433
 US,ai model,2,ai model rankings,512.433
 US,ai model,3,ai model benchmarks,512
@@ -193,16 +193,16 @@ US,gpt,1,gpt,512.433.131
 US,gpt,2,gptzero,512.433.131
 US,gpt,3,gpt chat,512.433.131
 US,gpt,4,gpt0,512.433.131
-US,gpt,5,gpt 6 astra,512.433
-US,gpt,6,gpt astra,512
+US,gpt,5,gpt astra,512
+US,gpt,6,gpt 6 astra,512.433
 US,gpt,7,gpt 6,512.433
 US,gpt,8,gpthuman,512.433.131
 US,gpt,9,gptzero ai detector,512.433.131
 US,gpt,10,gpt meaning,512.433
 IT,chatgpt,1,chatgpt,512.433
 IT,chatgpt,2,chatgpt gratis,512.433
-IT,chatgpt,3,chatgpt italiano,512.433
-IT,chatgpt,4,chatgpt login,512.433.131
+IT,chatgpt,3,chatgpt login,512.433.131
+IT,chatgpt,4,chatgpt italiano,512.433
 IT,chatgpt,5,chatgpt download,512.433
 IT,chatgpt,6,chatgpt online,512.433
 IT,chatgpt,7,chatgpt app,512.433
@@ -237,14 +237,14 @@ IT,gemini,5,gemini notebook,512.433
 IT,gemini,6,gemini pro,512.433
 IT,gemini,7,gemini gratis,512.433
 IT,gemini,8,gemini studenti,512.433
-IT,gemini,9,gemini pro studenti,512.433
-IT,gemini,10,gemini google gratis,512.433
+IT,gemini,9,gemini google gratis,512.433
+IT,gemini,10,gemini pro studenti,512.433
 IT,intelligenza artificiale,1,intelligenza artificiale,512.433
 IT,intelligenza artificiale,2,intelligenza artificiale gratis,512.433
 IT,intelligenza artificiale,3,intelligenza artificiale google,512.433
 IT,intelligenza artificiale,4,intelligenza artificiale gpt,512.433.131
 IT,intelligenza artificiale,5,intelligenza artificiale claude,512
-IT,intelligenza artificiale,6,intelligenza artificiale gratis chatgpt,512
+IT,intelligenza artificiale,6,intelligenza artificiale chatgpt gratis,512
 IT,intelligenza artificiale,7,intelligenza artificiale gemini,512.433.131
 IT,intelligenza artificiale,8,intelligenza artificiale siti,512
 IT,intelligenza artificiale,9,intelligenza artificiale foto,512
@@ -300,8 +300,8 @@ IT,nvidia,8,nvidia news,512.433.131
 IT,nvidia,9,nvidia investing,512.433.131
 IT,nvidia,10,nvidia nasdaq,512.433.131
 IT,meta ai,1,meta ai,512.433
-IT,meta ai,2,meta ai cos'è,512
-IT,meta ai,3,meta ai glasses,512.433
+IT,meta ai,2,meta ai glasses,512.433
+IT,meta ai,3,meta ai cos'è,512
 IT,meta ai,4,meta ai gratis,512
 IT,meta ai,5,meta ai è gratis,512
 IT,meta ai,6,meta ai occhiali,512
