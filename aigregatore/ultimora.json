@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-07 14:57",
+"ora": "2026-12-07 15:57",
 "notizie": [
 {
 "t": "Meta porta in Italia Muse, l'agente AI che lavora per te",
@@ -7,9 +7,16 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-07 11:27",
-"n2": 3,
-"n6": 5,
+"n2": 4,
+"n6": 6,
 "ar": [
+[
+"Reuters",
+"Meta launches Muse AI agent in EU",
+"https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+false,
+"2026-12-07 14:29"
+],
 [
 "ANSA",
 "Arriva in Italia Muse, l'agente IA personale di Meta",
@@ -46,8 +53,8 @@ true,
 "2026-12-07 11:27"
 ]
 ],
-"picco": 5,
-"picco_ora": "2026-12-07 14:57"
+"picco": 6,
+"picco_ora": "2026-12-07 15:57"
 }
 ]
 }
