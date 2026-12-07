@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-07 15:57",
+"ora": "2026-12-07 16:12",
 "notizie": [
 {
 "t": "Meta porta in Italia Muse, l'agente AI che lavora per te",
@@ -7,7 +7,7 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-07 11:27",
-"n2": 4,
+"n2": 1,
 "n6": 6,
 "ar": [
 [
@@ -54,7 +54,7 @@ true,
 ]
 ],
 "picco": 6,
-"picco_ora": "2026-12-07 15:57"
+"picco_ora": "2026-12-07 16:12"
 }
 ]
 }
