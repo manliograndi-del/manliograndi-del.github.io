@@ -1,15 +1,43 @@
 {
-"ora": "2026-12-08 22:28",
+"ora": "2026-12-08 23:28",
 "notizie": [
 {
 "t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-08 16:12",
+"primo": "2026-12-08 20:01",
 "n2": 4,
 "n6": 6,
 "ar": [
+[
+"Washington Post",
+"Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges",
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHRPTFRxMVFQQ0E3bWRZWTJlZktBV2lyUDVIUzc3bUJ4NV9MbDRXS0tYS2NfZjFXcnB1STRIdjI0cngyYWpiM1E4aVJVT3VUX3U1dTRDQ1lVLVZVZEN6bDJsVDNnOXZnX3U0U2tIektYbEQwYlNGMGt5QThmSHBRUkNnMUVDdTVYbFppaFIzSlhFMzg0eThqM3RBQ3Rvam1Ga3Nsb3F4Nk1QaVItRmxNMFQzWGViaElaNGlkZ2ZnUEI",
+false,
+"2026-12-08 23:27"
+],
+[
+"Wall Street Journal",
+"U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+"https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+false,
+"2026-12-08 22:46"
+],
+[
+"Reuters",
+"US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+false,
+"2026-12-08 22:10"
+],
+[
+"AP News",
+"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+true,
+"2026-12-08 21:56"
+],
 [
 "The Guardian",
 "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -23,20 +51,6 @@ true,
 "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
 false,
 "2026-12-08 20:01"
-],
-[
-"Wall Street Journal",
-"U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
-"https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
-false,
-"2026-12-08 19:57"
-],
-[
-"Reuters",
-"US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-false,
-"2026-12-08 19:45"
 ],
 [
 "Financial Times",
@@ -65,13 +79,6 @@ false,
 "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
 true,
 "2026-12-08 16:28"
-],
-[
-"AP News",
-"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
-true,
-"2026-12-08 16:12"
 ],
 [
 "Axios",
