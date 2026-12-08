@@ -1,49 +1,49 @@
 {
-"ora": "2026-12-08 19:28",
+"ora": "2026-12-08 20:28",
 "notizie": [
 {
 "t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-08 14:48",
-"n2": 5,
-"n6": 8,
+"primo": "2026-12-08 16:12",
+"n2": 4,
+"n6": 6,
 "ar": [
 [
-"Financial Times",
-"US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
-"https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+"The Guardian",
+"Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+"https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+true,
+"2026-12-08 20:05"
+],
+[
+"New York Times",
+"Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+"https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
 false,
-"2026-12-08 18:42"
+"2026-12-08 20:01"
 ],
 [
 "Wall Street Journal",
 "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
 "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
 false,
-"2026-12-08 18:32"
-],
-[
-"The Guardian",
-"Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-"https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-true,
-"2026-12-08 18:22"
-],
-[
-"AP News",
-"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
-true,
-"2026-12-08 18:22"
+"2026-12-08 19:57"
 ],
 [
 "Reuters",
 "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
 "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
 false,
-"2026-12-08 18:01"
+"2026-12-08 19:45"
+],
+[
+"Financial Times",
+"US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+"https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+false,
+"2026-12-08 18:42"
 ],
 [
 "TechCrunch",
@@ -67,6 +67,13 @@ true,
 "2026-12-08 16:28"
 ],
 [
+"AP News",
+"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+true,
+"2026-12-08 16:12"
+],
+[
 "Axios",
 "Nvidia's secret deal with China",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ja0QyVTlXT1FKZy0wOFdKRUlvZjRmUlZyZGE5QkM5aWgzMklqU045TFBlSHlpUFlWZ20tNjVPR3hGeUhHVk1neWRleURoNUlETlhNaDhYN1k1SkRQZVJTSDFxRVBiYnVDU2RValVWNkJoVzNHWmFKZUhR?oc=5",
@@ -79,13 +86,6 @@ true,
 "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5",
 false,
 "2026-12-08 15:40"
-],
-[
-"New York Times",
-"Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-"https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-false,
-"2026-12-08 14:48"
 ]
 ],
 "picco": 10,
