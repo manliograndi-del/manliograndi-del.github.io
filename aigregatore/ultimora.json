@@ -1,81 +1,95 @@
 {
-"ora": "2026-12-08 18:13",
+"ora": "2026-12-08 18:28",
 "notizie": [
 {
-"t": "Il New York Times fa causa all'AI di SpaceX per i suoi articoli",
-"u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+"t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-08 10:54",
-"n2": 5,
-"n6": 8,
+"primo": "2026-12-08 14:48",
+"n2": 8,
+"n6": 10,
 "ar": [
 [
-"Bloomberg",
-"New York Times Sues SpaceX’s AI Unit for Copyright Infringement",
-"https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
-false,
-"2026-12-08 15:07"
-],
-[
-"Il Fatto Quotidiano",
-"Il New York Times denuncia in tribunale l’intelligenza artificiale di Elon Musk: “Milioni di articoli per addestrare Grok”",
-"https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHE1MXdjaldtUElob0tKT1F0NDVCQjMzRUxFWDRBWkZnOE9IY3Nmb3ZtN2V3Y3J1QUNCeFZ4OHJZRzdxOFRybGFyNG9qSDVRbUtoVFJKZGlXeGY5dVVkbGRRT3ZuRDdVTkktcVlrcW9oYmFSM3V3ZzcxSi1tVEJJNXVsT2NnM0h5dzVHdW1QVno3dXAtSVNsMTVn",
-false,
-"2026-12-08 15:07"
-],
-[
-"Il Post",
-"Il New York Times ha fatto causa a SpaceX accusandola di aver usato milioni di suoi articoli per addestrare il modello di AI Grok",
-"https://www.ilpost.it/2026/12/08/new-york-times-causa-spacex/",
-true,
-"2026-12-08 15:05"
-],
-[
-"TechCrunch",
-"The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-"https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-true,
-"2026-12-08 15:01"
-],
-[
 "The Guardian",
-"New York Times sues Elon Musk’s AI company for copyright infringement",
-"https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+"Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+"https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
 true,
-"2026-12-08 14:52"
+"2026-12-08 18:22"
 ],
 [
-"The Information",
-"NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement",
-"https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement",
-false,
-"2026-12-08 14:01"
+"AP News",
+"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+true,
+"2026-12-08 18:22"
 ],
 [
-"The Verge",
-"New York Times sues SpaceX over Grok copyright infringement",
-"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+"Wall Street Journal",
+"U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+"https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
 false,
-"2026-12-08 13:09"
+"2026-12-08 18:17"
 ],
 [
 "Reuters",
-"New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
-"https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+"US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
 false,
-"2026-12-08 10:54"
+"2026-12-08 18:01"
 ],
 [
 "Financial Times",
-"New York Times sues SpaceX over alleged Grok copyright breaches",
-"https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+"US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
+"https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
 false,
-"2026-12-08 09:55"
+"2026-12-08 17:15"
+],
+[
+"TechCrunch",
+"US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+true,
+"2026-12-08 17:00"
+],
+[
+"NBC News",
+"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+"https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVRkZXlTa2hub1FBeHZTbGpya25KcGJDQjVzWlRUSTA2aUYxUUE3a2ZJeVpJSU5FRC1ja09ZZmVCMVhKYXhhY2tDdWpSazZfaTcwMmk1Z2JMemRwV2w4cGdpQm53RFRjcXRfQ0trSnlweU5pTEh1a0duSnN2X0U2RU9CUEI5MlJmUU1tNFAxOGpNXzZOS0lLTzVrVVUyMzNTcm5KOTVzT01xVmhqMmViT0dZdlNhekctSThkUg",
+false,
+"2026-12-08 16:59"
+],
+[
+"CNBC",
+"Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+"https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
+true,
+"2026-12-08 16:28"
+],
+[
+"Reuters",
+"Takeaways from Nvidia lawyer's testimony on China chip sales",
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5",
+false,
+"2026-12-08 15:40"
+],
+[
+"Axios",
+"Nvidia's secret deal with China",
+"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ja0QyVTlXT1FKZy0wOFdKRUlvZjRmUlZyZGE5QkM5aWgzMklqU045TFBlSHlpUFlWZ20tNjVPR3hGeUhHVk1neWRleURoNUlETlhNaDhYN1k1SkRQZVJTSDFxRVBiYnVDU2RValVWNkJoVzNHWmFKZUhR?oc=5",
+true,
+"2026-12-08 15:13"
+],
+[
+"New York Times",
+"Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+"https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+false,
+"2026-12-08 14:48"
 ]
 ],
-"picco": 9,
-"picco_ora": "2026-12-08 15:13"
+"picco": 10,
+"picco_ora": "2026-12-08 18:28"
 }
 ]
 }
