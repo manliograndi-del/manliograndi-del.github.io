@@ -1,19 +1,26 @@
 {
-"ora": "2026-12-08 15:13",
+"ora": "2026-12-08 16:13",
 "notizie": [
 {
 "t": "Il New York Times fa causa all'AI di SpaceX per i suoi articoli",
 "u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
 "gratis": true,
 "it": true,
-"primo": "2026-12-08 09:55",
-"n2": 6,
-"n6": 9,
+"primo": "2026-12-08 10:54",
+"n2": 5,
+"n6": 8,
 "ar": [
 [
 "Bloomberg",
 "New York Times Sues SpaceX’s AI Unit for Copyright Infringement",
 "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
+false,
+"2026-12-08 15:07"
+],
+[
+"Il Fatto Quotidiano",
+"Il New York Times denuncia in tribunale l’intelligenza artificiale di Elon Musk: “Milioni di articoli per addestrare Grok”",
+"https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHE1MXdjaldtUElob0tKT1F0NDVCQjMzRUxFWDRBWkZnOE9IY3Nmb3ZtN2V3Y3J1QUNCeFZ4OHJZRzdxOFRybGFyNG9qSDVRbUtoVFJKZGlXeGY5dVVkbGRRT3ZuRDdVTkktcVlrcW9oYmFSM3V3ZzcxSi1tVEJJNXVsT2NnM0h5dzVHdW1QVno3dXAtSVNsMTVn",
 false,
 "2026-12-08 15:07"
 ],
@@ -44,13 +51,6 @@ true,
 "https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement",
 false,
 "2026-12-08 14:01"
-],
-[
-"Il Fatto Quotidiano",
-"Il New York Times denuncia in tribunale l’intelligenza artificiale di Elon Musk: “Milioni di articoli per addestrare Grok”",
-"https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHE1MXdjaldtUElob0tKT1F0NDVCQjMzRUxFWDRBWkZnOE9IY3Nmb3ZtN2V3Y3J1QUNCeFZ4OHJZRzdxOFRybGFyNG9qSDVRbUtoVFJKZGlXeGY5dVVkbGRRT3ZuRDdVTkktcVlrcW9oYmFSM3V3ZzcxSi1tVEJJNXVsT2NnM0h5dzVHdW1QVno3dXAtSVNsMTVn",
-false,
-"2026-12-08 14:00"
 ],
 [
 "The Verge",
