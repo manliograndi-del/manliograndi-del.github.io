@@ -1,88 +1,81 @@
 {
-"ora": "2026-12-08 14:13",
+"ora": "2026-12-08 15:13",
 "notizie": [
 {
-"t": "Meta porta in Italia Muse, l'agente AI che lavora per te",
-"u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-"gratis": false,
+"t": "Il New York Times fa causa all'AI di SpaceX per i suoi articoli",
+"u": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+"gratis": true,
 "it": true,
-"primo": "2026-12-07 14:00",
-"n2": 2,
-"n6": 7,
+"primo": "2026-12-08 09:55",
+"n2": 6,
+"n6": 9,
 "ar": [
 [
-"Sky TG24",
-"Muse, l'IA di Meta arriva in Italia: cosa può fare e come funziona",
-"https://news.google.com/rss/articles/CBMifEFVX3lxTFBQbnAwUTE0aUpKVnZQSTBRUDZYQmJWLXlKTWlJSWlDdjBKX0xuMzF6SDBWVWdiTjI4R0tpV242R2xZS21zTTB1ZWpkMGNpaklORVVzb2dycW5iM3FfZ21rLXlNR1Q1VFFOYXpCa1Q1UHp0Yk91RExEY05nQTA",
-false,
-"2026-12-07 18:54"
-],
-[
-"Corriere della Sera",
-"Prenotare al ristorante per Natale o Capodanno, arriva l'Agente Ai che risponde e dà info sul menù",
-"https://news.google.com/rss/articles/CBMiogJBVV95cUxNdlZBMXdZa1paVlNzUk1iTUthMTh3TU5yRWIxTEhUQTYtSDhBelg2UFQ1QVZzX0pHaTk5VlZ2eThnUF9ORGt6Y0EybGRiSWtTY2lPWEJjSWxMVnNlZGdVTDZYZEVCbU0ydE4xUkMtRGh3UkhKZkNqX0tDSGl4clRLTWRrbDhuNzhWV0l3SEZPTHh3dmxrYkY3Q3IzaklBX05oTDNnT0ZabkdEN1NZMTBCYVhxSFN5dUp3VDUyNFJ2czU0cU1OWkZFb3dQVzhTcnYxVnR0cnRqWDc4eXJRMmlwWHUtNHJsaFVfV3lJZDFjNFhMSWVpZGQ2b29CYXc4M21Ka1BDaEJhazg1d3Z2TmFncmpfUjlpSDRKbnlWNjNMamhZZ9IBpwJBVV95cUxOLTJtNURBdFo4YXoxTFpQWlA2bGU3Z0JKUmZVSFJzNEdZckhJazJOYVQzemdiWjJtV04tVktuenpfRUdTc1VRSV9YVzVFLXB2cXhSc3dNZzlQQnBQb0xnUnE0dmU5NUg3eTFOMVVHLTQ5d0J6V1JreVhQX0FWYVdkRG5RRUJZbUJSYjVjTFJKZlZvRFd1ZFpuMWtFaFpFLXVGVE5uZTVkTTQ5c0hZZW9aUUw1aEo1ZjdsU1pnVWI0SDN0UUt0SEhnWVcxaGlfb1VwbkdIdm9aZDMtdWtDcHJRRk9vdnI4U0xXdVREVnB5YWZPSzV1cG9kY1pobmlXaXNpTVRVNDdZVnk3ZGdzSnR2eG1ocktoRzN5c2tYZTBtWXZvd3ItdUtz",
-false,
-"2026-12-07 17:46"
-],
-[
 "Bloomberg",
-"Meta Brings Muse AI Assistant to the EU, Upping Global Rivalry",
-"https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+"New York Times Sues SpaceX’s AI Unit for Copyright Infringement",
+"https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
 false,
-"2026-12-07 17:45"
+"2026-12-08 15:07"
 ],
 [
-"AI4Business",
-"Meta Muse arriva in Italia: come gli agenti AI cambiano gli acquisti",
-"https://www.ai4business.it/intelligenza-artificiale/agenti-ai/meta-muse-arriva-in-italia-come-gli-agenti-ai-cambiano-gli-acquisti/",
+"Il Post",
+"Il New York Times ha fatto causa a SpaceX accusandola di aver usato milioni di suoi articoli per addestrare il modello di AI Grok",
+"https://www.ilpost.it/2026/12/08/new-york-times-causa-spacex/",
 true,
-"2026-12-07 16:23"
+"2026-12-08 15:05"
+],
+[
+"TechCrunch",
+"The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+"https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+true,
+"2026-12-08 15:01"
+],
+[
+"The Guardian",
+"New York Times sues Elon Musk’s AI company for copyright infringement",
+"https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+true,
+"2026-12-08 14:52"
+],
+[
+"The Information",
+"NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement",
+"https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement",
+false,
+"2026-12-08 14:01"
+],
+[
+"Il Fatto Quotidiano",
+"Il New York Times denuncia in tribunale l’intelligenza artificiale di Elon Musk: “Milioni di articoli per addestrare Grok”",
+"https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHE1MXdjaldtUElob0tKT1F0NDVCQjMzRUxFWDRBWkZnOE9IY3Nmb3ZtN2V3Y3J1QUNCeFZ4OHJZRzdxOFRybGFyNG9qSDVRbUtoVFJKZGlXeGY5dVVkbGRRT3ZuRDdVTkktcVlrcW9oYmFSM3V3ZzcxSi1tVEJJNXVsT2NnM0h5dzVHdW1QVno3dXAtSVNsMTVn",
+false,
+"2026-12-08 14:00"
+],
+[
+"The Verge",
+"New York Times sues SpaceX over Grok copyright infringement",
+"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+false,
+"2026-12-08 13:09"
 ],
 [
 "Reuters",
-"Meta launches Muse AI agent in EU",
-"https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+"New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
 false,
-"2026-12-07 14:29"
+"2026-12-08 10:54"
 ],
 [
-"ANSA",
-"Arriva in Italia Muse, l'agente IA personale di Meta",
-"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
-true,
-"2026-12-07 14:02"
-],
-[
-"Il Sole 24 Ore",
-"Dopo Dots di OpenAI, Meta porta Muse in Italia. L’agente AI lavora anche su WhatsApp",
-"https://www.ilsole24ore.com/art/dopo-dots-openai-meta-porta-muse-italia-l-agente-lavora-anche-whatsapp-AJYZpKeC",
+"Financial Times",
+"New York Times sues SpaceX over alleged Grok copyright breaches",
+"https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
 false,
-"2026-12-07 14:00"
-],
-[
-"Corriere della Sera",
-"Arriva in Italia Muse, l'AI di Meta che fa prenotazioni e acquisti al posto nostro. Quanto è affidabile?",
-"https://news.google.com/rss/articles/CBMinwJBVV95cUxNRWZIaVRmMmx6M3d6MDJfUHZOR2hHR3FhUEtUSXdMU05IUmNqMUMtN2F4SzBIQ0xqUEJyVnc3MXVRcHlHTlFhWjI4ZnB2NzJKY1hjYmcxRjh1VDZ2RUw1NUNfNTMxUzYtVGhLamIyTGJmRzZETkdaa2RGbHRRdUI2c0xVZjFrcExydURzQm9DcmNFVzRTSHRsUkNyV01DS05mc0xXMGwza2NvU0pmc0NHeGlTaExOZ3B4Wko5ZVE1NGlkN1djTTB0SU9uYXZwVmQ0SGgyZF82VmZINkF3NklhMGlWS0w3cUplX25kOVBtTXdDNzhOeWNtYUhrR1NvSHRKZkR2NlVjQUVFVmJxVEo3dzdLY1VwSEZSUlUzRWZYc9IBpAJBVV95cUxQelFEbFI4ZkRzLVJxcFlHQ2pzWjVrMkNQUE5HaHp6WFRRTXF5dDlELVJLcDJmMjA1dldjMWs0YzF2eDY3am5fYlZhektkRGFkNW5JUWFkc2FobU5OaFVpclp2SFZDR2lBWk1fYXhOZGp5M1g2b2YwSWxBaS1WZjVidlA4VFJHbGtDaVkyUE1qRzB2ZDY5b2RmUk9MTEFDZlAzeE8wM1FuWERlb3ZDVnhpMGpIQ2VQMTlXYjdleXJoTV9EVTktTFhIU3BiYU1nRXJrZWJHaFhNT25nQzd3TjlZNEJhby1jNHloclNhRFdPM2pxT0NmcmFtaEFlQ2ZRdkZMaHhmLXRwenA5SXJjdkNSanNVbTRBMXRqS0c2Y3FPc1JpdWVn?oc=5",
-false,
-"2026-12-07 14:00"
-],
-[
-"HDblog",
-"Meta porta in Italia Muse, l'AI che lavora al posto tuo, anche quando chiudi l'app",
-"https://www.hdblog.it/android/articoli/n679539/meta-muse-agente-ai-cosa-fa-prezzi/",
-true,
-"2026-12-07 11:35"
-],
-[
-"DDay.it",
-"Meta risponde a ChatGPT: Muse arriva a sorpresa in Italia. È l'IA che lavora al posto nostro",
-"https://www.dday.it/redazione/59777/meta-risponde-a-chatgpt-muse-arriva-a-sorpresa-in-italia-e-lia-che-lavora-al-posto-nostro",
-true,
-"2026-12-07 11:27"
+"2026-12-08 09:55"
 ]
 ],
-"picco": 7,
-"picco_ora": "2026-12-07 19:12"
+"picco": 9,
+"picco_ora": "2026-12-08 15:13"
 }
 ]
 }
