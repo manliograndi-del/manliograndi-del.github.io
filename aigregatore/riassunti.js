@@ -31,7 +31,8 @@
   function blocco(r,cls){
     var f=r.l&&r.l.length?'<p class="rf">Testi letti: '+r.l.map(function(x){return '<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>';}).join(' · ')+'</p>':'';
     var d=document.createElement('div'); d.className='rias'+(cls?' '+cls:'');
-    d.innerHTML='<p class="rl"><b>Riassunto AI</b> da '+r.n+' fonti'+(r.q?' · scritto il '+esc(r.q):'')+'</p><p>'+esc(r.t)+'</p>'+f;
+    var o=(r.o||[]).map(function(x){return '<p class="ro"><b>Fonte originale</b> · <a href="'+esc(x[2])+'" target="_blank" rel="noopener">'+esc(x[0])+': '+esc(x[1])+'</a></p>';}).join('');  /* Manlio 9/12 */
+    d.innerHTML='<p class="rl"><b>Riassunto AI</b> da '+r.n+' fonti'+(r.q?' · scritto il '+esc(r.q):'')+'</p><p>'+esc(r.t)+'</p>'+o+f;
     return d;
   }
   function fuori(a){return a.closest('.arts,.svil,.rias');}
