@@ -65,10 +65,10 @@ US,grok,3,grok ai,512.433
 US,grok,4,groktora,3
 US,grok,5,grok build,512.433.131
 US,grok,6,grok imagine,512.433.131
-US,grok,7,grok login,512.433.131
-US,grok,8,grok bot pricing,512.433
+US,grok,7,grok bot pricing,512.433
+US,grok,8,grok login,512.433.131
 US,grok,9,grok 4.8,512.433.131
-US,grok,10,grok bot login,512.433.131
+US,grok,10,grok bot download,512.433
 US,copilot,1,copilot,512.433
 US,copilot,2,copilot ai,512.433
 US,copilot,3,copilot studio,512.433
@@ -177,8 +177,8 @@ US,ai news,5,ai news reddit,512
 US,ai news,6,ai news microsoft,512.650.433.131
 US,ai news,7,ai news today live,512
 US,ai news,8,ai news articles,512
-US,ai news,9,ai news anthropic,512
-US,ai news,10,ai news language,3
+US,ai news,9,ai news language,3
+US,ai news,10,ai news anthropic,512
 US,ai model,1,ai models,512.433.131
 US,ai model,2,ai model rankings,512.433.131
 US,ai model,3,ai model benchmarks,512.433.131
@@ -252,9 +252,9 @@ IT,intelligenza artificiale,10,intelligenza artificiale google gratis,512
 IT,ia,1,ia,512.433.131
 IT,ia,2,iacchite,512.433.131
 IT,ia,3,iacopini davide,512
-IT,ia,4,ian somerhalder,512.433.131
-IT,ia,5,ian harding,512.433.131
-IT,ia,6,ia gemini,512.433.131
+IT,ia,4,ian somerhalder,512.433
+IT,ia,5,ia gemini,512.433.131
+IT,ia,6,ian harding,512.433.131
 IT,ia,7,ian mckellen,512.433
 IT,ia,8,ia gratis,512.433
 IT,ia,9,ialoclean,512.433
@@ -262,8 +262,8 @@ IT,ia,10,iacopini,512
 IT,grok,1,grok,512.433.131
 IT,grok,2,grok ai,512.433
 IT,grok,3,grok bot,512.433
-IT,grok,4,grok 4.8,512.433.131
-IT,grok,5,grok build,512.433.131
+IT,grok,4,grok build,512.433.131
+IT,grok,5,grok 4.8,512.433.131
 IT,grok,6,grok imagine,512.433
 IT,grok,7,grok ai gratis,512
 IT,grok,8,grok ia,512
@@ -284,8 +284,8 @@ IT,deepseek,2,deepseek italiano,512
 IT,deepseek,3,deepseek ai,512.433
 IT,deepseek,4,deepseek api,512.433
 IT,deepseek,5,deepseek chat,512.433
-IT,deepseek,6,deepseek platform,512.433.131
-IT,deepseek,7,deepseek download,512
+IT,deepseek,6,deepseek download,512
+IT,deepseek,7,deepseek platform,512.433.131
 IT,deepseek,8,deepseek v4,512
 IT,deepseek,9,deepseek v4.1,512
 IT,deepseek,10,deepseek v4.1 flash,512
@@ -300,15 +300,15 @@ IT,nvidia,8,nvidia investing,512.433.131
 IT,nvidia,9,nvidia driver,512.433
 IT,nvidia,10,nvidia azioni forum,512.433.131
 IT,meta ai,1,meta ai,512.433.131
-IT,meta ai,2,meta ai glasses,512.433
+IT,meta ai,2,meta ai glasses,512
 IT,meta ai,3,meta ai cos'è,512
 IT,meta ai,4,meta ai whatsapp,512
 IT,meta ai,5,meta ai gratis,512
 IT,meta ai,6,meta ai app,512.433.131
 IT,meta ai,7,meta ai è gratis,512
-IT,meta ai,8,meta ai muse,512.433.131
-IT,meta ai,9,meta ai occhiali,512
-IT,meta ai,10,meta ai app gratis,512
+IT,meta ai,8,meta ai occhiali,512
+IT,meta ai,9,meta ai app gratis,512
+IT,meta ai,10,meta ai muse,512.433.131
 IT,perplexity,1,perplexity,512.433
 IT,perplexity,2,perplexity ai,512.433
 IT,perplexity,3,perplexity pro,512.433

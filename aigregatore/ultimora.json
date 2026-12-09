@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-09 20:29",
+"ora": "2026-12-09 20:44",
 "notizie": [
 {
 "t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
@@ -7,9 +7,16 @@
 "gratis": true,
 "it": true,
 "primo": "2026-12-09 14:57",
-"n2": 1,
-"n6": 5,
+"n2": 2,
+"n6": 6,
 "ar": [
+[
+"AP News",
+"Nvidia faces a new filing deadline after requesting time to address scandal’s fallout",
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
+true,
+"2026-12-09 19:32"
+],
 [
 "Bloomberg",
 "Nvidia's China Chip Scandal Deepens",
