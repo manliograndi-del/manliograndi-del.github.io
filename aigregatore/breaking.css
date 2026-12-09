@@ -1,0 +1,18 @@
+/* AIgregatore · la striscia Breaking News (Manlio 9/12): compare solo quando Claude giudica che una notizia grossa
+   è arrivata fra un giro e l'altro e il sito non ce l'ha ancora. La scrive breaking.js da breaking.json. */
+.brk{padding:14px max(16px,calc(50vw - 664px)) 0}
+.brk a{display:flex;align-items:center;gap:14px;max-width:1100px;background:var(--tomato);color:var(--ink);text-decoration:none;
+  border:2.5px solid var(--ink);border-radius:36px 60px 36px 60px;padding:10px 12px 10px 14px;transform:rotate(-.5deg);
+  box-shadow:5px 5px 0 var(--ink);transition:transform .15s}
+.brk a:hover{transform:rotate(0) translateY(-2px)}
+.brk a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.brk .et{flex:none;background:var(--ink);color:var(--lime);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 11px;border-radius:99px;white-space:nowrap}
+.brk .et::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-right:7px;vertical-align:1px;animation:brk 1.4s infinite}
+.brk .tt{flex:1;min-width:0;font-family:var(--serif);font-weight:700;font-size:clamp(17px,2.1vw,23px);line-height:1.15;text-wrap:balance}
+.brk .nn{flex:none;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--ink);color:var(--cream);text-align:center;
+  font-family:var(--serif);font-weight:800;font-size:24px;line-height:.9}
+.brk .nn small{display:block;font-family:var(--mono);font-weight:400;font-size:9px;letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+@keyframes brk{50%{opacity:.25}}
+@media (max-width:600px){.brk a{flex-wrap:wrap;gap:8px 10px;border-radius:28px 50px 28px 50px}.brk .tt{flex-basis:100%;order:3}.brk .nn{width:50px;height:50px;font-size:19px;margin-left:auto}}
+@media (prefers-reduced-motion:reduce){.brk .et::before{animation:none}.brk a{transition:none}}
