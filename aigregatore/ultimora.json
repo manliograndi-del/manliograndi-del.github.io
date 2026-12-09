@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-08 23:43",
+"ora": "2026-12-09 00:43",
 "notizie": [
 {
 "t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-08 20:05",
-"n2": 4,
-"n6": 5,
+"primo": "2026-12-08 20:01",
+"n2": 3,
+"n6": 6,
 "ar": [
+[
+"Reuters",
+"US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+false,
+"2026-12-09 00:07"
+],
 [
 "Washington Post",
 "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges",
@@ -23,13 +30,6 @@ false,
 "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
 false,
 "2026-12-08 22:46"
-],
-[
-"Reuters",
-"US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-false,
-"2026-12-08 22:10"
 ],
 [
 "AP News",
