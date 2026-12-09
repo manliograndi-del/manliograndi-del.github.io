@@ -1,15 +1,50 @@
 {
-"ora": "2026-12-09 19:29",
+"ora": "2026-12-09 20:29",
 "notizie": [
 {
 "t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
 "gratis": true,
 "it": true,
-"primo": "2026-12-08 20:01",
-"n2": 3,
-"n6": 6,
+"primo": "2026-12-09 14:57",
+"n2": 1,
+"n6": 5,
 "ar": [
+[
+"Bloomberg",
+"Nvidia's China Chip Scandal Deepens",
+"https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
+false,
+"2026-12-09 19:12"
+],
+[
+"BBC News",
+"Megaspeed denies links to man accused of diverting Nvidia chips to China",
+"https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-09 17:45"
+],
+[
+"Washington Post",
+"Megaspeed denies it directed man to smuggle Nvidia chips to China",
+"https://www.washingtonpost.com/technology/2026/12/09/megaspeed-denies-it-directed-man-smuggle-nvidia-chips-china/",
+false,
+"2026-12-09 17:07"
+],
+[
+"Reuters",
+"US House to consider bill with new China tech curbs amid Nvidia scandal",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+false,
+"2026-12-09 16:05"
+],
+[
+"Wall Street Journal",
+"Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+"https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_Technology",
+false,
+"2026-12-09 14:57"
+],
 [
 "Reuters",
 "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
