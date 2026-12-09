@@ -1,4 +1,4 @@
-/* AIgregatore · la striscia Breaking News (Manlio 9/12). Legge breaking.json:
+/* AIgregatore · la striscia Ultim'ora (Manlio 9/12: si chiama «Ultim'ora», non «Breaking News»). Legge breaking.json:
    {"t": titolo, "r": riassunto, "n": testate, "ar": [[testata, titolo originale, link], ...], "fino": "AAAA-MM-GGTHH:MMZ"}.
    Niente striscia se il file è vuoto, se manca o se è scaduto («fino»). Il giro del sito pubblica un breaking.json vuoto:
    così la striscia sparisce quando la notizia entra nella classifica. Va sotto il nastro nero, solo sulla prima pagina.
@@ -12,7 +12,7 @@
     if (!ar.length && b.u) ar = [['', b.t, b.u]];
     var d = el('div', 'brk'), box = el('div', 'box');
     var testa = el('button', 'testa'); testa.type = 'button'; testa.setAttribute('aria-expanded', 'false');
-    testa.appendChild(el('span', 'et', 'Breaking News'));
+    testa.appendChild(el('span', 'et', 'Ultim\'ora'));
     testa.appendChild(el('span', 'tt', b.t));
     var n = b.n || ar.length;
     if (n > 1) { var nn = el('span', 'nn', n); nn.appendChild(el('small', '', 'testate')); testa.appendChild(nn); }
