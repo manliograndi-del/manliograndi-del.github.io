@@ -1,151 +1,81 @@
 {
-"ora": "2026-12-10 15:29",
+"ora": "2026-12-10 16:29",
 "notizie": [
 {
-"t": "USA: incriminati tre uomini per aver dirottato chip Nvidia verso Megaspeed e la Cina",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
+"t": "Dario Amodei ammette di aver approvato il download di libri pirata",
+"u": "https://www.dday.it/redazione/59807/anthropic-dario-amodei-ha-ammesso-di-aver-approvato-il-download-di-libri-pirata",
 "gratis": true,
 "it": true,
-"primo": "2026-12-09 16:05",
-"n2": 1,
-"n6": 6,
+"primo": "2026-12-10 11:24",
+"n2": 4,
+"n6": 9,
 "ar": [
 [
-"Ars Technica",
-"Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-"https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-true,
-"2026-12-09 21:15"
-],
-[
-"AP News",
-"Nvidia faces a new filing deadline after requesting time to address scandal’s fallout",
-"https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
-true,
-"2026-12-09 19:32"
-],
-[
-"Bloomberg",
-"Nvidia's China Chip Scandal Deepens",
-"https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
+"The Hill",
+"Anthropic CEO named Time person of the year",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0RKSzdaMHJ0YmhGNUZGZ2lsUVlUSlFzX285SUZxdUtCMlpkek5NQWRvNWt3cGtKLTNsM2YxY2Zwd1RDc29tN2ROMXdPVW95UUJLaFFfVlRmZnFQNFNqMEtiU0FwSlRSNGxpRk9mSjdmc3BONUVvRVB1T3B5ZmJLVjBtT05qT0NYZHQ3V2xRQdIBlAFBVV95cUxOV1lZUmtwT1RWUTItQktEdk4tRktkcVZFRnRBb3N4ZEFQdnd5Z2o0NXMteWRGV2pLSXhKLUdoZWxnV2hDUEgwUERjRi1ITTZsRTM4aW5mN3BzTzUwUlVTVmNubk8zQUxjS3V2d1d3WWQwQWRmY3A1cGJySWZIdjdSdUlWcDRZcHhZcll4OFBTVUhCVnlS",
 false,
-"2026-12-09 19:12"
-],
-[
-"BBC News",
-"Megaspeed denies links to man accused of diverting Nvidia chips to China",
-"https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-09 17:45"
+"2026-12-10 15:45"
 ],
 [
 "Washington Post",
-"Megaspeed denies it directed man to smuggle Nvidia chips to China",
-"https://www.washingtonpost.com/technology/2026/12/09/megaspeed-denies-it-directed-man-smuggle-nvidia-chips-china/",
+"Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+"https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
 false,
-"2026-12-09 17:07"
+"2026-12-10 15:05"
+],
+[
+"Corriere della Sera",
+"Dario Amodei, il fondatore dell'azienda di intelligenza artificiale Anthropic, è la persona dell'anno per «Time»",
+"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeUkzVXFjdFJ5bmEzZHgwUWN5d1BJZkR0Q3l4eDJ5WmxiaU5fb0NVQS1sZ0ZvS2lYN1NYWG44VFBkYWcxNkNfMk5sU2RlYzA4UUh2WEhPZFcwaDdOZlZYMjZ3cTFnbGhxY0RPc0hGTHBBeXRScmxQbGNhckJ0N055akdXOGJGS3ZrNEtBZi1NbWVJWGE3c3dRQzRMQkgxRnBKR2NOT0Eya0ZVSjRnWkwzT0J2VVZEUTJmVGw1Zy1jT1RUSWd1VnRJcU9CTXFjelREeUNpOGE1NWZmT09wa3dZRElkTE4wR0FESVpVamItS0R1cWtOYlI2ak4xYWxzMHZXX01JeldqTVpKMW1nVDY2UlRlQ0JFejRMOF93YUpRanNJVjFiRWhFetIBrgJBVV95cUxQbXA3aDJ1cXpWSFJDMVZXcFQwM3F4V3l5LXlROEc2NzhIU2R1ZDVoYzl6aEpuWlZUSmE5Vnh4Q2pReTNCZXJKNjZvU2ZSQUliSl9wVUx1NlZiWnQxSVI0QWs2SV8xVWdYRVZLSF82Y0w2YlhBLUxjMHJ0aS1rSm10ZXRTNjhUbUZYbmlzbFJWc29BbFJQX2N4S1ZQNk5fRmhXR3pHTUZlNTNiMDBrcHF6VFc4dDBLeERoNFpzTVJKaTM2Mll0REZBT1pjQWNwZ09NS1JNdEV4NFY5RHQyejNDQW5HTnIyYWVHTWFwVTZnYWN4d21HLW83UTA4dlMwZ2JtUGMzNkw3ZW1NaUZLLVlDWi1fc2dpRGpUb3hETDZ3b3pEakpLSlFBZk1vSktSdw?oc=5",
+false,
+"2026-12-10 14:57"
+],
+[
+"la Repubblica",
+"Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
+"https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
+false,
+"2026-12-10 14:49"
 ],
 [
 "Reuters",
-"US House to consider bill with new China tech curbs amid Nvidia scandal",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+"Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
 false,
-"2026-12-09 16:05"
+"2026-12-10 14:24"
 ],
 [
-"Wall Street Journal",
-"Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
-"https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_Technology",
-false,
-"2026-12-09 14:57"
-],
-[
-"Reuters",
-"US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-"https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-false,
-"2026-12-09 00:07"
-],
-[
-"Washington Post",
-"Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHRPTFRxMVFQQ0E3bWRZWTJlZktBV2lyUDVIUzc3bUJ4NV9MbDRXS0tYS2NfZjFXcnB1STRIdjI0cngyYWpiM1E4aVJVT3VUX3U1dTRDQ1lVLVZVZEN6bDJsVDNnOXZnX3U0U2tIektYbEQwYlNGMGt5QThmSHBRUkNnMUVDdTVYbFppaFIzSlhFMzg0eThqM3RBQ3Rvam1Ga3Nsb3F4Nk1QaVItRmxNMFQzWGViaElaNGlkZ2ZnUEI",
-false,
-"2026-12-08 23:34"
-],
-[
-"Wall Street Journal",
-"U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
-"https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
-false,
-"2026-12-08 22:46"
-],
-[
-"AP News",
-"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+"ANSA",
+"Dario Amodei di Anthropic è la Persona dell'Anno di Time",
+"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_82aacb86-9a9f-48e4-acdf-bad56307c2e3.html",
 true,
-"2026-12-08 21:56"
+"2026-12-10 13:33"
 ],
 [
-"The Guardian",
-"Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-"https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+"Il Post",
+"Dario Amodei è la persona dell’anno di Time",
+"https://news.google.com/rss/articles/CBMickFVX3lxTFBjX1pzTXRlWC1LR01GUnBUZ1VJTDA3UlVtNUlhb3FHdnVYTkp1UzdvOVZXa3BZVjN0VnFvazZxOFdJNnVvSnNydEhNbE1qWElrbGhUOWs2c1BJcDNtREd0UjcwRm1zSnFOdktUM3duUjRDZw",
 true,
-"2026-12-08 20:05"
+"2026-12-10 13:27"
 ],
 [
-"New York Times",
-"Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-"https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+"Sky TG24",
+"Dario Amodei di Anthropic è la Persona dell'Anno 2026 secondo il Time",
+"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanF2RTRCUkttejVqSUVLQkI1V2hONkViS1Y3R1NEYWZZaGJITFlzRmc3SFVYZXpFUXNkbEM1OUpsa2VNV0g4QVd4Qk9wcUl0SzN6ZWJfTWNOdmlkRF8tSWRONE1MbllPVXB6RFl3dWZXbWR1VjNlSTFoR3F4bmV1SUdLbjBfRmpL",
 false,
-"2026-12-08 20:01"
+"2026-12-10 12:59"
 ],
 [
-"Financial Times",
-"US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
-"https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
-false,
-"2026-12-08 18:42"
-],
-[
-"TechCrunch",
-"US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+"DDay.it",
+"Anthropic, Dario Amodei ha ammesso di aver approvato il download di libri pirata",
+"https://www.dday.it/redazione/59807/anthropic-dario-amodei-ha-ammesso-di-aver-approvato-il-download-di-libri-pirata",
 true,
-"2026-12-08 17:00"
-],
-[
-"NBC News",
-"Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-"https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVRkZXlTa2hub1FBeHZTbGpya25KcGJDQjVzWlRUSTA2aUYxUUE3a2ZJeVpJSU5FRC1ja09ZZmVCMVhKYXhhY2tDdWpSazZfaTcwMmk1Z2JMemRwV2w4cGdpQm53RFRjcXRfQ0trSnlweU5pTEh1a0duSnN2X0U2RU9CUEI5MlJmUU1tNFAxOGpNXzZOS0lLTzVrVVUyMzNTcm5KOTVzT01xVmhqMmViT0dZdlNhekctSThkUg",
-false,
-"2026-12-08 16:59"
-],
-[
-"CNBC",
-"Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-"https://news.google.com/rss/articles/CBMicEFVX3lxTE1qNG5wS3gydk9sWHlJampoX3RDNnlDVEJZUF9pLUZfeHBXdkdsTFM2bVJkUlpOSGEwTFJnTE15U0dVbXVPWWJnakdHenVLQWpFeEhnTnBqcVB3bkN2Q2JXbS11b1h3TTVkOXI1ejhTQi3SAXZBVV95cUxQMDA1U3poZmhfTzZtcUtkOHNRWVlPWWNQLW5GdVdBMmVqTGJ2ejFyNUUwc2p5czFqcmlEMHk0VzdFUktLR3UyRHRGdHBmaEVHX2RoMDVrNzEzLThhTmNhUEhvc2pRdFJCRnpmMnpyNXRQZFlsV2FB?oc=5",
-true,
-"2026-12-08 16:28"
-],
-[
-"Axios",
-"Nvidia's secret deal with China",
-"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ja0QyVTlXT1FKZy0wOFdKRUlvZjRmUlZyZGE5QkM5aWgzMklqU045TFBlSHlpUFlWZ20tNjVPR3hGeUhHVk1neWRleURoNUlETlhNaDhYN1k1SkRQZVJTSDFxRVBiYnVDU2RValVWNkJoVzNHWmFKZUhR?oc=5",
-true,
-"2026-12-08 15:50"
-],
-[
-"Reuters",
-"Takeaways from Nvidia lawyer's testimony on China chip sales",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5",
-false,
-"2026-12-08 15:40"
+"2026-12-10 11:24"
 ]
 ],
-"picco": 10,
-"picco_ora": "2026-12-08 18:28"
+"picco": 9,
+"picco_ora": "2026-12-10 16:29"
 }
 ]
 }
