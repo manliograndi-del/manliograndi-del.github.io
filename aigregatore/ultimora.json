@@ -1,15 +1,50 @@
 {
-"ora": "2026-12-10 21:45",
+"ora": "2026-12-10 22:45",
 "notizie": [
 {
 "t": "Time nomina Dario Amodei persona dell'anno 2026",
 "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_82aacb86-9a9f-48e4-acdf-bad56307c2e3.html",
 "gratis": true,
 "it": true,
-"primo": "2026-12-10 11:24",
-"n2": 4,
-"n6": 9,
+"primo": "2026-12-10 16:56",
+"n2": 1,
+"n6": 5,
 "ar": [
+[
+"Analytics Insight",
+"Anthropic's Dario Amodei Gets TIME's Person of the Year",
+"https://www.analyticsinsight.net/news/anthropics-dario-amodei-gets-times-person-of-the-year",
+true,
+"2026-12-10 22:00"
+],
+[
+"RaiNews",
+"Dario Amodei, ceo di Anthropic, 'persona dell'anno' 2026 per Time",
+"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0pzXzFkZVNTUElscExVSGpwVXliTmdlTWkyTF85Z3VVWS1RMEtHTk5jcTJNV2N5WFVBR0xldkhQNUNoWnVGVnB5YVZJamdXWmd4NjdINGJRUUM3WTBOQTZMWV9aNGNiaE9MeDA4dk9aMlJNSnFWX0pBWVFCaFhkUHkzTzBXNFZ4MXp3eVBkZFJSMENMZnF0ZE5YU2hPWkdhNHhuQldpY3dLTTZLX1o5TU41TXprLTJQbk1OMlRYMks4TWNzZ0QxSGJLSC1qNGlN0gHWAUFVX3lxTE1OMTI5R3pEQ3FoZHlxaFllTzRVV0tfQy1hZkRYZmpCMjY0eFNBSlIwbnU2ZVNJc2ZhOXpqNzY1TU9hMGxHNkZtSWdIWnJZdXMxWE5talhTcU9QeEkycGM2QjJpQmxNTFpfbmNSSThmNS1SSVNpVFM5MmJaQ1FROEM1NVpzdTFPdU1ZUHFGNkdnZThQTXNGM1I1cEtVTUFDV3Ftb2lLQjAyRUQ2Q002S1VOeHVPWDdtUmVYVmNVTkVQa3R2NWZ3REppZU5WbE1tZTE3bFhlelE",
+false,
+"2026-12-10 19:12"
+],
+[
+"CNBC",
+"Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+"https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWktM0J0ZnZqT0V2UmhadDFaRHpWMW1iUkJLMHFEREN5bEVha3pHNW0yUE54bXFXT0RfcVBWQzZPMUNORGJzeGM2eHV1WkhqLXkzb1FYS3NTM0pnTDJxVWtNOXFKOVJXdG5EX1diang5M2kyLXNTd3k0X2xpMGNjcG90RjVFYU1ZUnNVT2x30gGTAUFVX3lxTE1qQnQ5US1XSHltb3lNSVpROW9lV0J2RldYb3R4cDlxejZIdXh2YjlVOTB2UkhtbXo1SlRGUG9ZeGxaTDVnbko2bld3X251Z2xhT1FEY29sWDdJaV81RTRoa1BuUkIzNUllMFRDSTFVb1ZBS2F6OWI0b0IzQ09LZk00MmVGSDM3cG80NXdNdzVKdVJISQ?oc=5",
+true,
+"2026-12-10 18:16"
+],
+[
+"The Guardian",
+"Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+"https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+true,
+"2026-12-10 17:32"
+],
+[
+"Corriere della Sera",
+"Dario Amodei persona dell'anno per «Time»: chi è il fondatore di Anthropic",
+"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeUkzVXFjdFJ5bmEzZHgwUWN5d1BJZkR0Q3l4eDJ5WmxiaU5fb0NVQS1sZ0ZvS2lYN1NYWG44VFBkYWcxNkNfMk5sU2RlYzA4UUh2WEhPZFcwaDdOZlZYMjZ3cTFnbGhxY0RPc0hGTHBBeXRScmxQbGNhckJ0N055akdXOGJGS3ZrNEtBZi1NbWVJWGE3c3dRQzRMQkgxRnBKR2NOT0Eya0ZVSjRnWkwzT0J2VVZEUTJmVGw1Zy1jT1RUSWd1VnRJcU9CTXFjelREeUNpOGE1NWZmT09wa3dZRElkTE4wR0FESVpVamItS0R1cWtOYlI2ak4xYWxzMHZXX01JeldqTVpKMW1nVDY2UlRlQ0JFejRMOF93YUpRanNJVjFiRWhFetIBrgJBVV95cUxQbXA3aDJ1cXpWSFJDMVZXcFQwM3F4V3l5LXlROEc2NzhIU2R1ZDVoYzl6aEpuWlZUSmE5Vnh4Q2pReTNCZXJKNjZvU2ZSQUliSl9wVUx1NlZiWnQxSVI0QWs2SV8xVWdYRVZLSF82Y0w2YlhBLUxjMHJ0aS1rSm10ZXRTNjhUbUZYbmlzbFJWc29BbFJQX2N4S1ZQNk5fRmhXR3pHTUZlNTNiMDBrcHF6VFc4dDBLeERoNFpzTVJKaTM2Mll0REZBT1pjQWNwZ09NS1JNdEV4NFY5RHQyejNDQW5HTnIyYWVHTWFwVTZnYWN4d21HLW83UTA4dlMwZ2JtUGMzNkw3ZW1NaUZLLVlDWi1fc2dpRGpUb3hETDZ3b3pEakpLSlFBZk1vSktSdw?oc=5",
+false,
+"2026-12-10 16:56"
+],
 [
 "The Hill",
 "Anthropic CEO named Time person of the year",
@@ -23,13 +58,6 @@ false,
 "https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
 false,
 "2026-12-10 15:05"
-],
-[
-"Corriere della Sera",
-"Dario Amodei, il fondatore dell'azienda di intelligenza artificiale Anthropic, è la persona dell'anno per «Time»",
-"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeUkzVXFjdFJ5bmEzZHgwUWN5d1BJZkR0Q3l4eDJ5WmxiaU5fb0NVQS1sZ0ZvS2lYN1NYWG44VFBkYWcxNkNfMk5sU2RlYzA4UUh2WEhPZFcwaDdOZlZYMjZ3cTFnbGhxY0RPc0hGTHBBeXRScmxQbGNhckJ0N055akdXOGJGS3ZrNEtBZi1NbWVJWGE3c3dRQzRMQkgxRnBKR2NOT0Eya0ZVSjRnWkwzT0J2VVZEUTJmVGw1Zy1jT1RUSWd1VnRJcU9CTXFjelREeUNpOGE1NWZmT09wa3dZRElkTE4wR0FESVpVamItS0R1cWtOYlI2ak4xYWxzMHZXX01JeldqTVpKMW1nVDY2UlRlQ0JFejRMOF93YUpRanNJVjFiRWhFetIBrgJBVV95cUxQbXA3aDJ1cXpWSFJDMVZXcFQwM3F4V3l5LXlROEc2NzhIU2R1ZDVoYzl6aEpuWlZUSmE5Vnh4Q2pReTNCZXJKNjZvU2ZSQUliSl9wVUx1NlZiWnQxSVI0QWs2SV8xVWdYRVZLSF82Y0w2YlhBLUxjMHJ0aS1rSm10ZXRTNjhUbUZYbmlzbFJWc29BbFJQX2N4S1ZQNk5fRmhXR3pHTUZlNTNiMDBrcHF6VFc4dDBLeERoNFpzTVJKaTM2Mll0REZBT1pjQWNwZ09NS1JNdEV4NFY5RHQyejNDQW5HTnIyYWVHTWFwVTZnYWN4d21HLW83UTA4dlMwZ2JtUGMzNkw3ZW1NaUZLLVlDWi1fc2dpRGpUb3hETDZ3b3pEakpLSlFBZk1vSktSdw?oc=5",
-false,
-"2026-12-10 14:57"
 ],
 [
 "la Repubblica",
