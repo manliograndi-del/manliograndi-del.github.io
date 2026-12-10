@@ -1,0 +1,35 @@
+name: AIgregatore classifiche dei modelli
+# Ogni ora (Manlio, 10/12/2026) aggiorna aigregatore/classifiche.json: l'uso dei modelli su OpenRouter (Data API ufficiale, licenza CC BY 4.0,
+# chiave nel segreto OPENROUTER_API_KEY) e i voti delle persone su LM Arena (file ufficiali su Hugging Face, CC BY 4.0).
+# Nessuna intelligenza artificiale, nessun token. Il programma sta in .github/classifiche/.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/classifiche/**", ".github/workflows/classifiche.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: classifiche
+  cancel-in-progress: false
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pandas pyarrow
+      - name: Scarica e scrive classifiche.json
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          git config user.name manliograndi-del
+          git config user.email manliograndi-del@users.noreply.github.com
+          python3 .github/classifiche/classifiche.py aigregatore/classifiche.json
+          git add aigregatore/classifiche.json
+          if ! git diff --cached --quiet; then
+            git commit -q -m "AIgregatore: classifiche dei modelli"
+            for i in 1 2 3 4; do git push -q origin HEAD:main && break; sleep $((i*5)); git pull -q --rebase origin main; done
+          fi

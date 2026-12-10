@@ -29,6 +29,6 @@
     testa.addEventListener('click', function () { apri(corpo.hidden); });
     chiudi.addEventListener('click', function () { apri(false); testa.focus(); });
     box.appendChild(testa); box.appendChild(corpo); d.appendChild(box);
-    var barra = document.querySelector('.barra'); barra.parentNode.insertBefore(d, barra.nextSibling);
+    var barra = document.querySelector('.clfb') || document.querySelector('.barra'); barra.parentNode.insertBefore(d, barra.nextSibling);   // sotto la barra delle classifiche, se c'è
   }).catch(function () {});
 })();

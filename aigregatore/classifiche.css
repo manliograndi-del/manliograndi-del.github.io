@@ -1,0 +1,55 @@
+/* AIgregatore · le classifiche dei modelli (Manlio 10/12): la barra chiara che scorre sotto il menù nero e la finestra grande
+   che si apre con un clic. Le scrive classifiche.js da classifiche.json (aggiornato ogni ora da .github/classifiche/ nel repo del sito).
+   Tutti i nomi cominciano per «clf» per non toccare il resto del sito. */
+.clfb{display:flex;align-items:stretch;width:100%;margin:0;padding:0;background:var(--paper,#FFFCF2);color:var(--ink);border:0;border-bottom:2.5px solid var(--ink);cursor:pointer;text-align:left;overflow:hidden;font:inherit;min-height:38px}
+.clfb:empty{display:none}
+.clfb:focus-visible{outline:3px solid var(--tomato);outline-offset:-3px}
+.clfb .clf-et{flex:none;display:flex;align-items:center;gap:7px;background:var(--lime);border-right:2.5px solid var(--ink);padding:9px 14px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;white-space:nowrap}
+.clfb .clf-fin{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center}
+.clfb .clf-giro{display:flex;flex:none;animation:clfgiro 90s linear infinite;padding-left:14px}
+.clfb:hover .clf-giro,.clfb:focus-visible .clf-giro{animation-play-state:paused}
+.clfb .clf-v{flex:none;display:flex;align-items:baseline;gap:8px;padding:0 22px 0 0;white-space:nowrap;font-family:var(--sans);font-size:14.5px}
+.clfb .clf-v b{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:3px 8px;border-radius:99px}
+.clfb .clf-v em{font-style:normal;font-family:var(--serif);font-weight:700}
+.clfb .clf-v small{font-family:var(--mono);font-size:11.5px;color:var(--ink2,#4b463d)}
+.clfb .clf-v::after{content:"●";font-size:7px;color:var(--tomato);margin-left:14px;align-self:center}
+@keyframes clfgiro{to{transform:translateX(-50%)}}
+.clfv{position:fixed;inset:0;z-index:1000;background:rgba(21,18,14,.55);display:none;padding:max(10px,2vh) 10px;overflow:auto;overscroll-behavior:contain}
+.clfv.su{display:block}
+.clfv .clf-box{max-width:1080px;margin:0 auto;background:var(--paper,#FFFCF2);color:var(--ink);border:2.5px solid var(--ink);border-radius:34px;box-shadow:7px 7px 0 var(--ink);overflow:hidden;font-family:var(--sans)}
+.clfv .clf-testa{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:2.5px solid var(--ink);background:var(--lime)}
+.clfv .clf-testa h2{margin:0;flex:1;font-family:var(--serif);font-weight:900;font-size:clamp(21px,3.2vw,30px);line-height:1.1;text-wrap:balance;letter-spacing:0}
+.clfv .clf-chiudi{flex:none;background:var(--ink);color:var(--cream);border:0;border-radius:99px;padding:10px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.clfv .clf-corpo{display:grid;grid-template-columns:230px minmax(0,1fr)}
+.clfv .clf-menu{border-right:2.5px solid var(--ink);padding:14px 12px 18px;background:var(--cream)}
+.clfv .clf-menu h3{margin:14px 8px 6px;font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2,#4b463d)}
+.clfv .clf-menu h3:first-child{margin-top:2px}
+.clfv .clf-menu h3 small{display:block;font-size:10px;letter-spacing:.05em;text-transform:none;margin-top:2px}
+.clfv .clf-menu button{display:block;width:100%;text-align:left;background:none;color:var(--ink);border:2px solid transparent;border-radius:99px;padding:8px 13px;font-family:var(--sans);font-size:15px;cursor:pointer;white-space:nowrap}
+.clfv .clf-menu button:hover{border-color:var(--ink)}
+.clfv .clf-menu button[aria-current=true]{background:var(--ink);color:var(--cream);font-weight:600}
+.clfv button:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+.clfv .clf-vista{padding:18px 22px 20px;min-width:0}
+.clfv .clf-vista h4{margin:0 0 4px;font-family:var(--serif);font-weight:800;font-size:24px}
+.clfv .clf-sp{margin:0 0 12px;font-size:14.5px;line-height:1.45;color:var(--ink2,#4b463d);max-width:62ch}
+.clfv .clf-sotto{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
+.clfv .clf-sotto button{background:var(--paper,#FFFCF2);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:6px 13px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+.clfv .clf-sotto button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.clfv table{width:100%;border-collapse:collapse;font-size:15px}
+.clfv th{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2,#4b463d);text-align:left;padding:6px 8px;border-bottom:2px solid var(--ink)}
+.clfv td{padding:8px;border-bottom:1px solid rgba(21,18,14,.2);vertical-align:middle}
+.clfv td.p{font-family:var(--serif);font-weight:800;font-size:17px;width:2.2em}
+.clfv tr:nth-child(-n+3) td.p{color:var(--tomato)}
+.clfv td.m b{font-weight:600}.clfv td.m span{display:block;font-family:var(--mono);font-size:11.5px;color:var(--ink2,#4b463d);margin-top:1px}
+.clfv td.s{width:36%}.clfv td.s div{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.clfv td.s i{flex:1;height:10px;border-radius:99px;background:rgba(21,18,14,.1);overflow:hidden}
+.clfv td.s i u{display:block;height:100%;background:var(--ink);border-radius:99px}
+.clfv td.n,.clfv th.n{text-align:right;font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clfv .clf-fonte{margin:14px 0 0;font-family:var(--mono);font-size:11.5px;line-height:1.5;color:var(--ink2,#4b463d)}
+.clfv .clf-fonte a{color:inherit}
+@media (max-width:760px){.clfv .clf-corpo{grid-template-columns:minmax(0,1fr)}
+ .clfv .clf-menu{border-right:0;border-bottom:2.5px solid var(--ink);display:flex;gap:4px;overflow-x:auto;padding:10px;align-items:center}
+ .clfv .clf-menu h3{flex:none;margin:0 4px 0 8px;white-space:nowrap}.clfv .clf-menu h3 small{display:none}.clfv .clf-menu button{flex:none;width:auto}
+ .clfv .clf-vista{padding:14px 12px 16px}.clfv .clf-box{border-radius:24px}.clfv td.s{width:30%}.clfv td.s i{display:none}.clfv th.n,.clfv td.n{display:none}
+ .clfb .clf-et span{display:none}}
+@media (prefers-reduced-motion:reduce){.clfb .clf-giro{animation:none}.clfb .clf-fin{overflow-x:auto}}
