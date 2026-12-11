@@ -6,7 +6,8 @@
    Il file lo aggiorna ogni ora il lavoro gratuito .github/classifiche/ nel repo del sito. Se manca, la barra non compare.
    La riga «Fonte: …» sotto ogni tabella è un obbligo della licenza CC BY 4.0 delle due fonti: non toglierla. */
 (function () {
-  var barra = document.querySelector('.barra'); if (!window.fetch || !barra) return;
+  // solo sulla prima pagina (Manlio 11/12: nelle altre pagine «fa solo confusione»)
+  var barra = document.querySelector('.barra'); if (!window.fetch || !barra || !/(\/|index\.html)$/.test(location.pathname)) return;
   function E(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   var b = E('button', 'clfb'); b.type = 'button'; b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-label', 'Apri le classifiche dei modelli');
   barra.parentNode.insertBefore(b, barra.nextSibling);   // subito, vuota: così la striscia Ultim'ora si mette sotto di lei
