@@ -53,3 +53,5 @@
  .clfv .clf-vista{padding:14px 12px 16px}.clfv .clf-box{border-radius:24px}.clfv td.s{width:30%}.clfv td.s i{display:none}.clfv th.n,.clfv td.n{display:none}
  .clfb .clf-et span{display:none}}
 @media (prefers-reduced-motion:reduce){.clfb .clf-giro{animation:none}.clfb .clf-fin{overflow-x:auto}}
+/* solo nella Home vera (Manlio 11/12): sparisce nelle viste Modelli e Temi e quando è scelto un modello o un tema */
+body.m-mod .clfb,body.m-tem .clfb,body:has(#r-mod [aria-pressed="true"],#r-tem [aria-pressed="true"]) .clfb{display:none}
