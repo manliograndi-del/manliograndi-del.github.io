@@ -16,11 +16,13 @@
     grok:       ['Grok', 'https://grok.com/', 'https://x.ai/news',                      'https://docs.x.ai/developers/release-notes'],
     deepseek:   ['DeepSeek', 'https://chat.deepseek.com/', 'https://api-docs.deepseek.com/updates/', '']
   };
+  window.UFFICIALI = U;   // li usa anche il sottomenù dei prodotti (app.js, 11/12)
   var menu = document.getElementById('r-mod');
   if (!menu || !window.MutationObserver) return;
   function a(href, testo, cls, tit) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' title="' + tit + '" href="' + href + '" target="_blank" rel="noopener">' + testo + ' <span aria-hidden="true">↗</span></a>'; }
   function metti() {
     var p = menu.querySelector('[data-fk="a"][aria-pressed="true"]'), sigla = p && p.getAttribute('data-fv'), c = menu.querySelector('.uff');
+    if (document.getElementById('sotto')) { if (c) c.parentNode.removeChild(c); return; }   // col sottomenù i link stanno nella sua fila (Manlio 11/12)
     if (c && c.getAttribute('data-per') === sigla && c.previousElementSibling === p.parentNode) return;
     if (c) c.parentNode.removeChild(c);
     var x = sigla && U[sigla];

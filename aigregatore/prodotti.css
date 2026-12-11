@@ -1,0 +1,18 @@
+/* la fila delle sottovoci dei prodotti sotto la fila dei modelli (prodotti.js + app.js, Manlio 11/12) */
+.sotto{color:var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;margin:10px 0 2px}
+
+.sotto .sp{background:var(--paper);color:var(--ink);border:2px solid var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;cursor:pointer;white-space:nowrap}
+.sotto .sp b{display:inline-block;min-width:1.5em;margin-left:4px;padding:0 6px;border-radius:99px;background:var(--ink);color:var(--cream);font-size:12px;text-align:center}
+.sotto .sp[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.sotto .sp[aria-pressed="true"] b{background:var(--lime);color:var(--ink)}
+.sotto .sp[aria-pressed="true"]::after{content:" \00d7";font-weight:700}
+.sotto .sp:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.sotto .pl{display:inline-flex;gap:14px;margin-left:10px;font-size:14px;white-space:nowrap}
+.sotto .pl a{color:var(--ink);font-weight:600;text-decoration:none}
+.sotto .pl a:hover{opacity:.6}
+@media(max-width:700px){
+  .sotto{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+  .sotto::-webkit-scrollbar{display:none}
+  .sotto .sp,.sotto .sl,.sotto .pl{flex:none}
+}
+.sotto .sp.tutto[aria-pressed="true"]::after{content:none}

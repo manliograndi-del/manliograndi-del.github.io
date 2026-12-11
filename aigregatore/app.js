@@ -309,6 +309,45 @@
        contate con le sole testate di quel giorno. In cima le più raccontate, grandi; poi le medie; poi le righe. */
     if (!filtrabile) return;
     var pillole = tutti('[data-fk="a"],[data-fk="c"]');
+    /* sottomenù dei prodotti (Manlio 11/12): PRODOTTI in prodotti.js; filtro ['p', chiave] = notizie del marchio che parlano di quel prodotto */
+    var PR = window.PRODOTTI || {};
+    function prodotto(k) {
+      var m = String(k).split('-')[0], L = PR[m] || []; if (L.length && k === m + '-generali') return [k, 'Generali', /$^/, '', ''];
+      for (var i = 0; i < L.length; i++) if (L[i][0] === k) return L[i]; return null;
+    }
+    function testoDi(x) { if (!x._tx) x._tx = x.t + ' ' + x.ar.map(function (r) { return r[1]; }).join(' '); return x._tx; }
+    function generale(x, m) { return (PR[m] || []).every(function (p) { return !p[2].test(testoDi(x)); }); }   // del marchio ma di nessun prodotto
+    function delProdotto(x, k) {
+      var m = k.split('-')[0]; if (x.a.indexOf(m) < 0) return false;
+      if (k === m + '-generali') return generale(x, m);
+      var p = prodotto(k); return !!p && p[2].test(testoDi(x));
+    }
+    function sottomenu(tipo, chiave) {   // la fila delle sottovoci: solo i prodotti con notizie (nel giorno scelto), col numero
+      var v = document.getElementById('sotto'); if (v) v.parentNode.removeChild(v);
+      var marca = tipo === 'a' ? chiave : tipo === 'p' ? String(chiave).split('-')[0] : '', L = PR[marca];
+      var pill = marca && document.querySelector('#r-mod [data-fk="a"][data-fv="' + marca + '"]'); if (!L || !pill) return;
+      var base = delGiorno().filter(function (x) { return x.a.indexOf(marca) > -1; });
+      var conti = L.map(function (p) { return [p, base.filter(function (x) { return delProdotto(x, p[0]); }).length]; })
+        .filter(function (c) { return c[1] > 0 || (tipo === 'p' && c[0][0] === chiave); }).sort(function (p, q) { return q[1] - p[1]; });
+      if (!conti.length) return;
+      var scelto = tipo === 'p' ? prodotto(chiave) : null;
+      // i link ufficiali subito dopo la sottovoce scelta (Manlio 11/12): con «Tutto» Usa/Blog/Release del marchio (ufficiali.js), con un prodotto la sua pagina e le sue novità
+      function li(u, t) { return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + t + ' <span aria-hidden="true">↗</span></a>' : ''; }
+      var U = (window.UFFICIALI || {})[marca], link = '';
+      if (tipo === 'a' && U) link = li(U[1], 'Usa') + li(U[2], 'Blog') + li(U[3], 'Release');
+      if (scelto) link = li(scelto[3], 'Pagina') + li(scelto[4], 'Novità');
+      link = link ? '<span class="pl">' + link + '</span>' : '';
+      var h = '<div id="sotto" class="sotto"><a class="sp tutto" href="#vista" role="button" data-pr="' + marca + '-tutto" aria-pressed="' + (tipo === 'a') + '">Tutto ' + esc(pill.textContent) + ' <b>' + base.length + '</b></a>' + (tipo === 'a' ? link : '') + conti.map(function (c) {
+        var su = !!scelto && scelto[0] === c[0][0];
+        return '<a class="sp" href="#vista" role="button" data-pr="' + c[0][0] + '" aria-pressed="' + su + '">' + esc(c[0][1]) + ' <b>' + c[1] + '</b></a>' + (su ? link : '');
+      }).join('') + '</div>';
+      pill.parentNode.parentNode.insertAdjacentHTML('beforeend', h);
+    }
+    document.addEventListener('click', function (e) {
+      var p = e.target.closest && e.target.closest('[data-pr]'); if (!p) return; e.preventDefault();
+      var k = p.getAttribute('data-pr'), m = k.split('-')[0];
+      if (/-tutto$/.test(k) || p.getAttribute('aria-pressed') === 'true') mostra('a', m); else mostra('p', k);
+    });
     var F = null, G = null;
     var LARGHEZZE = { 1: ['s8'], 2: ['s7', 's5'], 3: ['s5', 's3', 's4'], 4: ['s7', 's5', 's5', 's7'], 5: ['s5', 's3', 's4', 's6', 's6'] };
     var FORME = ['', 'blob', 'ticket', 'tail', 'blob2'], ROTAZIONI = [-1.4, 2, 1.1, -1.2, 1.5], DISCESE = [0, 36, 8, 0, 28];
@@ -344,7 +383,7 @@
       var o = []; N.forEach(function (x) { var k = testateDelGiorno(x); if (k) { var y = {}; for (var q in x) y[q] = x[q]; y.n = k; o.push(y); } }); return o;
     }
     function scegliNotizie(tipo, chiave) {
-      var L = delGiorno().filter(function (x) { return !tipo ? true : tipo === 'c' ? x.c === chiave : x.a.indexOf(chiave) > -1; });
+      var L = delGiorno().filter(function (x) { return !tipo ? true : tipo === 'c' ? x.c === chiave : tipo === 'p' ? delProdotto(x, chiave) : x.a.indexOf(chiave) > -1; });
       L.sort(function (p, q) { return q.n - p.n || q.d - p.d || p.p - q.p; });
       var perVicenda = {};   // fra le grandi al massimo 2 della stessa vicenda
       var grandi = L.filter(function (x) { if (x.n < 3) return false; if (x.v) { perVicenda[x.v] = (perVicenda[x.v] || 0) + 1; if (perVicenda[x.v] > 2) return false; } return true; }).slice(0, 5);
@@ -362,22 +401,26 @@
       if (S.medie.length) h += '<div class="vmid">' + S.medie.map(media).join('') + '</div>';
       if (S.righe.length) h += '<ol class="vrest">' + S.righe.map(riga).join('') + '</ol>';
       vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista);
-      pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tipo && p.getAttribute('data-fk') === tipo && p.getAttribute('data-fv') === chiave)); });
+      var tp = tipo === 'p' ? 'a' : tipo, ch = tipo === 'p' ? String(chiave).split('-')[0] : chiave;
+      pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tp && p.getAttribute('data-fk') === tp && p.getAttribute('data-fv') === ch)); });
+      sottomenu(tipo, chiave);
       var pezzi = []; if (G !== null) pezzi.push('g=' + (G === 'h' ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
       try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
-      if (scorri !== false) window.scrollTo(0, Math.max(0, vista.getBoundingClientRect().top + window.pageYOffset - 150));
+      if (scorri !== false) { var br = document.querySelector('.barra'); window.scrollTo(0, Math.max(0, vista.getBoundingClientRect().top + window.pageYOffset - (br ? br.getBoundingClientRect().bottom : 134) - 24)); }
       segnaGiorno();
     }
     function tornaATutto(scorri) {
       G = null; F = null;
       vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
+      sottomenu('', '');
       try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
     }
     function ridisegna(scorri) { if (G === null && !F) tornaATutto(scorri); else mostra(F ? F[0] : '', F ? F[1] : '', scorri); }
     function premiPillola(p) {   // una pillola di modello o di tema accende il suo filtro; se era già accesa lo spegne
+      if (p.getAttribute('aria-pressed') === 'true' && F && F[0] === 'p') { mostra('a', p.getAttribute('data-fv')); return; }   // col prodotto acceso, la pillola del marchio torna a tutto il marchio
       if (p.getAttribute('aria-pressed') === 'true') { F = null; ridisegna(true); }
       else mostra(p.getAttribute('data-fk'), p.getAttribute('data-fv'));
     }
@@ -395,19 +438,19 @@
       giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); },
       applica: function (h) {   // rimette giorno e filtro scritti in un indirizzo (#g=oggi&a=openai): serve al tasto indietro
         var g = null, f = null;
-        (h || '').slice(1).split('&').forEach(function (s) { var m = /^([gac])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') g = m[2]; else f = [m[1], m[2]]; });
+        (h || '').slice(1).split('&').forEach(function (s) { var m = /^([gacp])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') g = m[2]; else f = [m[1], m[2]]; });
         if (!DI_UN_GIORNO) { var g1 = g ? giornoDaTesto(g) : null; G = g1 === undefined ? null : g1; }
-        F = f && document.querySelector('[data-fk="' + f[0] + '"][data-fv="' + f[1] + '"]') ? f : null;
+        F = f && (f[0] === 'p' ? prodotto(f[1]) : document.querySelector('[data-fk="' + f[0] + '"][data-fv="' + f[1] + '"]')) ? f : null;
         ridisegna(false);
       }
     };
 
     /* all'apertura: l'indirizzo può già chiedere un giorno (#g=oggi), un modello (#a=openai) o un tema (#c=mod) */
     var chiesto = null, giornoChiesto = null;
-    (location.hash || '').slice(1).split('&').forEach(function (s) { var m = /^([gac])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') giornoChiesto = m[2]; else chiesto = m; });
+    (location.hash || '').slice(1).split('&').forEach(function (s) { var m = /^([gacp])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') giornoChiesto = m[2]; else chiesto = m; });
     if (giornoChiesto && !DI_UN_GIORNO) { var g0 = giornoDaTesto(giornoChiesto); if (g0 !== undefined) G = g0; }
     var pillola = chiesto && document.querySelector('[data-fk="' + chiesto[1] + '"][data-fv="' + chiesto[2] + '"]');
-    if (pillola) mostra(chiesto[1], chiesto[2]); else if (G !== null) ridisegna(true);
+    if (chiesto && chiesto[1] === 'p' && prodotto(chiesto[2])) mostra('p', chiesto[2]); else if (pillola) mostra(chiesto[1], chiesto[2]); else if (G !== null) ridisegna(true);
   }
   if (window.fetch) fetch(document.body.getAttribute('data-dati') || 'dati.json').then(function (r) { return r.json(); }).then(avvia).catch(function () {});
 
