@@ -1,144 +1,67 @@
 {
-"ora": "2026-12-11 21:01",
+"ora": "2026-12-11 22:01",
 "notizie": [
 {
-"t": "Time nomina Dario Amodei persona dell'anno 2026",
-"u": "https://www.ilpost.it/2026/12/10/dario-amodei-persona-anno-time/",
+"t": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
 "gratis": true,
-"it": true,
-"primo": "2026-12-11 06:34",
+"it": false,
+"primo": "2026-12-11 19:00",
 "n2": 3,
-"n6": 5,
+"n6": 7,
 "ar": [
 [
-"ANSA",
-"PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
-"https://news.google.com/rss/articles/CBMilwJBVV95cUxNM1RhWmFOZFZBN3hHODU2V0twR2dxRC02ek1YSVNVTkpSZ3ZIc3BpNUppM3NOSC0ydWViWkFYZVZaU2tYNlkzdXMxQ0FaRHhkTlZybThRMzl2ajZXamhERHo4RFRZZzRVZThZUEZZUzk5c3R2VjZQZVF2TDdaS3FQcHpkcl9sbVZ5SkNRYUhQbW14aUxTLXE4RFl1aEdCeGZJTTItODlkTk5vcDZtb09NVzhPRGFQOWJsODVsWUNEcl8yMDRMODVqVXZDZjJ2X2VlTjFJRk5mVkhsQWZNN2EyWUo3VmNVc1k3d0h2NWFRdVhvdVVXNkRNcm5PSlRuNkF1Q25ldERYVUxvd1pJMGNUVHF6eUEzZTQ",
-true,
-"2026-12-11 11:59"
-],
-[
-"la Repubblica",
-"Anthropic alza la stima del rischio catastrofico dell'IA e il Ceo critica i leader del tech",
-"https://www.repubblica.it/tecnologia/2026/12/11/news/anthropic_alza_allerta_ia-425787650/?rss",
+"The Verge",
+"OpenAI says GPT-6.3 Astra now natively understands video and audio",
+"https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
 false,
-"2026-12-11 11:17"
+"2026-12-11 21:05"
 ],
 [
-"The Rundown AI",
-"Anthropic's Dario Amodei is TIME's Person of the Year",
-"https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
-true,
-"2026-12-11 11:00"
+"The Decoder",
+"OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+"https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+false,
+"2026-12-11 20:45"
 ],
 [
-"AI4Business",
-"Dario Amodei Persona dell’anno TIME 2026: perché la scelta",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHF2enJGSzcwTG0xdENlU2hRWGlDX1FnN1E2b3ZxRFVxMW5hQ0xxZFA5dVIwMHdoMFBJMHduSC03a2xDTlIyYXhiaklmNjFGeXE0SEctaDNkSnN3NFNCSWctTUUzU1JoVUROcXVZN0RPZlFjOW9yUXVpZkpqZ0w1UW1ZekpFdV93SHRHbUJrRXBVZnExV1h1MW4yNXBBazdFZzY4TDRDeHpSUWczbHFSZ1ZtSEl6amhxYmdhYTBTaHk",
-true,
-"2026-12-11 09:43"
-],
-[
-"AI4Business",
-"Perché Time magazine ha scelto Dario Amodei come “persona dell’anno 2026”",
-"https://www.ai4business.it/intelligenza-artificiale/perche-time-magazine-ha-scelto-dario-amodei-come-persona-dellanno-2026/",
-true,
-"2026-12-11 09:39"
+"Wall Street Journal",
+"OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
+"https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+false,
+"2026-12-11 20:20"
 ],
 [
 "Reuters",
-"Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+"OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
 false,
-"2026-12-11 06:34"
+"2026-12-11 19:50"
 ],
 [
-"Analytics Insight",
-"Anthropic's Dario Amodei Gets TIME's Person of the Year",
-"https://www.analyticsinsight.net/news/anthropics-dario-amodei-gets-times-person-of-the-year",
-true,
-"2026-12-10 22:00"
+"The Information",
+"OpenAI Aims for a Rebound With New Astra Model",
+"https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
+false,
+"2026-12-11 19:04"
 ],
 [
-"RaiNews",
-"Dario Amodei, ceo di Anthropic, 'persona dell'anno' 2026 per Time",
-"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0pzXzFkZVNTUElscExVSGpwVXliTmdlTWkyTF85Z3VVWS1RMEtHTk5jcTJNV2N5WFVBR0xldkhQNUNoWnVGVnB5YVZJamdXWmd4NjdINGJRUUM3WTBOQTZMWV9aNGNiaE9MeDA4dk9aMlJNSnFWX0pBWVFCaFhkUHkzTzBXNFZ4MXp3eVBkZFJSMENMZnF0ZE5YU2hPWkdhNHhuQldpY3dLTTZLX1o5TU41TXprLTJQbk1OMlRYMks4TWNzZ0QxSGJLSC1qNGlN0gHWAUFVX3lxTE1OMTI5R3pEQ3FoZHlxaFllTzRVV0tfQy1hZkRYZmpCMjY0eFNBSlIwbnU2ZVNJc2ZhOXpqNzY1TU9hMGxHNkZtSWdIWnJZdXMxWE5talhTcU9QeEkycGM2QjJpQmxNTFpfbmNSSThmNS1SSVNpVFM5MmJaQ1FROEM1NVpzdTFPdU1ZUHFGNkdnZThQTXNGM1I1cEtVTUFDV3Ftb2lLQjAyRUQ2Q002S1VOeHVPWDdtUmVYVmNVTkVQa3R2NWZ3REppZU5WbE1tZTE3bFhlelE",
+"Bloomberg",
+"OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+"https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
 false,
-"2026-12-10 19:12"
+"2026-12-11 19:00"
 ],
 [
 "CNBC",
-"Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-"https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWktM0J0ZnZqT0V2UmhadDFaRHpWMW1iUkJLMHFEREN5bEVha3pHNW0yUE54bXFXT0RfcVBWQzZPMUNORGJzeGM2eHV1WkhqLXkzb1FYS3NTM0pnTDJxVWtNOXFKOVJXdG5EX1diang5M2kyLXNTd3k0X2xpMGNjcG90RjVFYU1ZUnNVT2x30gGTAUFVX3lxTE1qQnQ5US1XSHltb3lNSVpROW9lV0J2RldYb3R4cDlxejZIdXh2YjlVOTB2UkhtbXo1SlRGUG9ZeGxaTDVnbko2bld3X251Z2xhT1FEY29sWDdJaV81RTRoa1BuUkIzNUllMFRDSTFVb1ZBS2F6OWI0b0IzQ09LZk00MmVGSDM3cG80NXdNdzVKdVJISQ?oc=5",
+"OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
 true,
-"2026-12-10 18:16"
-],
-[
-"The Guardian",
-"Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-"https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-true,
-"2026-12-10 17:32"
-],
-[
-"Corriere della Sera",
-"Dario Amodei persona dell'anno per «Time»: chi è il fondatore di Anthropic",
-"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeUkzVXFjdFJ5bmEzZHgwUWN5d1BJZkR0Q3l4eDJ5WmxiaU5fb0NVQS1sZ0ZvS2lYN1NYWG44VFBkYWcxNkNfMk5sU2RlYzA4UUh2WEhPZFcwaDdOZlZYMjZ3cTFnbGhxY0RPc0hGTHBBeXRScmxQbGNhckJ0N055akdXOGJGS3ZrNEtBZi1NbWVJWGE3c3dRQzRMQkgxRnBKR2NOT0Eya0ZVSjRnWkwzT0J2VVZEUTJmVGw1Zy1jT1RUSWd1VnRJcU9CTXFjelREeUNpOGE1NWZmT09wa3dZRElkTE4wR0FESVpVamItS0R1cWtOYlI2ak4xYWxzMHZXX01JeldqTVpKMW1nVDY2UlRlQ0JFejRMOF93YUpRanNJVjFiRWhFetIBrgJBVV95cUxQbXA3aDJ1cXpWSFJDMVZXcFQwM3F4V3l5LXlROEc2NzhIU2R1ZDVoYzl6aEpuWlZUSmE5Vnh4Q2pReTNCZXJKNjZvU2ZSQUliSl9wVUx1NlZiWnQxSVI0QWs2SV8xVWdYRVZLSF82Y0w2YlhBLUxjMHJ0aS1rSm10ZXRTNjhUbUZYbmlzbFJWc29BbFJQX2N4S1ZQNk5fRmhXR3pHTUZlNTNiMDBrcHF6VFc4dDBLeERoNFpzTVJKaTM2Mll0REZBT1pjQWNwZ09NS1JNdEV4NFY5RHQyejNDQW5HTnIyYWVHTWFwVTZnYWN4d21HLW83UTA4dlMwZ2JtUGMzNkw3ZW1NaUZLLVlDWi1fc2dpRGpUb3hETDZ3b3pEakpLSlFBZk1vSktSdw?oc=5",
-false,
-"2026-12-10 16:56"
-],
-[
-"The Hill",
-"Anthropic CEO named Time person of the year",
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0RKSzdaMHJ0YmhGNUZGZ2lsUVlUSlFzX285SUZxdUtCMlpkek5NQWRvNWt3cGtKLTNsM2YxY2Zwd1RDc29tN2ROMXdPVW95UUJLaFFfVlRmZnFQNFNqMEtiU0FwSlRSNGxpRk9mSjdmc3BONUVvRVB1T3B5ZmJLVjBtT05qT0NYZHQ3V2xRQdIBlAFBVV95cUxOV1lZUmtwT1RWUTItQktEdk4tRktkcVZFRnRBb3N4ZEFQdnd5Z2o0NXMteWRGV2pLSXhKLUdoZWxnV2hDUEgwUERjRi1ITTZsRTM4aW5mN3BzTzUwUlVTVmNubk8zQUxjS3V2d1d3WWQwQWRmY3A1cGJySWZIdjdSdUlWcDRZcHhZcll4OFBTVUhCVnlS",
-false,
-"2026-12-10 15:45"
-],
-[
-"Washington Post",
-"Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-"https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
-false,
-"2026-12-10 15:05"
-],
-[
-"la Repubblica",
-"Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
-"https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
-false,
-"2026-12-10 14:49"
-],
-[
-"ANSA",
-"Dario Amodei di Anthropic è la Persona dell'Anno di Time",
-"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_82aacb86-9a9f-48e4-acdf-bad56307c2e3.html",
-true,
-"2026-12-10 13:33"
-],
-[
-"Il Post",
-"Dario Amodei è la persona dell’anno di Time",
-"https://news.google.com/rss/articles/CBMickFVX3lxTFBjX1pzTXRlWC1LR01GUnBUZ1VJTDA3UlVtNUlhb3FHdnVYTkp1UzdvOVZXa3BZVjN0VnFvazZxOFdJNnVvSnNydEhNbE1qWElrbGhUOWs2c1BJcDNtREd0UjcwRm1zSnFOdktUM3duUjRDZw",
-true,
-"2026-12-10 13:27"
-],
-[
-"Sky TG24",
-"Dario Amodei di Anthropic è la Persona dell'Anno 2026 secondo il Time",
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanF2RTRCUkttejVqSUVLQkI1V2hONkViS1Y3R1NEYWZZaGJITFlzRmc3SFVYZXpFUXNkbEM1OUpsa2VNV0g4QVd4Qk9wcUl0SzN6ZWJfTWNOdmlkRF8tSWRONE1MbllPVXB6RFl3dWZXbWR1VjNlSTFoR3F4bmV1SUdLbjBfRmpL",
-false,
-"2026-12-10 12:59"
-],
-[
-"DDay.it",
-"Anthropic, Dario Amodei ha ammesso di aver approvato il download di libri pirata",
-"https://www.dday.it/redazione/59807/anthropic-dario-amodei-ha-ammesso-di-aver-approvato-il-download-di-libri-pirata",
-true,
-"2026-12-10 11:24"
+"2026-12-11 19:00"
 ]
 ],
-"picco": 9,
-"picco_ora": "2026-12-10 16:29"
+"picco": 7,
+"picco_ora": "2026-12-11 22:01"
 }
 ]
 }
