@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-11 11:30",
+"ora": "2026-12-11 12:30",
 "notizie": [
 {
 "t": "Perché Time magazine ha scelto Dario Amodei come “persona dell’anno 2026”",
@@ -8,8 +8,15 @@
 "it": true,
 "primo": "2026-12-11 06:34",
 "n2": 3,
-"n6": 4,
+"n6": 5,
 "ar": [
+[
+"ANSA",
+"PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
+"https://news.google.com/rss/articles/CBMilwJBVV95cUxNM1RhWmFOZFZBN3hHODU2V0twR2dxRC02ek1YSVNVTkpSZ3ZIc3BpNUppM3NOSC0ydWViWkFYZVZaU2tYNlkzdXMxQ0FaRHhkTlZybThRMzl2ajZXamhERHo4RFRZZzRVZThZUEZZUzk5c3R2VjZQZVF2TDdaS3FQcHpkcl9sbVZ5SkNRYUhQbW14aUxTLXE4RFl1aEdCeGZJTTItODlkTk5vcDZtb09NVzhPRGFQOWJsODVsWUNEcl8yMDRMODVqVXZDZjJ2X2VlTjFJRk5mVkhsQWZNN2EyWUo3VmNVc1k3d0h2NWFRdVhvdVVXNkRNcm5PSlRuNkF1Q25ldERYVUxvd1pJMGNUVHF6eUEzZTQ",
+true,
+"2026-12-11 11:59"
+],
 [
 "la Repubblica",
 "Anthropic alza la stima del rischio catastrofico dell'IA e il Ceo critica i leader del tech",
