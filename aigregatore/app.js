@@ -317,13 +317,25 @@
       var b = art.querySelector('.gn-b'), apri = m.hidden;
       m.hidden = !apri; b.setAttribute('aria-expanded', String(apri)); b.textContent = apri ? 'Chiudi' : 'Leggi tutto';
       art.classList.toggle('aperto', apri);
-      if (apri) setTimeout(function () { art.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
+      if (apri && !TEL.matches) setTimeout(function () { art.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
+    }
+    /* sul telefono (Manlio 12/12) la notizia si apre e si chiude al suo posto: nessuno scorrimento automatico,
+       e se sopra si chiude un'altra notizia la pagina viene corretta perché quella toccata resti ferma sullo schermo */
+    var TEL = window.matchMedia('(max-width:700px)');
+    function fermo(art) {
+      if (!TEL.matches) return function () {};
+      var y0 = art.getBoundingClientRect().top;
+      return function () {
+        var y = art.getBoundingClientRect().top, d = y - (y0 < 0 && !art.classList.contains('aperto') ? 0 : y0);
+        if (d) window.scrollTo({ top: window.scrollY + d, behavior: 'instant' });
+      };
     }
     function cambia(art) {   // apre una notizia chiusa, chiude una notizia aperta
+      var resta = fermo(art);
       if (!art.classList.contains('aperto')) TUTTE.forEach(function (b) { if (b !== art && b.classList.contains('aperto')) apriChiudi(b, b.querySelector('.gn-more')); });
       var m = art.querySelector('.gn-more');
-      if (m) apriChiudi(art, m);
-      else carica().then(function (d) { apriChiudi(art, art.querySelector('.gn-more') || dentro(art, d)); });
+      if (m) { apriChiudi(art, m); resta(); }
+      else carica().then(function (d) { apriChiudi(art, art.querySelector('.gn-more') || dentro(art, d)); resta(); });
     }
     /* per il tasto indietro (parte 5a): quali notizie della cima sono aperte, e come rimetterle */
     function aperte() { return TUTTE.map(function (a, i) { return a.classList.contains('aperto') ? i : ''; }).filter(String).join(','); }
