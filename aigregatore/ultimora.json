@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-11 23:01",
+"ora": "2026-12-12 00:01",
 "notizie": [
 {
 "t": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
@@ -7,9 +7,16 @@
 "gratis": true,
 "it": false,
 "primo": "2026-12-11 19:00",
-"n2": 3,
-"n6": 7,
+"n2": 0,
+"n6": 6,
 "ar": [
+[
+"Reuters",
+"OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+false,
+"2026-12-11 21:45"
+],
 [
 "The Verge",
 "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -32,13 +39,6 @@ false,
 "2026-12-11 20:20"
 ],
 [
-"Reuters",
-"OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-false,
-"2026-12-11 19:50"
-],
-[
 "The Information",
 "OpenAI Aims for a Rebound With New Astra Model",
 "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
@@ -46,17 +46,17 @@ false,
 "2026-12-11 19:04"
 ],
 [
-"Bloomberg",
-"OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
-"https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
-false,
-"2026-12-11 19:00"
-],
-[
 "CNBC",
 "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
 true,
+"2026-12-11 19:00"
+],
+[
+"Bloomberg",
+"OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+"https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+false,
 "2026-12-11 19:00"
 ]
 ],
