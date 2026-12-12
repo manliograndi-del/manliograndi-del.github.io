@@ -1,7 +1,0 @@
-/* i link alle pagine ufficiali in fondo alla fila dei modelli (ufficiali.js); Manlio 2/12: niente pillola, solo freccetta */
-#r-mod .pp{align-items:center}
-.uff{display:flex;align-items:center;gap:6px 18px;margin:6px 0 0 10px;font-size:15px;white-space:nowrap}
-.uff a{color:var(--ink);text-decoration:none;font-weight:600}
-.uff a span{font-size:.9em}
-.uff a:hover{opacity:.6}
-.uff a:focus-visible{outline:3px solid var(--lime);outline-offset:2px}

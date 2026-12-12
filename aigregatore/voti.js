@@ -1,8 +1,10 @@
 /* Voti di Manlio (idea 7 di 7, 24/11/2026): «importante / non importante» su ogni notizia.
    Visibile solo su un browser dove si è aperto una volta il sito con #voto-manlio (#voto-esci per spegnere).
    I voti restano nel browser; «Invia» apre GitHub con una segnalazione già scritta: conta solo se la crea l'account di Manlio.
-   Nessuna chiave o segreto nella pagina. Il giro automatico legge le segnalazioni (voti.py). */
+   Nessuna chiave o segreto nella pagina. Il giro automatico legge le segnalazioni (voti.py).
+   Questo file lo carica app.js (parte 8), solo sul browser dove i voti sono accesi. */
 (function(){
+  if(window.aigVoti) return; window.aigVoti=1;   /* una volta sola, anche se una pagina vecchia lo carica per conto suo */
   var K='aig-voto', KV='aig-voti', REPO='https://github.com/manliograndi-del/manliograndi-del.github.io/issues/new';
   function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
   function set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}

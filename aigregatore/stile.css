@@ -13,10 +13,17 @@
     10. la notizia aperta: i suoi articoli e i suoi sviluppi
     11. le pagine del giorno
     12. gli schermi stretti
+    13. aggiunte: la lente nel menù, la fonte originale, i capitoli di una vicenda
+    14. il riassunto AI
+    15. il modello scelto: i link alle pagine ufficiali e la fila dei prodotti
+    16. la striscia Ultim'ora
+    17. le classifiche dei modelli: la barra e la finestra
+    18. la cima «a rivista» della prima pagina
+   La ricerca ha il suo file, cerca.css, che carica solo cerca.html.
 
    Attenzione all'ordine: a parità di «peso» vince la regola scritta dopo. Per questo la notizia aperta (10) sta
-   dopo le nuvolette (5) e dopo l'elenco (9), e gli schermi stretti stanno in fondo. Il riassunto AI ha il suo file,
-   riassunti.css. */
+   dopo le nuvolette (5) e dopo l'elenco (9), e gli schermi stretti (12) stanno dopo tutte le parti
+   che ritoccano. Le parti da 13 a 18 sono nate dopo, ognuna con i suoi schermi stretti: restano in fondo, in quest'ordine. */
 
 /* ---------- 1. la base */
 :root{--cream:#F4EEDC; --paper:#FFFCF2; --ink:#15120E; --ink2:#4b463d;
@@ -86,9 +93,6 @@ h1 em,h2 em,h3 em{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;
 .lg{background:var(--bg);color:var(--fg);text-decoration:none;font-family:var(--mono);font-size:13px;letter-spacing:.07em;text-transform:uppercase;padding:9px 15px;border-radius:99px;cursor:pointer}
 .tendina .lg[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
 .tendina .lg[aria-pressed="true"]::after{content:" \00d7";font-weight:700}
-.tendina.dgr .lg{background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:7px 13px}
-.tendina.dgr .lg[aria-pressed="true"]{background:var(--ink);color:var(--cream);outline:0}
-.tendina.dgr .lg[aria-pressed="true"]::after{content:none}
 
 /* ---------- 4. i pezzi comuni a tutte le notizie */
 /* il foglietto di calendario col giorno d'uscita */
@@ -272,7 +276,7 @@ a.multi{cursor:pointer}
 .more:hover{transform:rotate(-1.5deg)}
 .card:not(.arch):not(.open){padding-bottom:30px}
 .card:not(.arch) .more{margin-right:100px}
-/* il «× chiudi» che galleggia in basso quando una notizia aperta è lunga (app.js, parte 2) */
+/* il «× chiudi» che galleggia in basso quando una notizia aperta è lunga (app.js, parte 5a) */
 .galla{position:fixed;z-index:70;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));font:500 13px var(--mono);letter-spacing:.07em;text-transform:uppercase;background:var(--ink);color:var(--cream);border:2px solid var(--cream);border-radius:99px;padding:12px 22px;cursor:pointer;box-shadow:0 6px 18px rgba(21,18,14,.28)}
 .galla:hover{background:#000}
 .galla:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
@@ -386,6 +390,7 @@ a.multi{cursor:pointer}
   html{scroll-behavior:auto}
 }
 
+/* ---------- 13. aggiunte */
 /* la lente nel menù, a destra (01/12, Manlio): porta a cerca.html */
 .nastro .lente{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--cream);text-decoration:none}
 .nastro .lente svg{width:21px;height:21px}
@@ -408,3 +413,216 @@ a.multi{cursor:pointer}
 .card .cap li{display:flex;gap:8px;align-items:baseline;padding:4px 0;border-top:1px dashed currentColor}
 .card .cap li:last-child{border-bottom:1px dashed currentColor}
 .card .cap time{flex:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;min-width:4.2em}
+
+/* ---------- 14. il riassunto AI */
+/* Riassunto AI (29/11, Manlio): sta in fondo alla nuvoletta e la pagina si rimpagina, come quando si apre la lista degli articoli.
+   Computer: compare passando sopra la nuvoletta; quando la nuvoletta è aperta resta sempre visibile.
+   Telefono: compare al primo tocco, insieme alla lista degli articoli. */
+.rias{display:none;font-family:"DM Sans",system-ui,sans-serif;margin-top:16px;position:relative;z-index:1}
+.rias p{margin:.5rem 0 0;font-size:15px;line-height:1.5;max-width:62ch}
+.rias .rl{margin:0;font:500 11.5px/1.3 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.card.open .rias{display:block}
+@media (hover:hover) and (pointer:fine){
+  .card:hover .rias{display:block}
+}
+@media not ((hover:hover) and (pointer:fine)){
+  .card.rs .rias{display:block}
+}
+/* il disegnino del tema (Manlio, 29/11): quando si vede il riassunto non sparisce e non copre il testo, diventa uno sfondo chiaro dietro le parole */
+.card .ill{transition:opacity .2s}
+.card:has(.rias) .rias{z-index:2}
+.card.open:has(.rias) .ill,.card.rs .ill{display:block;opacity:.16;z-index:0}
+.card.arch.open:has(.rias) .ill,.card.arch.rs .ill{position:absolute;margin:0;right:20px;bottom:18px}
+@media (hover:hover) and (pointer:fine){
+  .card:hover:has(.rias) .ill{opacity:.16}
+  .card.arch:hover:has(.rias) .ill{position:absolute;margin:0;right:20px;bottom:18px}
+}
+/* 6/12: chi ha letto i testi, e il riassunto nelle righe (temi, Modelli, Elenco) con il tasto «Riassunto AI» */
+.rias .rf{font-size:12.5px;opacity:.85;margin-top:.4rem}
+.rias .rf a{color:inherit;text-decoration:underline}
+.rb{font:500 10.5px/1 "DM Mono",monospace;letter-spacing:.05em;text-transform:uppercase;margin-left:8px;padding:3px 7px;border:1px solid currentColor;border-radius:99px;background:transparent;color:inherit;cursor:pointer;opacity:.75;vertical-align:1px}
+.rb:hover,.rb[aria-expanded="true"]{opacity:1}
+.rias.rr{display:block;margin-top:8px}
+.rias.rr p{font-size:14px}
+.rias.rr .rl{font-size:10.5px}
+/* 9/12 (Manlio): la fonte originale (post ufficiale) sotto il riassunto */
+.rias .ro{font-size:13.5px;margin-top:.5rem;padding:6px 10px;border:1.5px solid currentColor;border-radius:14px;max-width:62ch}
+.rias .ro b{font:500 10.5px/1 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
+.rias .ro a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* ---------- 15. il modello scelto: i link alle pagine ufficiali e la fila dei prodotti */
+/* i link alle pagine ufficiali in fondo alla fila dei modelli (app.js, parte 5c); Manlio 2/12: niente pillola, solo freccetta */
+#r-mod .pp{align-items:center}
+.uff{display:flex;align-items:center;gap:6px 18px;margin:6px 0 0 10px;font-size:15px;white-space:nowrap}
+.uff a{color:var(--ink);text-decoration:none;font-weight:600}
+.uff a span{font-size:.9em}
+.uff a:hover{opacity:.6}
+.uff a:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+/* la fila delle sottovoci dei prodotti sotto la fila dei modelli (prodotti.js + app.js, Manlio 11/12) */
+.sotto{color:var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;margin:10px 0 2px}
+
+.sotto .sp{background:var(--paper);color:var(--ink);border:2px solid var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;cursor:pointer;white-space:nowrap}
+.sotto .sp b{display:inline-block;min-width:1.5em;margin-left:4px;padding:0 6px;border-radius:99px;background:var(--ink);color:var(--cream);font-size:12px;text-align:center}
+.sotto .sp[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.sotto .sp[aria-pressed="true"] b{background:var(--lime);color:var(--ink)}
+.sotto .sp[aria-pressed="true"]::after{content:" \00d7";font-weight:700}
+.sotto .sp:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.sotto .pl{display:inline-flex;gap:14px;margin-left:10px;font-size:14px;white-space:nowrap}
+.sotto .pl a{color:var(--ink);font-weight:600;text-decoration:none}
+.sotto .pl a:hover{opacity:.6}
+@media(max-width:700px){
+  .sotto{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+  .sotto::-webkit-scrollbar{display:none}
+  .sotto .sp,.sotto .pl{flex:none}
+}
+.sotto .sp.tutto[aria-pressed="true"]::after{content:none}
+
+/* ---------- 16. la striscia Ultim'ora */
+/* AIgregatore · la striscia Breaking News (Manlio 9/12): compare solo quando Claude giudica che una notizia grossa
+   è arrivata fra un giro e l'altro e il sito non ce l'ha ancora. La scrive app.js (parte 6) da breaking.json.
+   Un clic la apre sul posto (riassunto + elenco degli articoli), come le nuvolette. */
+.brk{padding:14px max(16px,calc(50vw - 664px)) 0}
+.brk .box{max-width:1100px;background:var(--tomato);color:var(--ink);border:2.5px solid var(--ink);border-radius:36px 60px 36px 60px;
+  transform:rotate(-.5deg);box-shadow:5px 5px 0 var(--ink);transition:transform .15s}
+.brk.aperta .box{transform:none;border-radius:30px 50px 30px 50px}
+.brk .testa{display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;padding:10px 12px 10px 14px;border-radius:inherit}
+.brk .testa:focus-visible,.brk .chiudi:focus-visible,.brk .lista a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.brk .box:hover{transform:rotate(0) translateY(-2px)}
+.brk .et{flex:none;background:var(--ink);color:var(--lime);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 11px;border-radius:99px;white-space:nowrap}
+.brk .et::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-right:7px;vertical-align:1px;animation:brk 1.4s infinite}
+.brk .tt{flex:1;min-width:0;font-family:var(--serif);font-weight:700;font-size:clamp(17px,2.1vw,23px);line-height:1.15;text-wrap:balance}
+.brk .nn{flex:none;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--ink);color:var(--cream);text-align:center;
+  font-family:var(--serif);font-weight:800;font-size:24px;line-height:.9}
+.brk .nn small{display:block;font-family:var(--mono);font-weight:400;font-size:9px;letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.brk .corpo{padding:2px 22px 18px}
+.brk .lab{margin:4px 0 4px;font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+.brk .rr{margin:0 0 12px;font-family:var(--sans);font-size:16px;line-height:1.5;max-width:70ch}
+.brk .lista{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.brk .lista li{display:flex;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid rgba(21,18,14,.35)}
+.brk .ts{flex:none;width:9.5em;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.brk .lista a{color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.35;text-decoration:underline;text-underline-offset:2px}
+.brk .chiudi{margin-top:12px;background:var(--ink);color:var(--cream);border:0;border-radius:99px;padding:9px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+@keyframes brk{50%{opacity:.25}}
+@media (max-width:600px){.brk .testa{flex-wrap:wrap;gap:8px 10px}.brk .box{border-radius:28px 50px 28px 50px}.brk .tt{flex-basis:100%;order:3}
+  .brk .nn{width:50px;height:50px;font-size:19px;margin-left:auto}.brk .corpo{padding:2px 14px 16px}.brk .lista li{flex-direction:column;gap:2px}.brk .ts{width:auto}}
+@media (prefers-reduced-motion:reduce){.brk .et::before{animation:none}.brk .box{transition:none}}
+
+/* ---------- 17. le classifiche dei modelli: la barra e la finestra */
+/* AIgregatore · le classifiche dei modelli (Manlio 10/12): la barra chiara che scorre sotto il menù nero e la finestra grande
+   che si apre con un clic. Le scrive app.js (parte 6) da classifiche.json (aggiornato ogni ora da .github/classifiche/ nel repo del sito).
+   Tutti i nomi cominciano per «clf» per non toccare il resto del sito. */
+.clfb{display:flex;align-items:stretch;width:100%;margin:0;padding:0;background:var(--paper,#FFFCF2);color:var(--ink);border:0;border-bottom:2.5px solid var(--ink);cursor:pointer;text-align:left;overflow:hidden;font:inherit;min-height:38px}
+.clfb:focus-visible{outline:3px solid var(--tomato);outline-offset:-3px}
+.clfb .clf-et{flex:none;display:flex;align-items:center;gap:7px;background:var(--lime);border-right:2.5px solid var(--ink);padding:9px 14px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;white-space:nowrap}
+.clfb .clf-fin{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center}
+.clfb .clf-giro{display:flex;flex:none;animation:clfgiro 90s linear infinite;padding-left:14px}
+.clfb:hover .clf-giro,.clfb:focus-visible .clf-giro{animation-play-state:paused}
+.clfb .clf-v{flex:none;display:flex;align-items:baseline;gap:8px;padding:0 22px 0 0;white-space:nowrap;font-family:var(--sans);font-size:14.5px}
+.clfb .clf-v b{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--cream);padding:3px 8px;border-radius:99px}
+.clfb .clf-v em{font-style:normal;font-family:var(--serif);font-weight:700}
+.clfb .clf-v small{font-family:var(--mono);font-size:11.5px;color:var(--ink2,#4b463d)}
+.clfb .clf-v::after{content:"●";font-size:7px;color:var(--tomato);margin-left:14px;align-self:center}
+@keyframes clfgiro{to{transform:translateX(-50%)}}
+.clfv{position:fixed;inset:0;z-index:1000;background:rgba(21,18,14,.55);display:none;padding:max(10px,2vh) 10px;overflow:auto;overscroll-behavior:contain}
+.clfv.su{display:block}
+.clfv .clf-box{max-width:1080px;margin:0 auto;background:var(--paper,#FFFCF2);color:var(--ink);border:2.5px solid var(--ink);border-radius:34px;box-shadow:7px 7px 0 var(--ink);overflow:hidden;font-family:var(--sans)}
+.clfv .clf-testa{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:2.5px solid var(--ink);background:var(--lime)}
+.clfv .clf-testa h2{margin:0;flex:1;font-family:var(--serif);font-weight:900;font-size:clamp(21px,3.2vw,30px);line-height:1.1;text-wrap:balance;letter-spacing:0}
+.clfv .clf-chiudi{flex:none;background:var(--ink);color:var(--cream);border:0;border-radius:99px;padding:10px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.clfv .clf-corpo{display:grid;grid-template-columns:230px minmax(0,1fr)}
+.clfv .clf-menu{border-right:2.5px solid var(--ink);padding:14px 12px 18px;background:var(--cream)}
+.clfv .clf-menu h3{margin:14px 8px 6px;font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2,#4b463d)}
+.clfv .clf-menu h3:first-child{margin-top:2px}
+.clfv .clf-menu h3 small{display:block;font-size:10px;letter-spacing:.05em;text-transform:none;margin-top:2px}
+.clfv .clf-menu button{display:block;width:100%;text-align:left;background:none;color:var(--ink);border:2px solid transparent;border-radius:99px;padding:8px 13px;font-family:var(--sans);font-size:15px;cursor:pointer;white-space:nowrap}
+.clfv .clf-menu button:hover{border-color:var(--ink)}
+.clfv .clf-menu button[aria-current=true]{background:var(--ink);color:var(--cream);font-weight:600}
+.clfv button:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+.clfv .clf-vista{padding:18px 22px 20px;min-width:0}
+.clfv .clf-vista h4{margin:0 0 4px;font-family:var(--serif);font-weight:800;font-size:24px}
+.clfv .clf-sp{margin:0 0 12px;font-size:14.5px;line-height:1.45;color:var(--ink2,#4b463d);max-width:62ch}
+.clfv .clf-sotto{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
+.clfv .clf-sotto button{background:var(--paper,#FFFCF2);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:6px 13px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+.clfv .clf-sotto button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.clfv table{width:100%;border-collapse:collapse;font-size:15px}
+.clfv th{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2,#4b463d);text-align:left;padding:6px 8px;border-bottom:2px solid var(--ink)}
+.clfv td{padding:8px;border-bottom:1px solid rgba(21,18,14,.2);vertical-align:middle}
+.clfv td.p{font-family:var(--serif);font-weight:800;font-size:17px;width:2.2em}
+.clfv tr:nth-child(-n+3) td.p{color:var(--tomato)}
+.clfv td.m b{font-weight:600}.clfv td.m span{display:block;font-family:var(--mono);font-size:11.5px;color:var(--ink2,#4b463d);margin-top:1px}
+.clfv td.s{width:36%}.clfv td.s div{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.clfv td.s i{flex:1;height:10px;border-radius:99px;background:rgba(21,18,14,.1);overflow:hidden}
+.clfv td.s i u{display:block;height:100%;background:var(--ink);border-radius:99px}
+.clfv td.n,.clfv th.n{text-align:right;font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clfv .clf-fonte{margin:14px 0 0;font-family:var(--mono);font-size:11.5px;line-height:1.5;color:var(--ink2,#4b463d)}
+.clfv .clf-fonte a{color:inherit}
+@media (max-width:760px){.clfv .clf-corpo{grid-template-columns:minmax(0,1fr)}
+ .clfv .clf-menu{border-right:0;border-bottom:2.5px solid var(--ink);display:flex;gap:4px;overflow-x:auto;padding:10px;align-items:center}
+ .clfv .clf-menu h3{flex:none;margin:0 4px 0 8px;white-space:nowrap}.clfv .clf-menu h3 small{display:none}.clfv .clf-menu button{flex:none;width:auto}
+ .clfv .clf-vista{padding:14px 12px 16px}.clfv .clf-box{border-radius:24px}.clfv td.s{width:30%}.clfv td.s i{display:none}.clfv th.n,.clfv td.n{display:none}
+ .clfb .clf-et span{display:none}}
+@media (prefers-reduced-motion:reduce){.clfb .clf-giro{animation:none}.clfb .clf-fin{overflow-x:auto}}
+/* solo nella Home vera (Manlio 11/12): sparisce nelle viste Modelli e Temi e quando è scelto un modello o un tema */
+body.m-mod .clfb,body.m-tem .clfb,body:has(#r-mod [aria-pressed="true"],#r-tem [aria-pressed="true"]) .clfb{display:none}
+
+/* ---------- 18. la cima «a rivista» della prima pagina */
+/* Cima «a rivista» (Manlio 12/12): la scrive pagine.py (Pagina.cima), la muove app.js (parte 3) */
+.gn{background:var(--paper);border-radius:28px;padding:clamp(18px,3.2vw,44px);margin:22px 0 10px;box-shadow:0 1px 0 rgba(21,18,14,.08)}
+body.m-mod .gn,body.m-tem .gn{display:none}
+/* le notizie già in cima non si ripetono sotto; nelle pagine d'insieme di Modelli e Temi invece si vedono */
+body:not(.m-mod):not(.m-tem) .gn-via{display:none!important}
+.gn[hidden]{display:none}
+/* nelle file di tre si legge una frase sola; la seconda compare quando la notizia si apre */
+.gn-card .gn-d span{display:none}
+.gn-card.aperto .gn-d span{display:inline}
+.gn .gf{fill:var(--bg)}
+.gn .c-aff .gf{fill:var(--ink)}
+.gn [class*="c-"]{--i1:var(--ink);--i2:var(--paper);--i3:var(--paper)}
+.gn .c-aff{--i1:var(--lime);--i2:var(--cream);--i3:var(--pink)}
+.gn-img{display:block;position:relative;overflow:hidden;border-radius:14px;aspect-ratio:8/5;background:var(--bg)}
+.gn-img img,.gn-img svg,.gn-img video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.gn-img:hover img,.gn-img:hover svg,.gn-img:hover video{transform:scale(1.03)}
+.gn-k{font-family:var(--sans);font-size:14px;color:var(--ink2);margin:0 0 10px}
+.gn-k span{font-weight:700;color:var(--ink)}
+.gn h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0 0 12px;font-variation-settings:"SOFT" 50,"opsz" 96}
+.gn h2 a{color:var(--ink);text-decoration:none}
+.gn h2 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.gn-d,.gn-r{font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--ink);margin:0 0 14px;max-width:62ch}
+.gn-b{font-family:var(--sans);font-weight:700;font-size:15px;background:none;border:0;padding:6px 0;color:var(--ink);cursor:pointer;border-bottom:2px solid var(--ink)}
+.gn-b::after{content:" ↓"}
+.gn-b[aria-expanded="true"]::after{content:" ↑"}
+.gn-b:focus-visible,.gn-img:focus-visible,.gn h2 a:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+.gn-more{margin-top:14px}
+.gn-l{font-family:var(--mono);font-size:13px;color:var(--ink2);margin:10px 0}
+.gn-o{font-family:var(--sans);font-size:15px;margin:0 0 10px}
+.gn-o a,.gn-ar a,.gn-l a{color:var(--ink)}
+.gn-ar{list-style:none;padding:0;margin:6px 0 0;font-family:var(--sans);font-size:15px;line-height:1.4}
+.gn-ar li{padding:8px 0;border-top:1px solid rgba(21,18,14,.14)}
+.gn-ar a{text-decoration:none}
+.gn-ar a:hover{text-decoration:underline}
+.gn-ar b{font-weight:700;margin-right:6px}
+/* la grande: disegno a sinistra, testo a destra */
+.gn-lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center;padding-bottom:clamp(22px,3vw,40px);border-bottom:1px solid rgba(21,18,14,.16)}
+.gn-lead h2{font-size:clamp(30px,3.6vw,50px);line-height:1.05}
+.gn-lead.aperto{align-items:start}
+/* le file di tre: disegno sopra */
+.gn-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);padding:clamp(22px,3vw,36px) 0;border-bottom:1px solid rgba(21,18,14,.16);align-items:start}
+.gn-row:last-child{border-bottom:0;padding-bottom:0}
+.gn-card .gn-img{margin-bottom:16px}
+.gn-card h2{font-size:clamp(22px,1.9vw,27px);line-height:1.15}
+.gn-card .gn-d{font-size:16px}
+@media (max-width:900px){.gn-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){
+  .gn{border-radius:20px;margin-top:12px}
+  .gn-lead{grid-template-columns:minmax(0,1fr);gap:16px}
+  .gn-row{grid-template-columns:minmax(0,1fr);gap:28px}
+  .gn-card{display:block}
+}
+@media (prefers-reduced-motion:reduce){.gn-img img,.gn-img svg,.gn-img video{transition:none}}
+
+.gn-img .gnsopra{position:absolute;inset:0}
+.gn-img video{background:#ccc}
+.card .gn-fig{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:8/5;margin:0 0 12px;background:var(--bg)}
+.card .gn-fig svg,.card .gn-fig video,.card .gn-fig img{display:block;width:100%;height:100%;object-fit:cover}
+.card .gn-fig .gnsopra{position:absolute;inset:0}
