@@ -282,7 +282,7 @@
     function carica() {   // i riassunti e gli articoli: la pagina li ha già chiesti, qui si aspetta che ci siano
       return Promise.all([leggi('riassunti.json'), leggi(FILE_DATI)]).then(function (v) {
         var N = {}; ((v[1] || {}).news || []).forEach(function (x) { N[x.u] = x; });
-        return { R: v[0] || {}, N: N };
+        return { R: v[0] || {}, N: N, D: v[1] || {} };
       });
     }
     function dentro(art, d) {   // il pezzo che si apre: resto del riassunto, fonte originale, articoli
@@ -293,13 +293,23 @@
         if (!fin || t.indexOf(f1) !== 0 || i < 0) p.textContent = t;   // il riassunto è cambiato dopo che la pagina è stata scritta: si mostra intero
         else resto = t.slice(i + fin.length).trim();
         if (resto) h += '<p class="gn-r">' + esc(resto) + '</p>';
-        h += (r.o || []).map(function (q) { return '<p class="gn-o"><b>Fonte originale</b> · <a href="' + esc(q[2]) + '" target="_blank" rel="noopener">' + esc(q[0]) + ': ' + esc(q[1]) + '</a></p>'; }).join('');
-        h += '<p class="gn-l">Riassunto AI da ' + esc(r.n) + ' fonti' + (r.q ? ' · scritto il ' + esc(r.q) : '') + '</p>';
-        if (r.l && r.l.length) h += '<p class="gn-l">Testi letti: ' + r.l.map(function (q) { return '<a href="' + esc(q[1]) + '" target="_blank" rel="noopener">' + esc(q[0]) + '</a>'; }).join(' · ') + '</p>';
+        h += '<p class="gn-l">Riassunto AI da ' + esc(r.n) + ' fonti' + (r.q ? ', scritto il ' + esc(r.q) : '') + (r.l && r.l.length ? ' · i testi letti per scriverlo sono segnati con ✓' : '') + '</p>';
       }
-      var ar = x.ar || [];
-      if (ar.length) h += '<ol class="gn-ar">' + ar.slice(0, 12).map(function (a) { return '<li><a href="' + esc(a[2]) + '" target="_blank" rel="noopener"><b>' + esc(a[0]) + '</b> ' + esc(a[1]) + '</a></li>'; }).join('') + '</ol>' +
-        (ar.length > 12 ? '<p class="gn-l">e altri ' + (ar.length - 12) + ' articoli</p>' : '');
+      var ar = x.ar || [], orig = {}, letti = {};
+      ((r && r.o) || []).forEach(function (q) { orig[q[2]] = 1; });
+      ((r && r.l) || []).forEach(function (q) { letti[q[1]] = 1; letti[q[0]] = letti[q[0]] || 0; });
+      ar = ar.filter(function (a) { return orig[a[2]]; }).concat(ar.filter(function (a) { return !orig[a[2]]; }));
+      ((r && r.o) || []).forEach(function (q) { if (!ar.some(function (a) { return a[2] === q[2]; })) ar.unshift([q[0], q[1], q[2], 0]); });
+      if (ar.length) {
+        var giorno = function (k) { return d.D && d.D.wd && d.D.wd[k] ? d.D.wd[k] + ' ' + d.D.dn[k] : ''; };
+        h += '<section class="gn-fonti"><h3>Le fonti <small>' + ar.length + (ar.length === 1 ? ' articolo' : ' articoli') + '</small></h3><ol>' +
+          ar.slice(0, 30).map(function (a) {
+            var o = orig[a[2]];
+            return '<li' + (o ? ' class="o"' : '') + '><a href="' + esc(a[2]) + '" target="_blank" rel="noopener"><span class="ft">' + esc(a[0]) +
+              (o ? ' <em>fonte originale</em>' : '') + (letti[a[2]] ? ' <i title="letto per il riassunto">✓</i>' : '') + '</span><span class="tt">' + esc(a[1]) + '</span>' +
+              (giorno(a[3]) ? '<span class="dd">' + esc(giorno(a[3])) + '</span>' : '') + '</a></li>';
+          }).join('') + '</ol>' + (ar.length > 30 ? '<p class="gn-l">e altri ' + (ar.length - 30) + ' articoli</p>' : '') + '</section>';
+      }
       var m = document.createElement('div'); m.className = 'gn-more'; m.hidden = true; m.innerHTML = h;
       art.querySelector('.gn-txt').appendChild(m); return m;
     }
@@ -307,8 +317,10 @@
       var b = art.querySelector('.gn-b'), apri = m.hidden;
       m.hidden = !apri; b.setAttribute('aria-expanded', String(apri)); b.textContent = apri ? 'Chiudi' : 'Leggi tutto';
       art.classList.toggle('aperto', apri);
+      if (apri) setTimeout(function () { art.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
     }
     function cambia(art) {   // apre una notizia chiusa, chiude una notizia aperta
+      if (!art.classList.contains('aperto')) TUTTE.forEach(function (b) { if (b !== art && b.classList.contains('aperto')) apriChiudi(b, b.querySelector('.gn-more')); });
       var m = art.querySelector('.gn-more');
       if (m) apriChiudi(art, m);
       else carica().then(function (d) { apriChiudi(art, art.querySelector('.gn-more') || dentro(art, d)); });
@@ -647,13 +659,13 @@
       var larga = LARGHEZZE[quante][i], misura = (larga === 's8' || larga === 's7') ? 'xl' : (larga === 's3' ? 'm' : 'l');
       return '<article class="card c-' + x.c + ' ' + larga + ' ' + FORME[i % 5] + ' ' + misura + '" style="--r:' + ROTAZIONI[i % 5] + 'deg;--y:' + DISCESE[i % 5] + 'px">' +
         '<span class="n" style="--d:' + (58 + Math.min(na, 12) * 6) + 'px"><b>' + na + '</b><i>' + (na === 1 ? 'articolo' : 'articoli') + '</i></span>' +
-        '<div class="when">' + foglietto(x.d) + '<span class="whentxt">' + (G === 'h' && x.h ? 'ultimo articolo<br><strong>' + oreFa(x.h) : 'uscita<br><strong>' + quando(x.d)) + '</strong></span>' + settimana(x.d) + '</div>' +
+        '<div class="when">' + foglietto(x.d) + (G === 'h' && x.h ? '<span class="whentxt ore">ultimo articolo<br><strong>' + oreFa(x.h) : '<span class="whentxt">uscita<br><strong>' + quando(x.d)) + '</strong></span>' + settimana(x.d) + '</div>' +
         '<p class="cat">' + TEMI[x.c] + '</p>' +
         '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p>' +
         '<svg class="ill" viewBox="0 0 96 96" aria-hidden="true"><use href="#i-' + x.c + '"/></svg></article>';
     }
     function media(x, i) {
-      return '<article class="mcard c-' + x.c + '" style="--r:' + [-.7, .6, -.4, .8][i % 4] + 'deg"><div class="mh">' + foglietto(x.d, true) + '<span class="cat">' + TEMI[x.c] + '</span><b class="mn">' + x.n + ' testate</b></div>' +
+      return '<article class="mcard c-' + x.c + '" style="--r:' + [-.7, .6, -.4, .8][i % 4] + 'deg"><div class="mh">' + foglietto(x.d, true) + '<span class="cat">' + TEMI[x.c] + '</span><b class="mn">' + (x.ar.length || 1) + (x.ar.length > 1 ? ' articoli' : ' articolo') + '</b></div>' +
         '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p></article>';
     }
     function riga(x) { return '<li class="ar vr">' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><i class="dot c-' + x.c + '"></i>' + TEMI[x.c] + ' · ' + esc(x.f[0]) + '</span></div></li>'; }
