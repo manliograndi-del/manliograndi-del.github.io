@@ -2,7 +2,12 @@
 """AIgregatore · le classifiche dei modelli (Manlio, 10/12/2026): scrive aigregatore/classifiche.json, che il sito mostra
 nella barra che scorre sotto il menù e nella finestra che si apre con un clic (classifiche.js).
 
-Due fonti, tutte e due con licenza CC BY 4.0 (si possono ripubblicare citando la fonte):
+Le fonti, tutte ripubblicabili citando la fonte:
+- I test (Manlio 13/12/2026: gli indici che riassumono molti benchmark, fatti da chi non vende modelli):
+  · Epoch AI, l'indice ECI: il file ufficiale epoch.ai/data/benchmark_data.zip, licenza CC BY 4.0. Niente chiave.
+  · Artificial Analysis, l'Intelligence Index: arriva dalla Data API di OpenRouter (/benchmarks), con la stessa chiave.
+    NON si legge il sito artificialanalysis.ai: i suoi termini vietano di copiarlo. La riga «Fonte: Artificial Analysis
+    (artificialanalysis.ai) via OpenRouter» è obbligatoria.
 - LM Arena, il voto delle persone: i file ufficiali su Hugging Face (lmarena-ai/leaderboard-dataset). Niente chiave.
   NON si legge il sito arena.ai: i suoi termini vietano di copiarlo in automatico.
 - OpenRouter, l'uso vero: la Data API ufficiale. Serve la chiave nel segreto OPENROUTER_API_KEY (account gratuito, basta così).
@@ -11,13 +16,15 @@ Se una fonte non risponde restano i suoi dati di prima. La chiave non viene mai 
 
 Uso: python3 classifiche.py aigregatore/classifiche.json      (prova senza rete OpenRouter: CLF_PROVA=cartella con i json)
 """
-import collections, io, json, os, sys, urllib.request
+import collections, csv, io, json, os, re, sys, time, urllib.request, zipfile
 
 ORG = {"google": "Google", "openai": "OpenAI", "anthropic": "Anthropic", "meta": "Meta", "xai": "xAI", "x-ai": "xAI", "deepseek": "DeepSeek",
        "alibaba": "Alibaba", "amazon": "Amazon", "mistral": "Mistral", "mistralai": "Mistral", "minimax": "MiniMax", "kling": "Kling",
        "moonshot": "Moonshot", "moonshotai": "Moonshot", "zhipu": "Zhipu", "z-ai": "Z.ai", "z.ai": "Z.ai", "bytedance": "ByteDance",
        "tencent": "Tencent", "microsoft": "Microsoft", "baidu": "Baidu", "microsoft-ai": "Microsoft", "black-forest-labs": "Black Forest Labs",
-       "qwen": "Qwen", "nvidia": "Nvidia", "meta-llama": "Meta"}
+       "qwen": "Qwen", "nvidia": "Nvidia", "meta-llama": "Meta", "google deepmind": "Google", "meta ai": "Meta", "z.ai (zhipu ai)": "Z.ai",
+       "stepfun": "StepFun", "inclusionai": "Inclusion AI", "thinkingmachines": "Thinking Machines", "allenai": "Allen AI", "ibm-granite": "IBM",
+       "kt": "KT", "xiaomi": "Xiaomi", "mistral ai": "Mistral", "prime-intellect": "Prime Intellect"}
 def org(s): return ORG.get(str(s).lower(), str(s).replace("-", " ").title())
 def itd(s): y, m, g = s[:10].split("-"); return "%d/%d/%s" % (int(g), int(m), y)
 def n_it(x, dec=0):
@@ -28,6 +35,63 @@ def scarica(url, chiave=None):
     h = {"User-Agent": "Mozilla/5.0 (AIgregatore)"}
     if chiave: h["Authorization"] = "Bearer " + chiave
     return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60).read()
+
+# ------------------------------------------------------------------ I test: Epoch AI e Artificial Analysis
+def epoch():
+    """L'indice ECI di Epoch AI: un voto unico che riassume decine di benchmark, con il margine di errore."""
+    prova = os.environ.get("CLF_PROVA")
+    z = zipfile.ZipFile(os.path.join(prova, "benchmark_data.zip") if prova else io.BytesIO(scarica("https://epoch.ai/data/benchmark_data.zip")))
+    def tab(nome): return list(csv.DictReader(io.TextIOWrapper(z.open(nome), encoding="utf-8")))
+    mm = sorted([m for m in tab("epoch_capabilities_index/eci_scores.csv") if m.get("eci")], key=lambda m: -float(m["eci"]))
+    if len(mm) < 20: raise ValueError("Epoch AI: tabella troppo corta")
+    quanti = sum(1 for b in tab("benchmark_metadata.csv") if b.get("in_eci") == "True")
+    def riga(m):
+        casa = org(m["Organization"].split(",")[0]); v = float(m["eci"])
+        return [m["Display name"] or m["Model"], casa + (" · uscito il " + itd(m["date"]) if m.get("date") else ""), round(v, 1), n_it(v),
+                n_it(float(m["eci_ci_low"])) + "–" + n_it(float(m["eci_ci_high"]))]
+    viste, una = set(), []
+    for m in mm:
+        c = m["Organization"].split(",")[0]
+        if c not in viste: viste.add(c); una.append(m)
+    aperti = [m for m in mm if m.get("Accessibility group") == "Open weights"]
+    return [{"k": "eci", "n": "Indice Epoch AI", "b": "Test · Epoch AI", "g": "t",
+             "sp": "Un voto unico che riassume %d test diversi, calcolato da Epoch AI, un centro di ricerca senza scopo di lucro: così non sono le aziende a scegliere i test dove vincono. "
+                   "Conta il confronto fra i modelli, non il numero in sé (150 era il livello di GPT-5 nel 2025). «Margine» è la forbice dentro cui sta il voto vero: due modelli con forbici che si toccano sono di fatto alla pari." % quanti,
+             "h": ["Modello", "Indice", "Margine"],
+             "c": [{"n": "Tutti", "r": [riga(m) for m in mm[:15]]}, {"n": "Il migliore di ogni azienda", "r": [riga(m) for m in una[:15]]},
+                   {"n": "Modelli aperti", "r": [riga(m) for m in aperti[:15]]}],
+             "f": "Epoch AI|https://epoch.ai/eci|epoch.ai/eci|, dati letti il " + itd(time.strftime("%Y-%m-%d", time.gmtime())) + ". Licenza CC BY 4.0. Primi 15 di " + n_it(len(mm)) + " modelli misurati. «Modelli aperti»: si possono scaricare."}]
+
+AA_SFORZO = re.compile(r" \((?:(?:Full |Default )?(?:Max|Xhigh|High|Medium|Low|Minimal|Reasoning|Non-reasoning|Fallback|Persistent)(?:, )?)+\)$")
+AA_VISTE = [("intelligence_index", "Generale"), ("finance_and_accounting_index", "Finanza e contabilità"), ("strategy_and_ops_index", "Gestione d'impresa"),
+            ("legal_index", "Legge"), ("healthcare_and_medical_index", "Medicina"), ("engineering_index", "Ingegneria"), ("economics_index", "Economia")]
+def aa():
+    """L'Intelligence Index di Artificial Analysis (dentro c'è anche HLE), dalla Data API di OpenRouter."""
+    prova, chiave = os.environ.get("CLF_PROVA"), os.environ.get("OPENROUTER_API_KEY", "")
+    if prova: d = json.load(open(os.path.join(prova, "aa.json"), encoding="utf-8"))
+    elif not chiave: raise ValueError("manca il segreto OPENROUTER_API_KEY")
+    else: d = json.loads(scarica("https://openrouter.ai/api/v1/benchmarks?source=artificial-analysis&max_results=100", chiave))
+    if "Artificial Analysis" not in (d["meta"].get("citation") or ""): raise ValueError("Artificial Analysis: manca la riga di fonte")
+    def prezzo(x):
+        try: a, b = float(x["pricing"]["prompt"]) * 1e6, float(x["pricing"]["completion"]) * 1e6
+        except (KeyError, TypeError, ValueError): return "–"
+        f = lambda v: re.sub(r",0$", "", n_it(v, 0 if v >= 10 else 2 if v < 1 else 1))
+        return f(a) + " / " + f(b) + " $"
+    cc = []
+    for campo, lab in AA_VISTE:
+        visti, rr = set(), []
+        for x in sorted([x for x in d["data"] if x.get(campo) is not None], key=lambda x: -x[campo]):
+            nome = AA_SFORZO.sub("", x["display_name"])
+            if nome in visti: continue
+            visti.add(nome); rr.append([nome, org(x["model_permaslug"].split("/")[0]), x[campo], n_it(x[campo]), prezzo(x)])
+        if len(rr) >= 5: cc.append({"n": lab, "r": rr[:15]})
+    if not cc or cc[0]["n"] != "Generale": raise ValueError("Artificial Analysis: manca l'indice generale")
+    return [{"k": "aa", "n": "Indice Artificial Analysis", "b": "Test · Artificial Analysis", "g": "t", "z": 1,
+             "sp": "Un voto da 0 a 100 su nove prove che Artificial Analysis, una società indipendente, fa girare da sé su ogni modello: lavoro d'ufficio, programmazione, scienza e cultura generale. "
+                   "Dentro c'è anche HLE, «l'ultimo esame dell'umanità». Le altre pillole ripesano le prove secondo quello che serve in quel mestiere. "
+                   "Il prezzo è quello su OpenRouter, in dollari per un milione di token letti / scritti.",
+             "h": ["Modello", "Indice", "Prezzo"], "c": cc,
+             "f": "Artificial Analysis|https://artificialanalysis.ai|artificialanalysis.ai|, via OpenRouter (openrouter.ai/rankings), dati del " + itd(d["meta"]["as_of"]) + ". Per ogni modello conta l'impostazione migliore. Primi 15 modelli."}]
 
 # ------------------------------------------------------------------ LM Arena
 SEZ = [("text", "Testo", [("overall", "Generale"), ("coding", "Programmare"), ("creative_writing", "Scrivere"), ("math", "Matematica"),
@@ -69,7 +133,9 @@ CT = {"Classification": "Classificare e etichettare", "Data Extraction": "Estrar
       "Memory Extraction": "Ricordare informazioni", "Research & Reports": "Ricerche e rapporti", "Frontend & UI": "Interfacce e siti",
       "Web Search": "Cercare sul web", "Finance & Trading": "Finanza", "Math": "Matematica"}
 MC = {"general": "uso generale", "data": "dati", "agent": "agenti", "code": "programmazione"}
-AVV = "Attenzione: conta solo chi passa da OpenRouter, soprattutto programmatori e chi guarda al prezzo. Non è l'uso nel mondo."
+# Manlio 13/12/2026: va detto bene e all'inizio che è solo chi usa OpenRouter, non l'uso nel mondo. Il sito lo mostra in un riquadro sopra la spiegazione ("a").
+AVV = ("Attenzione: questi sono solo i dati di chi passa da OpenRouter, un servizio usato soprattutto da programmatori e da chi vuole spendere meno. "
+       "Non è l'uso dell'AI nel mondo: chi usa ChatGPT, Gemini o Claude dalla loro app qui non compare.")
 
 def openrouter():
     prova, chiave = os.environ.get("CLF_PROVA"), os.environ.get("OPENROUTER_API_KEY", "")
@@ -103,43 +169,43 @@ def openrouter():
             mod, casa = nome(s); rr.append([mod, casa, v, n_it(v / 1e9), n_it(100 * v / tot, 1) + "%"])
         return rr
     FO = "OpenRouter|https://openrouter.ai/rankings|openrouter.ai/rankings|, dati del " + asof + ". Licenza CC BY 4.0. "
-    out = [{"k": "usati", "n": "I più usati", "g": "u", "z": 1, "p": 1,
+    out = [{"k": "usati", "n": "I più usati", "b": "OpenRouter · I più usati", "a": AVV, "g": "u", "z": 1, "p": 1,
             "sp": "Quali modelli lavorano di più su OpenRouter, contando i token (i pezzetti di testo letti e scritti).",
             "h": ["Modello", "Token (miliardi)", "Quota"],
             "c": [{"n": "Ieri", "r": vista(somma(giorni[-1:]))}, {"n": "7 giorni", "r": vista(somma(giorni[-7:]))}, {"n": "30 giorni", "r": vista(somma(giorni))}],
-            "f": FO + AVV}]
+            "f": FO}]
     a, b = somma(giorni[-7:]), somma(giorni[-14:-7]); cres = []
     for s, v in a.items():
         if s != "other" and v > b.get(s, 0): cres.append((v - b.get(s, 0), s, b.get(s, 0)))
     cres.sort(reverse=True); rr = []
     for dv, s, p in cres[:15]:
         mod, casa = nome(s); rr.append([mod, casa, dv, "+" + n_it(dv / 1e9), ("+" + n_it(100 * dv / p) + "%") if p else "nuovo"])
-    if rr: out.append({"k": "crescita", "n": "Chi sale", "g": "u", "z": 1,
+    if rr: out.append({"k": "crescita", "n": "Chi sale", "b": "OpenRouter · Chi sale", "a": AVV, "g": "u", "z": 1,
                        "sp": "I modelli che sono cresciuti di più negli ultimi 7 giorni rispetto ai 7 precedenti.",
                        "h": ["Modello", "Token in più (miliardi)", "Crescita"], "c": [{"n": "7 giorni", "r": rr}],
-                       "f": FO + "Calcolo nostro sui dati giornalieri. " + AVV})
+                       "f": FO + "Calcolo nostro sui dati giornalieri."})
     case = collections.Counter()
     for s, v in a.items():
         if s != "other": case[nome(s)[1]] += v
     tot = sum(a.values()) or 1
-    out.append({"k": "case", "n": "Per azienda", "g": "u", "z": 1,
+    out.append({"k": "case", "n": "Per azienda", "b": "OpenRouter · Per azienda", "a": AVV, "g": "u", "z": 1,
                 "sp": "Quanta parte del lavoro va ai modelli di ogni azienda, negli ultimi 7 giorni (solo i 50 modelli più usati di ogni giorno).",
                 "h": ["Azienda", "Token (miliardi)", "Quota"],
                 "c": [{"n": "7 giorni", "r": [[c, "", v, n_it(v / 1e9), n_it(100 * v / tot, 1) + "%"] for c, v in case.most_common(12)]}],
-                "f": FO + "Somma nostra per azienda. " + AVV})
+                "f": FO + "Somma nostra per azienda."})
     def app(p): return [[x["app_name"], "", int(x["total_tokens"]), n_it(int(x["total_tokens"]) / 1e9), n_it(x["total_requests"] / 1e6, 1)] for x in J(p)["data"][:15]]
-    out.append({"k": "app", "n": "Le app più usate", "g": "u", "z": 1,
+    out.append({"k": "app", "n": "Le app più usate", "b": "OpenRouter · Le app più usate", "a": AVV, "g": "u", "z": 1,
                 "sp": "I programmi che consumano più AI passando da OpenRouter negli ultimi 30 giorni. Quasi tutti servono a scrivere codice o a far lavorare agenti.",
                 "h": ["App", "Token (miliardi)", "Richieste (milioni)"],
                 "c": [{"n": "Più usate", "r": app("datasets/app-rankings?sort=popular&limit=30")}, {"n": "In crescita", "r": app("datasets/app-rankings?sort=trending&limit=30")}],
-                "f": FO + AVV})
+                "f": FO})
     c = J("classifications/task")["data"]
-    out.append({"k": "compiti", "n": "Per fare cosa", "g": "u", "z": 1,
+    out.append({"k": "compiti", "n": "Per fare cosa", "b": "OpenRouter · Per fare cosa", "a": AVV, "g": "u", "z": 1,
                 "sp": "Per quali lavori viene usata l'AI su OpenRouter, negli ultimi %d giorni. La prima cifra conta le richieste, la seconda quanto testo hanno mosso." % c["window_days"],
                 "h": ["Compito", "Richieste", "Token"],
                 "c": [{"n": "Tutti", "r": [[CT.get(x["display_name"], x["display_name"]), MC.get(x["macro_category"], x["macro_category"]), x["usage_share"],
                                            n_it(100 * x["usage_share"], 1) + "%", n_it(100 * x["token_share"], 1) + "%"] for x in c["classifications"][:15]]}],
-                "f": FO + "Dati a campione. " + AVV})
+                "f": FO + "Dati a campione."})
     return out
 
 if __name__ == "__main__":
@@ -147,10 +213,10 @@ if __name__ == "__main__":
     try: prima = json.load(open(dest, encoding="utf-8"))
     except (OSError, ValueError): prima = []
     tutto = []
-    for gruppo, fa in (("v", arena), ("u", openrouter)):
+    for sua, fa in ((lambda s: s.get("k") == "eci", epoch), (lambda s: s.get("k") == "aa", aa), (lambda s: s.get("g") == "v", arena), (lambda s: s.get("g") == "u", openrouter)):
         try: tutto += fa()
         except Exception as e:   # una fonte che non risponde: restano i suoi dati di prima
-            print("non riuscito (%s): %s" % (fa.__name__, str(e)[:200])); tutto += [s for s in prima if s.get("g") == gruppo]
+            print("non riuscito (%s): %s" % (fa.__name__, str(e)[:200])); tutto += [s for s in prima if sua(s)]
     if not tutto: raise SystemExit("nessun dato")
     with open(dest, "w", encoding="utf-8") as f: json.dump(tutto, f, ensure_ascii=False, separators=(",", ":"))
     print("scritto", dest, len(tutto), "classifiche")
