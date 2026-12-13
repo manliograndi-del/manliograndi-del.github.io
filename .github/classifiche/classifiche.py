@@ -133,7 +133,9 @@ CT = {"Classification": "Classificare e etichettare", "Data Extraction": "Estrar
       "Memory Extraction": "Ricordare informazioni", "Research & Reports": "Ricerche e rapporti", "Frontend & UI": "Interfacce e siti",
       "Web Search": "Cercare sul web", "Finance & Trading": "Finanza", "Math": "Matematica"}
 MC = {"general": "uso generale", "data": "dati", "agent": "agenti", "code": "programmazione"}
-AVV = "Attenzione: conta solo chi passa da OpenRouter, soprattutto programmatori e chi guarda al prezzo. Non è l'uso nel mondo."
+# Manlio 13/12/2026: va detto bene e all'inizio che è solo chi usa OpenRouter, non l'uso nel mondo. Il sito lo mostra in un riquadro sopra la spiegazione ("a").
+AVV = ("Attenzione: questi sono solo i dati di chi passa da OpenRouter, un servizio usato soprattutto da programmatori e da chi vuole spendere meno. "
+       "Non è l'uso dell'AI nel mondo: chi usa ChatGPT, Gemini o Claude dalla loro app qui non compare.")
 
 def openrouter():
     prova, chiave = os.environ.get("CLF_PROVA"), os.environ.get("OPENROUTER_API_KEY", "")
@@ -167,43 +169,43 @@ def openrouter():
             mod, casa = nome(s); rr.append([mod, casa, v, n_it(v / 1e9), n_it(100 * v / tot, 1) + "%"])
         return rr
     FO = "OpenRouter|https://openrouter.ai/rankings|openrouter.ai/rankings|, dati del " + asof + ". Licenza CC BY 4.0. "
-    out = [{"k": "usati", "n": "I più usati", "g": "u", "z": 1, "p": 1,
+    out = [{"k": "usati", "n": "I più usati", "b": "OpenRouter · I più usati", "a": AVV, "g": "u", "z": 1, "p": 1,
             "sp": "Quali modelli lavorano di più su OpenRouter, contando i token (i pezzetti di testo letti e scritti).",
             "h": ["Modello", "Token (miliardi)", "Quota"],
             "c": [{"n": "Ieri", "r": vista(somma(giorni[-1:]))}, {"n": "7 giorni", "r": vista(somma(giorni[-7:]))}, {"n": "30 giorni", "r": vista(somma(giorni))}],
-            "f": FO + AVV}]
+            "f": FO}]
     a, b = somma(giorni[-7:]), somma(giorni[-14:-7]); cres = []
     for s, v in a.items():
         if s != "other" and v > b.get(s, 0): cres.append((v - b.get(s, 0), s, b.get(s, 0)))
     cres.sort(reverse=True); rr = []
     for dv, s, p in cres[:15]:
         mod, casa = nome(s); rr.append([mod, casa, dv, "+" + n_it(dv / 1e9), ("+" + n_it(100 * dv / p) + "%") if p else "nuovo"])
-    if rr: out.append({"k": "crescita", "n": "Chi sale", "g": "u", "z": 1,
+    if rr: out.append({"k": "crescita", "n": "Chi sale", "b": "OpenRouter · Chi sale", "a": AVV, "g": "u", "z": 1,
                        "sp": "I modelli che sono cresciuti di più negli ultimi 7 giorni rispetto ai 7 precedenti.",
                        "h": ["Modello", "Token in più (miliardi)", "Crescita"], "c": [{"n": "7 giorni", "r": rr}],
-                       "f": FO + "Calcolo nostro sui dati giornalieri. " + AVV})
+                       "f": FO + "Calcolo nostro sui dati giornalieri."})
     case = collections.Counter()
     for s, v in a.items():
         if s != "other": case[nome(s)[1]] += v
     tot = sum(a.values()) or 1
-    out.append({"k": "case", "n": "Per azienda", "g": "u", "z": 1,
+    out.append({"k": "case", "n": "Per azienda", "b": "OpenRouter · Per azienda", "a": AVV, "g": "u", "z": 1,
                 "sp": "Quanta parte del lavoro va ai modelli di ogni azienda, negli ultimi 7 giorni (solo i 50 modelli più usati di ogni giorno).",
                 "h": ["Azienda", "Token (miliardi)", "Quota"],
                 "c": [{"n": "7 giorni", "r": [[c, "", v, n_it(v / 1e9), n_it(100 * v / tot, 1) + "%"] for c, v in case.most_common(12)]}],
-                "f": FO + "Somma nostra per azienda. " + AVV})
+                "f": FO + "Somma nostra per azienda."})
     def app(p): return [[x["app_name"], "", int(x["total_tokens"]), n_it(int(x["total_tokens"]) / 1e9), n_it(x["total_requests"] / 1e6, 1)] for x in J(p)["data"][:15]]
-    out.append({"k": "app", "n": "Le app più usate", "g": "u", "z": 1,
+    out.append({"k": "app", "n": "Le app più usate", "b": "OpenRouter · Le app più usate", "a": AVV, "g": "u", "z": 1,
                 "sp": "I programmi che consumano più AI passando da OpenRouter negli ultimi 30 giorni. Quasi tutti servono a scrivere codice o a far lavorare agenti.",
                 "h": ["App", "Token (miliardi)", "Richieste (milioni)"],
                 "c": [{"n": "Più usate", "r": app("datasets/app-rankings?sort=popular&limit=30")}, {"n": "In crescita", "r": app("datasets/app-rankings?sort=trending&limit=30")}],
-                "f": FO + AVV})
+                "f": FO})
     c = J("classifications/task")["data"]
-    out.append({"k": "compiti", "n": "Per fare cosa", "g": "u", "z": 1,
+    out.append({"k": "compiti", "n": "Per fare cosa", "b": "OpenRouter · Per fare cosa", "a": AVV, "g": "u", "z": 1,
                 "sp": "Per quali lavori viene usata l'AI su OpenRouter, negli ultimi %d giorni. La prima cifra conta le richieste, la seconda quanto testo hanno mosso." % c["window_days"],
                 "h": ["Compito", "Richieste", "Token"],
                 "c": [{"n": "Tutti", "r": [[CT.get(x["display_name"], x["display_name"]), MC.get(x["macro_category"], x["macro_category"]), x["usage_share"],
                                            n_it(100 * x["usage_share"], 1) + "%", n_it(100 * x["token_share"], 1) + "%"] for x in c["classifications"][:15]]}],
-                "f": FO + "Dati a campione. " + AVV})
+                "f": FO + "Dati a campione."})
     return out
 
 if __name__ == "__main__":
