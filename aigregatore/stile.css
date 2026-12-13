@@ -834,3 +834,22 @@ html:root .tc+.tc .theme{border-left:0}
 html:root .gn-lead .sk-n b{font-size:64px}
 }
 
+
+/* ---------------------------------------------------------- 20. barra e pillole sul telefono (Manlio 13/12, thread «Migliorare i menu del sito»)
+   niente quadratino del logo, «+» attaccato alla voce, voci distribuite su tutta la riga, pillole su più righe invece di scorrere di lato,
+   meno spazio vuoto fra il menù e le notizie. Il testo «24H» al posto di «24 ore» è in pagine.py (barra). */
+@media (max-width:700px){
+  html:root .nastro{gap:6px}
+  html:root .nastro .logo{display:none}
+  html:root .nastro .scorri{flex:1;justify-content:space-between;overflow:visible}
+  html:root .nastro .scorri a{letter-spacing:.02em;padding:7px 2px;font-size:11.5px}
+  html:root .nastro .apri{word-spacing:-.3em}
+  html:root .nastro .apri i{margin-left:0;width:auto}
+  html:root .og button,html:root .og a{padding:7px 5px;letter-spacing:0;font-size:11px}
+  html:root .tendina{padding-top:6px;padding-bottom:8px}
+  html:root .tendina .pp{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-right:0;gap:6px}
+  html:root .tendina .lg{font-size:11px;padding:6px 8px;letter-spacing:.02em}
+  html:root #page{padding-top:4px}
+  html:root #temi,html:root #modelli,html:root .blk.first{padding-top:6px}
+  html:root #temi .theme{padding-top:10px!important}
+}
