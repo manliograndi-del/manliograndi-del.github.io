@@ -1,0 +1,32 @@
+name: AIgregatore prova benchmark (solo sul ramo di prova)
+# Prova del 13/12/2026 per l'anteprima della scheda «Test»: legge i benchmark dalla Data API ufficiale di OpenRouter
+# (chiave nel segreto OPENROUTER_API_KEY, mai stampata) e salva le risposte sul ramo di prova. Non tocca main né il sito.
+on:
+  push:
+    branches: [claude/project-thread-kfg3xk]
+    paths: [".github/workflows/prova-benchmark.yml"]
+permissions:
+  contents: write
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          d=aigregatore/prova-benchmark; mkdir -p $d
+          g() { curl -sS -G -o "$d/$1.json" -w "$1 %{http_code} %{size_download}\n" -H "Authorization: Bearer $OPENROUTER_API_KEY" "https://openrouter.ai/api/v1/benchmarks" "${@:2}" | tee -a $d/esito.txt; }
+          : > $d/esito.txt
+          g aa --data-urlencode source=artificial-analysis --data-urlencode max_results=100
+          g aa-intelligenza --data-urlencode source=artificial-analysis --data-urlencode task_type=intelligence --data-urlencode max_results=100
+          g openrouter --data-urlencode source=openrouter --data-urlencode max_results=100
+          g hle-ricerca --data-urlencode benchmark_type=search_hle --data-urlencode max_results=100
+          g design --data-urlencode source=design-arena --data-urlencode max_results=100
+          git config user.name manliograndi-del
+          git config user.email manliograndi-del@users.noreply.github.com
+          git add $d
+          git commit -q -m "Prova benchmark: risposte di OpenRouter" || true
+          git push -q origin HEAD:claude/project-thread-kfg3xk
