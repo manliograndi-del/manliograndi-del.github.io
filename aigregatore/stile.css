@@ -853,3 +853,5 @@ html:root .gn-lead .sk-n b{font-size:64px}
   html:root #temi,html:root #modelli,html:root .blk.first{padding-top:6px}
   html:root #temi .theme{padding-top:10px!important}
 }
+/* 13/12 (Manlio): Home, Modelli, Temi, Elenco alla stessa altezza; il «+» più grande allungava le voci con sottomenù e abbassava la barretta */
+.nastro .apri i{line-height:1}
