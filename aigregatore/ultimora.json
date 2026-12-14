@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-14 20:18",
+"ora": "2026-12-14 21:18",
 "notizie": [
 {
 "t": "Google rinnova Gemini con un agente gratuito che lavora per te",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
-"gratis": true,
+"u": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+"gratis": false,
 "it": true,
 "primo": "2026-12-14 17:00",
-"n2": 3,
+"n2": 1,
 "n6": 7,
 "ar": [
+[
+"Analytics Insight",
+"Google Gemini Now Lets You Switch Between Voice & Text Without Ending a Chat",
+"https://www.analyticsinsight.net/news/google-gemini-now-lets-you-switch-between-voice-text-without-ending-a-chat",
+true,
+"2026-12-14 19:45"
+],
 [
 "The Decoder",
 "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
@@ -25,11 +32,18 @@ true,
 "2026-12-14 18:45"
 ],
 [
+"Reuters",
+"Google launches Gemini AI assistant to handle emails and errands",
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
+false,
+"2026-12-14 18:13"
+],
+[
 "CNBC",
 "Google unveils new Gemini AI agent",
 "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTBZVHpDUkNOREd6M1ZlMnFRaWgyNzlmdk5DWHhJOGxfUGNhcFJSYU56bXZqRWhQOEVhc3dXcDB3VUJRYU9uN3RpZW9Hb0dFSkE3R0pUZmJHMkM1dE5tUFVXLXFCWHV5NWxOVUVPZEZDdHk2OGV5VUs1UTF2bDJQS0NFSQ?oc=5",
 true,
-"2026-12-14 17:32"
+"2026-12-14 17:52"
 ],
 [
 "Wired",
@@ -46,13 +60,6 @@ true,
 "2026-12-14 17:00"
 ],
 [
-"Bloomberg",
-"Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-"https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-false,
-"2026-12-14 17:00"
-],
-[
 "Wall Street Journal",
 "Google Unveils Redesigned Personal Agent for Gemini",
 "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
@@ -65,10 +72,17 @@ false,
 "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
 true,
 "2026-12-14 17:00"
+],
+[
+"Bloomberg",
+"Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+"https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+false,
+"2026-12-14 17:00"
 ]
 ],
 "picco": 7,
-"picco_ora": "2026-12-14 19:18"
+"picco_ora": "2026-12-14 21:18"
 }
 ]
 }
