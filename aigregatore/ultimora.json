@@ -1,74 +1,53 @@
 {
-"ora": "2026-12-14 16:18",
+"ora": "2026-12-14 17:18",
 "notizie": [
 {
-"t": "OpenAI lancia GPT-6.3 Astra: capisce audio e video ed è più veloce",
-"u": "https://openai.com/index/introducing-gpt-6-3-astra",
-"gratis": false,
+"t": "Google’s new Gemini agent takes on Muse and Instinct",
+"u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+"gratis": true,
 "it": false,
-"primo": "2026-12-11 20:20",
-"n2": 1,
+"primo": "2026-12-14 17:00",
+"n2": 5,
 "n6": 5,
 "ar": [
 [
-"SiliconANGLE",
-"OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
-"https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+"Wired",
+"Google Takes on Meta’s Muse With Gemini Agent",
+"https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+false,
+"2026-12-14 17:01"
+],
+[
+"TechCrunch",
+"Google’s new Gemini agent takes on Muse and Instinct",
+"https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
 true,
-"2026-12-12 01:31"
-],
-[
-"Reuters",
-"OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-false,
-"2026-12-11 21:45"
-],
-[
-"The Verge",
-"OpenAI says GPT-6.3 Astra now natively understands video and audio",
-"https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-false,
-"2026-12-11 21:05"
-],
-[
-"The Decoder",
-"OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-"https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-false,
-"2026-12-11 20:45"
-],
-[
-"Wall Street Journal",
-"OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
-"https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
-false,
-"2026-12-11 20:20"
-],
-[
-"The Information",
-"OpenAI Aims for a Rebound With New Astra Model",
-"https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
-false,
-"2026-12-11 19:04"
-],
-[
-"CNBC",
-"OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-true,
-"2026-12-11 19:00"
+"2026-12-14 17:00"
 ],
 [
 "Bloomberg",
-"OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
-"https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+"Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+"https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
 false,
-"2026-12-11 19:00"
+"2026-12-14 17:00"
+],
+[
+"Wall Street Journal",
+"Google Unveils Redesigned Personal Agent for Gemini",
+"https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+false,
+"2026-12-14 17:00"
+],
+[
+"CNBC",
+"Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+"https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
+true,
+"2026-12-14 17:00"
 ]
 ],
-"picco": 7,
-"picco_ora": "2026-12-11 22:01"
+"picco": 5,
+"picco_ora": "2026-12-14 17:18"
 }
 ]
 }
