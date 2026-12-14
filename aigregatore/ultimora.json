@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-14 17:18",
+"ora": "2026-12-14 18:18",
 "notizie": [
 {
 "t": "Google’s new Gemini agent takes on Muse and Instinct",
@@ -10,6 +10,13 @@
 "n2": 5,
 "n6": 5,
 "ar": [
+[
+"CNBC",
+"Google unveils new Gemini AI agent",
+"https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTBZVHpDUkNOREd6M1ZlMnFRaWgyNzlmdk5DWHhJOGxfUGNhcFJSYU56bXZqRWhQOEVhc3dXcDB3VUJRYU9uN3RpZW9Hb0dFSkE3R0pUZmJHMkM1dE5tUFVXLXFCWHV5NWxOVUVPZEZDdHk2OGV5VUs1UTF2bDJQS0NFSQ?oc=5",
+true,
+"2026-12-14 17:32"
+],
 [
 "Wired",
 "Google Takes on Meta’s Muse With Gemini Agent",
@@ -47,7 +54,7 @@ true,
 ]
 ],
 "picco": 5,
-"picco_ora": "2026-12-14 17:18"
+"picco_ora": "2026-12-14 18:18"
 }
 ]
 }
