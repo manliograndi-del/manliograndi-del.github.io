@@ -774,11 +774,12 @@
 
   /* Le classifiche dei modelli (Manlio 10/12): la barra che scorre sotto il menù nero e, con un clic, la finestra
      grande per sfogliarle con un menù a sinistra. Legge classifiche.json, un elenco di classifiche:
-     {"k": chiave, "n": nome, "g": "v" (voti, LM Arena) | "u" (uso, OpenRouter), "sp": spiegazione, "h": [3 intestazioni],
+     {"k": chiave, "n": nome, "g": "t" (test: gli indici di Epoch AI e Artificial Analysis, Manlio 13/12) | "v" (voti, LM Arena) | "u" (uso, OpenRouter),
+      "b": etichetta nella barra (se manca: il nome), "a": avviso in un riquadro sopra la spiegazione (Manlio 13/12: OpenRouter non è l'uso nel mondo), "sp": spiegazione, "h": [3 intestazioni],
       "c": [{"n": pillola, "r": [[nome, sotto, valore per la barretta, testo, testo a destra], ...]}], "f": "Fonte|link|testo del link|resto",
       "z": 1 = barretta da zero, "p": 1 = nella barra mostra la seconda pillola}.
      Il file lo aggiorna ogni ora il lavoro gratuito .github/classifiche/ nel repo del sito. Se manca, la barra non compare.
-     La riga «Fonte: …» sotto ogni tabella è un obbligo della licenza CC BY 4.0 delle due fonti: non toglierla.
+     La riga «Fonte: …» sotto ogni tabella è un obbligo delle licenze delle fonti (CC BY 4.0, e la citazione di Artificial Analysis): non toglierla.
      Il posto della barra è già nella pagina: se le classifiche non arrivano, si toglie. */
   function classifiche() {
     var b = barraClassifiche;
@@ -790,10 +791,10 @@
     // la barra: i primi tre di alcune classifiche, due volte di fila per farla girare senza salti
     var et = el('span', 'clf-et'); et.appendChild(el('i', '', '▲')); et.firstChild.style.fontStyle = 'normal'; et.appendChild(el('span', '', 'Classifiche'));
     var fin = el('span', 'clf-fin'), giro = el('span', 'clf-giro'); fin.appendChild(giro); b.appendChild(et); b.appendChild(fin);
-    var ordine = ['usati', 'text', 'crescita', 'webdev', 'app', 'text_to_image', 'text_to_video', 'case', 'search'];
+    var ordine = ['eci', 'usati', 'text', 'aa', 'crescita', 'webdev', 'app', 'text_to_image', 'text_to_video', 'case', 'search'];
     for (var volta = 0; volta < 2; volta++) ordine.forEach(function (k) {
       var s = trova(k); if (!s) return; var u = s.g === 'u', c = s.c[predef(s)];
-      var v = el('span', 'clf-v'); v.setAttribute('data-k', k); v.appendChild(el('b', '', u ? s.n : 'Più votati · ' + s.n));
+      var v = el('span', 'clf-v'); v.setAttribute('data-k', k); v.appendChild(el('b', '', s.b || (u ? s.n : 'Più votati · ' + s.n)));
       c.r.slice(0, 3).forEach(function (x, i) { var p = el('span', '', (i + 1) + '° '); p.appendChild(el('em', '', x[0])); p.appendChild(document.createTextNode(' ')); p.appendChild(el('small', '', u ? x[4] : x[3])); v.appendChild(p); });
       giro.appendChild(v);
     });
@@ -811,7 +812,7 @@
     }
     function fai_menu() {
       menu.textContent = '';
-      [['v', 'I più votati', 'dalle persone · LM Arena'], ['u', 'I più usati', 'dati d\'uso · OpenRouter']].forEach(function (g) {
+      [['t', 'I test', 'indici indipendenti · Epoch AI, Artificial Analysis'], ['v', 'I più votati', 'dalle persone · LM Arena'], ['u', 'I più usati su OpenRouter', 'solo chi passa da OpenRouter · non è l\'uso nel mondo']].forEach(function (g) {
         var q = A.filter(function (s) { return s.g === g[0]; }); if (!q.length) return;
         var h = el('h3', '', g[1]); h.appendChild(el('small', '', g[2])); menu.appendChild(h); q.forEach(function (s) { menu.appendChild(voce(s)); });
       });
@@ -819,7 +820,7 @@
     }
     function fai_vista() {
       var s = trova(sez), c = s.c[sub] || s.c[0]; foglio.textContent = '';
-      foglio.appendChild(el('h4', '', s.n)); foglio.appendChild(el('p', 'clf-sp', s.sp));
+      foglio.appendChild(el('h4', '', s.n)); if (s.a) foglio.appendChild(el('p', 'clf-av', s.a)); foglio.appendChild(el('p', 'clf-sp', s.sp));
       if (s.c.length > 1) { var p = el('div', 'clf-sotto'); s.c.forEach(function (x, i) { var y = el('button', '', x.n); y.type = 'button'; y.setAttribute('aria-pressed', i === sub ? 'true' : 'false'); y.addEventListener('click', function () { sub = i; fai_vista(); }); p.appendChild(y); }); foglio.appendChild(p); }
       var vv = c.r.map(function (r) { return r[2]; }), mx = Math.max.apply(null, vv), ul = Math.min.apply(null, vv), mn = s.z ? 0 : ul - (mx - ul) * .35;
       var t = el('table'), th = el('tr'); [['', 'p'], [s.h[0], 'm'], [s.h[1], 's'], [s.h[2], 'n']].forEach(function (h) { th.appendChild(el('th', h[1], h[0])); });

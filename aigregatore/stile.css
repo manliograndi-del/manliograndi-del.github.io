@@ -542,6 +542,7 @@ a.multi{cursor:pointer}
 .clfv .clf-vista{padding:18px 22px 20px;min-width:0}
 .clfv .clf-vista h4{margin:0 0 4px;font-family:var(--serif);font-weight:800;font-size:24px}
 .clfv .clf-sp{margin:0 0 12px;font-size:14.5px;line-height:1.45;color:var(--ink2,#4b463d);max-width:62ch}
+.clfv .clf-av{margin:2px 0 10px;padding:9px 12px;border-left:4px solid var(--red,var(--tomato));background:rgba(21,18,14,.06);font-size:14.5px;line-height:1.45;max-width:62ch;font-weight:600}
 .clfv .clf-sotto{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
 .clfv .clf-sotto button{background:var(--paper,#FFFCF2);color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:6px 13px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
 .clfv .clf-sotto button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
