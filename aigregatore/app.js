@@ -157,6 +157,7 @@
       if (riga) riga.hidden = !acceso;
     });
     if (linkHome && filtrabile) linkHome.classList.toggle('qui', !m);
+    if (filtri && filtri.rifai) filtri.rifai();   // con 24H: Modelli e Temi aperti mostrano la loro pagina d'insieme con le sole notizie di quelle ore (Manlio 14/12)
     vistaCambiata();
   }
 
@@ -722,7 +723,7 @@
       segnaGiorno();
     }
     function tornaATutto(scorri) {
-      G = null; F = null;
+      rimettiRiquadri(); G = null; F = null;
       vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
       sottomenu('', ''); linkUfficiali();
@@ -731,7 +732,53 @@
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
     }
-    function ridisegna(scorri) { if (G === null && !F) tornaATutto(scorri); else mostra(F ? F[0] : '', F ? F[1] : '', scorri); }
+    /* Modelli o Temi aperti senza pillola, con 24H (o un giorno) scelto: resta la loro pagina d'insieme, e in ogni riquadro
+       vanno le notizie di quelle ore, col loro numero (Manlio 14/12). Le righe scritte dalla pagina si mettono da parte e tornano con «Tutte». */
+    var daParte = [];
+    function chiaveRiquadro(r) {
+      if (/^t-/.test(r.id)) return ['c', r.id.slice(2)];
+      var h = r.querySelector('h3'), t = h ? h.textContent.trim() : '';
+      var p = tutti('#r-mod [data-fk="a"]').filter(function (q) { return q.getAttribute('title') === t; })[0];
+      return p ? ['a', p.getAttribute('data-fv')] : null;
+    }
+    function rimettiRiquadri() {
+      daParte.forEach(function (z) { if (z[1].parentNode) z[1].parentNode.replaceChild(z[0], z[1]); if (z[2]) z[2].textContent = z[3]; });
+      daParte = [];
+      tutti('#temi .bub').forEach(function (b) { b.hidden = false; });
+    }
+    function insieme(scorri) {
+      rimettiRiquadri();
+      tutti('#temi .bub').forEach(function (b) { b.hidden = true; });   // il numero della settimana non vale per 24H
+      var c = document.body.classList, dove = document.getElementById(c.contains('m-mod') ? 'modelli' : 'temi'), L = delGiorno();
+      tutti('section.theme', dove).forEach(function (r) {
+        var k = chiaveRiquadro(r), ol = r.querySelector('ol.rows'); if (!k || !ol) return;
+        var sue = L.filter(function (x) { return k[0] === 'c' ? x.c === k[1] : x.a.indexOf(k[1]) > -1; })
+          .sort(function (p, q) { return q.n - p.n || (q.h || 0) - (p.h || 0) || p.p - q.p; });
+        var quante = ol.children.length || 6, nuova = document.createElement('ol'); nuova.className = ol.className;
+        nuova.innerHTML = sue.length ? sue.slice(0, quante).map(function (x) {
+          var na = Math.max(1, x.ar.filter(nelG).length);
+          return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><b>' + na + (na === 1 ? ' articolo' : ' articoli') + '</b> · ' + esc(x.f[0]) +
+            (G === 'h' && x.h ? ' · <span class="ult">ultimo ' + oreFa(x.h) + '</span>' : '') + '</span></div></li>';
+        }).join('') : '<li class="vvuota">Nessuna notizia ' + (G === 'h' ? 'nelle ultime 24 ore' : nomeGiorno(G)) + '.</li>';
+        var pill = r.querySelector('.lab .pill'), conta = k[0] === 'a' && pill;   // nei Temi il tondino è il numero del tema: resta
+        daParte.push([ol, nuova, conta ? pill : null, conta ? pill.textContent : '']);
+        ol.parentNode.replaceChild(nuova, ol); if (conta) pill.textContent = sue.length;
+        prepara(r);
+      });
+      F = null; vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
+      pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
+      sottomenu('', ''); linkUfficiali();
+      try { history.replaceState(history.state, '', '#g=' + (G === 'h' ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
+      vistaCambiata();
+      if (scorri) window.scrollTo(0, 0);
+      segnaGiorno();
+    }
+    function inMenu() { var c = document.body.classList; return c.contains('m-mod') || c.contains('m-tem'); }
+    function ridisegna(scorri) {
+      if (G !== null && !F && inMenu()) { insieme(scorri); return; }
+      rimettiRiquadri();
+      if (G === null && !F) tornaATutto(scorri); else mostra(F ? F[0] : '', F ? F[1] : '', scorri);
+    }
     function premiPillola(p) {   // una pillola di modello o di tema accende il suo filtro; se era già accesa lo spegne
       if (p.getAttribute('aria-pressed') === 'true' && F && F[0] === 'p') { mostra('a', p.getAttribute('data-fv')); return; }   // col prodotto acceso, la pillola del marchio torna a tutto il marchio
       if (p.getAttribute('aria-pressed') === 'true') { F = null; ridisegna(true); }
@@ -748,6 +795,7 @@
     tutti('.nastro a[data-s]').forEach(function (l) { l.addEventListener('click', function () { if (casa.hidden) tornaATutto(false); }); });
     filtri = {
       premi: premiPillola,
+      rifai: function () { if (G !== null && !F) ridisegna(false); },
       giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); },
       applica: function (h) {   // rimette giorno e filtro scritti in un indirizzo (#g=oggi&a=openai): serve al tasto indietro
         var g = null, f = null;
