@@ -1,15 +1,29 @@
 {
-"ora": "2026-12-14 18:18",
+"ora": "2026-12-14 19:18",
 "notizie": [
 {
-"t": "Google’s new Gemini agent takes on Muse and Instinct",
-"u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+"t": "Google rinnova Gemini con un agente gratuito che lavora per te",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
 "gratis": true,
-"it": false,
+"it": true,
 "primo": "2026-12-14 17:00",
-"n2": 5,
-"n6": 5,
+"n2": 3,
+"n6": 7,
 "ar": [
+[
+"The Decoder",
+"Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+"https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+false,
+"2026-12-14 18:52"
+],
+[
+"Analytics Insight",
+"Google Gemini vs Microsoft Copilot for Business: Features, Productivity, and Integration",
+"https://www.analyticsinsight.net/artificial-intelligence/google-gemini-vs-microsoft-copilot-for-business-features-productivity-and-integration",
+true,
+"2026-12-14 18:45"
+],
 [
 "CNBC",
 "Google unveils new Gemini AI agent",
@@ -53,8 +67,8 @@ true,
 "2026-12-14 17:00"
 ]
 ],
-"picco": 5,
-"picco_ora": "2026-12-14 18:18"
+"picco": 7,
+"picco_ora": "2026-12-14 19:18"
 }
 ]
 }
