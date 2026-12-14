@@ -17,8 +17,8 @@ US,openai,5,openai api,512.433
 US,openai,6,openai ipo,512.433
 US,openai,7,openai dots,512.433
 US,openai,8,openai login,512.433.131
-US,openai,9,openai api key,512.433
-US,openai,10,openai math,512.433.131
+US,openai,9,openai math,512.433.131
+US,openai,10,openai api key,512.433
 US,claude,1,claude,512.433.131
 US,claude,2,claude ai,512.433
 US,claude,3,claude duet,512.433.131
@@ -29,15 +29,15 @@ US,claude,7,claude download,512.433
 US,claude,8,claude ai login,512.433.131
 US,claude,9,claude chrome extension,512.433
 US,claude,10,claude design,512.433
-US,anthropic,1,anthropic,512.433
-US,anthropic,2,anthropic stock,512.433.131
+US,anthropic,1,anthropic stock,512.433.131
+US,anthropic,2,anthropic,512.433
 US,anthropic,3,anthropic ipo,512.433
 US,anthropic,4,anthropic stock price,512.433.131
 US,anthropic,5,anthropic ceo,512.433.131
 US,anthropic,6,anthropic ipo date,512
 US,anthropic,7,anthropic careers,512.433
-US,anthropic,8,anthropic ai,512.433
-US,anthropic,9,anthropic model 7,3
+US,anthropic,8,anthropic model 7,3
+US,anthropic,9,anthropic ai,512.433
 US,anthropic,10,anthropic meaning,512.433
 US,gemini,1,gemini,512.433
 US,gemini,2,gemini ai,512.433.131
@@ -85,8 +85,8 @@ US,meta ai,3,meta ai app,512.433
 US,meta ai,4,meta ai down,512.650.433.131
 US,meta ai,5,meta ai agent,512.433
 US,meta ai,6,meta ai muse,512.433
-US,meta ai,7,meta ai chief mocks mercor,3
-US,meta ai,8,meta ai assistant,512.433
+US,meta ai,7,meta ai assistant,512.433
+US,meta ai,8,meta ai chief mocks mercor,3
 US,meta ai,9,meta ai login,512.433.131
 US,meta ai,10,meta ai video generator,512
 US,nvidia,1,nvidia stock,512.433.131
@@ -204,8 +204,8 @@ IT,chatgpt,2,chatgpt gratis,512.433.131
 IT,chatgpt,3,chatgpt login,512.433.131
 IT,chatgpt,4,chatgpt italiano,512.433.131
 IT,chatgpt,5,chatgpt italiano gratis,512.433.131
-IT,chatgpt,6,chatgpt download,512.433
-IT,chatgpt,7,chatgpt online italiano,512.433.131
+IT,chatgpt,6,chatgpt online italiano,512.433.131
+IT,chatgpt,7,chatgpt download,512.433
 IT,chatgpt,8,chatgpt online,512.433.131
 IT,chatgpt,9,chatgpt app,512.433
 IT,chatgpt,10,chatgpt free,512.433.131
@@ -241,14 +241,14 @@ IT,gemini,9,gemini chat,512.433.131
 IT,gemini,10,gemini studenti,512.433
 IT,intelligenza artificiale,1,intelligenza artificiale,512.433.131
 IT,intelligenza artificiale,2,intelligenza artificiale gratis,512.433.131
-IT,intelligenza artificiale,3,intelligenza artificiale google,512.433
-IT,intelligenza artificiale,4,intelligenza artificiale gratis chatgpt,512
-IT,intelligenza artificiale,5,intelligenza artificiale claude,512
-IT,intelligenza artificiale,6,intelligenza artificiale gpt,512.433.131
-IT,intelligenza artificiale,7,intelligenza artificiale siti,512
-IT,intelligenza artificiale,8,intelligenza artificiale foto,512
-IT,intelligenza artificiale,9,intelligenza artificiale salva uomo da ictus,3
-IT,intelligenza artificiale,10,intelligenza artificiale gratis online,512
+IT,intelligenza artificiale,3,intelligenza artificiale gpt,512.433.131
+IT,intelligenza artificiale,4,intelligenza artificiale google,512.433
+IT,intelligenza artificiale,5,intelligenza artificiale gratis chatgpt,512
+IT,intelligenza artificiale,6,intelligenza artificiale claude,512
+IT,intelligenza artificiale,7,intelligenza artificiale gemini,512.433.131
+IT,intelligenza artificiale,8,intelligenza artificiale siti,512
+IT,intelligenza artificiale,9,intelligenza artificiale foto,512
+IT,intelligenza artificiale,10,intelligenza artificiale salva uomo da ictus,3
 IT,ia,1,ia,512.433.131
 IT,ia,2,iacchite,512.433.131
 IT,ia,3,iacopini davide,512
@@ -256,9 +256,9 @@ IT,ia,4,ian somerhalder,512.433
 IT,ia,5,ia gemini,512.433.131
 IT,ia,6,ian mckellen,512.433
 IT,ia,7,ia gratis,512.433.131
-IT,ia,8,iamcalcio novara,512.650.433.131
-IT,ia,9,ialoclean,512.433
-IT,ia,10,ai mode,512.650.433.131.10
+IT,ia,8,ialoclean,512.433
+IT,ia,9,ai mode,512.650.433.131.10
+IT,ia,10,iacopini,512
 IT,grok,1,grok,512.433.131
 IT,grok,2,grok ai,512.433
 IT,grok,3,grok bot,512.433
@@ -289,7 +289,7 @@ IT,deepseek,7,deepseek chat,512.433.131
 IT,deepseek,8,deepseek v4.1,512
 IT,deepseek,9,deepseek 1214,3
 IT,deepseek,10,deepseek download,512.433
-IT,nvidia,1,nvidia,512.433
+IT,nvidia,1,nvidia,512.433.131
 IT,nvidia,2,nvidia azioni,512.433.131
 IT,nvidia,3,nvidia stock,512.433.131
 IT,nvidia,4,nvidia quotazione,512.433.131
@@ -302,7 +302,7 @@ IT,nvidia,10,nvidia borsa,512.433.131
 IT,meta ai,1,meta ai,512.433.131
 IT,meta ai,2,meta ai glasses,512.433.131
 IT,meta ai,3,meta ai cos'è,512
-IT,meta ai,4,meta ai whatsapp,512.433
+IT,meta ai,4,meta ai whatsapp,512.433.131
 IT,meta ai,5,meta ai gratis,512.433
 IT,meta ai,6,meta ai occhiali,512.433.131
 IT,meta ai,7,meta ai è gratis,512
