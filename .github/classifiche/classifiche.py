@@ -8,9 +8,7 @@ Le fonti, tutte ripubblicabili citando la fonte:
   · Artificial Analysis, l'Intelligence Index: arriva dalla Data API di OpenRouter (/benchmarks), con la stessa chiave.
     NON si legge il sito artificialanalysis.ai: i suoi termini vietano di copiarlo. La riga «Fonte: Artificial Analysis
     (artificialanalysis.ai) via OpenRouter» è obbligatoria.
-  · HLE, «l'ultimo esame dell'umanità» (Manlio 14/12): la classifica ufficiale di Center for AI Safety e Scale AI, come la raccoglie
-    Epoch AI nello stesso file (hle_external.csv). Si aggiorna di rado: l'avviso dice qual è l'ultimo modello provato.
-    Il voto più nuovo (HLE-Diamond di Artificial Analysis) NON si può avere: nella loro API è solo a pagamento («Pro tier only»).
+  · HLE da solo NON c'è: provata una classifica a parte il 14/12, Manlio ha detto «Togli hle». Resta dentro l'indice di Artificial Analysis.
 - Quanti li usano (Manlio 14/12): gli utenti dichiarati dalle aziende, scritti A MANO in utenti.csv accanto a questo programma, ognuno con
   data, fonte e link. Non esiste una misura indipendente dell'uso nel mondo: l'avviso lo dice. Per aggiornare un numero si cambia la riga.
 - LM Arena, il voto delle persone: i file ufficiali su Hugging Face (lmarena-ai/leaderboard-dataset). Niente chiave.
@@ -59,35 +57,13 @@ def epoch():
         c = m["Organization"].split(",")[0]
         if c not in viste: viste.add(c); una.append(m)
     aperti = [m for m in mm if m.get("Accessibility group") == "Open weights"]
-    try: extra = hle(tab)
-    except Exception as e: print("non riuscito (hle): %s" % str(e)[:200]); extra = None   # HLE non deve fermare l'indice
     return [{"k": "eci", "n": "Indice Epoch AI", "b": "Test · Epoch AI", "g": "t",
              "sp": "Un voto unico che riassume %d test diversi, calcolato da Epoch AI, un centro di ricerca senza scopo di lucro: così non sono le aziende a scegliere i test dove vincono. "
                    "Conta il confronto fra i modelli, non il numero in sé (150 era il livello di GPT-5 nel 2025). «Margine» è la forbice dentro cui sta il voto vero: due modelli con forbici che si toccano sono di fatto alla pari." % quanti,
              "h": ["Modello", "Indice", "Margine"],
              "c": [{"n": "Tutti", "r": [riga(m) for m in mm[:15]]}, {"n": "Il migliore di ogni azienda", "r": [riga(m) for m in una[:15]]},
                    {"n": "Modelli aperti", "r": [riga(m) for m in aperti[:15]]}],
-             "f": "Epoch AI|https://epoch.ai/eci|epoch.ai/eci|, dati letti il " + itd(time.strftime("%Y-%m-%d", time.gmtime())) + ". Licenza CC BY 4.0. Primi 15 di " + n_it(len(mm)) + " modelli misurati. «Modelli aperti»: si possono scaricare."}] + ([extra] if extra else [])
-
-def hle(tab):
-    """HLE: la classifica ufficiale, dal file di Epoch AI. Un modello conta una volta sola, con il risultato migliore."""
-    nomi = {m["model_version"]: m for m in tab("model_metadata.csv") if m.get("model_version")}
-    visti, rr = set(), []
-    for x in sorted([x for x in tab("hle_external.csv") if x.get("Accuracy")], key=lambda x: -float(x["Accuracy"])):
-        m = nomi.get(x["Model version"]) or nomi.get(re.sub(r"_[^_]*$", "", x["Model version"])) or {}
-        nome = m.get("model_group") or x["Name"]
-        if nome in visti: continue
-        visti.add(nome); v = 100 * float(x["Accuracy"])
-        rr.append([nome, org(x["Organization"].split(",")[0]), round(v, 1), n_it(v, 1) + "%", itd(x["Release date"]) if x.get("Release date") else "–", x.get("Release date") or ""])
-    if len(rr) < 10: raise ValueError("HLE: tabella troppo corta")
-    ultimo = max(rr, key=lambda r: r[5]); righe = [r[:5] for r in rr[:15]]
-    return {"k": "hle", "n": "HLE, l'ultimo esame", "b": "Test · HLE", "g": "t", "z": 1,
-            "a": "La classifica ufficiale di HLE viene aggiornata di rado: l'ultimo modello provato è %s, uscito il %s. I modelli più nuovi qui mancano ancora." % (ultimo[0], ultimo[4]),
-            "sp": "HLE sta per Humanity's Last Exam, «l'ultimo esame dell'umanità»: 2.500 domande difficilissime scritte da esperti di tante materie, pensate per essere l'ultimo esame "
-                  "di tipo scolastico che abbia senso far fare a un'AI. Il voto è la percentuale di risposte giuste. Una versione più nuova e ripulita (HLE-Diamond) la misura Artificial Analysis, "
-                  "ma il suo voto singolo è a pagamento: sta dentro il loro indice.",
-            "h": ["Modello", "Risposte giuste", "Uscito il"], "c": [{"n": "Tutti", "r": righe}],
-            "f": "Center for AI Safety e Scale AI, classifica ufficiale raccolta da Epoch AI|https://epoch.ai/benchmarks|epoch.ai/benchmarks|, dati letti il " + itd(time.strftime("%Y-%m-%d", time.gmtime())) + ". Licenza CC BY 4.0. Per ogni modello conta il risultato migliore."}
+             "f": "Epoch AI|https://epoch.ai/eci|epoch.ai/eci|, dati letti il " + itd(time.strftime("%Y-%m-%d", time.gmtime())) + ". Licenza CC BY 4.0. Primi 15 di " + n_it(len(mm)) + " modelli misurati. «Modelli aperti»: si possono scaricare."}]
 
 def utenti():
     """Quanti li usano: gli utenti dichiarati dalle aziende, dal file scritto a mano utenti.csv (qui accanto)."""
@@ -253,12 +229,11 @@ if __name__ == "__main__":
     try: prima = json.load(open(dest, encoding="utf-8"))
     except (OSError, ValueError): prima = []
     tutto = []
-    for sua, fa in ((lambda s: s.get("k") in ("eci", "hle"), epoch), (lambda s: s.get("k") == "aa", aa), (lambda s: s.get("g") == "v", arena),
+    for sua, fa in ((lambda s: s.get("k") == "eci", epoch), (lambda s: s.get("k") == "aa", aa), (lambda s: s.get("g") == "v", arena),
                     (lambda s: s.get("g") == "q", utenti), (lambda s: s.get("g") == "u", openrouter)):
         try: tutto += fa()
         except Exception as e:   # una fonte che non risponde: restano i suoi dati di prima
             print("non riuscito (%s): %s" % (fa.__name__, str(e)[:200])); tutto += [s for s in prima if sua(s)]
-    tutto.sort(key=lambda s: {"eci": 0, "aa": 1, "hle": 2}.get(s.get("k"), 9))   # i tre test in quest'ordine; il resto resta com'è
     if not tutto: raise SystemExit("nessun dato")
     with open(dest, "w", encoding="utf-8") as f: json.dump(tutto, f, ensure_ascii=False, separators=(",", ":"))
     print("scritto", dest, len(tutto), "classifiche")
