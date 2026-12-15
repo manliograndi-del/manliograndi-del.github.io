@@ -42,21 +42,15 @@
     margin: 0 auto;
     padding: clamp(32px, 7vw, 88px) clamp(18px, 4vw, 40px) 56px;
   }
-  header { margin-bottom: clamp(28px, 5vw, 56px); }
-  h1 {
-    font-family: var(--didone);
-    font-weight: 700;
-    font-size: clamp(2.6rem, 8vw, 5rem);
-    line-height: 1;
-    letter-spacing: -.02em;
-    margin: 0 0 18px;
-  }
-  h1 em { font-style: italic; color: #c8321f; }
-  header p {
-    margin: 0;
-    max-width: 34em;
-    font-size: clamp(1.05rem, 2.2vw, 1.25rem);
-    color: var(--tenue);
+  /* Il titolo resta per chi usa un lettore di schermo, ma non si vede. */
+  .nascosto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 
   .griglia {
@@ -233,10 +227,7 @@
 </head>
 <body>
 <main>
-  <header>
-    <h1>I miei <em>siti</em></h1>
-    <p>Quattro siti fatti per essere usati: la spesa, i bambini, le notizie sull'intelligenza artificiale e il mondo di Claude.</p>
-  </header>
+  <h1 class="nascosto">I miei siti</h1>
 
   <ul class="griglia">
     <li>
