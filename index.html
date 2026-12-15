@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I miei siti</title>
+<meta name="description" content="Quattro siti fatti per essere usati: la spesa a Torino, la settimana dei bambini, le notizie sull'AI e il mondo di Claude.">
+<style>
+  :root {
+    --fondo: #f6f3ee;
+    --testo: #1d1b18;
+    --tenue: #6b655c;
+    --riga: #ddd6ca;
+    --carta: #ffffff;
+    --ombra: 0 1px 2px rgba(40, 30, 10, .06), 0 8px 24px rgba(40, 30, 10, .07);
+    --ombra-su: 0 2px 4px rgba(40, 30, 10, .08), 0 18px 40px rgba(40, 30, 10, .14);
+    --didone: "Bodoni MT", "Bodoni 72", Didot, "Playfair Display", "Times New Roman", serif;
+    --tondo: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #15140f;
+      --testo: #f1ece2;
+      --tenue: #a69f92;
+      --riga: #34312a;
+      --carta: #201e19;
+      --ombra: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
+      --ombra-su: 0 2px 4px rgba(0, 0, 0, .5), 0 18px 40px rgba(0, 0, 0, .55);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--testo);
+    font-family: var(--tondo);
+    line-height: 1.5;
+  }
+  main {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: clamp(32px, 7vw, 88px) clamp(18px, 4vw, 40px) 56px;
+  }
+  header { margin-bottom: clamp(28px, 5vw, 56px); }
+  h1 {
+    font-family: var(--didone);
+    font-weight: 700;
+    font-size: clamp(2.6rem, 8vw, 5rem);
+    line-height: 1;
+    letter-spacing: -.02em;
+    margin: 0 0 18px;
+  }
+  h1 em { font-style: italic; color: #c8321f; }
+  header p {
+    margin: 0;
+    max-width: 34em;
+    font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+    color: var(--tenue);
+  }
+
+  .griglia {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(16px, 3vw, 28px);
+  }
+  @media (max-width: 640px) { .griglia { grid-template-columns: 1fr; } }
+
+  .scheda {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--carta);
+    border-radius: 18px;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: var(--ombra);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .scheda:hover { transform: translateY(-4px); box-shadow: var(--ombra-su); }
+  .scheda:focus-visible { outline: 3px solid #c8321f; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    .scheda { transition: none; }
+    .scheda:hover { transform: none; }
+  }
+
+  /* La copertina di ogni scheda riprende i colori del sito a cui porta. */
+  .copertina {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #1d1b18;
+  }
+  .testo { padding: 18px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+  .testo h2 { margin: 0 0 6px; font-size: 1.25rem; line-height: 1.25; }
+  .testo p { margin: 0 0 16px; color: var(--tenue); }
+  .vai {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--riga);
+    font-size: .92rem;
+    color: var(--tenue);
+  }
+  .vai b { color: var(--testo); font-weight: 600; white-space: nowrap; }
+  .vai span { overflow-wrap: anywhere; }
+  .scheda:hover .vai b { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Spesato */
+  .spesa { background: #fff; gap: 14px; border-bottom: 1px solid #eee; }
+  .spesa svg { width: 22%; max-width: 76px; height: auto; }
+  .spesa strong {
+    font-family: "Arial Narrow", "Roboto Condensed", Impact, var(--tondo);
+    font-stretch: condensed;
+    font-weight: 800;
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    letter-spacing: -.01em;
+  }
+  .spesa strong i { font-style: normal; color: #d0142c; }
+
+  /* La settimana dei bambini */
+  .bimbi { background: #fbe94e; flex-direction: column; }
+  .bimbi::before, .bimbi::after {
+    content: "";
+    position: absolute;
+    border: 5px solid #1d1b18;
+    border-radius: 50%;
+  }
+  .bimbi::before { width: 46%; aspect-ratio: 1; left: -12%; bottom: -34%; background: #3b9eff; }
+  .bimbi::after { width: 40%; aspect-ratio: 1; right: -10%; top: -36%; background: #c266ff; }
+  .bimbi small, .bimbi strong { position: relative; z-index: 1; }
+  .bimbi small { font-weight: 700; font-size: clamp(.8rem, 1.8vw, 1rem); }
+  .bimbi strong {
+    font-family: "Arial Rounded MT Bold", "Nunito", "Trebuchet MS", var(--tondo);
+    font-weight: 900;
+    font-size: clamp(2.4rem, 7vw, 3.8rem);
+    line-height: 1;
+    letter-spacing: -.02em;
+  }
+  .bimbi strong span:nth-child(1) { color: #e8452c; }
+  .bimbi strong span:nth-child(2) { color: #1f7ae0; }
+  .bimbi strong span:nth-child(3) { color: #7a2fd6; }
+  .bimbi strong span:nth-child(4) { color: #10914f; }
+  .bimbi strong span:nth-child(5) { color: #e8452c; }
+  .bimbi strong span:nth-child(6) { color: #1f7ae0; }
+  .bimbi strong span:nth-child(7) { color: #7a2fd6; }
+
+  /* AIgregatore */
+  .aigre {
+    background: #f3f0ea;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 9%;
+  }
+  .aigre .testata {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #1d1b18;
+    font-family: var(--didone);
+    font-weight: 700;
+    font-size: clamp(1.8rem, 5vw, 2.9rem);
+    line-height: 1.1;
+  }
+  .aigre .testata::before {
+    content: "";
+    flex: none;
+    width: .34em;
+    height: .34em;
+    background: #c8321f;
+  }
+  .aigre .conta {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding-top: 10px;
+    font-size: clamp(.7rem, 1.6vw, .85rem);
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #6b655c;
+  }
+  .aigre .conta b {
+    font-family: var(--didone);
+    font-size: 2.6em;
+    line-height: 1;
+    letter-spacing: 0;
+    color: #c8321f;
+  }
+
+  /* Cose di Claude */
+  .claude { background: #f1eadb; flex-direction: column; padding: 0 9%; text-align: center; }
+  .claude .etichetta {
+    align-self: center;
+    margin-bottom: 12px;
+    padding: 3px 9px;
+    background: #c8321f;
+    color: #fff;
+    font-size: clamp(.62rem, 1.4vw, .75rem);
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .claude strong {
+    font-family: var(--didone);
+    font-style: italic;
+    font-weight: 700;
+    font-size: clamp(2rem, 5.6vw, 3.2rem);
+    line-height: 1.05;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #1d1b18;
+    box-shadow: 0 4px 0 #f1eadb, 0 5px 0 #1d1b18;
+  }
+
+  footer {
+    margin-top: clamp(36px, 6vw, 64px);
+    padding-top: 18px;
+    border-top: 1px solid var(--riga);
+    color: var(--tenue);
+    font-size: .92rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>I miei <em>siti</em></h1>
+    <p>Quattro siti fatti per essere usati: la spesa, i bambini, le notizie sull'intelligenza artificiale e il mondo di Claude.</p>
+  </header>
+
+  <ul class="griglia">
+    <li>
+      <a class="scheda" href="https://spesato.it/">
+        <div class="copertina spesa" aria-hidden="true">
+          <svg viewBox="0 0 64 72" role="img">
+            <path d="M20 22v-6a12 12 0 0 1 24 0v6" fill="none" stroke="#d0142c" stroke-width="5" stroke-linecap="round"/>
+            <path d="M8 22h48l4 44a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#d0142c"/>
+            <text x="32" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="34" fill="#fff">S</text>
+          </svg>
+          <strong>Spesat<i>o</i></strong>
+        </div>
+        <div class="testo">
+          <h2>Spesato</h2>
+          <p>Le offerte dei volantini dei supermercati di Torino, prodotto per prodotto: tocchi un prodotto e vedi dove costa meno.</p>
+          <div class="vai"><span>spesato.it</span><b>Apri →</b></div>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a class="scheda" href="https://manliograndi-del.github.io/settimana-bambini/">
+        <div class="copertina bimbi" aria-hidden="true">
+          <small>la settimana dei</small>
+          <strong><span>b</span><span>a</span><span>m</span><span>b</span><span>i</span><span>n</span><span>i</span></strong>
+        </div>
+        <div class="testo">
+          <h2>La settimana dei bambini</h2>
+          <p>Eventi della settimana, posti, corsi, negozi e aiuti per le famiglie con bambini a Torino e dintorni.</p>
+          <div class="vai"><span>manliograndi-del.github.io/settimana-bambini</span><b>Apri →</b></div>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a class="scheda" href="https://manliograndi-del.github.io/aigregatore/">
+        <div class="copertina aigre" aria-hidden="true">
+          <div class="testata">AIgregatore</div>
+          <div class="conta"><b>AI</b> le notizie, contate e messe in fila</div>
+        </div>
+        <div class="testo">
+          <h2>AIgregatore</h2>
+          <p>Le notizie sull'intelligenza artificiale raccolte da tante testate, raggruppate per argomento e ordinate per importanza.</p>
+          <div class="vai"><span>manliograndi-del.github.io/aigregatore</span><b>Apri →</b></div>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a class="scheda" href="https://manliograndi-del.github.io/claude/">
+        <div class="copertina claude" aria-hidden="true">
+          <span class="etichetta">Sito indipendente</span>
+          <strong>Cose di Claude</strong>
+        </div>
+        <div class="testo">
+          <h2>Cose di Claude</h2>
+          <p>Tutto quello che c'è intorno a Claude, in italiano: novità, strumenti, cose da imparare e cose fatte con Claude.</p>
+          <div class="vai"><span>manliograndi-del.github.io/claude</span><b>Apri →</b></div>
+        </div>
+      </a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
