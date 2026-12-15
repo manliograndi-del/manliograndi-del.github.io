@@ -1,88 +1,60 @@
 {
-"ora": "2026-12-15 14:19",
+"ora": "2026-12-15 15:19",
 "notizie": [
 {
-"t": "Google rinnova Gemini con un agente gratuito che lavora per te",
-"u": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+"t": "OpenAI lancia Skydive: ChatGPT usa il Mac a voce, molto più veloce",
+"u": "https://openai.com/index/meet-skydive",
 "gratis": false,
 "it": true,
-"primo": "2026-12-14 17:00",
+"primo": "2026-12-15 09:30",
 "n2": 1,
-"n6": 7,
+"n6": 6,
 "ar": [
 [
-"Analytics Insight",
-"Google Gemini Now Lets You Switch Between Voice & Text Without Ending a Chat",
-"https://www.analyticsinsight.net/news/google-gemini-now-lets-you-switch-between-voice-text-without-ending-a-chat",
-true,
-"2026-12-14 19:45"
-],
-[
-"The Decoder",
-"Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-"https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-false,
-"2026-12-14 18:52"
-],
-[
-"Analytics Insight",
-"Google Gemini vs Microsoft Copilot for Business: Features, Productivity, and Integration",
-"https://www.analyticsinsight.net/artificial-intelligence/google-gemini-vs-microsoft-copilot-for-business-features-productivity-and-integration",
-true,
-"2026-12-14 18:45"
-],
-[
-"Reuters",
-"Google launches Gemini AI assistant to handle emails and errands",
-"https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
-false,
-"2026-12-14 18:13"
-],
-[
-"CNBC",
-"Google unveils new Gemini AI agent",
-"https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTBZVHpDUkNOREd6M1ZlMnFRaWgyNzlmdk5DWHhJOGxfUGNhcFJSYU56bXZqRWhQOEVhc3dXcDB3VUJRYU9uN3RpZW9Hb0dFSkE3R0pUZmJHMkM1dE5tUFVXLXFCWHV5NWxOVUVPZEZDdHk2OGV5VUs1UTF2bDJQS0NFSQ?oc=5",
-true,
-"2026-12-14 17:52"
-],
-[
-"Wired",
-"Google Takes on Meta’s Muse With Gemini Agent",
-"https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-false,
-"2026-12-14 17:01"
-],
-[
-"TechCrunch",
-"Google’s new Gemini agent takes on Muse and Instinct",
-"https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-true,
-"2026-12-14 17:00"
-],
-[
 "Wall Street Journal",
-"Google Unveils Redesigned Personal Agent for Gemini",
-"https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+"OpenAI Makes Pivotal Bet on Voice Interface",
+"https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd?mod=rss_Technology",
 false,
-"2026-12-14 17:00"
+"2026-12-15 14:36"
 ],
 [
-"CNBC",
-"Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-"https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
+"ANSA",
+"OpenAI lancia Skydive su ChatGpt. Altman, 'cambia il modo di usare il computer'",
+"https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/15/openai-lancia-skydive-su-chatgpt.-altman-cambia-il-modo-di-usare-il-computer_784485d1-ac78-45d3-b5f9-cb1e74439b77.html",
 true,
-"2026-12-14 17:00"
+"2026-12-15 12:01"
 ],
 [
-"Bloomberg",
-"Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-"https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-false,
-"2026-12-14 17:00"
+"MarkTechPost",
+"OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+"https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+true,
+"2026-12-15 11:01"
+],
+[
+"AI4Business",
+"Skydive di OpenAI: il computer use passa da 11 a 2 minuti per task",
+"https://www.ai4business.it/intelligenza-artificiale/skydive-di-openai-il-computer-use-passa-da-11-a-2-minuti-per-task/",
+true,
+"2026-12-15 10:12"
+],
+[
+"The Rundown AI",
+"OpenAI's Skydive runs your computer by voice",
+"https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+true,
+"2026-12-15 10:00"
+],
+[
+"The Neuron",
+"😺 OpenAI's new Skydive runs your Mac",
+"https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
+true,
+"2026-12-15 09:30"
 ]
 ],
-"picco": 7,
-"picco_ora": "2026-12-14 21:18"
+"picco": 6,
+"picco_ora": "2026-12-15 15:19"
 }
 ]
 }
