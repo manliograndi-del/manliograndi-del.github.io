@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-16 15:19",
+"ora": "2026-12-16 15:35",
 "notizie": [
 {
-"t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+"t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+"u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
 "gratis": true,
 "it": false,
-"primo": "2026-12-16 12:25",
-"n2": 10,
-"n6": 13,
+"primo": "2026-12-16 13:00",
+"n2": 3,
+"n6": 5,
 "ar": [
+[
+"The Guardian",
+"Four states sue US and Chinese AI giants in demand for safety oversight",
+"https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+true,
+"2026-12-16 15:25"
+],
 [
 "Wall Street Journal",
 "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
@@ -74,13 +81,6 @@ false,
 "2026-12-16 13:44"
 ],
 [
-"The Guardian",
-"Four states sue US and Chinese AI giants in demand for safety oversight",
-"https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-true,
-"2026-12-16 13:43"
-],
-[
 "Axios",
 "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
@@ -93,6 +93,13 @@ true,
 "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
 false,
 "2026-12-16 13:13"
+],
+[
+"Washington Post",
+"States sue OpenAI, other AI firms alleging they launched dangerous technology",
+"https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+false,
+"2026-12-16 13:00"
 ],
 [
 "NPR",
