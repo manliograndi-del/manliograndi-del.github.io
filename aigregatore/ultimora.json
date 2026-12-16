@@ -1,21 +1,35 @@
 {
-"ora": "2026-12-16 18:35",
+"ora": "2026-12-16 19:35",
 "notizie": [
 {
-"t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-"u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+"t": "Quattro stati USA fanno causa ai giganti dell'AI per fermare i modelli ad alto rischio",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
 "gratis": true,
-"it": false,
-"primo": "2026-12-16 13:00",
-"n2": 1,
-"n6": 5,
+"it": true,
+"primo": "2026-12-16 18:44",
+"n2": 3,
+"n6": 3,
 "ar": [
+[
+"Washington Post",
+"States sue OpenAI, other AI firms alleging they launched dangerous technology",
+"https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+false,
+"2026-12-16 19:10"
+],
+[
+"BBC News",
+"US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+"https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-16 19:05"
+],
 [
 "Wall Street Journal",
 "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
 "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology",
 false,
-"2026-12-16 15:55"
+"2026-12-16 18:44"
 ],
 [
 "The Guardian",
@@ -37,13 +51,6 @@ false,
 "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1",
 false,
 "2026-12-16 14:49"
-],
-[
-"BBC News",
-"US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-"https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-16 14:46"
 ],
 [
 "Washington Post",
@@ -93,13 +100,6 @@ true,
 "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
 false,
 "2026-12-16 13:13"
-],
-[
-"Washington Post",
-"States sue OpenAI, other AI firms alleging they launched dangerous technology",
-"https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
-false,
-"2026-12-16 13:00"
 ],
 [
 "NPR",
