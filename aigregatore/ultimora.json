@@ -1,21 +1,42 @@
 {
-"ora": "2026-12-16 21:50",
+"ora": "2026-12-16 22:50",
 "notizie": [
 {
 "t": "Google paga 1 miliardo alla FTC e lascia alle scuole la ricerca senza AI",
 "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV3VWb1U4NzZWZ3hDYnNhTEFmLXhlLUV5cVdmdTlzb0JDTHgyR1ZDRjRsemlNQlluZWVjTnQwWjlNZFFXbC02Nk5vOTJ2bUFKTFg5Y2xLQzFsV2YxelVBb3VCc0hjMnlHYlE2NS1ZMXVyTVJ6c2htc0FGeTIxckljNEh0M18zZkVYWWJYRk1ScFAzUWR3ZFRPdWRERHZoclJic3dRSU1NeUlxRVVhbzdYa2xEZmJUa2tFRmVqZ1ZZQjA2RlBpVmx6U0EtR1RCTTI1YlE2dV9Nd2FOSEJmem50aEdBTFlidlda?oc=5",
 "gratis": false,
 "it": true,
-"primo": "2026-12-16 16:49",
+"primo": "2026-12-16 17:59",
 "n2": 5,
 "n6": 13,
 "ar": [
+[
+"Washington Post",
+"Google will allow students to use search engine without AI in $1B settlement",
+"https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
+false,
+"2026-12-16 22:35"
+],
+[
+"Wall Street Journal",
+"Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+"https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology",
+false,
+"2026-12-16 22:28"
+],
 [
 "Reuters",
 "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
 "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
 false,
-"2026-12-16 21:17"
+"2026-12-16 22:11"
+],
+[
+"NPR",
+"Google says it will let schools turn off its AI features following a $1B settlement",
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGUxeFR1UmViVGl4cVVPZ3p3ZUJZLVJPX3BFelBkdFJLMWJjTk9mVFRydXdzODZQeEQya1pPVzluRkZpeU90TzZyRS14WmtMY3JwUW5RT0txTDVQSktYdXY3dkpPT2tIbWRQS3RKWmgySmVra2NUcXFNYk1xSlVFNng3QTNZUl90NXBSYUJoWlZHTEVrQ1hnUWhPMUc3NHNZRG96ZjZyMklBVE1wb1BFM21YcVZUME91UXBZS0dpYTJvb25TVFE",
+false,
+"2026-12-16 22:01"
 ],
 [
 "BBC News",
@@ -103,7 +124,7 @@ false,
 ]
 ],
 "picco": 13,
-"picco_ora": "2026-12-16 21:50"
+"picco_ora": "2026-12-16 22:50"
 }
 ]
 }
