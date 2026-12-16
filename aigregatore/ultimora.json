@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-16 15:35",
+"ora": "2026-12-16 16:35",
 "notizie": [
 {
 "t": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -11,18 +11,18 @@
 "n6": 5,
 "ar": [
 [
+"Wall Street Journal",
+"States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
+"https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology",
+false,
+"2026-12-16 15:55"
+],
+[
 "The Guardian",
 "Four states sue US and Chinese AI giants in demand for safety oversight",
 "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
 true,
 "2026-12-16 15:25"
-],
-[
-"Wall Street Journal",
-"States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
-"https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology",
-false,
-"2026-12-16 15:07"
 ],
 [
 "Politico",
