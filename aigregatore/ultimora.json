@@ -1,123 +1,109 @@
 {
-"ora": "2026-12-16 20:50",
+"ora": "2026-12-16 21:50",
 "notizie": [
 {
-"t": "Quattro stati USA fanno causa ai giganti dell'AI per fermare i modelli ad alto rischio",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
-"gratis": true,
+"t": "Google paga 1 miliardo alla FTC e lascia alle scuole la ricerca senza AI",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV3VWb1U4NzZWZ3hDYnNhTEFmLXhlLUV5cVdmdTlzb0JDTHgyR1ZDRjRsemlNQlluZWVjTnQwWjlNZFFXbC02Nk5vOTJ2bUFKTFg5Y2xLQzFsV2YxelVBb3VCc0hjMnlHYlE2NS1ZMXVyTVJ6c2htc0FGeTIxckljNEh0M18zZkVYWWJYRk1ScFAzUWR3ZFRPdWRERHZoclJic3dRSU1NeUlxRVVhbzdYa2xEZmJUa2tFRmVqZ1ZZQjA2RlBpVmx6U0EtR1RCTTI1YlE2dV9Nd2FOSEJmem50aEdBTFlidlda?oc=5",
+"gratis": false,
 "it": true,
-"primo": "2026-12-16 18:44",
-"n2": 3,
-"n6": 3,
+"primo": "2026-12-16 16:49",
+"n2": 5,
+"n6": 13,
 "ar": [
 [
-"Washington Post",
-"States sue OpenAI, other AI firms alleging they launched dangerous technology",
-"https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+"Reuters",
+"EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
 false,
-"2026-12-16 19:10"
+"2026-12-16 21:17"
 ],
 [
 "BBC News",
-"US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-"https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+"Google to pay record $1bn over 'pushing' AI tools on children and schools",
+"https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
 true,
-"2026-12-16 19:05"
-],
-[
-"Wall Street Journal",
-"States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
-"https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology",
-false,
-"2026-12-16 18:44"
-],
-[
-"The Guardian",
-"Four states sue US and Chinese AI giants in demand for safety oversight",
-"https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-true,
-"2026-12-16 15:25"
-],
-[
-"Politico",
-"Four states sue to block AI development",
-"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmh6MzVjWEVpYnA1N21PRGZtZUNTOUtIN0ZOSU1ZanNEeEcwbzZuUWg5dy1CdHE4bUJvQ0FVQlpqVzE5UW8xZ0N3WkhjTDhWTi00bG5vMkQwcUJDS3VWWUd3Y2JIQUpYdGlEbDJWRlFCM3ZUa2RQeHpkMl9PYUxyTUlKbmw1ekE",
-false,
-"2026-12-16 15:07"
-],
-[
-"PBS",
-"4 states sue AI companies for more safety measures before 'high-risk' technology is released",
-"https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1",
-false,
-"2026-12-16 14:49"
-],
-[
-"Washington Post",
-"States sue OpenAI, other AI firms alleging they launched dangerous technology",
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc",
-false,
-"2026-12-16 14:32"
-],
-[
-"AP News",
-"AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
-true,
-"2026-12-16 14:24"
-],
-[
-"Tom's Hardware",
-"OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam",
-"https://news.google.com/rss/articles/CBMi2gJBVV95cUxPalRtbDBLVmVUeFNMRDltT0JXTGFDbjlfZU91WGxqRk9BM25xXzlBZU03dlliTWJNT0N2UGNmUUx6LVhuaWJMMC1GUjAzdEdNQnlqUU1Dd0UtZlY0VjZ1N0ZvOEU3Z3E2WC1CaE5QbjBrZ1Jfc1F2T3c1WXJWeENWWlZKYlk4VDNUNkQ1OFhGMlJrY0puMFA3b0V4cG9pcTc1ZURRZ1J0SmtBYm9YTF9KSVdOU296SE1RWFJNaGdTY052R3MxeXFpMW9XX3gtbldXejJWd2prN0U1VDJoSVBlMGx1cHppbTFaWTZaNU0yOS1aYncyanFyR2ZWV1Azb0pUeHlMcUhnanVjVFJ3eHphMU5mTkQ1R1hJazFiZjB5VFVyY0ZkWkJYdVNFS2dfODRTLW8zaFRvSTZubVMzdmNEa01udWlZOXREWUhJZDBCVHF1Q0tLWFdGR2dR",
-false,
-"2026-12-16 14:15"
-],
-[
-"CNBC",
-"Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
-"https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5",
-true,
-"2026-12-16 13:45"
-],
-[
-"Reuters",
-"Four US states sue American, Chinese AI giants, demand independent safety oversight",
-"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-false,
-"2026-12-16 13:44"
-],
-[
-"Axios",
-"States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-true,
-"2026-12-16 13:17"
+"2026-12-16 21:15"
 ],
 [
 "The Verge",
-"States sue AI giants to halt ‘ultrahazardous’ AI development",
-"https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+"Google scraps plan to force schools to allow AI summaries to use search",
+"https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
 false,
-"2026-12-16 13:13"
+"2026-12-16 20:13"
 ],
 [
-"NPR",
-"States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ",
+"AP News",
+"Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
+true,
+"2026-12-16 20:12"
+],
+[
+"Politico",
+"Google to allow schools to turn off AI tools in $1B FTC settlement",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
 false,
-"2026-12-16 13:00"
+"2026-12-16 20:08"
+],
+[
+"Financial Times",
+"Google agrees to allow schools to turn off AI features in $1bn US settlement",
+"https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
+false,
+"2026-12-16 19:38"
+],
+[
+"The Information",
+"Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement",
+"https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement",
+false,
+"2026-12-16 19:16"
+],
+[
+"The Guardian",
+"Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+"https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+true,
+"2026-12-16 19:09"
+],
+[
+"Wall Street Journal",
+"Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+"https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology",
+false,
+"2026-12-16 18:59"
+],
+[
+"ABC News",
+"Google says it will let schools using its search tool opt out of AI in an FTC settlement - ABC News",
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWFVOG9mZHp2TlRIQ29LR0xHdld6cTdQaWNZWDFJZ2UxMmhTS0dYSUtJMkFyeWk5NzN4QnBkUWpNVWNvVlFhWnVTdW5YOG1tRndsVS0tcFpkV2R2WTR3R3R0bzhVM05pQTQyZ054MS1mZGp3UjVSZWxMU0RxY005YnZiZ2RXdHZQZTZoZnVTWHFaSGgta3lZVlJnVEladUJ40gGmAUFVX3lxTE5SODFnU1ZOWlA1cHZDejdZeG9Wd2hHQ1FLdllDSWV4ZkJMSVFIN2NKallURDhaTDVOWTBvREhIdE5pb0xJeFpfX0d3OG1BZWh2eVBvdFBBakVCQm1lZnhDaDkzdWlpRFNmc1VsWUp5cENMNkU4YjhyU2xHem1FLWxrb1BuWlBjNjUtaVZKcnBENlY2a280a3FjRWZ5b2VIS0NBS2Zxdmc",
+false,
+"2026-12-16 18:18"
 ],
 [
 "CNBC",
-"Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+"Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0EtVmVHSFVIUmFiTUc4d3ZWcElsTXFXU2EtZXo4N3RVbVluN2RRUWpscWhQZzl2anVLVWRXeE5oeTJwdUZ5X0o4Y181bEw5blo3dE9Fd1BFTlpwclhIellXRjRGbF9FbFh3QWV4SnJvd2VKMEN4VW5HQVM2UjA1UGRpZnNSaVc1WVVPOEJOaVdxcmxRYmo4MmtpTDJfRlBjY3AxVDROMF9hTE1IcWfSAbMBQVVfeXFMTUpHOFZKZHplNkJ1T0piS3EwT1U1SmNzOGV5NExrZ3AyY21wa0dmcVdfLUpRMUZyNVJBRmV2cDFoM2NqZ0RBaUt6OHgxeE5HQkpadU9NYWJ2YmhhYUFEXzJlanJIR21GaWdlZW9BSjRwcC16Q1JHdE54Q2F5TFNRS3hlYmRBVmp4NlhvT09tNWYxM0hFcGxuWUVlLVNyRWdTUUNvaklkQmJNblVQSW9lc2xYZnM?oc=5",
 true,
-"2026-12-16 12:25"
+"2026-12-16 17:59"
+],
+[
+"TechCrunch",
+"Google will let schools switch off AI in Search after $1B FTC settlement",
+"https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+true,
+"2026-12-16 17:39"
+],
+[
+"Bloomberg",
+"Google to Pay $1 Billion, Let Schools Limit AI in Searches",
+"https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+false,
+"2026-12-16 16:49"
 ]
 ],
 "picco": 13,
-"picco_ora": "2026-12-16 15:19"
+"picco_ora": "2026-12-16 21:50"
 }
 ]
 }
