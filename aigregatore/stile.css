@@ -690,7 +690,7 @@ html:root .gn-row .gn-card.aperto{grid-column:1 / -1;order:-1;padding:0;border-l
 html:root .gn article.aperto{display:grid;column-gap:clamp(20px,3vw,48px);align-items:start}
 html:root .gn article.aperto .gn-txt,html:root .gn article.aperto .gn-more{display:contents}
 html:root .gn article.aperto .gn-img{order:1;margin:0;width:100%}
-html:root .gn article.aperto .gn-img img{object-fit:contain;background:#0b0f14}
+html:root .gn article.aperto .gn-img img{object-fit:cover}
 html:root .gn article.aperto .sk{order:2}
 html:root .gn article.aperto h2{order:3}
 html:root .gn article.aperto .gn-d{order:4}
@@ -719,7 +719,8 @@ html:root .gn-fonti li.o .ft em{font-style:normal;font-size:11px;letter-spacing:
 html:root .gn-fonti li.o .tt{font-family:var(--serif);font-size:22px;line-height:1.2;font-weight:600}
 html:root:root .gn article.aperto{grid-template-columns:minmax(170px,240px) minmax(0,760px) minmax(0,1fr)}
 html:root:root .gn article.aperto>*,html:root:root .gn article.aperto .gn-txt>*,html:root:root .gn article.aperto .gn-more>*{grid-column:2}
-html:root:root .gn article.aperto .gn-img{grid-column:1 / -1;aspect-ratio:12/5;margin-bottom:26px}
+/* 16/12 (Manlio): niente bande ai lati, il riquadro ha la forma delle immagini (8:5, illustra.py ritaglia 800x500) ed è centrato */
+html:root:root .gn article.aperto .gn-img{grid-column:1 / -1;aspect-ratio:8/5;width:min(100%,99vh,900px);justify-self:center;background:none;box-shadow:0 0 0 1px rgba(17,17,17,.16);margin-bottom:26px}
 html:root:root .gn article.aperto .sk{grid-column:1;grid-row:2 / span 2;align-self:start;display:flex;flex-direction:column;align-items:flex-start;gap:12px;border:0}
 html:root:root .gn article.aperto .sk>*{grid-column:auto;grid-row:auto;align-self:flex-start!important;margin:0}
 html:root:root .gn article.aperto .sk-g{height:46px}
@@ -728,7 +729,7 @@ html:root:root .gn article.aperto .gn-fonti{grid-column:1 / -1}
 @media (max-width:700px){
 html:root:root .gn article.aperto{grid-template-columns:minmax(0,1fr)!important}
 :is(html:root:root .gn article.aperto>*,html:root:root .gn article.aperto .gn-txt>*,html:root:root .gn article.aperto .gn-more>*){grid-column:1!important;grid-row:auto!important;position:static!important;width:auto!important}
-html:root:root .gn article.aperto .gn-img{aspect-ratio:8/5;margin-bottom:16px}
+html:root:root .gn article.aperto .gn-img{aspect-ratio:8/5;justify-self:stretch;box-shadow:none;margin-bottom:16px}
 html:root .gn article.aperto h2{font-size:clamp(30px,8.5vw,40px)}
 html:root .gn-fonti li.o .tt{font-size:19px}
 }
@@ -856,3 +857,17 @@ html:root .gn-lead .sk-n b{font-size:64px}
 }
 /* 13/12 (Manlio): Home, Modelli, Temi, Elenco alla stessa altezza; il «+» più grande allungava le voci con sottomenù e abbassava la barretta */
 .nastro .apri i{line-height:1}
+/* Sviluppo (Manlio 16/12): la pagina delle novità tecniche, una lista per giorno */
+.svi h2{font-size:34px;margin-bottom:8px}
+.svi-i{max-width:62ch;margin:0 0 6px}
+.svi h3{font-size:20px;margin:26px 0 4px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
+.svi-l{list-style:none;margin:0;padding:0}
+.svi-l li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:2px 14px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.15)}
+.svi-k{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.7;padding-top:3px}
+.svi-l a{font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.2;color:var(--ink);text-decoration:none}
+.svi-l a:hover{text-decoration:underline}
+.svi-l p{margin:3px 0 2px;max-width:70ch}
+.svi-l .src{font-size:13px;opacity:.75}
+.tendina .svi-p{border-style:dashed}
+.tendina .svi-p[aria-current]{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:600px){.svi-l li{grid-template-columns:1fr}.svi h2{font-size:28px}}
