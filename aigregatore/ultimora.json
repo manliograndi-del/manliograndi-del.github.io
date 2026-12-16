@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-16 14:19",
+"ora": "2026-12-16 15:19",
 "notizie": [
 {
 "t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -7,15 +7,71 @@
 "gratis": true,
 "it": false,
 "primo": "2026-12-16 12:25",
-"n2": 9,
-"n6": 9,
+"n2": 10,
+"n6": 13,
 "ar": [
 [
 "Wall Street Journal",
 "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
 "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology",
 false,
-"2026-12-16 13:59"
+"2026-12-16 15:07"
+],
+[
+"Politico",
+"Four states sue to block AI development",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmh6MzVjWEVpYnA1N21PRGZtZUNTOUtIN0ZOSU1ZanNEeEcwbzZuUWg5dy1CdHE4bUJvQ0FVQlpqVzE5UW8xZ0N3WkhjTDhWTi00bG5vMkQwcUJDS3VWWUd3Y2JIQUpYdGlEbDJWRlFCM3ZUa2RQeHpkMl9PYUxyTUlKbmw1ekE",
+false,
+"2026-12-16 15:07"
+],
+[
+"PBS",
+"4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+"https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1",
+false,
+"2026-12-16 14:49"
+],
+[
+"BBC News",
+"US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+"https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-16 14:46"
+],
+[
+"Washington Post",
+"States sue OpenAI, other AI firms alleging they launched dangerous technology",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc",
+false,
+"2026-12-16 14:32"
+],
+[
+"AP News",
+"AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+true,
+"2026-12-16 14:24"
+],
+[
+"Tom's Hardware",
+"OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam",
+"https://news.google.com/rss/articles/CBMi2gJBVV95cUxPalRtbDBLVmVUeFNMRDltT0JXTGFDbjlfZU91WGxqRk9BM25xXzlBZU03dlliTWJNT0N2UGNmUUx6LVhuaWJMMC1GUjAzdEdNQnlqUU1Dd0UtZlY0VjZ1N0ZvOEU3Z3E2WC1CaE5QbjBrZ1Jfc1F2T3c1WXJWeENWWlZKYlk4VDNUNkQ1OFhGMlJrY0puMFA3b0V4cG9pcTc1ZURRZ1J0SmtBYm9YTF9KSVdOU296SE1RWFJNaGdTY052R3MxeXFpMW9XX3gtbldXejJWd2prN0U1VDJoSVBlMGx1cHppbTFaWTZaNU0yOS1aYncyanFyR2ZWV1Azb0pUeHlMcUhnanVjVFJ3eHphMU5mTkQ1R1hJazFiZjB5VFVyY0ZkWkJYdVNFS2dfODRTLW8zaFRvSTZubVMzdmNEa01udWlZOXREWUhJZDBCVHF1Q0tLWFdGR2dR",
+false,
+"2026-12-16 14:15"
+],
+[
+"CNBC",
+"Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
+"https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5",
+true,
+"2026-12-16 13:45"
+],
+[
+"Reuters",
+"Four US states sue American, Chinese AI giants, demand independent safety oversight",
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+false,
+"2026-12-16 13:44"
 ],
 [
 "The Guardian",
@@ -25,25 +81,11 @@ true,
 "2026-12-16 13:43"
 ],
 [
-"Reuters",
-"Four US states sue American, Chinese AI giants, demand independent safety oversight",
-"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-false,
-"2026-12-16 13:26"
-],
-[
 "Axios",
 "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
 "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
 true,
-"2026-12-16 13:26"
-],
-[
-"AP News",
-"AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
-true,
-"2026-12-16 13:16"
+"2026-12-16 13:17"
 ],
 [
 "The Verge",
@@ -51,13 +93,6 @@ true,
 "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
 false,
 "2026-12-16 13:13"
-],
-[
-"Washington Post",
-"States sue OpenAI, other AI firms alleging they launched dangerous technology",
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc",
-false,
-"2026-12-16 13:02"
 ],
 [
 "NPR",
@@ -74,8 +109,8 @@ true,
 "2026-12-16 12:25"
 ]
 ],
-"picco": 9,
-"picco_ora": "2026-12-16 14:19"
+"picco": 13,
+"picco_ora": "2026-12-16 15:19"
 }
 ]
 }
