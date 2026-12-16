@@ -1,60 +1,81 @@
 {
-"ora": "2026-12-16 13:19",
+"ora": "2026-12-16 14:19",
 "notizie": [
 {
-"t": "OpenAI lancia Skydive: ChatGPT usa il Mac a voce, molto più veloce",
-"u": "https://openai.com/index/meet-skydive",
-"gratis": false,
-"it": true,
-"primo": "2026-12-15 09:30",
-"n2": 1,
-"n6": 6,
+"t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+"gratis": true,
+"it": false,
+"primo": "2026-12-16 12:25",
+"n2": 9,
+"n6": 9,
 "ar": [
 [
 "Wall Street Journal",
-"OpenAI Makes Pivotal Bet on Voice Interface",
-"https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd?mod=rss_Technology",
+"States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
+"https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3?mod=rss_Technology",
 false,
-"2026-12-15 14:36"
+"2026-12-16 13:59"
 ],
 [
-"ANSA",
-"OpenAI lancia Skydive su ChatGpt. Altman, 'cambia il modo di usare il computer'",
-"https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/15/openai-lancia-skydive-su-chatgpt.-altman-cambia-il-modo-di-usare-il-computer_784485d1-ac78-45d3-b5f9-cb1e74439b77.html",
+"The Guardian",
+"Four states sue US and Chinese AI giants in demand for safety oversight",
+"https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
 true,
-"2026-12-15 12:01"
+"2026-12-16 13:43"
 ],
 [
-"MarkTechPost",
-"OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-"https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-true,
-"2026-12-15 11:01"
+"Reuters",
+"Four US states sue American, Chinese AI giants, demand independent safety oversight",
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+false,
+"2026-12-16 13:26"
 ],
 [
-"AI4Business",
-"Skydive di OpenAI: il computer use passa da 11 a 2 minuti per task",
-"https://www.ai4business.it/intelligenza-artificiale/skydive-di-openai-il-computer-use-passa-da-11-a-2-minuti-per-task/",
+"Axios",
+"States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
 true,
-"2026-12-15 10:12"
+"2026-12-16 13:26"
 ],
 [
-"The Rundown AI",
-"OpenAI's Skydive runs your computer by voice",
-"https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+"AP News",
+"AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
 true,
-"2026-12-15 10:00"
+"2026-12-16 13:16"
 ],
 [
-"The Neuron",
-"😺 OpenAI's new Skydive runs your Mac",
-"https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
+"The Verge",
+"States sue AI giants to halt ‘ultrahazardous’ AI development",
+"https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+false,
+"2026-12-16 13:13"
+],
+[
+"Washington Post",
+"States sue OpenAI, other AI firms alleging they launched dangerous technology",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc",
+false,
+"2026-12-16 13:02"
+],
+[
+"NPR",
+"States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ",
+false,
+"2026-12-16 13:00"
+],
+[
+"CNBC",
+"Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
 true,
-"2026-12-15 09:30"
+"2026-12-16 12:25"
 ]
 ],
-"picco": 6,
-"picco_ora": "2026-12-15 15:19"
+"picco": 9,
+"picco_ora": "2026-12-16 14:19"
 }
 ]
 }
