@@ -305,9 +305,9 @@
         var giorno = function (k) { return d.D && d.D.wd && d.D.wd[k] ? d.D.wd[k] + ' ' + d.D.dn[k] : ''; };
         h += '<section class="gn-fonti"><h3>Le fonti <small>' + ar.length + (ar.length === 1 ? ' articolo' : ' articoli') + '</small></h3><ol>' +
           ar.slice(0, 30).map(function (a) {
-            var o = orig[a[2]];
-            return '<li' + (o ? ' class="o"' : '') + '><a href="' + esc(a[2]) + '" target="_blank" rel="noopener"><span class="ft">' + esc(a[0]) +
-              (o ? ' <em>fonte originale</em>' : '') + (letti[a[2]] ? ' <i title="letto per il riassunto">✓</i>' : '') + '</span><span class="tt">' + esc(a[1]) + '</span>' +
+            var o = orig[a[2]], e = !o && a[5] === 'E';   // e: la testata che ha dato la notizia per prima, se un originale non c'è (Manlio 16/12)
+            return '<li' + (o || e ? ' class="o"' : '') + '><a href="' + esc(a[2]) + '" target="_blank" rel="noopener"><span class="ft">' + esc(a[0]) +
+              (o ? ' <em>fonte originale</em>' : e ? ' <em>data per primo</em>' : '') + (letti[a[2]] ? ' <i title="letto per il riassunto">✓</i>' : '') + '</span><span class="tt">' + esc(a[1]) + '</span>' +
               (giorno(a[3]) ? '<span class="dd">' + esc(giorno(a[3])) + '</span>' : '') + '</a></li>';
           }).join('') + '</ol>' + (ar.length > 30 ? '<p class="gn-l">e altri ' + (ar.length - 30) + ' articoli</p>' : '') + '</section>';
       }
@@ -421,7 +421,14 @@
     }
     function settimana(d) { var s = '<span class="week" aria-hidden="true">'; for (var k = OGGI - 6; k <= OGGI; k++) s += '<i' + (k === d ? ' class="on"' : '') + '></i>'; return s + '</span>'; }
     function fonti(f, n) { return f.length <= n + 1 ? f.join(' · ') : f.slice(0, n).join(' · ') + ' e altre ' + (f.length - n); }
-    function titolo(x) { return '<a href="' + esc(x.u) + '" data-p="' + x.p + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>' + (x.g ? '<span class="gr">gratis</span>' : ''); }
+    function titolo(x) { return '<a href="' + esc(x.u) + '" data-p="' + x.p + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>' + (x.g ? '<span class="gr">gratis</span>' : '') + segni(x); }
+    // istituti di ricerca (Manlio 16/12): quanto fidarsi e il PDF originale (stesso disegno di pagine.py, funzione segni)
+    var AVVISI = { lavoro: ['da verificare', 'Documento di lavoro: non è ancora stato controllato da altri studiosi'],
+                   causa: ['parte in causa', "Ricerca di un'azienda sulla propria tecnologia: è parte in causa"] };
+    function segni(x) {
+      return (x.k || []).map(function (a) { return '<span class="av" title="' + esc(AVVISI[a][1]) + '">' + AVVISI[a][0] + '</span>'; }).join('') +
+        (x.pdf ? '<a class="pdf" href="' + esc(x.pdf) + '" target="_blank" rel="noopener" title="Il documento originale in PDF">PDF</a>' : '');
+    }
     function giornoCorto(d) { return GIORNO[d] + ' ' + (DEL_MESE[d] || d); }
 
     /* ---------------------------------------------------------- 5a. una notizia con più articoli si apre sul posto */
@@ -438,9 +445,9 @@
     }
     function articoli(x) {
       return sviluppi(x) + '<ol class="arts">' + x.ar.map(function (r) {
-        // la fonte originale va per prima, sottolineata, col bollino; l'esclusiva dice chi l'ha data (Manlio, 1/12)
+        // la fonte originale va per prima, sottolineata, col bollino; l'esclusiva dice chi l'ha data per primo (Manlio, 1/12 e 16/12)
         var o = r[5] === 'O' ? ' class="orig"' : r[5] === 'E' ? ' class="escl"' : '';
-        var bol = r[5] === 'O' ? '<span class="bo">📌 fonte originale</span>' : r[5] === 'E' ? '<span class="bo">esclusiva di ' + esc(r[0]) + '</span>' : '';
+        var bol = r[5] === 'O' ? '<span class="bo">📌 fonte originale</span>' : r[5] === 'E' ? '<span class="bo">data per primo da ' + esc(r[0]) + '</span>' : '';
         return '<li' + o + '><a href="' + esc(r[2]) + '" target="_blank" rel="noopener"><span class="af">' + bol + esc(r[0]) + (r[4] === 'L' ? ' <span class="gr">gratis</span>' : '') +
           '</span><span class="at">' + esc(r[1]) + '</span><span class="ad">' + giornoCorto(r[3]) + '</span></a></li>';
       }).join('') + '</ol>';
