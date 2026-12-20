@@ -1,137 +1,60 @@
 {
-"ora": "2026-12-20 20:25",
+"ora": "2026-12-20 21:25",
 "notizie": [
 {
-"t": "Google paga 1 miliardo alla FTC e lascia alle scuole la ricerca senza AI",
-"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV3VWb1U4NzZWZ3hDYnNhTEFmLXhlLUV5cVdmdTlzb0JDTHgyR1ZDRjRsemlNQlluZWVjTnQwWjlNZFFXbC02Nk5vOTJ2bUFKTFg5Y2xLQzFsV2YxelVBb3VCc0hjMnlHYlE2NS1ZMXVyTVJ6c2htc0FGeTIxckljNEh0M18zZkVYWWJYRk1ScFAzUWR3ZFRPdWRERHZoclJic3dRSU1NeUlxRVVhbzdYa2xEZmJUa2tFRmVqZ1ZZQjA2RlBpVmx6U0EtR1RCTTI1YlE2dV9Nd2FOSEJmem50aEdBTFlidlda?oc=5",
+"t": "Il Senato USA approva la legge di Cotton per stringere l'export dei chip",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnZLclRzWGt6U0JIM2U1LThUaXRSN25xN0w0QnFXTGVoZ2RxQlVvWi1ZTUZNeXVvMTROT3BOckowVWJfbkc0Mm9HZEdoRFpuNHZtXy13enNXVGtueW5wdk9Gdzl4WkpFXzYwdlBLUHhPa2JhRkJGRUI2ZWNkbUpWYTBTbEhfNHpZekEwek8zM3VpNl84bUIyN2tTY3VwVEdvbkFQdGYxd0xadV9G?oc=5",
 "gratis": false,
 "it": true,
-"primo": "2026-12-16 17:59",
-"n2": 5,
-"n6": 14,
+"primo": "2026-12-20 17:05",
+"n2": 4,
+"n6": 6,
 "ar": [
 [
-"Washington Post",
-"Google will allow students to use search engine without AI in $1B settlement",
-"https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
-false,
-"2026-12-16 22:35"
+"TechCrunch",
+"US Senate passes new chip export controls",
+"https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+true,
+"2026-12-20 21:05"
 ],
 [
-"Wall Street Journal",
-"Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-"https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology",
+"PBS",
+"Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn",
 false,
-"2026-12-16 22:28"
+"2026-12-20 21:03"
 ],
 [
 "Reuters",
-"EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+"US Senate passes export-control legislation amid Nvidia concerns",
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
 false,
-"2026-12-16 22:11"
-],
-[
-"NPR",
-"Google says it will let schools turn off its AI features following a $1B settlement",
-"https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGUxeFR1UmViVGl4cVVPZ3p3ZUJZLVJPX3BFelBkdFJLMWJjTk9mVFRydXdzODZQeEQya1pPVzluRkZpeU90TzZyRS14WmtMY3JwUW5RT0txTDVQSktYdXY3dkpPT2tIbWRQS3RKWmgySmVra2NUcXFNYk1xSlVFNng3QTNZUl90NXBSYUJoWlZHTEVrQ1hnUWhPMUc3NHNZRG96ZjZyMklBVE1wb1BFM21YcVZUME91UXBZS0dpYTJvb25TVFE",
-false,
-"2026-12-16 22:01"
-],
-[
-"Al Jazeera",
-"Google agrees to $1bn settlement over AI use in schools",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1JjYl9UNGhlNURzRkdza0xCYngwVmp5Rm1Od3dyZDMzcllSb2JZVDZVWXhPRndoVHRkTUt2d1A2SkV5X3drRkFJN2NQcUdfZ2JoZlVXTmhuV0RwN0lBS09GWm0tLXhLaE15aERhajRCdE16cFRkYjRNVkx3dktTY08yZUR3azN1YlJ6aW5nYUVfSUtUQVlKRnc4eWlKc25w0gGmAUFVX3lxTE80ZGFHN0hCWG45Tk82OWJTekZKWXR3VWJ4OUNXSXRpZUZaQVBMRVZFcTdpejFBUFQyQWNXMFVCN0dZYmpIanp1Nnp1aUIzMWlONWI0WmNUVlo3WE9CTGNGNVNYMHRYdHlHOG1kR2JqMElfNkxrVjJ1U3pXUDYzQUtCbmtiR3YwLXJkellsUmY5b1pkNENjUjRGWEN2d3o5S0pES2JleFE",
-false,
-"2026-12-16 21:51"
+"2026-12-20 19:57"
 ],
 [
 "AP News",
-"Google says it will let schools turn off its AI features following a $1B settlement",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
+"Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
 true,
-"2026-12-16 21:31"
-],
-[
-"BBC News",
-"Google to pay record $1bn over 'pushing' AI tools on children and schools",
-"https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-16 21:15"
-],
-[
-"The Verge",
-"Google scraps plan to force schools to allow AI summaries to use search",
-"https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-false,
-"2026-12-16 20:13"
-],
-[
-"Politico",
-"Google to allow schools to turn off AI tools in $1B FTC settlement",
-"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU",
-false,
-"2026-12-16 20:08"
-],
-[
-"Financial Times",
-"Google agrees to allow schools to turn off AI features in $1bn US settlement",
-"https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
-false,
-"2026-12-16 19:38"
-],
-[
-"The Information",
-"Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement",
-"https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement",
-false,
-"2026-12-16 19:16"
-],
-[
-"The Guardian",
-"Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-"https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-true,
-"2026-12-16 19:09"
-],
-[
-"Wall Street Journal",
-"Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
-"https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology",
-false,
-"2026-12-16 18:59"
-],
-[
-"ABC News",
-"Google says it will let schools using its search tool opt out of AI in an FTC settlement - ABC News",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWFVOG9mZHp2TlRIQ29LR0xHdld6cTdQaWNZWDFJZ2UxMmhTS0dYSUtJMkFyeWk5NzN4QnBkUWpNVWNvVlFhWnVTdW5YOG1tRndsVS0tcFpkV2R2WTR3R3R0bzhVM05pQTQyZ054MS1mZGp3UjVSZWxMU0RxY005YnZiZ2RXdHZQZTZoZnVTWHFaSGgta3lZVlJnVEladUJ40gGmAUFVX3lxTE5SODFnU1ZOWlA1cHZDejdZeG9Wd2hHQ1FLdllDSWV4ZkJMSVFIN2NKallURDhaTDVOWTBvREhIdE5pb0xJeFpfX0d3OG1BZWh2eVBvdFBBakVCQm1lZnhDaDkzdWlpRFNmc1VsWUp5cENMNkU4YjhyU2xHem1FLWxrb1BuWlBjNjUtaVZKcnBENlY2a280a3FjRWZ5b2VIS0NBS2Zxdmc",
-false,
-"2026-12-16 18:18"
+"2026-12-20 19:53"
 ],
 [
 "CNBC",
-"Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0EtVmVHSFVIUmFiTUc4d3ZWcElsTXFXU2EtZXo4N3RVbVluN2RRUWpscWhQZzl2anVLVWRXeE5oeTJwdUZ5X0o4Y181bEw5blo3dE9Fd1BFTlpwclhIellXRjRGbF9FbFh3QWV4SnJvd2VKMEN4VW5HQVM2UjA1UGRpZnNSaVc1WVVPOEJOaVdxcmxRYmo4MmtpTDJfRlBjY3AxVDROMF9hTE1IcWfSAbMBQVVfeXFMTUpHOFZKZHplNkJ1T0piS3EwT1U1SmNzOGV5NExrZ3AyY21wa0dmcVdfLUpRMUZyNVJBRmV2cDFoM2NqZ0RBaUt6OHgxeE5HQkpadU9NYWJ2YmhhYUFEXzJlanJIR21GaWdlZW9BSjRwcC16Q1JHdE54Q2F5TFNRS3hlYmRBVmp4NlhvT09tNWYxM0hFcGxuWUVlLVNyRWdTUUNvaklkQmJNblVQSW9lc2xYZnM?oc=5",
+"Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+"https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
 true,
-"2026-12-16 17:59"
+"2026-12-20 17:39"
 ],
 [
-"TechCrunch",
-"Google will let schools switch off AI in Search after $1B FTC settlement",
-"https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-true,
-"2026-12-16 17:39"
-],
-[
-"Bloomberg",
-"Google to Pay $1 Billion, Let Schools Limit AI in Searches",
-"https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+"Washington Post",
+"Senate passes chip export control bill in wake of Nvidia controversy",
+"https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
 false,
-"2026-12-16 16:49"
+"2026-12-20 17:05"
 ]
 ],
-"picco": 14,
-"picco_ora": "2026-12-16 23:50"
+"picco": 6,
+"picco_ora": "2026-12-20 21:25"
 }
 ]
 }
