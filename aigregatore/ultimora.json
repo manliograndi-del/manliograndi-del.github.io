@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-20 22:25",
+"ora": "2026-12-20 23:25",
 "notizie": [
 {
 "t": "Il Senato USA approva la legge di Cotton per stringere l'export dei chip",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnZLclRzWGt6U0JIM2U1LThUaXRSN25xN0w0QnFXTGVoZ2RxQlVvWi1ZTUZNeXVvMTROT3BOckowVWJfbkc0Mm9HZEdoRFpuNHZtXy13enNXVGtueW5wdk9Gdzl4WkpFXzYwdlBLUHhPa2JhRkJGRUI2ZWNkbUpWYTBTbEhfNHpZekEwek8zM3VpNl84bUIyN2tTY3VwVEdvbkFQdGYxd0xadV9G?oc=5",
 "gratis": false,
 "it": true,
-"primo": "2026-12-20 17:05",
-"n2": 2,
-"n6": 6,
+"primo": "2026-12-20 17:39",
+"n2": 1,
+"n6": 5,
 "ar": [
+[
+"Reuters",
+"US Senate passes export-control legislation amid Nvidia concerns",
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+false,
+"2026-12-20 22:33"
+],
 [
 "TechCrunch",
 "US Senate passes new chip export controls",
@@ -23,13 +30,6 @@ true,
 "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn",
 false,
 "2026-12-20 21:03"
-],
-[
-"Reuters",
-"US Senate passes export-control legislation amid Nvidia concerns",
-"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-false,
-"2026-12-20 19:57"
 ],
 [
 "AP News",
