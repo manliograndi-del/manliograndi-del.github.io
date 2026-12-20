@@ -963,7 +963,8 @@
   /* ------------------------------------------------------------ 8. all'apertura */
   /* l'indirizzo può già chiedere una pagina d'insieme: #mod e #tem (dall'elenco) la aprono; #a=… e #c=… aprono anche la loro tendina */
   var indirizzo = location.hash;
-  modo(/(^|[#&])(a=|mod$)/.test(indirizzo) ? 'mod' : /(^|[#&])(c=|tem$)/.test(indirizzo) ? 'tem' : null);
+  // sulla pagina Sviluppo (Manlio 20/12) la riga dei Temi resta aperta, con Sviluppo acceso
+  modo(/(^|[#&])(a=|mod$)/.test(indirizzo) ? 'mod' : /(^|[#&])(c=|tem$)/.test(indirizzo) || document.querySelector('.svi-p[aria-current]') ? 'tem' : null);
   if (/^#(mod|tem)$/.test(indirizzo)) { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
   segnaGiorno(); window.addEventListener('hashchange', segnaGiorno);
   /* i dati e i riassunti si chiedono subito, insieme; ognuno fa la sua parte quando arriva */
