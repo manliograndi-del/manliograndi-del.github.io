@@ -59,7 +59,11 @@
     qwen:       ['Qwen', 'https://chat.qwen.ai/', 'https://qwen.ai/research',               ''],
     perplexity: ['Perplexity', 'https://www.perplexity.ai/', 'https://www.perplexity.ai/hub',          'https://www.perplexity.ai/changelog'],
     grok:       ['Grok', 'https://grok.com/', 'https://x.ai/news',                      'https://docs.x.ai/developers/release-notes'],
-    deepseek:   ['DeepSeek', 'https://chat.deepseek.com/', 'https://api-docs.deepseek.com/updates/', '']
+    deepseek:   ['DeepSeek', 'https://chat.deepseek.com/', 'https://api-docs.deepseek.com/updates/', ''],
+    /* aggiunti il 21/12/2026 (Manlio: a Kimi e ByteDance mancava il menù; mancava anche a Mistral). Pagine aperte e controllate quel giorno */
+    kimi:       ['Kimi', 'https://www.kimi.ai/', 'https://www.kimi.ai/blog/',              ''],
+    bytedance:  ['Doubao (ByteDance)', 'https://www.doubao.com/', 'https://seed.bytedance.com/en/', ''],
+    mistral:    ['Le Chat (Mistral)', 'https://chat.mistral.ai/', 'https://mistral.ai/news',  'https://docs.mistral.ai/getting-started/changelog']
   };
   /* I prodotti dei quattro grandi, per il sottomenù (Manlio 11/12/2026): scelta la pillola Claude, ChatGPT, Gemini o Copilot in «Modelli +»,
      sotto compare una fila di sottovoci, SOLO per i prodotti che hanno notizie in quel momento, col numero accanto.
