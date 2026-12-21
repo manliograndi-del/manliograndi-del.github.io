@@ -1,21 +1,56 @@
 {
-"ora": "2026-12-21 12:10",
+"ora": "2026-12-21 13:10",
 "notizie": [
 {
 "t": "Il Senato USA approva la legge di Cotton per stringere l'export dei chip",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnZLclRzWGt6U0JIM2U1LThUaXRSN25xN0w0QnFXTGVoZ2RxQlVvWi1ZTUZNeXVvMTROT3BOckowVWJfbkc0Mm9HZEdoRFpuNHZtXy13enNXVGtueW5wdk9Gdzl4WkpFXzYwdlBLUHhPa2JhRkJGRUI2ZWNkbUpWYTBTbEhfNHpZekEwek8zM3VpNl84bUIyN2tTY3VwVEdvbkFQdGYxd0xadV9G?oc=5",
 "gratis": false,
 "it": true,
-"primo": "2026-12-20 17:39",
-"n2": 1,
+"primo": "2026-12-21 08:00",
+"n2": 3,
 "n6": 5,
 "ar": [
+[
+"CBS News",
+"House to take up bill aimed at tightening AI export controls in wake of Nvidia investigations",
+"https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ",
+false,
+"2026-12-21 13:02"
+],
+[
+"CNBC",
+"Morning Call Sheet: Market rally, AI export controls and 2027 outlook",
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUFKWUI1ZG4zTzJVMkpkUFlnbUM0UnZaeXdETmNVeFUtUk5VeHg4bWMwamVneTYzSVBYalRWQmphblZvTi1KcGlHNXN6cWNsNWpWbG9oVUFqYVhiZGFEVUROanJYY25VU3h2c2RTaEtVdGNkMjZiSTZwRDNnbnRlVGplQUxZbUdVbFpQV0RvYTRLYzJvNEl5MkloOUI1NFBLMDRlV0dhbFlDdEJaSFB3?oc=5",
+true,
+"2026-12-21 12:49"
+],
 [
 "Reuters",
 "US Senate passes export-control legislation amid Nvidia concerns",
 "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
 false,
-"2026-12-20 22:33"
+"2026-12-21 11:24"
+],
+[
+"CNBC",
+"AI trade in focus as Senate passes bill to tighten chip export controls",
+"https://news.google.com/rss/articles/CBMiekFVX3lxTE1rd2xLSk5qeE9rc0V1bV9Pdl9aMkJGd3dVNGtNM1RseWFYTkpPd2VVU0RuQ09uNXlJTVZrcTk0MW8xZWxTTGdsSmJJM2Z5Zkc1S3FnWHpMT1E4azNNeVJIVkZMbWJ3WHh0SmFKM1p0UDdWNFh6T3VxSHZR0gF_QVVfeXFMTkI5RVJSMkpuTXI0cTU5M095QzJhSmJtYUF3MHRqdzczMDlhZmJsR0hYeTllX1JOTEtSbDdyNDRjTWlFbTZyVi15eGk2WUVuUmJVSzQ1UHRoN01HTWU5R08wdGYzVE4wMjBfeXhZZksyME5xQ1hFNF9hRl9rQl9Saw?oc=5",
+true,
+"2026-12-21 11:10"
+],
+[
+"Bloomberg",
+"US Passes Chip Export Controls & OpenAI Agent Pursues Own Goals | Daybreak Europe 12/21/2026",
+"https://www.bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video",
+false,
+"2026-12-21 08:54"
+],
+[
+"The Information",
+"Senate Passes Legislation to Tighten Chip Export Controls",
+"https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+false,
+"2026-12-21 08:00"
 ],
 [
 "TechCrunch",
