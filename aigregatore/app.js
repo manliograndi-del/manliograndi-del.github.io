@@ -60,10 +60,9 @@
     perplexity: ['Perplexity', 'https://www.perplexity.ai/', 'https://www.perplexity.ai/hub',          'https://www.perplexity.ai/changelog'],
     grok:       ['Grok', 'https://grok.com/', 'https://x.ai/news',                      'https://docs.x.ai/developers/release-notes'],
     deepseek:   ['DeepSeek', 'https://chat.deepseek.com/', 'https://api-docs.deepseek.com/updates/', ''],
-    /* aggiunti il 21/12/2026 (Manlio: a Kimi e ByteDance mancava il menù; mancava anche a Mistral). Pagine aperte e controllate quel giorno */
-    kimi:       ['Kimi', 'https://www.kimi.ai/', 'https://www.kimi.ai/blog/',              ''],
-    bytedance:  ['Doubao (ByteDance)', 'https://www.doubao.com/', 'https://seed.bytedance.com/en/', ''],
-    mistral:    ['Le Chat (Mistral)', 'https://chat.mistral.ai/', 'https://mistral.ai/news',  'https://docs.mistral.ai/getting-started/changelog']
+    mistral:    ['Le Chat di Mistral', 'https://chat.mistral.ai/', 'https://mistral.ai/news/', 'https://docs.mistral.ai/resources/release-notes'],  // 21/12 (Manlio)
+    kimi:       ['Kimi', 'https://www.kimi.ai/', 'https://www.kimi.ai/blog/', ''],                                                              // 21/12 (Manlio)
+    bytedance:  ['Doubao di ByteDance', 'https://www.doubao.com/', 'https://seed.bytedance.com/en', '']                                         // 21/12 (Manlio): blog = laboratorio Seed
   };
   /* I prodotti dei quattro grandi, per il sottomenù (Manlio 11/12/2026): scelta la pillola Claude, ChatGPT, Gemini o Copilot in «Modelli +»,
      sotto compare una fila di sottovoci, SOLO per i prodotti che hanno notizie in quel momento, col numero accanto.
@@ -224,7 +223,7 @@
   cima = (function () {
     var gn = document.getElementById('gn'); if (!gn || !filtrabile) return null;
     var TUTTE = tutti('article', gn), ORA = +gn.getAttribute('data-ora') || 0;
-    var stato = 't', testi = {}, K = 0;
+    var stato = 't', testi = {}, K = 0, ORE_CIMA = 3;
     TUTTE.forEach(function (a) { a._fig = a.querySelector('.gn-img').innerHTML; });   // il disegno com'è scritto nella pagina: serve anche alle nuvolette di Modelli e Temi
     function modoMenu() { var c = document.body.classList; return c.contains('m-mod') || c.contains('m-tem'); }
 
@@ -270,11 +269,19 @@
     }
     function segui() {
       // chi apre il sito già su «24 ore» non deve vedere prima la cima intera: finché i dati non arrivano (e la vista filtrata non c'è) vale l'indirizzo
-      var inCasa = filtri ? !casa.hidden : !/^#?g=24h$/.test(location.hash);
-      var q = modoMenu() ? '' : inCasa ? 't' : /^#?g=24h$/.test(location.hash) ? 'h' : '';
-      var L = q === 't' ? TUTTE : q === 'h' ? TUTTE.filter(function (a) { return +a.getAttribute('data-h') >= ORA - 1440; }) : [];
+      var ore = /^#?g=(24|36)h$/.exec(location.hash);
+      var inCasa = filtri ? !casa.hidden : !ore;
+      var q = modoMenu() ? '' : inCasa ? 't' : ore ? 'h' + ore[1] : '';
+      // 24 o 36 ore (Manlio 21/12): in cima solo le notizie di cui in quelle ore hanno scritto almeno ORE_CIMA testate,
+      // in ordine di testate di quelle ore pesate con l'età della notizia; le altre restano nell'elenco sotto
+      var L = q === 't' ? TUTTE : /^h/.test(q) ? TUTTE.filter(function (a) { return +a.getAttribute('data-h') >= ORA - 60 * ore[1]; }) : [];
+      if (/^h/.test(q) && filtri && filtri.conta) {
+        L = L.filter(function (a) { return filtri.conta(a.getAttribute('data-u')) >= ORE_CIMA; })
+          .sort(function (a, b) { return filtri.valore(b.getAttribute('data-u')) - filtri.valore(a.getAttribute('data-u')); });
+        q += 'd';   // con i dati: la cima si rifà una volta, quando arrivano
+      }
       if (q !== stato) { stato = q; impagina(L); }
-      if (q === 'h') {   // in «24 ore» le nuvolette delle notizie già in cima non si ripetono sotto
+      if (/^h/.test(q)) {   // in «24 ore» le nuvolette delle notizie già in cima non si ripetono sotto
         var qui = {}; L.forEach(function (a) { qui[a.getAttribute('data-u')] = 1; });
         tutti('.card, .mcard, li', vista).forEach(function (c) {
           var l = c.querySelector('h3 a, a[data-p]'); if (l && qui[l.getAttribute('href')]) c.classList.add('gn-via');
@@ -669,10 +676,17 @@
     var LARGHEZZE = { 1: ['s8'], 2: ['s7', 's5'], 3: ['s5', 's3', 's4'], 4: ['s7', 's5', 's5', 's7'], 5: ['s5', 's3', 's4', 's6', 's6'] };
     var FORME = ['', 'blob', 'ticket', 'tail', 'blob2'], ROTAZIONI = [-1.4, 2, 1.1, -1.2, 1.5], DISCESE = [0, 36, 8, 0, 28];
     function dataScritta(g) { return new Date((g - 719163) * 864e5).toISOString().slice(0, 10); }   // numero del giorno -> AAAA-MM-GG
-    function nomeGiorno(g) { return g === 'h' ? 'ultime 24 ore' : g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
+    function inOre(g) { return g === 'h' || g === 'h36'; }   // «24 ore» o «36 ore» (Manlio 21/12)
+    function nomeGiorno(g) { return g === 'h' ? 'ultime 24 ore' : g === 'h36' ? 'ultime 36 ore' : g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
     function oreFa(m) { var k = Math.round((Math.max(D.ora || 0, Date.now() / 6e4) - m) / 60); return k < 1 ? 'da poco' : k === 1 ? '1 ora fa' : k + ' ore fa'; }
-    var DA = (D.ora || 0) - 1440;   // le ultime 24 ore: i minuti da cui partono
-    function nelG(r) { return G === 'h' ? (r[6] || 0) >= DA : r[3] === G; }   // un articolo (riga di x.ar) cade nel giorno scelto?
+    function daOre() { return (D.ora || 0) - (G === 'h36' ? 2160 : 1440); }   // le ultime 24 (o 36) ore: i minuti da cui partono
+    function nelG(r) { return inOre(G) ? (r[6] || 0) >= daOre() : r[3] === G; }   // un articolo (riga di x.ar) cade nel giorno (o nelle ore) scelto?
+    /* l'età della notizia (Manlio 21/12), come classifica.fattore_eta: piena il primo giorno, poi giù fino a 0,45 a 7 giorni */
+    function fattoreEta(x) {
+      var t = x.ar.reduce(function (m, r) { return r[6] && r[6] < m ? r[6] : m; }, x.h || D.ora || 0);
+      var g = ((D.ora || 0) - t) / 1440;
+      return g <= 1 ? 1 : g <= 7 ? 1 - 0.55 * (g - 1) / 6 : g <= 14 ? 0.2 : 0.05;
+    }   // un articolo (riga di x.ar) cade nel giorno scelto?
 
     /* I tre disegni di una notizia nella vista filtrata: nuvoletta grande, media, riga.
        nuvoletta() è la gemella di Pagina.nuvoletta in pagine.py, che scrive le nuvolette della prima pagina: stesse classi e stessi pezzi
@@ -683,7 +697,7 @@
       var larga = LARGHEZZE[quante][i], misura = (larga === 's8' || larga === 's7') ? 'xl' : (larga === 's3' ? 'm' : 'l');
       return '<article class="card c-' + x.c + ' ' + larga + ' ' + FORME[i % 5] + ' ' + misura + '" style="--r:' + ROTAZIONI[i % 5] + 'deg;--y:' + DISCESE[i % 5] + 'px">' +
         '<span class="n" style="--d:' + (58 + Math.min(na, 12) * 6) + 'px"><b>' + na + '</b><i>' + (na === 1 ? 'articolo' : 'articoli') + '</i></span>' +
-        '<div class="when">' + foglietto(x.d) + (G === 'h' && x.h ? '<span class="whentxt ore">ultimo articolo<br><strong>' + oreFa(x.h) : '<span class="whentxt">uscita<br><strong>' + quando(x.d)) + '</strong></span>' + settimana(x.d) + '</div>' +
+        '<div class="when">' + foglietto(x.d) + (inOre(G) && x.h ? '<span class="whentxt ore">ultimo articolo<br><strong>' + oreFa(x.h) : '<span class="whentxt">uscita<br><strong>' + quando(x.d)) + '</strong></span>' + settimana(x.d) + '</div>' +
         '<p class="cat">' + TEMI[x.c] + '</p>' +
         '<h3>' + titolo(x) + '</h3><p class="src">' + esc(fonti(x.f, 3)) + '</p>' +
         '<svg class="ill" viewBox="0 0 96 96" aria-hidden="true"><use href="#i-' + x.c + '"/></svg></article>';
@@ -695,7 +709,7 @@
     function riga(x) { return '<li class="ar vr">' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><i class="dot c-' + x.c + '"></i>' + TEMI[x.c] + ' · ' + esc(x.f[0]) + '</span></div></li>'; }
 
     function testateDelGiorno(x) {
-      if (!x.ar.length) return (G === 'h' ? (x.h || 0) >= DA : x.d === G) ? x.n : 0;
+      if (!x.ar.length) return (inOre(G) ? (x.h || 0) >= daOre() : x.d === G) ? x.n : 0;
       var viste = {}, k = 0; x.ar.forEach(function (r) { if (nelG(r) && !viste[r[0]]) { viste[r[0]] = 1; k++; } }); return k;
     }
     function delGiorno() {
@@ -704,7 +718,8 @@
     }
     function scegliNotizie(tipo, chiave) {
       var L = delGiorno().filter(function (x) { return !tipo ? true : tipo === 'c' ? x.c === chiave : tipo === 'p' ? delProdotto(x, chiave) : x.a.indexOf(chiave) > -1; });
-      L.sort(function (p, q) { return q.n - p.n || q.d - p.d || p.p - q.p; });
+      if (inOre(G)) L.sort(function (p, q) { return q.n * fattoreEta(q) - p.n * fattoreEta(p) || q.d - p.d || p.p - q.p; });   // nelle 24/36 ore pesa anche l'età
+      else L.sort(function (p, q) { return q.n - p.n || q.d - p.d || p.p - q.p; });
       var perVicenda = {};   // fra le grandi al massimo 2 della stessa vicenda
       var grandi = L.filter(function (x) { if (x.n < 3) return false; if (x.v) { perVicenda[x.v] = (perVicenda[x.v] || 0) + 1; if (perVicenda[x.v] > 2) return false; } return true; }).slice(0, 5);
       if (!grandi.length) grandi = L.slice(0, L.length >= 8 ? 2 : 1);
@@ -715,7 +730,7 @@
     function mostra(tipo, chiave, scorri) {
       F = tipo ? [tipo, chiave] : null;
       var S = scegliNotizie(tipo, chiave), k = S.grandi.length, h = '';
-      if (!S.tutte.length) h += '<p class="vvuota">Nessuna notizia ' + (G === null ? '' : G === 'h' ? 'nelle ultime 24 ore ' : nomeGiorno(G) === 'oggi' || nomeGiorno(G) === 'ieri' ? nomeGiorno(G) + ' ' : 'quel giorno ') + 'per questa scelta.</p>';
+      if (!S.tutte.length) h += '<p class="vvuota">Nessuna notizia ' + (G === null ? '' : inOre(G) ? 'nelle ' + nomeGiorno(G) + ' ' : nomeGiorno(G) === 'oggi' || nomeGiorno(G) === 'ieri' ? nomeGiorno(G) + ' ' : 'quel giorno ') + 'per questa scelta.</p>';
       h += '<div class="g12 mosaic vtop">' + S.grandi.map(function (x, i) { return nuvoletta(x, i, k); }).join('') +
         (k === 1 ? '<div class="vstat" style="--r:5deg"><b>' + S.tutte.length + '</b><span>' + (S.tutte.length === 1 ? 'notizia' : 'notizie') + '<br>' + (G === null ? PERIODO : nomeGiorno(G)) + '</span></div>' : '') + '</div>';
       if (S.medie.length) h += '<div class="vmid">' + S.medie.map(media).join('') + '</div>';
@@ -724,7 +739,7 @@
       var tp = tipo === 'p' ? 'a' : tipo, ch = tipo === 'p' ? String(chiave).split('-')[0] : chiave;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tp && p.getAttribute('data-fk') === tp && p.getAttribute('data-fv') === ch)); });
       sottomenu(tipo, chiave); linkUfficiali();
-      var pezzi = []; if (G !== null) pezzi.push('g=' + (G === 'h' ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
+      var pezzi = []; if (G !== null) pezzi.push('g=' + (inOre(G) ? (G === 'h36' ? '36h' : '24h') : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
       try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
       vistaCambiata();
       if (scorri !== false) {   // solo un giorno o «24 ore», senza modello né tema: si riparte dall'inizio della pagina; con un filtro, dall'inizio delle sue notizie
@@ -769,8 +784,8 @@
         nuova.innerHTML = sue.length ? sue.slice(0, quante).map(function (x) {
           var na = Math.max(1, x.ar.filter(nelG).length);
           return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><b>' + na + (na === 1 ? ' articolo' : ' articoli') + '</b> · ' + esc(x.f[0]) +
-            (G === 'h' && x.h ? ' · <span class="ult">ultimo ' + oreFa(x.h) + '</span>' : '') + '</span></div></li>';
-        }).join('') : '<li class="vvuota">Nessuna notizia ' + (G === 'h' ? 'nelle ultime 24 ore' : nomeGiorno(G)) + '.</li>';
+            (inOre(G) && x.h ? ' · <span class="ult">ultimo ' + oreFa(x.h) + '</span>' : '') + '</span></div></li>';
+        }).join('') : '<li class="vvuota">Nessuna notizia ' + (inOre(G) ? 'nelle ' + nomeGiorno(G) : nomeGiorno(G)) + '.</li>';
         var pill = r.querySelector('.lab .pill'), conta = k[0] === 'a' && pill;   // nei Temi il tondino è il numero del tema: resta
         daParte.push([ol, nuova, conta ? pill : null, conta ? pill.textContent : '']);
         ol.parentNode.replaceChild(nuova, ol); if (conta) pill.textContent = sue.length;
@@ -779,7 +794,7 @@
       F = null; vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
       sottomenu('', ''); linkUfficiali();
-      try { history.replaceState(history.state, '', '#g=' + (G === 'h' ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
+      try { history.replaceState(history.state, '', '#g=' + (inOre(G) ? (G === 'h36' ? '36h' : '24h') : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
       vistaCambiata();
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
@@ -796,7 +811,7 @@
       else mostra(p.getAttribute('data-fk'), p.getAttribute('data-fv'));
     }
     function giornoDaTesto(v) {   // '' = tutti, 'oggi', oppure AAAA-MM-GG (solo gli ultimi 7 giorni); undefined se non è una data
-      if (!v) return null; if (v === '24h') return 'h'; if (v === 'oggi') return OGGI;
+      if (!v) return null; if (v === '24h') return 'h'; if (v === '36h') return 'h36'; if (v === 'oggi') return OGGI;
       var t = Date.parse(v + 'T00:00:00Z'); if (isNaN(t)) return undefined;
       var g = Math.round(t / 864e5) + 719163; return (g > OGGI || g < OGGI - 6) ? null : g;
     }
@@ -804,8 +819,11 @@
     pillole.forEach(function (p) { p.addEventListener('click', function (e) { e.preventDefault(); premiPillola(p); }); });
     /* le voci del menù che portano a una sezione della prima pagina (Home): se c'è una vista filtrata, prima si toglie */
     tutti('.nastro a[data-s]').forEach(function (l) { l.addEventListener('click', function () { if (casa.hidden) tornaATutto(false); }); });
+    var perU = {}; N.forEach(function (x) { perU[x.u] = x; });
     filtri = {
       premi: premiPillola,
+      conta: function (u) { var x = perU[u]; return x && inOre(G) ? testateDelGiorno(x) : 0; },   // testate nelle 24/36 ore (per la cima)
+      valore: function (u) { var x = perU[u]; return x ? filtri.conta(u) * fattoreEta(x) : 0; },
       rifai: function () { if (G !== null && !F) ridisegna(false); },
       giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); },
       applica: function (h) {   // rimette giorno e filtro scritti in un indirizzo (#g=oggi&a=openai): serve al tasto indietro
