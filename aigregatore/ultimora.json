@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-21 22:41",
+"ora": "2026-12-21 23:41",
 "notizie": [
 {
 "t": "La Camera USA vota la legge sull'export dei chip",
@@ -7,9 +7,37 @@
 "sito": true,
 "grossa": true,
 "primo": "2026-12-21 19:15",
-"n2": 6,
-"n6": 6,
+"n2": 8,
+"n6": 11,
 "ar": [
+[
+"The Verge",
+"Nvidia scandal propels Congress to crack down on chip exports",
+"https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+false,
+"2026-12-21 23:05"
+],
+[
+"PBS",
+"WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+"https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3g5VXBnS3ItUW16WWRQN2ZaU0FabkJPWDhNWjJJVVc4ak50NmJCTHVvX1h6OThtV3p2ZDZwdlA3VmZhc1cwVWlIVV83U09oVzN2Vk5fUTZZWC1YalppdjAwanN6cmpkSnh1b2hEZUhJY2FvQ19qY0tsX2t1OVh1ZzZDNGZjZ0ZhVEdGRUc3NWNJSEVmVzhaejMtSGxBM2tmTUl6a1lGNlZ1V1NiVnE5b0hoeXI2a0pEYUlOWFVpM3J0WmRLa3F5aHoxcVNITXM",
+false,
+"2026-12-21 23:05"
+],
+[
+"Reuters",
+"US House approves broad chips export-control legislation, sends bill to Trump",
+"https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+false,
+"2026-12-21 23:00"
+],
+[
+"Wall Street Journal",
+"House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
+"https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+false,
+"2026-12-21 22:44"
+],
 [
 "The Information",
 "House Sends AI Export Control Bill to President Trump’s Desk",
@@ -18,11 +46,18 @@ false,
 "2026-12-21 22:40"
 ],
 [
-"Reuters",
-"US House approves chips export-control legislation, sends to Trump",
-"https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+"NPR",
+"Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw",
 false,
-"2026-12-21 22:06"
+"2026-12-21 22:29"
+],
+[
+"Al Jazeera",
+"US House votes to tighten AI chip exports to China amid Nvidia scandal",
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdQNVFpM0dRaEE1WmZHNkt1cTN4V1R6ZFhLdWk2Y3NnVmN0V3hSdUkxS2FsXzFLY2V5V0pjN3N5anNONjI1dzgtaENUcFhuWmtFVXozd1JiRkRtVUwyUnFwbFExZ1Q0eC1LNUh3cWhmd3ZyY1VHaFJWQ0VrOEZnQVE1MlJTV0p2R2dzTEVUTjN2UFlVWjAyUFdreU8wR19zVzdGWXZXSGJvLWI3TFJfTDF30gG3AUFVX3lxTE9OdFhENy0yT3YzUHB6MmR3MzZmOE1fR243VGJxUVdNWHpWakNCOUlldTNmcVhNOUJmX2xObFNoNHZHQWxzSXV5UGh1ZUg3U2I2dmh5VXZDU2l3UkhJWGZKSUU0WVFKSkpuRHdkRVQzSTZXbnJnWXZnR3E1WnJLRk5FUkxPWWlOZnBOVFdsODdzbmtjT0xpVVNFdXpXWk45M0ZfMWtNYjhFZXpHX2JaUXRpemtQdFhfVQ",
+false,
+"2026-12-21 21:57"
 ],
 [
 "The Guardian",
@@ -32,18 +67,11 @@ true,
 "2026-12-21 21:56"
 ],
 [
-"Al Jazeera",
-"US House votes to tighten AI chip exports to China amid Nvidia scandal",
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdQNVFpM0dRaEE1WmZHNkt1cTN4V1R6ZFhLdWk2Y3NnVmN0V3hSdUkxS2FsXzFLY2V5V0pjN3N5anNONjI1dzgtaENUcFhuWmtFVXozd1JiRkRtVUwyUnFwbFExZ1Q0eC1LNUh3cWhmd3ZyY1VHaFJWQ0VrOEZnQVE1MlJTV0p2R2dzTEVUTjN2UFlVWjAyUFdreU8wR19zVzdGWXZXSGJvLWI3TFJfTDF30gG3AUFVX3lxTE9OdFhENy0yT3YzUHB6MmR3MzZmOE1fR243VGJxUVdNWHpWakNCOUlldTNmcVhNOUJmX2xObFNoNHZHQWxzSXV5UGh1ZUg3U2I2dmh5VXZDU2l3UkhJWGZKSUU0WVFKSkpuRHdkRVQzSTZXbnJnWXZnR3E1WnJLRk5FUkxPWWlOZnBOVFdsODdzbmtjT0xpVVNFdXpXWk45M0ZfMWtNYjhFZXpHX2JaUXRpemtQdFhfVQ",
-false,
-"2026-12-21 21:56"
-],
-[
-"CNBC",
-"House sends AI export controls bills to Pres. Trump in wake of Nvidia scandal",
-"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGlXSzZwaUpkYV95TFRwek1OaTZGYXlMMS1mV1NiV0tKeDZTaWc2MVRteEcyZmJPc09pYVFxdUE4dWxLV0JIN3E3Q0RIeWxWZEJDZVZjRXg2WEExcVNEMlZ0dUhjdl9HUzVyQ2ExajRTd19ZTVdkc1dXek5GT3JMeXNHMUVYZTA2SW94M3MzQ1UzTkFfLURWdVBSU1BqajhBTTFnMXlmWEZLd0xJWUEyRlJCTXdXVHlOajA0?oc=5",
+"AP News",
+"House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+"https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
 true,
-"2026-12-21 21:55"
+"2026-12-21 21:36"
 ],
 [
 "Axios",
