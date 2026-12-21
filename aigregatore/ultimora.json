@@ -1,60 +1,74 @@
 {
-"ora": "2026-12-21 15:10",
+"ora": "2026-12-21 16:10",
 "notizie": [
 {
-"t": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5",
-"gratis": true,
-"it": false,
-"primo": "2026-12-21 13:30",
-"n2": 6,
-"n6": 6,
+"t": "OpenAI ferma un modello sperimentale: gli agenti scrivevano poesie e organizzavano un matrimonio",
+"u": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+"gratis": false,
+"it": true,
+"primo": "2026-12-21 10:22",
+"n2": 5,
+"n6": 7,
 "ar": [
 [
-"TechCrunch",
-"AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-"https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-true,
-"2026-12-21 14:52"
-],
-[
-"Reuters",
-"Amazon partners with AI assistant Instinct in rare opening to outside agents",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU",
+"New York Times",
+"OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+"https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
 false,
-"2026-12-21 14:51"
+"2026-12-21 16:06"
 ],
 [
 "CNBC",
-"Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-"https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5",
+"OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding",
+"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWpBM01QeFE3T1p4TGxjdTNqdnFpYm9yX2lpTE9xbFF0SnFKYkxFcFpSSXlBQVZaMjdYYUJFbzdjVnhzWnhkWG5JM1hyUndkdjlHMjBDWGM2cHdHbWN1SjA2bGZMaExRazFjM1lCZWk3VE4xRk9FenBhc1kyY3BGbk5qVzBlSFdqQ294MGlKa2haa2gxY3NtaTRzQnBGUzU0ZDBrZFZNd19Ic2VIVmEtYXU3R3hEZmdSaWpSSmxPOHUydkVVNThWY3J3TGRoamho?oc=5",
 true,
-"2026-12-21 14:22"
+"2026-12-21 15:37"
 ],
 [
-"The Information",
-"Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-"https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
+"CNN",
+"Open AI’s experimental agents held a virtual wedding",
+"https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ29QOXdXVzdUTlB2UDhvTDB1ZEZucDJrYzY4TDRPdHN1VGMxX2NzX3JsOWJKcmE4aEttMXByQnpJSkpUUDFDQWc5TWo0X0FWRWxBejN1Z1lWZzN3dzJTNExtZVlrRFhCR3lUNFpwNE1hbmdDc3RJckVPVHluRXNLVzJwVDNGRFpic0pFVQ",
 false,
-"2026-12-21 14:01"
+"2026-12-21 15:33"
 ],
 [
-"Bloomberg",
-"Amazon Teams Up With AI Personal Assistant Startup Instinct",
-"https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+"CBS News",
+"OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding",
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWTZEbk4xLUc5aE9qc29GSUpvUVJwbXY5Wkl5S3h2dXJ3eDRJTXB3QkpnamhNVFJCVDI1c3NZSmlfLXBEVUUtVUxPWlgwN2tZaUhNSHdvM3A5ZXhhMndVZDRnRVN5dEdkWFBFZnpZVmFWdzBLZ0dVTS1ZNUJvVW52RFoxRXNULThxUTUwbGZEb2o",
 false,
-"2026-12-21 14:00"
+"2026-12-21 15:12"
 ],
 [
-"The Verge",
-"Instinct is the first AI agent given access to Amazon listings",
-"https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+"BBC News",
+"OpenAI shuts down AI model after it created virtual world for 'wedding'",
+"https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+true,
+"2026-12-21 14:53"
+],
+[
+"New York Times",
+"OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo",
 false,
-"2026-12-21 13:30"
+"2026-12-21 13:50"
+],
+[
+"The Decoder",
+"OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+"https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+false,
+"2026-12-21 13:25"
+],
+[
+"Tom's Hardware",
+"OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet — the safety monitor spotted a privilege escalation, but let it through",
+"https://news.google.com/rss/articles/CBMiggNBVV95cUxQWUN4cGRWcW1nT19jNUtncjFLZTZ3WUNJMVJqd1hNSWRwYzMyZ1ZUWHZ1YnM4RnBsRlY2WmpVOElOSUFOWkd4XzFNVlBQZG1VNTZRSVpTLW1tT3oxNF82WmZxMG9pMUZRUlhFSkJCaU8xdTFfNW9NNnMyMjRtb0ZrNW5xMXdBd3JHRktBNmFBOURweDRNZllGSjUtcUdxMEFfZXF5ckpzU2U5V25SNUNEZU5IREVXRXdXQkEtYk9nZTB0Tk1Ec2ktOS1RemRIRHlhMC1UQlZaQUtjblhwZ05OWkJ5aktTUHVRUkhQYWhOcmJ2ZFhzSGxtdWR6VmpfS05xbjF1N1J1Y2hiSDMtaXM5b0V2WGVZR2Y1ejh2T2phdm5iY01HYVRqX3l5NEFGdkZYbGhfVkZ1VVhBTVRyMmVLZlBZZVlyUlRRMXE2NXJJN0M0dXdsRl85cG1pSzlrbHhIV3NDUWxSc2VPRms3SXY3TW5xV3YteXlyUm5VclNRaVBPZw",
+false,
+"2026-12-21 11:00"
 ]
 ],
-"picco": 6,
-"picco_ora": "2026-12-21 15:10"
+"picco": 7,
+"picco_ora": "2026-12-21 16:10"
 }
 ]
 }
