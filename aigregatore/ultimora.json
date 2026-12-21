@@ -1,37 +1,4 @@
 {
-"ora": "2026-12-21 21:26",
-"notizie": [
-{
-"t": "Anthropic lancia Claude Opus 5.6 e Sonnet 5.6",
-"u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-"sito": true,
-"grossa": true,
-"primo": "2026-12-21 19:30",
-"n2": 3,
-"n6": 3,
-"ar": [
-[
-"The Decoder",
-"Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-"https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-false,
-"2026-12-21 21:06"
-],
-[
-"ZDNET",
-"Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
-"https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-true,
-"2026-12-21 19:42"
-],
-[
-"TechCrunch",
-"Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-"https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-true,
-"2026-12-21 19:30"
-]
-]
-}
-]
+"ora": "2026-12-21 21:41",
+"notizie": []
 }
