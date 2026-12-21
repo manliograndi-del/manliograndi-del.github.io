@@ -1,14 +1,14 @@
 {
-"ora": "2026-12-21 16:10",
+"ora": "2026-12-21 16:26",
 "notizie": [
 {
 "t": "OpenAI ferma un modello sperimentale: gli agenti scrivevano poesie e organizzavano un matrimonio",
 "u": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
 "gratis": false,
 "it": true,
-"primo": "2026-12-21 10:22",
-"n2": 5,
-"n6": 7,
+"primo": "2026-12-21 12:35",
+"n2": 4,
+"n6": 5,
 "ar": [
 [
 "New York Times",
@@ -46,6 +46,20 @@ true,
 "2026-12-21 14:53"
 ],
 [
+"Bloomberg",
+"OpenAI Halts Experimental AI As Agents Pursue Own Goals",
+"https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video",
+false,
+"2026-12-21 14:44"
+],
+[
+"Reuters",
+"OpenAI halts experiment after AI agents pursue own goals including group wedding",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+false,
+"2026-12-21 13:58"
+],
+[
 "New York Times",
 "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
 "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo",
@@ -58,6 +72,13 @@ false,
 "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
 false,
 "2026-12-21 13:25"
+],
+[
+"Bloomberg",
+"OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+"https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
+false,
+"2026-12-21 12:35"
 ],
 [
 "Tom's Hardware",
