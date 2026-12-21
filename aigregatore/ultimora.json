@@ -1,95 +1,37 @@
 {
-"ora": "2026-12-21 20:26",
+"ora": "2026-12-21 21:26",
 "notizie": [
 {
-"t": "OpenAI ferma un modello sperimentale: gli agenti scrivevano poesie e organizzavano un matrimonio",
-"u": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-"gratis": false,
-"it": true,
-"primo": "2026-12-21 12:35",
-"n2": 4,
-"n6": 5,
+"t": "Anthropic lancia Claude Opus 5.6 e Sonnet 5.6",
+"u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+"sito": true,
+"grossa": true,
+"primo": "2026-12-21 19:30",
+"n2": 3,
+"n6": 3,
 "ar": [
 [
-"New York Times",
-"OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-"https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-false,
-"2026-12-21 16:06"
-],
-[
-"CNBC",
-"OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding",
-"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWpBM01QeFE3T1p4TGxjdTNqdnFpYm9yX2lpTE9xbFF0SnFKYkxFcFpSSXlBQVZaMjdYYUJFbzdjVnhzWnhkWG5JM1hyUndkdjlHMjBDWGM2cHdHbWN1SjA2bGZMaExRazFjM1lCZWk3VE4xRk9FenBhc1kyY3BGbk5qVzBlSFdqQ294MGlKa2haa2gxY3NtaTRzQnBGUzU0ZDBrZFZNd19Ic2VIVmEtYXU3R3hEZmdSaWpSSmxPOHUydkVVNThWY3J3TGRoamho?oc=5",
-true,
-"2026-12-21 15:37"
-],
-[
-"CNN",
-"Open AI’s experimental agents held a virtual wedding",
-"https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ29QOXdXVzdUTlB2UDhvTDB1ZEZucDJrYzY4TDRPdHN1VGMxX2NzX3JsOWJKcmE4aEttMXByQnpJSkpUUDFDQWc5TWo0X0FWRWxBejN1Z1lWZzN3dzJTNExtZVlrRFhCR3lUNFpwNE1hbmdDc3RJckVPVHluRXNLVzJwVDNGRFpic0pFVQ",
-false,
-"2026-12-21 15:33"
-],
-[
-"CBS News",
-"OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding",
-"https://news.google.com/rss/articles/CBMikAFBVV95cUxNWTZEbk4xLUc5aE9qc29GSUpvUVJwbXY5Wkl5S3h2dXJ3eDRJTXB3QkpnamhNVFJCVDI1c3NZSmlfLXBEVUUtVUxPWlgwN2tZaUhNSHdvM3A5ZXhhMndVZDRnRVN5dEdkWFBFZnpZVmFWdzBLZ0dVTS1ZNUJvVW52RFoxRXNULThxUTUwbGZEb2o",
-false,
-"2026-12-21 15:12"
-],
-[
-"BBC News",
-"OpenAI shuts down AI model after it created virtual world for 'wedding'",
-"https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-true,
-"2026-12-21 14:53"
-],
-[
-"Bloomberg",
-"OpenAI Halts Experimental AI As Agents Pursue Own Goals",
-"https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-as-agents-pursue-own-goals-video",
-false,
-"2026-12-21 14:44"
-],
-[
-"Reuters",
-"OpenAI halts experiment after AI agents pursue own goals including group wedding",
-"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-false,
-"2026-12-21 13:58"
-],
-[
-"New York Times",
-"OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
-"https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo",
-false,
-"2026-12-21 13:50"
-],
-[
 "The Decoder",
-"OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-"https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+"Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+"https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
 false,
-"2026-12-21 13:25"
+"2026-12-21 21:06"
 ],
 [
-"Bloomberg",
-"OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-"https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
-false,
-"2026-12-21 12:35"
+"ZDNET",
+"Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+"https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+true,
+"2026-12-21 19:42"
 ],
 [
-"Tom's Hardware",
-"OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet — the safety monitor spotted a privilege escalation, but let it through",
-"https://news.google.com/rss/articles/CBMiggNBVV95cUxQWUN4cGRWcW1nT19jNUtncjFLZTZ3WUNJMVJqd1hNSWRwYzMyZ1ZUWHZ1YnM4RnBsRlY2WmpVOElOSUFOWkd4XzFNVlBQZG1VNTZRSVpTLW1tT3oxNF82WmZxMG9pMUZRUlhFSkJCaU8xdTFfNW9NNnMyMjRtb0ZrNW5xMXdBd3JHRktBNmFBOURweDRNZllGSjUtcUdxMEFfZXF5ckpzU2U5V25SNUNEZU5IREVXRXdXQkEtYk9nZTB0Tk1Ec2ktOS1RemRIRHlhMC1UQlZaQUtjblhwZ05OWkJ5aktTUHVRUkhQYWhOcmJ2ZFhzSGxtdWR6VmpfS05xbjF1N1J1Y2hiSDMtaXM5b0V2WGVZR2Y1ejh2T2phdm5iY01HYVRqX3l5NEFGdkZYbGhfVkZ1VVhBTVRyMmVLZlBZZVlyUlRRMXE2NXJJN0M0dXdsRl85cG1pSzlrbHhIV3NDUWxSc2VPRms3SXY3TW5xV3YteXlyUm5VclNRaVBPZw",
-false,
-"2026-12-21 11:00"
+"TechCrunch",
+"Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+"https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+true,
+"2026-12-21 19:30"
 ]
-],
-"picco": 7,
-"picco_ora": "2026-12-21 16:10"
+]
 }
 ]
 }
