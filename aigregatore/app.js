@@ -271,10 +271,10 @@
       // chi apre il sito già su «24 ore» non deve vedere prima la cima intera: finché i dati non arrivano (e la vista filtrata non c'è) vale l'indirizzo
       var ore = /^#?g=(24|36)h$/.exec(location.hash);
       var inCasa = filtri ? !casa.hidden : !ore;
-      var q = modoMenu() ? '' : inCasa ? 't' : ore ? 'h' + ore[1] : '';
-      // 24 o 36 ore (Manlio 21/12): in cima solo le notizie di cui in quelle ore hanno scritto almeno ORE_CIMA testate,
+      var q = modoMenu() ? '' : inCasa ? 't' : ore ? 'h' : '';
+      // «24H», contata sulle ultime 36 ore (Manlio 21/12): in cima solo le notizie di cui in quelle ore hanno scritto almeno ORE_CIMA testate,
       // in ordine di testate di quelle ore pesate con l'età della notizia; le altre restano nell'elenco sotto
-      var L = q === 't' ? TUTTE : /^h/.test(q) ? TUTTE.filter(function (a) { return +a.getAttribute('data-h') >= ORA - 60 * ore[1]; }) : [];
+      var L = q === 't' ? TUTTE : /^h/.test(q) ? TUTTE.filter(function (a) { return +a.getAttribute('data-h') >= ORA - 60 * 36; }) : [];   // «24H» conta 36 ore (Manlio 21/12 sera)
       if (/^h/.test(q) && filtri && filtri.conta) {
         L = L.filter(function (a) { return filtri.conta(a.getAttribute('data-u')) >= ORE_CIMA; })
           .sort(function (a, b) { return filtri.valore(b.getAttribute('data-u')) - filtri.valore(a.getAttribute('data-u')); });
@@ -676,10 +676,10 @@
     var LARGHEZZE = { 1: ['s8'], 2: ['s7', 's5'], 3: ['s5', 's3', 's4'], 4: ['s7', 's5', 's5', 's7'], 5: ['s5', 's3', 's4', 's6', 's6'] };
     var FORME = ['', 'blob', 'ticket', 'tail', 'blob2'], ROTAZIONI = [-1.4, 2, 1.1, -1.2, 1.5], DISCESE = [0, 36, 8, 0, 28];
     function dataScritta(g) { return new Date((g - 719163) * 864e5).toISOString().slice(0, 10); }   // numero del giorno -> AAAA-MM-GG
-    function inOre(g) { return g === 'h' || g === 'h36'; }   // «24 ore» o «36 ore» (Manlio 21/12)
-    function nomeGiorno(g) { return g === 'h' ? 'ultime 24 ore' : g === 'h36' ? 'ultime 36 ore' : g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
+    function inOre(g) { return g === 'h'; }   // la vista «24H»
+    function nomeGiorno(g) { return g === 'h' ? 'ultime 24 ore' : g === OGGI ? 'oggi' : g === OGGI - 1 ? 'ieri' : GIORNO[g] + ' ' + DEL_MESE[g]; }
     function oreFa(m) { var k = Math.round((Math.max(D.ora || 0, Date.now() / 6e4) - m) / 60); return k < 1 ? 'da poco' : k === 1 ? '1 ora fa' : k + ' ore fa'; }
-    function daOre() { return (D.ora || 0) - (G === 'h36' ? 2160 : 1440); }   // le ultime 24 (o 36) ore: i minuti da cui partono
+    function daOre() { return (D.ora || 0) - 2160; }   // «24H» conta gli articoli delle ultime 36 ore: le testate riprendono le notizie in ritardo (Manlio 21/12 sera)
     function nelG(r) { return inOre(G) ? (r[6] || 0) >= daOre() : r[3] === G; }   // un articolo (riga di x.ar) cade nel giorno (o nelle ore) scelto?
     /* l'età della notizia (Manlio 21/12), come classifica.fattore_eta: piena il primo giorno, poi giù fino a 0,45 a 7 giorni */
     function fattoreEta(x) {
@@ -739,7 +739,7 @@
       var tp = tipo === 'p' ? 'a' : tipo, ch = tipo === 'p' ? String(chiave).split('-')[0] : chiave;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tp && p.getAttribute('data-fk') === tp && p.getAttribute('data-fv') === ch)); });
       sottomenu(tipo, chiave); linkUfficiali();
-      var pezzi = []; if (G !== null) pezzi.push('g=' + (inOre(G) ? (G === 'h36' ? '36h' : '24h') : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
+      var pezzi = []; if (G !== null) pezzi.push('g=' + (inOre(G) ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
       try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
       vistaCambiata();
       if (scorri !== false) {   // solo un giorno o «24 ore», senza modello né tema: si riparte dall'inizio della pagina; con un filtro, dall'inizio delle sue notizie
@@ -794,7 +794,7 @@
       F = null; vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
       sottomenu('', ''); linkUfficiali();
-      try { history.replaceState(history.state, '', '#g=' + (inOre(G) ? (G === 'h36' ? '36h' : '24h') : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
+      try { history.replaceState(history.state, '', '#g=' + (inOre(G) ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
       vistaCambiata();
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
@@ -811,7 +811,7 @@
       else mostra(p.getAttribute('data-fk'), p.getAttribute('data-fv'));
     }
     function giornoDaTesto(v) {   // '' = tutti, 'oggi', oppure AAAA-MM-GG (solo gli ultimi 7 giorni); undefined se non è una data
-      if (!v) return null; if (v === '24h') return 'h'; if (v === '36h') return 'h36'; if (v === 'oggi') return OGGI;
+      if (!v) return null; if (v === '24h') return 'h'; if (v === '36h') return 'h'; if (v === 'oggi') return OGGI;   // '36h': vecchi indirizzi del tasto 36H (21/12)
       var t = Date.parse(v + 'T00:00:00Z'); if (isNaN(t)) return undefined;
       var g = Math.round(t / 864e5) + 719163; return (g > OGGI || g < OGGI - 6) ? null : g;
     }
