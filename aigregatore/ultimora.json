@@ -1,4 +1,65 @@
 {
-"ora": "2026-12-22 16:27",
-"notizie": []
+"ora": "2026-12-22 17:27",
+"notizie": [
+{
+"t": "La Cina minaccia misure contro le leggi USA sull'export dei chip AI",
+"u": "https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+"sito": true,
+"grossa": false,
+"primo": "2026-12-22 11:28",
+"n2": 1,
+"n6": 5,
+"ar": [
+[
+"Ars Technica",
+"Congress just made it a lot harder for Trump to keep his trade truce with China",
+"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+true,
+"2026-12-22 17:20"
+],
+[
+"NPR",
+"Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s",
+false,
+"2026-12-22 13:30"
+],
+[
+"Wall Street Journal",
+"Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+"https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_Technology",
+false,
+"2026-12-22 13:24"
+],
+[
+"NPR",
+"China warns of countermeasures if U.S. enacts Congress' AI export controls",
+"https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw",
+false,
+"2026-12-22 13:19"
+],
+[
+"Wall Street Journal",
+"The Morning Risk Report: Congress Passes Chip Export Controls",
+"https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_Technology",
+false,
+"2026-12-22 12:34"
+],
+[
+"CNBC",
+"Morning Call Sheet: AI export controls, chip stocks and 2027 market outlook",
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1F2R2g5blNFd0JRZ3lLcWN0aG5nMTZiRW5jbXFnVDBVUmF5UUdLcnJERVdVQmVZbTdWT2N5czM4NV80cXFFTXlyaUtMem1OLXd0S1dwWF9UUmg5c3g2SlNmdklqMlFnNEF0ME9RUjFFLVF5aW9Ya1ZnaFRtOThKSUtEOEpaNTE3RUYzamV5cm5jRXczQ3c4cXhkUjBtTU1fczJ0V0xKVkZvd1UyS1JGN3U4c2JmT00?oc=5",
+true,
+"2026-12-22 12:29"
+],
+[
+"AP News",
+"China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+"https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+true,
+"2026-12-22 11:28"
+]
+]
+}
+]
 }
