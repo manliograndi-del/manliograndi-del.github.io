@@ -82,6 +82,14 @@ footer{position:relative;background:var(--nv);color:var(--cr);padding:26px var(-
 /* Gratis e Solo a Torino: grigi da spenti, colorati solo quando sono in funzione */
 .calendario .filtri .bt[aria-pressed=false]{background:#c6c8ca;color:#4a5058}.calendario .filtri .bt[aria-pressed=false] svg{filter:grayscale(1);opacity:.7}
 @media(hover:hover){.calendario .filtri .bt[aria-pressed=false]:hover{background:#b3b6b9;color:#2e343b}}
+
+/* sul telefono i due filtri stanno piccoli accanto al giorno; --on è il colore che si stacca sia dal fondo sia dal cuneo */
+.corto{display:none}
+@media(max-width:899px){.testa .in{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.testa h2{flex:1 1 0;max-width:none}.calendario .filtri{flex:none;flex-wrap:nowrap;margin:0 -6px 0 0}
+.calendario .filtri .bt{min-height:42px;font-size:18px;gap:5px;padding:3px 15px 1px 13px;margin-right:-5px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}.calendario .filtri .bt svg{width:18px;height:18px}
+.calendario .testa .filtri .bt[aria-pressed=true]{background:var(--on);color:var(--cr);--k:var(--rd)}}
+@media(max-width:620px){.lungo{display:none}.corto{display:inline}.testa h2{font-size:27px}.testa small{font-size:15px;margin-top:4px}.calendario .testa .in{padding-bottom:54px}.calendario .filtri .bt{padding-inline:14px}.calendario .filtri .bt svg{display:none}}
+@media(max-width:380px){.testa h2{font-size:25px}}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -275,10 +283,12 @@ const SEGNO={free:'<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" c
 const filtri=()=>`<div class="filtri" role="group" aria-label="Filtri">${[['free','Gratis'],['to','Solo a Torino']].map(([k,t])=>`<button type="button" class="bt" id="f-${k}" data-k="${k}" aria-pressed="${st[k]}">${SEGNO[k]}<span>${t}</span></button>`).join('')}</div>`;
 const lungo=d=>fmt(d,{weekday:'long',day:'numeric',month:'long'});
 const QUANDO={tutto:()=>'Da oggi in poi',oggi:()=>'Oggi, '+lungo(oggi),domani:()=>'Domani, '+lungo(piu(oggi,1)),weekend:()=>FINE.length<2?'Oggi, '+lungo(oggi):`${fmt(FINE[0],{weekday:'long',day:'numeric'})} e ${lungo(FINE[1])}`,capodanno:()=>'Capodanno, '+lungo(CAPO),data:()=>lungo(st.day)};
+// sul telefono, accanto ai filtri, il giorno è scritto più corto
+const breve=d=>fmt(d,{day:'numeric',month:'long'}),CORTO={oggi:()=>'Oggi, '+breve(oggi),domani:()=>'Domani, '+breve(piu(oggi,1)),weekend:()=>FINE.length<2?'Oggi, '+breve(oggi):`${FINE[0].slice(5,7)===FINE[1].slice(5,7)?+FINE[0].slice(8)+'–':breve(FINE[0])+' e '}${breve(FINE[1])}`,capodanno:()=>'Capodanno',data:()=>fmt(st.day,{weekday:'short',day:'numeric',month:'long'})};
 const conta=l=>{const m=l.filter(v=>!v.o).length,e=l.length-m;return[e||!m?(e===1?'1 evento':e+' eventi'):'',m?(m===1?'1 mostra':m+' mostre'):''].filter(Boolean).join(' e ')};
 // base = colore del foglio aperto; il cuneo prolunga il taglio obliquo del menu
-const testa=(l,base,s)=>{const q=QUANDO[st.q](),pezzi=[...(st.sub?[st.sub]:[]),...(st.cerca.trim()?[`«${st.cerca.trim()}»`]:[]),q],nome=pezzi.shift();
- return`<header class="testa" style="--b:${base};--f:${su(base)};--k:${ac(base)}">${st.i<0?'':`<i class="cuneo" style="background:${s.bg}"></i>`}<div class="in"><h2 aria-live="polite">${esc(nome)}<small>${[conta(l),...pezzi].map(esc).join(' · ')}</small></h2>${filtri()}</div></header>`};
+const testa=(l,base,s)=>{const q=QUANDO[st.q](),pezzi=[...(st.sub?[st.sub]:[]),...(st.cerca.trim()?[`«${st.cerca.trim()}»`]:[]),q],nome=pezzi.shift(),corto=nome===q&&CORTO[st.q]?.();
+ return`<header class="testa" style="--b:${base};--f:${su(base)};--k:${ac(base)};--on:${[RD,NV,BL].find(q=>q!==base&&q!==s.bg)||NV}">${st.i<0?'':`<i class="cuneo" style="background:${s.bg}"></i>`}<div class="in"><h2 aria-live="polite">${corto?`<span class="lungo">${esc(nome)}</span><span class="corto">${esc(corto)}</span>`:esc(nome)}<small>${[conta(l),...pezzi].map(esc).join(' · ')}</small></h2>${filtri()}</div></header>`};
 const vuoto=b=>`<div class="vuoto" style="--b:${b};--f:${su(b)};--k:${ac(b)}"><p>Qui non c’è nessun evento con queste scelte.</p>${st.q!=='tutto'?'<button type="button" class="bt" data-via="q">Tutte le date</button>':''}${st.i>=0&&(st.cerca||st.q!=='tutto')?'<button type="button" class="bt" data-via="i">Tutti i generi</button>':''}<button type="button" class="bt" data-via="tutto">Ricomincia</button></div>`;
 
 /* ---------- Calendario: una fascia obliqua per settimana, il giorno enorme e gli eventi accanto ---------- */
