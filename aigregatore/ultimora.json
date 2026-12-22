@@ -1,63 +1,49 @@
 {
-"ora": "2026-12-22 17:27",
+"ora": "2026-12-22 18:27",
 "notizie": [
 {
-"t": "La Cina minaccia misure contro le leggi USA sull'export dei chip AI",
-"u": "https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261221_12083609.html",
+"t": "USA: la task force di Trump dice di avere già gli strumenti per proteggere dall'AI",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
 "sito": true,
 "grossa": false,
-"primo": "2026-12-22 11:28",
-"n2": 1,
+"primo": "2026-12-22 12:32",
+"n2": 2,
 "n6": 5,
 "ar": [
 [
-"Ars Technica",
-"Congress just made it a lot harder for Trump to keep his trade truce with China",
-"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+"Axios",
+"Trump bets old laws can contain new AI threats",
+"https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5",
 true,
-"2026-12-22 17:20"
+"2026-12-22 17:12"
 ],
 [
-"NPR",
-"Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-"https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s",
+"PBS",
+"Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFHUkhKX3A1eDZaWTgwb3FwcjJpTHR5bFdjcmlsVHM3eG5mMGdaa0lkLXA3TW84MUU1dzFwV3BiWFJVTnpBdTFFb2gyckJIYk9IYmtVMW45NnBNektzaU1LU083QXJxZ0VCZ2paQlNxaEZwa0NaUVpETU41ZkVBZnYweXUyTXV1b0poSHktRnJrVi03V3pyQ1ZyazVJeW1DTVI0Yk8tYjZpcmhoZUZKM0Y1SXhhV3QtVGViZGdqQW1oQl9peGtobQ",
 false,
-"2026-12-22 13:30"
+"2026-12-22 16:38"
 ],
 [
-"Wall Street Journal",
-"Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-"https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_Technology",
+"Politico",
+"Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ",
 false,
-"2026-12-22 13:24"
+"2026-12-22 16:20"
 ],
 [
-"NPR",
-"China warns of countermeasures if U.S. enacts Congress' AI export controls",
-"https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw",
+"Reuters",
+"White House AI task force says US already has laws to protect Americans",
+"https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
 false,
-"2026-12-22 13:19"
-],
-[
-"Wall Street Journal",
-"The Morning Risk Report: Congress Passes Chip Export Controls",
-"https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_Technology",
-false,
-"2026-12-22 12:34"
-],
-[
-"CNBC",
-"Morning Call Sheet: AI export controls, chip stocks and 2027 market outlook",
-"https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1F2R2g5blNFd0JRZ3lLcWN0aG5nMTZiRW5jbXFnVDBVUmF5UUdLcnJERVdVQmVZbTdWT2N5czM4NV80cXFFTXlyaUtMem1OLXd0S1dwWF9UUmg5c3g2SlNmdklqMlFnNEF0ME9RUjFFLVF5aW9Ya1ZnaFRtOThKSUtEOEpaNTE3RUYzamV5cm5jRXczQ3c4cXhkUjBtTU1fczJ0V0xKVkZvd1UyS1JGN3U4c2JmT00?oc=5",
-true,
-"2026-12-22 12:29"
+"2026-12-22 15:45"
 ],
 [
 "AP News",
-"China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-"https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+"Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+"https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
 true,
-"2026-12-22 11:28"
+"2026-12-22 12:32"
 ]
 ]
 }
