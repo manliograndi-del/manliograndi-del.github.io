@@ -130,10 +130,10 @@ footer{position:relative;background:var(--nv);color:var(--cr);padding:26px var(-
 figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:70vh;margin:0 auto}figcaption{font-size:15px;font-weight:500;margin-top:6px;overflow-wrap:anywhere}figcaption a{text-decoration:underline;text-underline-offset:3px}
 
 /* sul telefono: una riga sola con il cinema e i tre pulsanti, niente riga della settimana; il mese sta accanto al giorno quando cambia */
-.mm{display:none}
+/* il mese sta accanto al giorno quando non è quello in corso; le settimane si distinguono solo dal colore della fascia */
+.mm{display:block}.ca>.gi:first-child{border-top:0;padding-top:0}.ca:has(>.gi:first-child){padding-top:60px}.senza .alcinema+.ca:has(>.gi:first-child){padding-top:18px}.senza .testa+.ca:has(>.gi:first-child){padding-top:4px}
 @media(max-width:899px){.calendario .riga .in{align-items:center;gap:8px;padding:7px var(--pad)}.riga a,.riga h2{flex:1 1 0}.testa.riga h2{font-size:24px;line-height:.95}.testa.riga small{font-size:14px;line-height:1.15;margin-top:1px}
-.ca .sett,.ca .sett+.t4{display:none}.mm{display:inline}.ca h3.sett~.gi:nth-of-type(1){margin-top:0;border-top:0}
-.calendario .riga+.ca{margin-top:0;padding-top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}.calendario .riga+.ca:last-child{clip-path:none}.calendario .riga+.ca h3.sett~.gi:nth-of-type(1),.calendario .riga+.ca .gi:first-child{border-top:0;padding-top:4px}.calendario .riga+.ca.sale,.calendario .riga+.ca:has(>h3:not(.sett)){padding-top:22px}.riga+.vuoto{padding-top:22px}}
+.calendario .riga+.ca{margin-top:0;padding-top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}.calendario .riga+.ca:last-child{clip-path:none}.calendario .riga+.ca:has(>.gi:first-child){padding-top:4px}.calendario .riga+.ca:has(>h3){padding-top:22px}.riga+.vuoto{padding-top:22px}}
 @media(max-width:380px){.testa.riga h2{font-size:22px}.testa.riga small{font-size:13px}.calendario .riga .filtri .bt{font-size:17px;padding-inline:12px}.calendario .riga .filtri .bt.figure{padding-inline:12px}}
 
 /* sul telefono: illustrazione grande, orario in sovrimpressione in basso a sinistra, titolo sotto a tutta larghezza */
@@ -148,6 +148,12 @@ figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;m
 .ill .gi:not(.mo) .cv .o{font-size:32px;padding:10px 26px 7px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
 .ill .gi:not(.mo) .cv strong{font-size:33px;line-height:.95}.ill .gi:not(.mo) .cv em,.ill .gi:not(.mo) .cv small{font-size:19px}
 .lo i{left:auto;right:0;padding:6px 8px 5px 14px;font-size:13px;clip-path:polygon(7px 0,100% 0,100% 100%,0 100%)}}
+@media(max-width:620px){.ill .mm{display:inline}.ill .mm::after{content:', '}}
+/* menu: i nomi di due parole vanno a capo; quelli di una sola stanno a metà altezza, così i disegni restano allineati */
+.cat span{display:grid;place-content:center;justify-items:center;text-align:center;line-height:.86;padding-top:2px}
+@media(min-width:900px){.cat button,.cat button:first-child{height:78px;padding:4px 16px 6px}.cat button{font-size:20px}.cat button span{min-height:36px}.cat canvas{width:32px;height:32px}}
+@media(min-width:900px) and (max-width:1179px){.cat button,.cat button:first-child{font-size:18px;padding-inline:12px}}@media(min-width:900px) and (max-width:1019px){.cat button,.cat button:first-child{font-size:17px;padding-inline:10px}}
+@media(max-width:899px){.cat button,.cat button:first-child{height:46px;padding-block:0}.cat button:has(br){font-size:18px}}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -226,7 +232,7 @@ const nodo=(t,k,p,q)=>{const n=document.createElement(t);n.className=k;p.append(
 const cat=nodo('div','cat',el),sub=nodo('div','sub',el);cat.setAttribute('role','group');sub.setAttribute('role','group');sub.setAttribute('aria-label','Sottogeneri');
 const FRE='<svg viewBox="0 0 40 26" aria-hidden="true"><path d="M3 14 20 2 37 14M3 25 20 13 37 25" fill="none" stroke="currentColor" stroke-width="5.5"/></svg>';
 const angolo=nodo('div','angolo',BD),tondo=nodo('button','tondo',angolo,'Menu, mostra i generi');tondo.type='button';tondo.innerHTML=FRE+'<span>Menu</span>';
-const caselle=()=>{const n=G.reduce((a,g)=>a+g.c,0),x=st.g;return`<button type="button" data-g="-1" aria-pressed="${x<0}" style="--b:${BL};--f:${CR}"><span>Tutti</span><small>${n}</small></button>`+G.map((g,i)=>`<button type="button" data-g="${i}" aria-pressed="${x===i}" aria-label="${g.full}, ${g.c}"${g.c?'':' disabled'} style="--b:${BG[i]};--f:${on(BG[i])}"><canvas data-i="${i}" aria-hidden="true"></canvas><span>${NOME(i)}</span><small>${g.c}</small></button>`).join('')};
+const caselle=()=>{const n=G.reduce((a,g)=>a+g.c,0),x=st.g;return`<button type="button" data-g="-1" aria-pressed="${x<0}" style="--b:${BL};--f:${CR}"><span>Tutti</span><small>${n}</small></button>`+G.map((g,i)=>`<button type="button" data-g="${i}" aria-pressed="${x===i}" aria-label="${g.full}, ${g.c}"${g.c?'':' disabled'} style="--b:${BG[i]};--f:${on(BG[i])}"><canvas data-i="${i}" aria-hidden="true"></canvas><span>${NOME(i).replace(' e ','<br>e ')}</span><small>${g.c}</small></button>`).join('')};
 function disegna(){const x0=cat.scrollLeft;cat.innerHTML=caselle();cat.scrollLeft=x0;
  const g=G[st.g];sub.hidden=!g;if(g){sub.style.cssText=`--b:${BG[st.g]};--f:${on(BG[st.g])};--a:${BG[st.g]===RD?NV:RD}`;sub.innerHTML=g.subs.map((s,k)=>`<button type="button" data-s="${k}" aria-pressed="${k===st.s}"${s.c?'':' disabled'}>${s.n} <small>${s.c}</small></button>`).join('')}
  figure();misura();centra()}
@@ -356,7 +362,6 @@ function voce({e,o},solo){const d=o?(solo||o[0].date):e.until,x=o?o.filter(q=>q.
  return{id:e.id,img:e.img,sg:e.subgenre,i:ORD.indexOf(e.genre),t:e.title,l:luogo+(e.municipality!=='Torino'&&!e.venue.includes(e.municipality)?', '+e.municipality:''),d,mostra:!o,n:+d.slice(8),m:fmt(d,{month:'short'}),h:[...new Set(x.map(q=>q.time||q.when).filter(Boolean))].join(' e '),pr,out:x.length>0&&x.every(q=>q.soldOut),altre:n>0&&!solo?(n===1?'e un’altra data':`e altre ${n} date`):''}}
 const link=(v,k,html,stile='')=>`<a class="${k}" href="#evento/${v.id}" style="${stile}">${html}</a>`;
 const sett=l=>{const m=new Map();for(const v of l){const k=v.mostra?'mostre':lun(v.d);m.has(k)||m.set(k,[]);m.get(k).push(v)}return[...m]};
-const nomeSett=k=>k==='mostre'?'Mostre aperte':`${+k.slice(8)}${k.slice(5,7)===piu(k,6).slice(5,7)?'':' '+fmt(k,{month:'long'})}–${fmt(piu(k,6),{day:'numeric',month:'long'})}`;
 // mostre: la locandina sopra la scheda; se manca, il disegno del genere
 const GRUPPI=['Grandi musei','Altri musei e spazi','Gallerie d’arte'];
 // colori dei disegni: [fondo, figura, accento], mai con lo stesso fondo della fascia
@@ -389,7 +394,7 @@ const vuoto=b=>`<div class="vuoto" style="--b:${b};--f:${su(b)};--k:${ac(b)}"><p
 
 /* ---------- Calendario: una fascia obliqua per settimana, il giorno enorme e gli eventi accanto ---------- */
 const calendario=(l,s)=>{const cy=[s.tx,...[s.bg,...QUATTRO].filter((q,i,a)=>q!==s.tx&&a.indexOf(q)===i)];return l.length?sett(l).map(([k,r],j)=>{const b=fascia=cy[(j+(st.i<0?0:1))%cy.length],g=new Map();for(const v of r){const d=v.mostra?'m':v.d;g.has(d)||g.set(d,[]);g.get(d).push(v)}
- const f=k==='mostre'?6:st.i<0?r[0].i:st.i;return`<section class="ca" style="--b:${b};--f:${su(b)};--k:${ac(b)}">${date()&&k!=='mostre'?'':`<h3${k==='mostre'?'':' class="sett"'}>${nomeSett(k)}</h3>${tela(f,(QUATTRO.indexOf(b)-QUATTRO.indexOf(BG[f])+4)%4,'t4',.5,.5,.44)}`}${[...g].map(([d,q])=>d==='m'?gruppi(q):`<div class="gi"><div class="nu"><b>${q[0].n}</b><i>${d.slice(0,7)===oggi.slice(0,7)?'':`<span class="mm">${fmt(d,{month:'long'})}, </span>`}${fmt(d,{weekday:'long'})}</i></div><div class="ev">${q.map(scheda1).join('')}</div></div>`).join('')}</section>`}).join(''):vuoto(s.tx)};
+ const f=k==='mostre'?6:st.i<0?r[0].i:st.i;return`<section class="ca" style="--b:${b};--f:${su(b)};--k:${ac(b)}">${k!=='mostre'?'':`<h3>Mostre aperte</h3>${tela(f,(QUATTRO.indexOf(b)-QUATTRO.indexOf(BG[f])+4)%4,'t4',.5,.5,.44)}`}${[...g].map(([d,q])=>d==='m'?gruppi(q):`<div class="gi"><div class="nu"><b>${q[0].n}</b><i>${d.slice(0,7)===oggi.slice(0,7)?'':`<span class="mm">${fmt(d,{month:'long'})}</span>`}${fmt(d,{weekday:'long'})}</i></div><div class="ev">${q.map(scheda1).join('')}</div></div>`).join('')}</section>`}).join(''):vuoto(s.tx)};
 
 /* ---------- Nelle sale: per film o per cinema ---------- */
 const uni=a=>[...new Set(a)],inSale=n=>n===1?'1 cinema':n+' cinema',orari=o=>uni(o.map(q=>q.time)).sort();
