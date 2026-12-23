@@ -1,15 +1,22 @@
 {
-"ora": "2026-12-23 15:43",
+"ora": "2026-12-23 16:43",
 "notizie": [
 {
 "t": "La Cina valuta limiti più ampi sulle terre rare in risposta alla legge USA sui chip",
 "u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
 "sito": true,
 "grossa": false,
-"primo": "2026-12-23 09:57",
-"n2": 2,
-"n6": 7,
+"primo": "2026-12-23 11:04",
+"n2": 1,
+"n6": 6,
 "ar": [
+[
+"CNBC",
+"ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+"https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
+true,
+"2026-12-23 16:24"
+],
 [
 "CNBC",
 "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -53,39 +60,11 @@ true,
 "2026-12-23 11:12"
 ],
 [
-"Reuters",
-"FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
-false,
-"2026-12-23 11:06"
-],
-[
 "The Information",
 "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
 "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
 false,
 "2026-12-23 11:04"
-],
-[
-"The Guardian",
-"China reportedly considering rare earth export ban after US curbs on AI chips",
-"https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-true,
-"2026-12-23 10:23"
-],
-[
-"Reuters",
-"Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-false,
-"2026-12-23 10:10"
-],
-[
-"CNBC",
-"Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-"https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
-true,
-"2026-12-23 09:57"
 ]
 ]
 }
