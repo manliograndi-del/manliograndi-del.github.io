@@ -5,7 +5,7 @@
 <link rel="canonical" href="https://manliograndi-del.github.io/torino/">
 <meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:title" content="Torino"><meta property="og:url" content="https://manliograndi-del.github.io/torino/">
 <meta property="og:description" content="Eventi per adulti a Torino e dintorni, giorno per giorno: concerti, teatro, feste, incontri, cinema, mostre, visite e mercatini, con luogo, ora e link all'organizzatore.">
-<meta name="claude:search" content="Calendario di eventi per adulti a Torino e dintorni: concerti, teatro, comicità, feste, incontri, cinema, mostre, visite e mercatini. In alto restano sempre i giorni e una fascia di generi in rosso, blu e crema, si sceglie il sottogenere e sotto compare un calendario a fasce oblique con giorno, ora, luogo e link all'organizzatore.">
+<meta name="claude:search" content="Calendario di eventi per adulti a Torino e dintorni: concerti, teatro, comicità, feste, incontri, cinema, mostre, visite e mercatini. In alto due righe, i giorni e i generi in rosso, blu e crema: ogni scelta sale nella prima riga come bottoncino con la × per toglierla, e sotto compare un calendario a fasce oblique con giorno, ora, luogo e link all'organizzatore.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@500;700;800&display=swap">
 <style>
@@ -57,7 +57,7 @@ footer{position:relative;background:var(--nv);color:var(--cr);padding:26px var(-
 @media(hover:hover){#quando button:not([aria-pressed=true]):hover{background:var(--bl)}}
 .ricerca{display:flex;align-items:center;flex:0 1 300px;background:var(--bl);padding:0 14px 0 30px;clip-path:polygon(18px 0,100% 0,100% 100%,0 100%)}.ricerca svg,#lente svg{width:24px;height:24px;flex:none}
 #cerca{appearance:none;flex:1;width:100%;border:0;background:none;color:var(--cr);font:700 18px/1.2 'Sofia Sans',sans-serif;padding:0 8px;height:56px;outline-offset:-6px}#cerca::placeholder{color:var(--cr);opacity:1}#cerca::-webkit-search-cancel-button{filter:brightness(0) invert(1)}#lente{display:none}
-#mesi{position:absolute;top:100%;left:0;right:0;background:var(--cr);color:var(--nv);padding:18px var(--pad) 24px;display:flex;flex-wrap:wrap;gap:18px 44px;box-shadow:0 14px 30px #0b254966;max-height:calc(100dvh - 120px);overflow:auto}
+#mesi{position:absolute;top:calc(100% + var(--mt,0px));left:0;right:0;background:var(--cr);color:var(--nv);padding:18px var(--pad) 24px;display:flex;flex-wrap:wrap;gap:18px 44px;box-shadow:0 14px 30px #0b254966;max-height:calc(100dvh - 120px);overflow:auto}
 .mese{flex:0 1 430px}.mese h3{margin-bottom:8px}.gg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.gg i{font-weight:700;font-size:15px;text-align:center}
 .gg button{min-height:50px;background:var(--nv);color:var(--cr);display:grid;place-content:center;justify-items:center;clip-path:polygon(7px 0,100% 0,calc(100% - 7px) 100%,0 100%)}.gg b{font:900 26px/.9 var(--x)}.gg small{font-size:13px;line-height:1}.gg button:disabled{background:none;color:#0b254980;cursor:default}.gg button[aria-pressed=true]{background:var(--rd)}
 @media(hover:hover){.gg button:not(:disabled):hover{background:var(--bl)}}
@@ -106,7 +106,30 @@ footer{position:relative;background:var(--nv);color:var(--cr);padding:26px var(-
 @media(hover:hover){.cat button:not(:disabled):hover span{box-shadow:0 4px 0 var(--f)}.sub button:not(:disabled):not([aria-pressed=true]):hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}}
 @media(min-width:1180px) and (max-width:1379px){.cat button{padding-inline:13px}}@media(min-width:900px) and (max-width:1179px){.cat button,.cat button:first-child{font-size:16px;padding-inline:9px}}@media(min-width:900px) and (max-width:1019px){.cat button,.cat button:first-child{font-size:15px;padding-inline:7px}}
 @media(max-width:1179px){.cat{overflow-x:auto}}
-@media(max-width:899px){.cat button,.cat button:first-child{flex-direction:row;gap:6px;height:44px;padding:3px 18px 0;font-size:20px}.cat button:first-child{padding-left:12px}.cat canvas{display:none}.cat small{display:inline}}
+.cat[hidden],.sub[hidden],.giorni[hidden],#menu .nc,#quando .nc{display:none}
+/* sottogeneri tutti in vista, vanno a capo */
+.sub{flex-wrap:wrap;overflow:visible;padding-block:6px}.sub button{height:44px}.sub small{opacity:.75}
+/* giorni riaperti mentre un genere è già scelto */
+.giorni{display:flex;overflow-x:auto;scrollbar-width:none;background:var(--bl);color:var(--cr);padding:5px calc(var(--pad) - 12px)}.giorni::-webkit-scrollbar{display:none}
+.giorni button{flex:none;font:900 22px/1 var(--x);text-transform:uppercase;white-space:nowrap;padding:3px 20px 0;min-height:44px;margin-right:-7px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}.giorni button[aria-pressed=true]{background:var(--rd)}.giorni button[aria-expanded=true]{background:var(--nv)}
+/* le scelte fatte, in fila: giorno rosso, genere chiaro, sottogenere blu */
+#quando.scelte{overflow:hidden;gap:6px}.scelte>span{display:flex;flex:none;background:var(--rd);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.scelte>.scg{background:var(--cr);color:var(--nv)}.scelte>.scs{background:var(--bl)}
+#quando.scelte button,#quando.scelte button:hover{background:none;margin:0;clip-path:none;padding:3px 6px 0 20px}#quando.scelte button:only-child{padding-right:20px}#quando.scelte [aria-expanded=true]>span{box-shadow:0 4px 0 currentColor}
+/* passando sulla × si accende una banda con la stessa inclinazione del bottoncino, da entrambi i lati */
+#quando.scelte .x,#quando.scelte .x:hover{width:52px;margin-left:-4px;padding:0;display:grid;place-content:center;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}.scelte .x svg{width:20px;height:20px}
+@media(hover:hover){#quando.scelte .x:hover{background:var(--rd);color:var(--cr)}#quando.scelte .scq .x:hover{background:var(--cr);color:var(--rd)}#quando.scelte button:not(.x):hover>span{box-shadow:0 4px 0 currentColor}}
+@media(max-width:899px){#menu .nl,#quando .nl{display:none}#menu .nc,#quando .nc{display:inline}
+/* con tre scelte in fila la lente lascia il posto, a meno che si stia già cercando */
+.tre:not(.cerca-su) #lente{display:none}
+/* tutti i generi in due file, senza scorrere di lato */
+.cat{flex-wrap:wrap;overflow:hidden}.cat button,.cat button:first-child,.cat button:last-child{flex:0 0 var(--w);height:46px;margin:0;padding:3px 0 0;font-size:clamp(14px,4.6vw,26px);clip-path:none}.cat canvas{display:none}
+.sub{padding:7px 8px;gap:5px}.sub button{flex:1 0 auto;height:42px;padding:3px 9px 0;margin:0;font-size:20px;clip-path:none;box-shadow:inset 0 0 0 2px var(--f)}
+.giorni{padding-inline:2px}
+#quando.scelte{gap:2px}#quando.scelte button,#quando.scelte button:hover{padding:3px 2px 0 14px;font-size:20px}#quando.scelte button:only-child{padding-right:15px}
+#quando.scelte .x,#quando.scelte .x:hover{width:44px;margin-left:-5px;padding:0}.scelte .x svg{width:18px;height:18px}
+.scelte>.scs{flex:0 1 auto;min-width:0}#quando.scelte .scs button:first-child{flex:1 1 auto;min-width:0;white-space:normal;text-align:left}.scs span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:clamp(15px,4.3vw,19px);line-height:.95}#quando.scelte .scs [aria-expanded=true]>span{box-shadow:none;text-decoration:underline}}
+.cat button[aria-pressed=true]{box-shadow:inset 0 -5px 0 var(--f)}
 /* scorrendo sul telefono i generi salgono via (.via sul body) e compare il tondino */
 .angolo{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:9;visibility:hidden;opacity:0;transform:scale(.6);transform-origin:100% 100%;transition:.22s}.via .angolo{visibility:visible;opacity:1;transform:none}
 .tondo{width:72px;height:72px;border-radius:50%;background:var(--rd);color:var(--cr);box-shadow:0 0 0 3px var(--cr),0 5px 16px 3px #0b254980;display:grid;place-content:center;justify-items:center;gap:4px;font:900 23px/.9 var(--x);text-transform:uppercase}.tondo svg{width:30px;height:20px}
@@ -132,6 +155,7 @@ figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;m
 /* sul telefono: una riga sola con il cinema e i tre pulsanti, niente riga della settimana; il mese sta accanto al giorno quando cambia */
 /* il mese sta accanto al giorno quando non è quello in corso; le settimane si distinguono solo dal colore della fascia */
 .mm{display:block}.ca>.gi:first-child{border-top:0;padding-top:0}.ca:has(>.gi:first-child){padding-top:60px}.senza .alcinema+.ca:has(>.gi:first-child){padding-top:18px}.senza .testa+.ca:has(>.gi:first-child){padding-top:4px}
+@media(min-width:900px){.calendario .riga .in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px var(--pad)}.testa.riga h2{max-width:none;font-size:32px}.testa.riga small{display:inline;margin-left:14px;font-size:20px}.testa.riga .filtri{margin:0}.calendario .riga+.ca{margin-top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}.calendario .riga+.ca:last-child{clip-path:none}.calendario .riga+.ca:has(>.gi:first-child){padding-top:22px}}
 @media(max-width:899px){.calendario .riga .in{align-items:center;gap:8px;padding:7px var(--pad)}.riga a,.riga h2{flex:1 1 0}.testa.riga h2{font-size:24px;line-height:.95}.testa.riga small{font-size:14px;line-height:1.15;margin-top:1px}
 .calendario .riga+.ca{margin-top:0;padding-top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}.calendario .riga+.ca:last-child{clip-path:none}.calendario .riga+.ca:has(>.gi:first-child){padding-top:4px}.calendario .riga+.ca:has(>h3){padding-top:22px}.riga+.vuoto{padding-top:22px}}
 @media(max-width:380px){.testa.riga h2{font-size:22px}.testa.riga small{font-size:13px}.calendario .riga .filtri .bt{font-size:17px;padding-inline:12px}.calendario .riga .filtri .bt.figure{padding-inline:12px}}
@@ -158,6 +182,14 @@ figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;m
 /* foto spente: il tasto per accenderle è colorato e scritto anche sul telefono */
 .calendario .filtri .figure.accendi,.calendario .filtri .figure.accendi:hover{background:var(--on);color:var(--cr);--k:var(--cr)}
 @media(max-width:899px){.figure.accendi span{display:inline}}@media(max-width:380px){.calendario .filtri .bt.figure.accendi svg{display:none}}
+/* telefoni stretti: le tre scelte in fila si stringono un po' */
+@media(max-width:360px){#quando.scelte button,#quando.scelte button:hover{font-size:18px;padding-left:12px}#quando.scelte .x,#quando.scelte .x:hover{width:38px;padding:0}}
+
+/* i tre tasti Gratis, Solo a Torino e Foto più bassi */
+@media(min-width:900px){.calendario .filtri .bt{min-height:42px;font-size:23px;padding-block:4px 2px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}.calendario .filtri .bt svg{width:23px;height:23px}.calendario .riga .in{padding-block:8px}}
+@media(max-width:899px){.calendario .filtri .bt{min-height:35px}.calendario .riga .in{padding-block:6px}}
+/* scheda con la foto: il titolo sta su fondo pieno, senza il disegno del genere */
+.alto.confoto{min-height:0;background:var(--b)}.confoto::before{display:none}.confoto h2{max-width:none;padding:22px 76px 6px 22px}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -227,34 +259,41 @@ window.figura=(ctx,i,r,giro=0,t=2)=>{const o=c;c=ctx;M=giro?turn(giro):null;FG[i
 const albero=(ev,tutti)=>ORD.map(g=>{const m=new Map(),q=new Map();let n=0;for(const e of tutti)if(e.genre===g)q.set(e.subgenre,(q.get(e.subgenre)||0)+1);for(const e of ev)if(e.genre===g){n++;m.set(e.subgenre,(m.get(e.subgenre)||0)+1)}
  return{n:BREVE[g]||g,full:g,c:n,subs:[...q].sort((a,b)=>(a[0]===ULTIMO)-(b[0]===ULTIMO)||b[1]-a[1]||a[0].localeCompare(b[0])).map(([s])=>({n:s,c:m.get(s)||0}))}});
 
-/* Menu sempre visibile: una fascia bassa con i generi, sotto la barra dei giorni. Stessa interfaccia di MenuDiagonale, così elenco.js non cambia.
-   Dai 900 px una fila con i disegni, sempre ferma; sotto, una fila di soli nomi che scorrendo in giù sparisce e lascia il tondino «Menu».
-   Regge anche un numero diverso di generi. */
-window.MenuDiagonale=(el,{eventi=[],tutti=eventi,barra,onScegli=()=>{}}={})=>{
-const NOME=i=>BREVE[ORD[i]]||ORD[i],BD=document.body,RDC=document.documentElement,st={g:-1,s:-1};let G=albero(eventi,tutti);
+/* Menu a passi. In alto mai più di due righe: i giorni e i generi. Scelto un genere, giorno e genere restano soli nella prima riga
+   e sotto compaiono i sottogeneri; scelto anche quello, sale accanto agli altri e comincia l'elenco. La prima riga la scrive quando() in elenco.js.
+   Sotto i 900 px la seconda riga sparisce scorrendo in giù e lascia il tondino «Menu», che la riapre. Regge anche un numero diverso di generi. */
+window.MenuDiagonale=(el,{eventi=[],tutti=eventi,barra,onScegli=()=>{},onCambia=()=>{}}={})=>{
+// sul telefono i nomi sono di una parola sola, così i generi stanno tutti in due file
+const CORTI={'Teatro, danza e opera':'Teatro','Comicità':'Comici','Club e feste':'Club','Incontri, libri e conferenze':'Libri','Mostre e arte':'Mostre','Visite, natura e sport':'Visite','Laboratori e corsi':'Corsi','Cibo e vino':'Cibo','Mercatini, fiere e feste di strada':'Mercatini'};
+const NOME=i=>BREVE[ORD[i]]||ORD[i],CORTO=i=>CORTI[ORD[i]]||NOME(i),BD=document.body,RDC=document.documentElement,st={g:-1,s:-1};let G=albero(eventi,tutti),ap=null; // ap = riga riaperta per cambiare una scelta: q giorni, g generi, s sottogeneri
 const nodo=(t,k,p,q)=>{const n=document.createElement(t);n.className=k;p.append(n);if(q)n.setAttribute('aria-label',q);return n};
-const cat=nodo('div','cat',el),sub=nodo('div','sub',el);cat.setAttribute('role','group');sub.setAttribute('role','group');sub.setAttribute('aria-label','Sottogeneri');
+const cat=nodo('div','cat',el),sub=nodo('div','sub',el),gio=nodo('div','giorni',el);for(const[n,q]of[[cat,'Generi'],[sub,'Sottogeneri'],[gio,'Giorni']]){n.setAttribute('role','group');n.setAttribute('aria-label',q)}
 const FRE='<svg viewBox="0 0 40 26" aria-hidden="true"><path d="M3 14 20 2 37 14M3 25 20 13 37 25" fill="none" stroke="currentColor" stroke-width="5.5"/></svg>';
-const angolo=nodo('div','angolo',BD),tondo=nodo('button','tondo',angolo,'Menu, mostra i generi');tondo.type='button';tondo.innerHTML=FRE+'<span>Menu</span>';
-const caselle=()=>{const n=G.reduce((a,g)=>a+g.c,0),x=st.g;return`<button type="button" data-g="-1" aria-pressed="${x<0}" style="--b:${BL};--f:${CR}"><span>Tutti</span><small>${n}</small></button>`+G.map((g,i)=>`<button type="button" data-g="${i}" aria-pressed="${x===i}" aria-label="${g.full}, ${g.c}"${g.c?'':' disabled'} style="--b:${BG[i]};--f:${on(BG[i])}"><canvas data-i="${i}" aria-hidden="true"></canvas><span>${NOME(i).replace(' e ','<br>e ')}</span><small>${g.c}</small></button>`).join('')};
-function disegna(){const x0=cat.scrollLeft;cat.innerHTML=caselle();cat.scrollLeft=x0;
- const g=G[st.g];sub.hidden=!g;if(g){sub.style.cssText=`--b:${BG[st.g]};--f:${on(BG[st.g])};--a:${BG[st.g]===RD?NV:RD}`;sub.innerHTML=g.subs.map((s,k)=>`<button type="button" data-s="${k}" aria-pressed="${k===st.s}"${s.c?'':' disabled'}>${s.n} <small>${s.c}</small></button>`).join('')}
- figure();misura();centra()}
-function figure(){for(const n of document.querySelectorAll('.cat canvas')){const w=n.clientWidth,h=n.clientHeight,d=Math.min(2,devicePixelRatio||1);if(!w)continue;n.width=w*d;n.height=h*d;const q=n.getContext('2d');q.scale(d,d);q.translate(w/2,h/2);figura(q,+n.dataset.i,Math.min(w,h)*.5)}}
-const centra=()=>{for(const b of[cat,sub]){const p=b.querySelector('[aria-pressed=true]');if(p&&b.scrollWidth>b.clientWidth+2)b.scrollTo({left:p.offsetLeft-(b.clientWidth-p.offsetWidth)/2,behavior:B.RM?'auto':'smooth'})}};
+const angolo=nodo('div','angolo',BD),tondo=nodo('button','tondo',angolo,'Menu, mostra le scelte');tondo.type='button';tondo.innerHTML=FRE+'<span>Menu</span>';
+// i sottogeneri senza eventi nei giorni scelti non si mostrano; con uno solo non c'è niente da scegliere
+const pieni=()=>st.g<0?[]:G[st.g].subs.map((s,k)=>({...s,k})).filter(s=>s.c||s.k===st.s);
+function disegna(){const fila=Math.ceil(G.length/2);
+ cat.innerHTML=G.map((g,i)=>`<button type="button" data-g="${i}" aria-pressed="${i===st.g}" aria-label="${g.full}, ${g.c}"${g.c?'':' disabled'} style="--b:${BG[i]};--f:${on(BG[i])};--w:${i<fila?100/fila:100/(G.length-fila)}%"><canvas data-i="${i}" aria-hidden="true"></canvas><span class="nl">${NOME(i).replace(' e ','<br>e ')}</span><span class="nc">${CORTO(i)}</span></button>`).join('');
+ const p=pieni();cat.hidden=st.g>=0&&ap!=='g';sub.hidden=st.g<0||p.length<2||!(ap==='s'||!ap&&st.s<0);gio.hidden=ap!=='q';
+ if(!sub.hidden){sub.style.cssText=`--b:${BG[st.g]};--f:${on(BG[st.g])};--a:${BG[st.g]===RD?NV:RD}`;sub.innerHTML=p.map(s=>`<button type="button" data-s="${s.k}" aria-pressed="${s.k===st.s}">${s.n} <small>${s.c}</small></button>`).join('')}
+ figure();misura()}
+function figure(){for(const n of cat.querySelectorAll('canvas')){const w=n.clientWidth,h=n.clientHeight,d=Math.min(2,devicePixelRatio||1);if(!w)continue;n.width=w*d;n.height=h*d;const q=n.getContext('2d');q.scale(d,d);q.translate(w/2,h/2);figura(q,+n.dataset.i,Math.min(w,h)*.5)}}
 const stretto=()=>innerWidth<900||innerHeight<480;let via=false,ferma=0,ult=0;
-function misura(){const b=barra.offsetHeight;RDC.style.setProperty('--bh',b+'px');RDC.style.setProperty('--alta',(via?b:b+el.offsetHeight)+'px')}
-function nascondi(v){if(v===via)return;via=v;BD.classList.toggle('via',v);misura()}
-function scorri(){const y=Math.max(0,scrollY);if(!stretto()||y<70)nascondi(false);else if(y>ult+4&&performance.now()>ferma&&!barra.contains(document.activeElement?.closest?.('input')))nascondi(true);ult=y}
+function misura(){const b=barra.offsetHeight,m=el.offsetHeight;RDC.style.setProperty('--bh',b+'px');RDC.style.setProperty('--mt',(ap==='q'?m:0)+'px');RDC.style.setProperty('--alta',(via?b:b+m)+'px')}
+function nascondi(v){if(v===via)return;via=v;BD.classList.toggle('via',v);if(v&&ap){ap=null;disegna();onCambia()}misura()}
+function scorri(){const y=Math.max(0,scrollY);if(!stretto()||y<70)nascondi(false);else if(y>ult+4&&performance.now()>ferma&&!barra.contains(document.activeElement?.closest?.('input'))&&!barra.querySelector('#mesi:not([hidden])'))nascondi(true);ult=y}
 addEventListener('scroll',scorri,{passive:true});
-tondo.onclick=()=>{ferma=performance.now()+350;nascondi(false);centra()};
-const scelta=()=>({genere:G[st.g]?.full||null,sottogenere:G[st.g]?.subs[st.s]?.n||null,i:st.g});
-function vai(g,s){if(g===st.g&&s===st.s)return;st.g=g;st.s=s;disegna();onScegli(scelta());ferma=performance.now()+300;scrollTo(0,0);nascondi(false)}
-const tocca=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,k=d.g!=null?`[data-g="${d.g}"]`:`[data-s="${d.s}"]`,p=e.currentTarget;if(d.g!=null)vai(+d.g,-1);else vai(st.g,+d.s===st.s?-1:+d.s);p.querySelector(k)?.focus({preventScroll:true})};
-for(const b of[cat,sub])b.addEventListener('click',tocca);
+tondo.onclick=()=>{ferma=performance.now()+350;if(st.g>=0){ap=pieni().length<2?'g':st.s>=0?'s':null;disegna();onCambia()}nascondi(false)};
+const scelta=()=>({genere:G[st.g]?.full||null,sottogenere:G[st.g]?.subs[st.s]?.n||null,i:st.g,s:st.s});
+function vai(g,s){ap=null;const u=g===st.g&&s===st.s;st.g=g;st.s=s;disegna();if(u)return onCambia();onScegli(scelta());onCambia();ferma=performance.now()+300;scrollTo(0,0);nascondi(false)}
+el.addEventListener('click',e=>{const b=e.target.closest('button'),d=b?.dataset;if(!d)return;if(d.g!=null){vai(+d.g,-1);(sub.querySelector('button')||barra.querySelector('[data-togli=g]'))?.focus({preventScroll:true})}else if(d.s!=null){vai(st.g,+d.s);barra.querySelector('[data-togli=s]')?.focus({preventScroll:true})}});
 new ResizeObserver(()=>{misura();figure();scorri()}).observe(barra);new ResizeObserver(misura).observe(el);
 disegna();scorri();
-return{aggiorna(ev){const v=scelta();G=albero(ev,tutti);st.s=st.g<0?-1:G[st.g].subs.findIndex(x=>x.n===v.sottogenere);disegna()},scegli(g,s=-1){if(g>=0&&!G[g].c)return;vai(g,s)}}}
+return{gio,get aperta(){return ap},scelte:()=>({g:st.g<0?null:{lungo:NOME(st.g),corto:CORTO(st.g)},s:G[st.g]?.subs[st.s]?.n||null}),
+ // tocco sulla scritta: riapre la riga per cambiare quella scelta; un altro tocco la richiude
+ apri(k){ap=k&&st.g>=0&&k!==ap?k:null;disegna();onCambia();ferma=performance.now()+350;nascondi(false)},
+ togli(k){vai(k==='g'?-1:st.g,-1);(k==='g'?cat:sub).querySelector('button:not(:disabled)')?.focus({preventScroll:true})},
+ aggiorna(ev){const v=scelta();G=albero(ev,tutti);st.s=st.g<0?-1:G[st.g].subs.findIndex(x=>x.n===v.sottogenere);disegna()},scegli(g,s=-1){if(g>=0&&!G[g].subs[s])s=-1;vai(g,s)}}}
 }
 </script>
 <script>
@@ -374,7 +413,8 @@ const seme=t=>{let h=0;for(const q of String(t))h=h*33+q.charCodeAt(0)>>>0;retur
 const disegno=v=>{const g=TRIS.filter(q=>q[0]!==fascia&&q[2]!==fascia);return DISEGNI(ORD[v.i],v.sg,v.id,g[seme(v.id+v.d)%g.length])};
 const quadro=v=>{if(!figure)return'';const m=IMM[v.img];return`<span class="lo ${m?m.t+(m.w<m.h*1.15?' alta':m.w>m.h*2.1?' bassa':''):'dis'}">${m?`<img src="${esc(m.f)}" width="${m.w}" height="${m.h}" alt="" loading="lazy" decoding="async">${m.t==='luogo'?'<i>Il luogo</i>':''}`:disegno(v)}</span>`};
 const NOMI={locandina:'Locandina',foto:'Immagine ufficiale',luogo:'Foto del luogo, non dell’evento'};
-const figura2=e=>{const m=figure&&IMM[e.img];if(!m)return'';const da=m.src?`<a href="${esc(m.src)}" target="_blank" rel="noopener">${esc(m.da)}</a>`:esc(m.da);return`<figure><img src="${esc(m.f)}" width="${m.w}" height="${m.h}" alt="${esc(NOMI[m.t].split(',')[0]+': '+(m.t==='luogo'?e.venue.split(' · ')[0]:e.title))}"><figcaption>${NOMI[m.t]}, da ${da}${m.cr?'. Autore: '+esc(m.cr):''}${m.lic?', '+esc(m.lic):''}</figcaption></figure>`};
+// nella scheda la foto c'è sempre, anche con le foto spente nell'elenco; il disegno del genere esce solo se la foto manca
+const figura2=e=>{const m=IMM[e.img];if(!m)return'';const da=m.src?`<a href="${esc(m.src)}" target="_blank" rel="noopener">${esc(m.da)}</a>`:esc(m.da);return`<figure><img src="${esc(m.f)}" width="${m.w}" height="${m.h}" alt="${esc(NOMI[m.t].split(',')[0]+': '+(m.t==='luogo'?e.venue.split(' · ')[0]:e.title))}"><figcaption>${NOMI[m.t]}, da ${da}${m.cr?'. Autore: '+esc(m.cr):''}${m.lic?', '+esc(m.lic):''}</figcaption></figure>`};
 const scheda1=v=>link(v,'cv',`${quadro(v)}<b class="o">${esc(v.mostra?`fino al ${v.n} ${v.m}${v.d>'2027-12-31'?' '+v.d.slice(0,4):''}`:v.h||'orario sul sito')}</b><strong>${esc(v.t)}</strong><em>${esc(v.l)}</em><small>${[v.out?'Esaurito':v.pr,v.altre].filter(Boolean).map(esc).join(' · ')}</small>`);
 const gruppi=q=>GRUPPI.map(g=>[g,q.filter(v=>v.sg===g)]).filter(g=>g[1].length).map(([g,a])=>`<div class="gi mo">${st.sub?'':`<h4>${g} <small>${a.length}</small></h4>`}<div class="ev">${a.map(scheda1).join('')}</div></div>`).join('');
 const tela=(i,giro,k,x=.5,y=.5,r=.42,ang=0)=>`<canvas data-f="${[i,giro,x,y,r,ang].join()}" class="${k}" aria-hidden="true"></canvas>`;
@@ -422,15 +462,25 @@ const ordine=(a,b)=>a.d===b.d?((a.h||'99')<(b.h||'99')?-1:1):a.d<b.d?-1:1;
 function elenco(){const l=filtra().filter(nelGenere),fi=l.filter(v=>v.e.cine),ev=l.filter(v=>v.o&&!v.e.cine),mo=l.filter(v=>!v.o).map(v=>voce(v)).sort(ordine);
  // cercando, ogni evento compare una volta sola; altrimenti in tutte le sue date
  const r=(st.cerca.trim()?ev.map(v=>voce(v)):ev.flatMap(v=>[...new Set(v.o.map(o=>o.date))].map(d=>voce(v,d)))).sort(ordine);
- const s=st.i<0?{bg:RD,tx:CR}:{bg:BG[st.i],tx:TX[st.i]},m=$('#elenco');io.disconnect();m.className='calendario'+(st.i<0?' senza':'');const unaRiga=fi.length&&st.i<0&&!st.cerca.trim(),tel=TEL.matches,el=[...r,...mo];m.innerHTML=(tel?riga(l,unaRiga?fi:[],s.tx,s):testa(l,s.tx,s))+(unaRiga?tel?'':rigaFilm(fi):fi.length?nelleSale(fi,s):'')+(el.length||!fi.length?calendario(el,fi.length&&!unaRiga?{bg:s.tx,tx:s.bg}:s):'');m.querySelectorAll('canvas').forEach(n=>io.observe(n))}
+ const s=st.i<0?{bg:RD,tx:CR}:{bg:BG[st.i],tx:TX[st.i]},m=$('#elenco');io.disconnect();m.className='calendario'+(st.i<0?' senza':'');const unaRiga=fi.length&&st.i<0&&!st.cerca.trim(),tel=true,el=[...r,...mo];m.innerHTML=(tel?riga(l,unaRiga?fi:[],s.tx,s):testa(l,s.tx,s))+(unaRiga?tel?'':rigaFilm(fi):fi.length?nelleSale(fi,s):'')+(el.length||!fi.length?calendario(el,fi.length&&!unaRiga?{bg:s.tx,tx:s.bg}:s):'');m.querySelectorAll('canvas').forEach(n=>io.observe(n))}
 const attive=()=>filtra().map(v=>v.e);
 const barra=$('#barra'); // --alta, l'altezza coperta in alto, la misura il menu
-const menu=MenuDiagonale($('#menu'),{eventi:attive(),tutti:VOCI.map(v=>v.e),barra,onScegli:x=>{const apre=st.i<0&&x.i>=0;st.i=x.i;st.sub=x.sottogenere;elenco();if(x.i>=0&&location.hash!=='#genere-'+x.i)(apre?passo:cambia)('genere-'+x.i);if(x.i<0&&location.hash.startsWith('#genere-'))cambia('inizio')},onIndietro:()=>indietro()});
+const menu=MenuDiagonale($('#menu'),{eventi:attive(),tutti:VOCI.map(v=>v.e),barra,onCambia:()=>quando(),onScegli:x=>{const prima=(st.i>=0)+(st.k>=0),dopo=(x.i>=0)+(x.s>=0);st.i=x.i;st.k=x.s;st.sub=x.sottogenere;elenco();const h=indirizzo();
+ // ogni scelta è un passo della cronologia: il tasto Indietro del telefono le toglie una alla volta
+ if(location.hash==='#'+h||h==='inizio'&&!location.hash.startsWith('#genere-'))return;if(dopo>prima)passo(h);else if(dopo<prima&&(pila[pila.length-2]||'#inizio')==='#'+h&&pila.length>1)history.back();else cambia(h)}});
 
 /* ---------- Quando, data e ricerca ---------- */
 function cambiato(){menu.aggiorna(attive());elenco();quando();if(scrollY>0)scrollTo(0,0)}
-function quando(){const B=[['tutto','Da oggi'],['oggi','Oggi'],['domani','Domani'],['weekend',FINE.length<2?'':`Weekend ${+FINE[0].slice(8)}–${+FINE[1].slice(8)}`],['capodanno',CAPO>=oggi?'Capodanno':''],['data',st.q==='data'?fmt(st.day,{weekday:'short',day:'numeric',month:'short'}):'Scegli la data']].filter(b=>b[1]);
- const q=$('#quando'),x=q.scrollLeft,a=q.contains(document.activeElement)&&document.activeElement.id;q.innerHTML=B.map(([k,t])=>`<button type="button" id="q-${k}" data-q="${k}" aria-pressed="${st.q===k}"${k==='data'?` aria-expanded="${!$('#mesi').hidden}" aria-controls="mesi"`:''}><span>${t}</span></button>`).join('');q.scrollLeft=x;if(a)$('#'+a)?.focus({preventScroll:true});
+// scelto un genere, nella prima riga restano solo le scelte fatte: toccandone una la si toglie e ne torna l'elenco
+function quando(){const sc=menu.scelte(),Q=$('#quando'),fisso=st.q!=='tutto';Q.classList.toggle('scelte',!!sc.g);if(!sc.g){barra.classList.remove('tre');return giorniIn(Q)}
+ const nome={tutto:'Da oggi',oggi:'Oggi',domani:'Domani',weekend:'Weekend',capodanno:'Capodanno',data:st.q==='data'?fmt(st.day,{weekday:'short',day:'numeric',month:'short'}):''}[st.q],f=document.activeElement,a=Q.contains(f)&&(f.dataset.cambia?`[data-cambia=${f.dataset.cambia}]`:`[data-togli=${f.dataset.togli}]`);
+ // sul telefono il giorno scelto a mano è scritto più corto
+ const breveG=st.q==='data'?fmt(st.day,{day:'numeric',month:'short'}):nome;barra.classList.toggle('tre',!!sc.s);
+ const pezzo=(k,t,dice,via)=>`<span class="sc${k}"><button type="button" data-cambia="${k}" aria-expanded="${menu.aperta===k}" aria-label="${esc(dice)}, cambia">${t}</button>${via?`<button type="button" class="x" data-togli="${k}" aria-label="Togli ${esc(dice)}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3 17 17M17 3 3 17" stroke="currentColor" stroke-width="4.6"/></svg></button>`:''}</span>`;
+ Q.innerHTML=pezzo('q',`<span class="nl">${nome}</span><span class="nc">${breveG}</span>`,nome,fisso)+pezzo('g',`<span class="nl">${esc(sc.g.lungo)}</span><span class="nc">${esc(sc.g.corto)}</span>`,sc.g.lungo,true)+(sc.s?pezzo('s',`<span>${esc(sc.s)}</span>`,sc.s,true):'');Q.scrollLeft=0;
+ if(menu.aperta==='q')giorniIn(menu.gio);else menu.gio.innerHTML='';if(a)Q.querySelector(a)?.focus({preventScroll:true})}
+function giorniIn(q){const B=[['tutto','Da oggi'],['oggi','Oggi'],['domani','Domani'],['weekend',FINE.length<2?'':`Weekend ${+FINE[0].slice(8)}–${+FINE[1].slice(8)}`],['capodanno',CAPO>=oggi?'Capodanno':''],['data',st.q==='data'?fmt(st.day,{weekday:'short',day:'numeric',month:'short'}):'Scegli la data']].filter(b=>b[1]);
+ const x=q.scrollLeft,a=q.contains(document.activeElement)&&document.activeElement.id;q.innerHTML=B.map(([k,t])=>`<button type="button" id="q-${k}" data-q="${k}" aria-pressed="${st.q===k}"${k==='data'?` aria-expanded="${!$('#mesi').hidden}" aria-controls="mesi"`:''}><span>${t}</span></button>`).join('');q.scrollLeft=x;if(a)$('#'+a)?.focus({preventScroll:true});
  const p=q.querySelector('[aria-pressed=true]');if(p&&q.scrollWidth>q.clientWidth)q.scrollTo({left:p.offsetLeft-(q.clientWidth-p.offsetWidth)/2,behavior:'smooth'})}
 // il calendario dice quanti eventi ci sono ogni giorno, contando il genere e i filtri già scelti
 function mesi(){const n=new Map();for(const v of filtra(null).filter(nelGenere))if(v.o)for(const d of new Set(v.o.map(o=>o.date)))n.set(d,(n.get(d)||0)+1);
@@ -449,8 +499,11 @@ document.addEventListener('click',ev=>{const b=ev.target.closest('button'),d=b?.
  if(d.q==='data'){if(!chiudiMesi()){mesi();$('#mesi').hidden=false;b.setAttribute('aria-expanded',true)}return}
  if(d.figure){figure=!figure;try{localStorage.setItem(CHIAVE,figure?'si':'no')}catch{}document.body.classList.toggle('ill',figure);const y=$('#elenco').getBoundingClientRect().top;elenco();if(y<0)$('#elenco').scrollIntoView();return document.getElementById('f-figure')?.focus({preventScroll:true})}
  if(d.sale){st.sale=d.sale==='sala';elenco();return document.getElementById('s-'+d.sale)?.focus({preventScroll:true})}
+ if(d.cambia)return menu.apri(d.cambia);if(d.togli&&d.togli!=='q')return menu.togli(d.togli);
+ if(d.togli){if(menu.aperta)menu.apri();st.q='tutto';return cambiato()}
+ if((d.q||d.d)&&menu.aperta==='q')menu.apri();
  if(d.q)st.q=d.q;else if(d.d){st.q='data';st.day=d.d;chiudiMesi()}else if(d.k)st[d.k]=!st[d.k];
- else if(d.via){if(d.via!=='i')st.q='tutto';if(d.via==='tutto'){st.free=st.to=false;st.cerca=$('#cerca').value='';barra.classList.remove('cerca-su')}if(d.via!=='q'&&st.i>=0){cambiato();return indietro()}}
+ else if(d.via){if(d.via!=='i')st.q='tutto';if(d.via==='tutto'){st.free=st.to=false;st.cerca=$('#cerca').value='';barra.classList.remove('cerca-su')}if(d.via!=='q'&&st.i>=0){cambiato();return menu.scegli(-1)}}
  else return;
  cambiato();if(d.k)document.getElementById(b.id)?.focus({preventScroll:true})});
 quando();
@@ -460,29 +513,30 @@ quando();
 const giorni=(o,righe)=>{const g=uni(o.map(q=>q.date)).sort(),a=g.find(d=>date()?.includes(d))||g[0];return g.map(d=>`<details${d===a?' open':''}><summary>${d===oggi?'Oggi, ':''}${lungo(d)}</summary><ul>${righe(o.filter(q=>q.date===d))}</ul></details>`).join('')};
 const ore=o=>[0,1].map(vo=>{const m=new Map();for(const q of o)if(!!q.vo===!!vo){const k=q.x.replace(/^Sala (Uno|Due|Tre|Grande|Blu|Rosso|\d)\s*|^(Chico|Groucho|Harpo|Nirvana|Ombrerosse)$/,'').trim();m.has(k)||m.set(k,[]);m.get(k).push(q.time)}
  return[...m].map(([k,t])=>`<span class="oo">${uni(t).sort().join(' · ')}${vo||k?` <small>${esc([vo?'lingua originale':'',k].filter(Boolean).join(', '))}</small>`:''}</span>`).join('')}).join('');
-const cornice=(tit,dentro)=>{const t=TX[5];$('#scheda').innerHTML=`<div class="sc cine" style="--b:${t};--f:${su(t)};--k:${ac(t)};--o:${BG[5]}"><button type="button" id="chiudi" aria-label="Chiudi">×</button><div class="alto">${tela(5,0,'t5',.8,.52,.42)}<h2 id="titolo">${esc(tit)}</h2></div><div class="in">${dentro}</div></div>`;const d=$('#scheda');if(!d.open)d.showModal();d.scrollTop=0;d.querySelectorAll('canvas').forEach(dipingi)};
+const cornice=(tit,dentro,foto)=>{const t=TX[5];$('#scheda').innerHTML=`<div class="sc cine" style="--b:${t};--f:${su(t)};--k:${ac(t)};--o:${BG[5]}"><button type="button" id="chiudi" aria-label="Chiudi">×</button><div class="alto${foto?' confoto':''}">${foto?'':tela(5,0,'t5',.8,.52,.42)}<h2 id="titolo">${esc(tit)}</h2></div><div class="in">${dentro}</div></div>`;const d=$('#scheda');if(!d.open)d.showModal();d.scrollTop=0;d.querySelectorAll('canvas').forEach(dipingi)};
 const perNome=(a,b)=>(SALE[a].comune!=='Torino')-(SALE[b].comune!=='Torino')||SALE[a].nome.localeCompare(SALE[b].nome);
-const schedaFilm=({e,o})=>cornice(e.title,`${figura2(e)}${e.description?`<p>${esc(e.description)}</p>`:''}<div>${giorni(o,q=>uni(q.map(x=>x.c)).sort(perNome).map(c=>`<li><a href="#cinema/${SALE[c].id}">${esc(SALE[c].nome)}${SALE[c].comune!=='Torino'?', '+esc(SALE[c].comune):''}</a>${ore(q.filter(x=>x.c===c))}</li>`).join(''))}</div><p class="avviso">Gli orari vengono dalle pagine dei cinema e possono cambiare: tocca il cinema per aprire la sua.</p>`);
+const schedaFilm=({e,o})=>cornice(e.title,`${figura2(e)}${e.description?`<p>${esc(e.description)}</p>`:''}<div>${giorni(o,q=>uni(q.map(x=>x.c)).sort(perNome).map(c=>`<li><a href="#cinema/${SALE[c].id}">${esc(SALE[c].nome)}${SALE[c].comune!=='Torino'?', '+esc(SALE[c].comune):''}</a>${ore(q.filter(x=>x.c===c))}</li>`).join(''))}</div><p class="avviso">Gli orari vengono dalle pagine dei cinema e possono cambiare: tocca il cinema per aprire la sua.</p>`,IMM[e.img]);
 function schedaSala(id){const c=SALE.findIndex(q=>q.id===id);if(c<0)return;const s=SALE[c],o=VOCI.filter(v=>v.e.cine).flatMap(v=>v.o.filter(q=>q.c===c).map(q=>({...q,e:v.e})));
  cornice(s.nome,`<p>${esc(s.ind)}, ${esc(s.comune)}</p>${s.nota?`<p>${esc(s.nota)}</p>`:''}<div>${o.length?giorni(o,q=>uni(q.map(x=>x.e)).sort((a,b)=>a.title.localeCompare(b.title)).map(e=>`<li><a href="#evento/${e.id}">${esc(e.title)}</a>${ore(q.filter(x=>x.e===e))}</li>`).join('')):'<p>Nessun orario letto per i prossimi giorni.</p>'}</div><p class="avviso">Orari letti il ${fmt(s.letto,{day:'numeric',month:'long'})}.</p><a class="vai" href="${esc(s.url)}" target="_blank" rel="noopener">Apri la pagina del cinema</a>`)}
 function scheda(id){const v=VOCI.find(x=>x.e.id===id);if(!v)return;if(v.e.cine)return schedaFilm(v);const{e,o}=v,i=ORD.indexOf(e.genre),t=TX[i],r=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'',ti=q=>q.time||q.when||'';
- $('#scheda').innerHTML=`<div class="sc" style="--b:${t};--f:${su(t)};--k:${ac(t)};--o:${BG[i]}"><button type="button" id="chiudi" aria-label="Chiudi">×</button><div class="alto">${tela(i,0,'t5',.8,.52,.42)}<h2 id="titolo">${esc(e.title)}</h2></div><div class="in">${figura2(e)}<p>${esc(e.description)}</p><dl>${r('Quando',o?`<ul>${o.map(q=>`<li>${fmt(q.date,{weekday:'short',day:'numeric',month:'long'})}${ti(q)?', '+esc(ti(q)):''}${q.end?'–'+q.end:''}${q.soldOut?' (esaurito)':''}</li>`).join('')}</ul>`:'Fino al '+fmt(e.until,{day:'numeric',month:'long',year:'numeric'}))}${r('Orari',e.hours&&esc(e.hours))}${r('Dove',esc(e.venue.replace(' · ',', '))+(e.municipality!=='Torino'&&!e.venue.includes(e.municipality)?', '+esc(e.municipality):''))}${r('Prezzo',esc(e.costLabel||(e.free?'Gratis':'Non indicato nella pagina letta')))}${r('Posti',e.booking&&esc(e.booking))}${r('Nota',e.note&&esc(e.note))}</dl><a class="vai" href="${esc(e.url)}" target="_blank" rel="noopener">Apri la pagina ufficiale</a></div></div>`;
+ $('#scheda').innerHTML=`<div class="sc" style="--b:${t};--f:${su(t)};--k:${ac(t)};--o:${BG[i]}"><button type="button" id="chiudi" aria-label="Chiudi">×</button><div class="alto${IMM[e.img]?' confoto':''}">${IMM[e.img]?'':tela(i,0,'t5',.8,.52,.42)}<h2 id="titolo">${esc(e.title)}</h2></div><div class="in">${figura2(e)}<p>${esc(e.description)}</p><dl>${r('Quando',o?`<ul>${o.map(q=>`<li>${fmt(q.date,{weekday:'short',day:'numeric',month:'long'})}${ti(q)?', '+esc(ti(q)):''}${q.end?'–'+q.end:''}${q.soldOut?' (esaurito)':''}</li>`).join('')}</ul>`:'Fino al '+fmt(e.until,{day:'numeric',month:'long',year:'numeric'}))}${r('Orari',e.hours&&esc(e.hours))}${r('Dove',esc(e.venue.replace(' · ',', '))+(e.municipality!=='Torino'&&!e.venue.includes(e.municipality)?', '+esc(e.municipality):''))}${r('Prezzo',esc(e.costLabel||(e.free?'Gratis':'Non indicato nella pagina letta')))}${r('Posti',e.booking&&esc(e.booking))}${r('Nota',e.note&&esc(e.note))}</dl><a class="vai" href="${esc(e.url)}" target="_blank" rel="noopener">Apri la pagina ufficiale</a></div></div>`;
  const d=$('#scheda');if(!d.open)d.showModal();d.scrollTop=0;d.querySelectorAll('canvas').forEach(dipingi)}
 function fonti(){const g=a=>`<ul>${DATA.orgs.filter(o=>o.active===a).map(o=>`<li>${o.url?`<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.name)}</a>`:`<b>${esc(o.name)}</b>`}<small>${esc(o.category)}${o.note?'. '+esc(o.note):''}</small></li>`).join('')}</ul>`;
  $('#scheda').innerHTML=`<div class="sc fo" style="--b:${CR};--f:${NV};--k:${RD}"><button type="button" id="chiudi" aria-label="Chiudi">×</button><div class="in"><h2 id="titolo">Le fonti</h2><p>I portali servono solo a scoprire che un evento esiste. Data, ora, luogo e prezzo si leggono da chi lo organizza.</p><h3>Con eventi o mostre nel sito</h3>${g(true)}${SALE.length?`<h3>Cinema</h3><ul>${SALE.map(q=>`<li><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.nome)}</a><small>${esc(q.comune)}</small></li>`).join('')}</ul>`:''}<h3>Da seguire al prossimo giro</h3>${g(false)}</div></div>`;
  const d=$('#scheda');if(!d.open)d.showModal();d.scrollTop=0}
 
 /* ---------- Indirizzi: genere e scheda sono passi della cronologia, così il tasto Indietro torna al menu ---------- */
+const indirizzo=()=>st.i<0?'inizio':'genere-'+st.i+(st.k>=0?'-'+st.k:'');
 const pila=[location.hash];history.scrollRestoration='manual';
 const passo=h=>{location.hash=h},cambia=h=>{history.replaceState(null,'','#'+h);pila[pila.length-1]='#'+h};
 // torna di un passo; se la cronologia non risponde, chiude comunque
-function indietro(){const h=location.hash,via=()=>{if(location.hash===h){cambia(st.i>=0&&!h.startsWith('#genere-')?'genere-'+st.i:'inizio');strada()}};if(pila.length>1){history.back();setTimeout(via,350)}else via()}
+function indietro(){const h=location.hash,via=()=>{if(location.hash===h){cambia(h.startsWith('#genere-')?st.k>=0?'genere-'+st.i:'inizio':indirizzo());strada()}};if(pila.length>1){history.back();setTimeout(via,350)}else via()}
 function strada(){const q=location.hash,h=q.slice(1);if(q!==pila[pila.length-1])pila[pila.length-2]===q?pila.pop():pila.push(q);
  if(h.startsWith('evento/'))return scheda(h.slice(7));if(h.startsWith('cinema/'))return schedaSala(h.slice(7));if(h==='fonti')return fonti();
  if($('#scheda').open)$('#scheda').close();
- const g=/^genere-\d+$/.test(h)&&+h.slice(7)<ORD.length?+h.slice(7):-1;if(g===st.i)return;
+ const x=/^genere-(\d+)(?:-(\d+))?$/.exec(h),g=x&&+x[1]<ORD.length?+x[1]:-1,k=g>=0&&x[2]!=null?+x[2]:-1;if(g===st.i&&k===(st.k??-1))return;
  if(g<0)scrollTo({top:0,behavior:scrollY>innerHeight||matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
- menu.scegli(g)}
+ menu.scegli(g,k)}
 $('#scheda').addEventListener('cancel',e=>{e.preventDefault();indietro()});
 addEventListener('hashchange',strada);addEventListener('claude:export',e=>e.detail.setRows('#elenco',[...DATA.events,...DATA.shows].map(x=>({Titolo:x.title,Genere:x.genre,Sottogenere:x.subgenre,Quando:x.occurrences?x.occurrences.map(o=>o.date+' '+(o.time||o.when||'')).join('; '):'fino al '+x.until,Dove:x.venue+', '+x.municipality,Prezzo:x.costLabel||'',Link:x.url}))));
 TEL.addEventListener('change',elenco);let lw=innerWidth,rt;addEventListener('resize',()=>{if(innerWidth===lw)return;lw=innerWidth;clearTimeout(rt);rt=setTimeout(()=>document.querySelectorAll('#elenco canvas').forEach(n=>io.observe(n)),200)});
