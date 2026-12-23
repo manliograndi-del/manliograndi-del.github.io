@@ -205,6 +205,7 @@ figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;m
 /* banda dei tre tasti: stesso spazio sopra e sotto */
 .calendario .testa.riga .in{padding-block:8px!important}@media(max-width:899px){.calendario .testa.riga .in{padding-block:7px!important;min-height:49px}}
 @media(max-width:899px){.testa.riga .altro{display:none}}
+@media(max-width:360px){#quando:not(.scelte) button{padding-inline:12px;font-size:19px}}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -497,7 +498,7 @@ function quando(){const sc=menu.scelte(),Q=$('#quando'),fisso=st.q!=='tutto';Q.c
  const pezzo=(k,t,dice,via)=>`<span class="sc${k}"><button type="button" data-cambia="${k}" aria-expanded="${menu.aperta===k}" aria-label="${esc(dice)}, cambia">${t}</button>${via?`<button type="button" class="x" data-togli="${k}" aria-label="Togli ${esc(dice)}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3 17 17M17 3 3 17" stroke="currentColor" stroke-width="4.6"/></svg></button>`:''}</span>`;
  Q.innerHTML=`<button type="button" class="tutti" data-q="tutto">Tutti</button>`+pezzo('q',`<span class="nl">${nome}</span><span class="nc">${breveG}</span>`,fisso?nome:'Data',fisso)+pezzo('g',`<span class="nl">${esc(sc.g.lungo)}</span><span class="nc">${esc(sc.g.corto)}</span>`,sc.g.lungo,true)+(sc.s?pezzo('s',`<span>${esc(sc.s)}</span>`,sc.s,true):'');Q.scrollLeft=0;
  if(menu.aperta==='q')giorniIn(menu.gio);else menu.gio.innerHTML='';if(a)Q.querySelector(a)?.focus({preventScroll:true})}
-function giorniIn(q){const B=[['tutto',menu.scelte().g?'':'Tutti'],['oggi','Oggi'],['domani','Domani'],['data',{data:()=>fmt(st.day,{weekday:'short',day:'numeric',month:'short'}),weekend:()=>'Weekend',capodanno:()=>'Capodanno'}[st.q]?.()||'Data']].filter(b=>b[1]),su3=k=>st.q===k||k==='data'&&/^(weekend|capodanno)$/.test(st.q);
+function giorniIn(q){const B=[['tutto',menu.scelte().g?'':'Tutti'],['domani','Domani'],['weekend',FINE.length?'Weekend':''],['data',{data:()=>fmt(st.day,{weekday:'short',day:'numeric',month:'short'}),oggi:()=>'Oggi',capodanno:()=>'Capodanno'}[st.q]?.()||'Data']].filter(b=>b[1]),su3=k=>st.q===k||k==='data'&&/^(oggi|capodanno)$/.test(st.q);
  const x=q.scrollLeft,a=q.contains(document.activeElement)&&document.activeElement.id;q.innerHTML=B.map(([k,t])=>`<button type="button" id="q-${k}" data-q="${k}" aria-pressed="${su3(k)}"${k==='data'?` aria-expanded="${!$('#mesi').hidden}" aria-controls="mesi"`:''}><span>${t}</span></button>`).join('');q.scrollLeft=x;if(a)$('#'+a)?.focus({preventScroll:true});
  const p=q.querySelector('[aria-pressed=true]');if(p&&q.scrollWidth>q.clientWidth)q.scrollTo({left:p.offsetLeft-(q.clientWidth-p.offsetWidth)/2,behavior:'smooth'})}
 // il calendario dice quanti eventi ci sono ogni giorno, contando il genere e i filtri già scelti
@@ -505,8 +506,8 @@ function mesi(){const n=new Map();for(const v of filtra(null).filter(nelGenere))
  const fine=VOCI.flatMap(v=>v.o?v.o.map(o=>o.date):[]).reduce((a,b)=>a>b?a:b,oggi);let h='',m=oggi.slice(0,7);
  for(;m<=fine.slice(0,7);){const p=m+'-01',v=(giorno(p).getUTCDay()+6)%7,k=new Date(Date.UTC(+m.slice(0,4),+m.slice(5),0)).getUTCDate();
   h+=`<div class="mese"><h3>${fmt(p,{month:'long'})}</h3><div class="gg">${['lun','mar','mer','gio','ven','sab','dom'].map(g=>`<i>${g}</i>`).join('')}${Array.from({length:k},(_,i)=>{const d=`${m}-${String(i+1).padStart(2,'0')}`,c=d<oggi?0:n.get(d)||0;return`<button type="button" data-d="${d}"${i?'':` style="grid-column:${v+1}"`}${c?'':' disabled'} aria-pressed="${st.q==='data'&&st.day===d}" aria-label="${lungo(d)}, ${c===1?'1 evento':c+' eventi'}"><b>${i+1}</b>${c?`<small>${c}</small>`:''}</button>`}).join('')}</div></div>`;m=new Date(Date.UTC(+m.slice(0,4),+m.slice(5),1)).toISOString().slice(0,7)}
- // weekend e Capodanno sono scorciatoie dentro «Data»
- const corte=[['weekend',FINE.length<2?'':`Weekend ${+FINE[0].slice(8)}–${+FINE[1].slice(8)}`],['capodanno',CAPO>=oggi?'Capodanno':'']].filter(b=>b[1]);
+ // Oggi e Capodanno sono scorciatoie dentro «Data»: nella prima riga «Tutti» comincia già da oggi
+ const corte=[['oggi','Oggi'],['capodanno',CAPO>=oggi?'Capodanno':'']].filter(b=>b[1]);
  $('#mesi').innerHTML=(corte.length?`<div class="corte">${corte.map(([k,t])=>`<button type="button" data-q="${k}" aria-pressed="${st.q===k}">${t}</button>`).join('')}</div>`:'')+h}
 const chiudiMesi=()=>{if($('#mesi').hidden)return false;$('#mesi').hidden=true;$('#q-data')?.setAttribute('aria-expanded',false);return true};
 function apriRicerca(si){barra.classList.toggle('cerca-su',si);$('#lente').setAttribute('aria-expanded',si);if(si)$('#cerca').focus();else if(st.cerca){st.cerca=$('#cerca').value='';cambiato()}}
