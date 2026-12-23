@@ -1,14 +1,14 @@
 {
-"ora": "2026-12-23 14:28",
+"ora": "2026-12-23 15:28",
 "notizie": [
 {
-"t": "La Camera USA approva all'unanimità la stretta sull'export dei chip: la legge va a Trump",
-"u": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+"t": "La Cina valuta limiti più ampi sulle terre rare in risposta alla legge USA sui chip",
+"u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
 "sito": true,
-"grossa": true,
+"grossa": false,
 "primo": "2026-12-23 09:57",
-"n2": 4,
-"n6": 5,
+"n2": 2,
+"n6": 7,
 "ar": [
 [
 "CNBC",
@@ -39,11 +39,39 @@ true,
 "2026-12-23 12:34"
 ],
 [
+"Reuters",
+"EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+false,
+"2026-12-23 11:36"
+],
+[
 "CNBC",
 "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
 "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjJPLU51d3JfTFRWa1J3STRhNFVDelFwdENJcXBSbjljVHAzRXRXV2F2UEFoR2NmU1ZIeVd5bkNFWEVpcUw4blZFdTA4TWlWVGthQkJNMm81RlAySjNKdmhTVUE0enVPZ0tmRHR4cm1jT1lRbmN4ck0tMmNGMnlGdGxXT1U3eDTSAYwBQVVfeXFMUEs5TkNfb3JYNEh4TmxzTjhDWDhuV2l3Yi1zLTRJSVlUVkJrc0VwZjVYS2RXVFJzOFNyVGVORFNlZEpKQ2NnN0lReFpNLVkxQ29YVmsyNlI1NU9ZaWFJREpaR2tVZWxRc1drX1NscVpyQllTNUNSdll5SHpGdm9zOEZ3SjF2ckJtTDdsMjc?oc=5",
 true,
 "2026-12-23 11:12"
+],
+[
+"Reuters",
+"FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
+false,
+"2026-12-23 11:06"
+],
+[
+"The Information",
+"China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
+"https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
+false,
+"2026-12-23 11:04"
+],
+[
+"The Guardian",
+"China reportedly considering rare earth export ban after US curbs on AI chips",
+"https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+true,
+"2026-12-23 10:23"
 ],
 [
 "Reuters",
