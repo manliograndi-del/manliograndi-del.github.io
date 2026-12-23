@@ -873,6 +873,8 @@ html:root .gn-lead .sk-n b{font-size:64px}
 @media (max-width:600px){.svi-l li{grid-template-columns:1fr}.svi h2{font-size:28px}}
 /* istituti di ricerca (16/12): «parte in causa», «da verificare» e il PDF originale accanto al titolo */
 .av,a.pdf.pdf{display:inline-block;width:auto;font:700 9px/1 var(--sans,sans-serif);letter-spacing:.1em;text-transform:uppercase;border:1px dashed currentColor;padding:3px 6px;margin:0 0 0 8px;vertical-align:middle;white-space:nowrap;color:#7a6a55;background:none}
+.av.it{border-style:solid;color:#fff;background:#1d7a46;border-color:#1d7a46}   /* «Ora anche in Italia» (Manlio 22/12) */
+.gn h2 .av.it{font-size:11px;padding:5px 8px;margin-left:10px}
 a.pdf.pdf{border-style:solid;color:var(--ink,#15120E);text-decoration:none}
 a.pdf.pdf:hover{background:var(--ink,#15120E);color:#fff}
 

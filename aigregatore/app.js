@@ -435,9 +435,10 @@
     function titolo(x) { return '<a href="' + esc(x.u) + '" data-p="' + x.p + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>' + (x.g ? '<span class="gr">gratis</span>' : '') + segni(x); }
     // istituti di ricerca (Manlio 16/12): quanto fidarsi e il PDF originale (stesso disegno di pagine.py, funzione segni)
     var AVVISI = { lavoro: ['da verificare', 'Documento di lavoro: non è ancora stato controllato da altri studiosi'],
-                   causa: ['parte in causa', "Ricerca di un'azienda sulla propria tecnologia: è parte in causa"] };
+                   causa: ['parte in causa', "Ricerca di un'azienda sulla propria tecnologia: è parte in causa"],
+                   italia: ['Ora anche in Italia', 'Prima non si poteva usare in Italia: adesso è arrivato'] };   // Manlio 22/12
     function segni(x) {
-      return (x.k || []).map(function (a) { return '<span class="av" title="' + esc(AVVISI[a][1]) + '">' + AVVISI[a][0] + '</span>'; }).join('') +
+      return (x.k || []).map(function (a) { return '<span class="av' + (a === 'italia' ? ' it' : '') + '" title="' + esc(AVVISI[a][1]) + '">' + AVVISI[a][0] + '</span>'; }).join('') +
         (x.pdf ? '<a class="pdf" href="' + esc(x.pdf) + '" target="_blank" rel="noopener" title="Il documento originale in PDF">PDF</a>' : '');
     }
     function giornoCorto(d) { return GIORNO[d] + ' ' + (DEL_MESE[d] || d); }
