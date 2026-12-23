@@ -104,7 +104,8 @@ footer{position:relative;background:var(--nv);color:var(--cr);padding:26px var(-
 .sub{overflow-x:auto;background:var(--b);color:var(--f);padding:0 calc(var(--pad) - 14px)}
 .sub button{flex:none;height:40px;padding:3px 20px 0 16px;margin-right:-4px;font:900 20px/1 var(--x);text-transform:uppercase;white-space:nowrap;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}.sub button[aria-pressed=true]{background:var(--a);color:var(--cr)}
 @media(hover:hover){.cat button:not(:disabled):hover span{box-shadow:0 4px 0 var(--f)}.sub button:not(:disabled):not([aria-pressed=true]):hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}}
-@media(min-width:1180px) and (max-width:1379px){.cat button{padding-inline:13px}}@media(max-width:1179px){.cat{overflow-x:auto}}
+@media(min-width:1180px) and (max-width:1379px){.cat button{padding-inline:13px}}@media(min-width:900px) and (max-width:1179px){.cat button,.cat button:first-child{font-size:16px;padding-inline:9px}}@media(min-width:900px) and (max-width:1019px){.cat button,.cat button:first-child{font-size:15px;padding-inline:7px}}
+@media(max-width:1179px){.cat{overflow-x:auto}}
 @media(max-width:899px){.cat button,.cat button:first-child{flex-direction:row;gap:6px;height:44px;padding:3px 18px 0;font-size:20px}.cat button:first-child{padding-left:12px}.cat canvas{display:none}.cat small{display:inline}}
 /* scorrendo sul telefono i generi salgono via (.via sul body) e compare il tondino */
 .angolo{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:9;visibility:hidden;opacity:0;transform:scale(.6);transform-origin:100% 100%;transition:.22s}.via .angolo{visibility:visible;opacity:1;transform:none}
