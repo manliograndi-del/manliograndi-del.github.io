@@ -154,6 +154,10 @@ figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;m
 @media(min-width:900px){.cat button,.cat button:first-child{height:78px;padding:4px 16px 6px}.cat button{font-size:20px}.cat button span{min-height:36px}.cat canvas{width:32px;height:32px}}
 @media(min-width:900px) and (max-width:1179px){.cat button,.cat button:first-child{font-size:18px;padding-inline:12px}}@media(min-width:900px) and (max-width:1019px){.cat button,.cat button:first-child{font-size:17px;padding-inline:10px}}
 @media(max-width:899px){.cat button,.cat button:first-child{height:46px;padding-block:0}.cat button:has(br){font-size:18px}}
+
+/* foto spente: il tasto per accenderle è colorato e scritto anche sul telefono */
+.calendario .filtri .figure.accendi,.calendario .filtri .figure.accendi:hover{background:var(--on);color:var(--cr);--k:var(--cr)}
+@media(max-width:899px){.figure.accendi span{display:inline}}@media(max-width:380px){.calendario .filtri .bt.figure.accendi svg{display:none}}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -337,8 +341,8 @@ const lun=d=>piu(d,-((giorno(d).getUTCDay()+6)%7)),ora=()=>new Intl.DateTimeForm
 // ancora da venire: oggi vale finché non è finito, o per tre ore dall'inizio se la fine non c'è
 const viva=(o,e)=>{const g=roma();if(o.date!==g||!o.time)return o.date>=g;const m=s=>+s.slice(0,2)*60+ +s.slice(3,5);let f=o.end?m(o.end):m(o.time)+(e.durationMin||180);if(o.end&&f<m(o.time))f+=1440;return f>m(ora())};
 const VOCI=[...DATA.events.map(e=>({e,o:e.occurrences.filter(o=>viva(o,e))})).filter(v=>v.o.length),...DATA.shows.filter(e=>e.until>=roma()).map(e=>({e,o:null}))];
-// immagini: accese di norma, spente se l'ha chiesto chi legge o se il telefono risparmia dati. Spente non finiscono nella pagina, quindi non si scaricano.
-const IMM=DATA.imm||{},CHIAVE='torino-immagini';let figure=!navigator.connection?.saveData;try{const x=localStorage.getItem(CHIAVE);if(x)figure=x==='si'}catch{}
+// immagini: spente finché chi legge non le accende col tasto «Foto»; la scelta resta salvata. Spente non finiscono nella pagina, quindi non si scaricano.
+const IMM=DATA.imm||{},CHIAVE='torino-immagini';let figure=false;try{const x=localStorage.getItem(CHIAVE);if(x)figure=x==='si'}catch{}
 document.body.classList.toggle('ill',figure);
 // q = quando: tutto, oggi, domani, weekend, capodanno, data (con day)
 const st={i:-1,sub:null,q:'tutto',day:null,free:false,to:false,cerca:''};
@@ -377,7 +381,7 @@ const tela=(i,giro,k,x=.5,y=.5,r=.42,ang=0)=>`<canvas data-f="${[i,giro,x,y,r,an
 
 /* ---------- Bottoni con i segni del menu ---------- */
 const SEGNO={get figure(){return`<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 6H37V34H3Z" fill="none" stroke="currentColor" stroke-width="5"/><path d="M8 30 17 17 23 25 27 20 33 30Z" fill="currentColor"/>${figure?'<path d="M2 38 34 0h6L8 40Z" fill="var(--rd)"/>':''}</svg>`},free:'<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="7"/><path d="M4 36 30 4h7L11 36Z" fill="var(--k)"/></svg>',to:'<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 23 15H17ZM8 24a12 11 0 0 1 24 0Z" fill="var(--k)"/><path d="M4 26H36V40H25V32H15V40H4Z" fill="currentColor"/></svg>'};
-const filtri=()=>`<div class="filtri" role="group" aria-label="Filtri">${[['free','Gratis'],['to','Solo a Torino']].map(([k,t])=>`<button type="button" class="bt" id="f-${k}" data-k="${k}" aria-pressed="${st[k]}">${SEGNO[k]}<span>${t}</span></button>`).join('')}<button type="button" class="bt figure" id="f-figure" data-figure="1" aria-label="${figure?'Togli':'Metti'} le immagini" title="${figure?'Togli':'Metti'} le immagini">${SEGNO.figure}<span>${figure?'Togli immagini':'Metti immagini'}</span></button></div>`;
+const filtri=()=>`<div class="filtri" role="group" aria-label="Filtri">${[['free','Gratis'],['to','Solo a Torino']].map(([k,t])=>`<button type="button" class="bt" id="f-${k}" data-k="${k}" aria-pressed="${st[k]}">${SEGNO[k]}<span>${t}</span></button>`).join('')}<button type="button" class="bt figure${figure?'':' accendi'}" id="f-figure" data-figure="1" aria-label="${figure?'Togli':'Metti'} le foto" title="${figure?'Togli':'Metti'} le foto">${SEGNO.figure}<span>${figure?'Togli foto':'Foto'}</span></button></div>`;
 const lungo=d=>fmt(d,{weekday:'long',day:'numeric',month:'long'});
 const QUANDO={tutto:()=>'Da oggi in poi',oggi:()=>'Oggi, '+lungo(oggi),domani:()=>'Domani, '+lungo(piu(oggi,1)),weekend:()=>FINE.length<2?'Oggi, '+lungo(oggi):`${fmt(FINE[0],{weekday:'long',day:'numeric'})} e ${lungo(FINE[1])}`,capodanno:()=>'Capodanno, '+lungo(CAPO),data:()=>lungo(st.day)};
 // sul telefono, accanto ai filtri, il giorno è scritto più corto
