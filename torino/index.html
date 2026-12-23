@@ -128,6 +128,13 @@ footer{position:relative;background:var(--nv);color:var(--cr);padding:26px var(-
 .lo i{font-size:12px;padding:5px 11px 4px 6px}
 .ill .mo .ev,.ill .sale .ev{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.ill .mo .cv strong,.ill .sale .cv strong{font-size:22px;hyphens:auto;hyphenate-limit-chars:14 5 5}.ill .mo .cv .o,.ill .sale .cv .o{font-size:20px}.ill .mo .cv em,.ill .mo .cv small,.ill .sale .cv em,.ill .sale .cv small{font-size:16px}}
 figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:70vh;margin:0 auto}figcaption{font-size:15px;font-weight:500;margin-top:6px;overflow-wrap:anywhere}figcaption a{text-decoration:underline;text-underline-offset:3px}
+
+/* sul telefono: una riga sola con il cinema e i tre pulsanti, niente riga della settimana; il mese sta accanto al giorno quando cambia */
+.mm{display:none}
+@media(max-width:899px){.calendario .riga .in{align-items:center;gap:8px;padding:7px var(--pad)}.riga a,.riga h2{flex:1 1 0}.testa.riga h2{font-size:24px;line-height:.95}.testa.riga small{font-size:14px;line-height:1.15;margin-top:1px}
+.ca .sett,.ca .sett+.t4{display:none}.mm{display:inline}.ca h3.sett~.gi:nth-of-type(1){margin-top:0;border-top:0}
+.calendario .riga+.ca{margin-top:0;padding-top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}.calendario .riga+.ca:last-child{clip-path:none}.calendario .riga+.ca h3.sett~.gi:nth-of-type(1),.calendario .riga+.ca .gi:first-child{border-top:0;padding-top:4px}.calendario .riga+.ca.sale,.calendario .riga+.ca:has(>h3:not(.sett)){padding-top:22px}.riga+.vuoto{padding-top:22px}}
+@media(max-width:380px){.testa.riga h2{font-size:22px}.testa.riga small{font-size:13px}.calendario .riga .filtri .bt{font-size:17px;padding-inline:12px}.calendario .riga .filtri .bt.figure{padding-inline:12px}}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -361,11 +368,15 @@ const conta=l=>{const m=l.filter(v=>!v.o).length,k=l.filter(v=>v.e.cine).length,
 // base = colore del foglio aperto; il cuneo prolunga il taglio obliquo del menu
 const testa=(l,base,s)=>{const q=QUANDO[st.q](),pezzi=[...(st.sub?[st.sub]:[]),...(st.cerca.trim()?[`«${st.cerca.trim()}»`]:[]),q],nome=pezzi.shift(),corto=nome===q&&CORTO[st.q]?.();
  return`<header class="testa" style="--b:${base};--f:${su(base)};--k:${ac(base)};--on:${[RD,NV,BL].find(q=>q!==base&&q!==s.bg)||NV}">${st.i<0?'':`<i class="cuneo" style="background:${s.bg}"></i>`}<div class="in"><h2 aria-live="polite">${corto?`<span class="lungo">${esc(nome)}</span><span class="corto">${esc(corto)}</span>`:esc(nome)}<small>${[conta(l),...pezzi].map(esc).join(' · ')}</small></h2>${filtri()}</div></header>`};
+// sul telefono, al posto della testata, una riga sola: il cinema (o quanti eventi ci sono) e accanto i tre pulsanti
+const TEL=matchMedia('(max-width:899px)');
+const riga=(l,film,base,s)=>{const c=film.length,t=c?`<a href="#genere-5"><h2>Al cinema<small>${c} film, ${uni(film.flatMap(v=>v.o.map(o=>o.c))).length} cinema</small></h2></a>`:`<h2 aria-live="polite">${esc(conta(l))}${st.cerca.trim()?`<small>«${esc(st.cerca.trim())}»</small>`:''}</h2>`,b=c?BL:base;
+ return`<header class="testa riga" style="--b:${b};--f:${su(b)};--k:${ac(b)};--on:${[RD,NV,BL].find(q=>q!==b)}"><div class="in">${t}${filtri()}</div></header>`};
 const vuoto=b=>`<div class="vuoto" style="--b:${b};--f:${su(b)};--k:${ac(b)}"><p>Qui non c’è nessun evento con queste scelte.</p>${st.q!=='tutto'?'<button type="button" class="bt" data-via="q">Tutte le date</button>':''}${st.i>=0&&(st.cerca||st.q!=='tutto')?'<button type="button" class="bt" data-via="i">Tutti i generi</button>':''}<button type="button" class="bt" data-via="tutto">Ricomincia</button></div>`;
 
 /* ---------- Calendario: una fascia obliqua per settimana, il giorno enorme e gli eventi accanto ---------- */
 const calendario=(l,s)=>{const cy=[s.tx,...[s.bg,...QUATTRO].filter((q,i,a)=>q!==s.tx&&a.indexOf(q)===i)];return l.length?sett(l).map(([k,r],j)=>{const b=fascia=cy[(j+(st.i<0?0:1))%cy.length],g=new Map();for(const v of r){const d=v.mostra?'m':v.d;g.has(d)||g.set(d,[]);g.get(d).push(v)}
- const f=k==='mostre'?6:st.i<0?r[0].i:st.i;return`<section class="ca" style="--b:${b};--f:${su(b)};--k:${ac(b)}">${date()&&k!=='mostre'?'':`<h3>${nomeSett(k)}</h3>${tela(f,(QUATTRO.indexOf(b)-QUATTRO.indexOf(BG[f])+4)%4,'t4',.5,.5,.44)}`}${[...g].map(([d,q])=>d==='m'?gruppi(q):`<div class="gi"><div class="nu"><b>${q[0].n}</b><i>${fmt(d,{weekday:'long'})}</i></div><div class="ev">${q.map(scheda1).join('')}</div></div>`).join('')}</section>`}).join(''):vuoto(s.tx)};
+ const f=k==='mostre'?6:st.i<0?r[0].i:st.i;return`<section class="ca" style="--b:${b};--f:${su(b)};--k:${ac(b)}">${date()&&k!=='mostre'?'':`<h3${k==='mostre'?'':' class="sett"'}>${nomeSett(k)}</h3>${tela(f,(QUATTRO.indexOf(b)-QUATTRO.indexOf(BG[f])+4)%4,'t4',.5,.5,.44)}`}${[...g].map(([d,q])=>d==='m'?gruppi(q):`<div class="gi"><div class="nu"><b>${q[0].n}</b><i>${d.slice(0,7)===oggi.slice(0,7)?'':`<span class="mm">${fmt(d,{month:'long'})}, </span>`}${fmt(d,{weekday:'long'})}</i></div><div class="ev">${q.map(scheda1).join('')}</div></div>`).join('')}</section>`}).join(''):vuoto(s.tx)};
 
 /* ---------- Nelle sale: per film o per cinema ---------- */
 const uni=a=>[...new Set(a)],inSale=n=>n===1?'1 cinema':n+' cinema',orari=o=>uni(o.map(q=>q.time)).sort();
@@ -389,7 +400,7 @@ const ordine=(a,b)=>a.d===b.d?((a.h||'99')<(b.h||'99')?-1:1):a.d<b.d?-1:1;
 function elenco(){const l=filtra().filter(nelGenere),fi=l.filter(v=>v.e.cine),ev=l.filter(v=>v.o&&!v.e.cine),mo=l.filter(v=>!v.o).map(v=>voce(v)).sort(ordine);
  // cercando, ogni evento compare una volta sola; altrimenti in tutte le sue date
  const r=(st.cerca.trim()?ev.map(v=>voce(v)):ev.flatMap(v=>[...new Set(v.o.map(o=>o.date))].map(d=>voce(v,d)))).sort(ordine);
- const s=st.i<0?{bg:RD,tx:CR}:{bg:BG[st.i],tx:TX[st.i]},m=$('#elenco');io.disconnect();m.className='calendario'+(st.i<0?' senza':'');const riga=fi.length&&st.i<0&&!st.cerca.trim(),el=[...r,...mo];m.innerHTML=testa(l,s.tx,s)+(riga?rigaFilm(fi):fi.length?nelleSale(fi,s):'')+(el.length||!fi.length?calendario(el,fi.length&&!riga?{bg:s.tx,tx:s.bg}:s):'');m.querySelectorAll('canvas').forEach(n=>io.observe(n))}
+ const s=st.i<0?{bg:RD,tx:CR}:{bg:BG[st.i],tx:TX[st.i]},m=$('#elenco');io.disconnect();m.className='calendario'+(st.i<0?' senza':'');const unaRiga=fi.length&&st.i<0&&!st.cerca.trim(),tel=TEL.matches,el=[...r,...mo];m.innerHTML=(tel?riga(l,unaRiga?fi:[],s.tx,s):testa(l,s.tx,s))+(unaRiga?tel?'':rigaFilm(fi):fi.length?nelleSale(fi,s):'')+(el.length||!fi.length?calendario(el,fi.length&&!unaRiga?{bg:s.tx,tx:s.bg}:s):'');m.querySelectorAll('canvas').forEach(n=>io.observe(n))}
 const attive=()=>filtra().map(v=>v.e);
 const barra=$('#barra'); // --alta, l'altezza coperta in alto, la misura il menu
 const menu=MenuDiagonale($('#menu'),{eventi:attive(),tutti:VOCI.map(v=>v.e),barra,onScegli:x=>{const apre=st.i<0&&x.i>=0;st.i=x.i;st.sub=x.sottogenere;elenco();if(x.i>=0&&location.hash!=='#genere-'+x.i)(apre?passo:cambia)('genere-'+x.i);if(x.i<0&&location.hash.startsWith('#genere-'))cambia('inizio')},onIndietro:()=>indietro()});
@@ -452,7 +463,7 @@ function strada(){const q=location.hash,h=q.slice(1);if(q!==pila[pila.length-1])
  menu.scegli(g)}
 $('#scheda').addEventListener('cancel',e=>{e.preventDefault();indietro()});
 addEventListener('hashchange',strada);addEventListener('claude:export',e=>e.detail.setRows('#elenco',[...DATA.events,...DATA.shows].map(x=>({Titolo:x.title,Genere:x.genre,Sottogenere:x.subgenre,Quando:x.occurrences?x.occurrences.map(o=>o.date+' '+(o.time||o.when||'')).join('; '):'fino al '+x.until,Dove:x.venue+', '+x.municipality,Prezzo:x.costLabel||'',Link:x.url}))));
-let lw=innerWidth,rt;addEventListener('resize',()=>{if(innerWidth===lw)return;lw=innerWidth;clearTimeout(rt);rt=setTimeout(()=>document.querySelectorAll('#elenco canvas').forEach(n=>io.observe(n)),200)});
+TEL.addEventListener('change',elenco);let lw=innerWidth,rt;addEventListener('resize',()=>{if(innerWidth===lw)return;lw=innerWidth;clearTimeout(rt);rt=setTimeout(()=>document.querySelectorAll('#elenco canvas').forEach(n=>io.observe(n)),200)});
 elenco();strada();
 }
 </script></body></html>
