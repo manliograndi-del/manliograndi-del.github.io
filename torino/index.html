@@ -135,6 +135,19 @@ figure{margin:0}figure img{display:block;max-width:100%;width:auto;height:auto;m
 .ca .sett,.ca .sett+.t4{display:none}.mm{display:inline}.ca h3.sett~.gi:nth-of-type(1){margin-top:0;border-top:0}
 .calendario .riga+.ca{margin-top:0;padding-top:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}.calendario .riga+.ca:last-child{clip-path:none}.calendario .riga+.ca h3.sett~.gi:nth-of-type(1),.calendario .riga+.ca .gi:first-child{border-top:0;padding-top:4px}.calendario .riga+.ca.sale,.calendario .riga+.ca:has(>h3:not(.sett)){padding-top:22px}.riga+.vuoto{padding-top:22px}}
 @media(max-width:380px){.testa.riga h2{font-size:22px}.testa.riga small{font-size:13px}.calendario .riga .filtri .bt{font-size:17px;padding-inline:12px}.calendario .riga .filtri .bt.figure{padding-inline:12px}}
+
+/* sul telefono: illustrazione grande, orario in sovrimpressione in basso a sinistra, titolo sotto a tutta larghezza */
+@media(max-width:620px){
+.ill .cv>.lo{grid-area:1/1;margin:0 0 6px}.ill .cv>.lo~.o{grid-area:1/1;align-self:end;justify-self:start;z-index:1;position:relative;margin-bottom:20px;background:var(--cr);color:var(--cr)}
+/* sempre rosso, con un filo chiaro che lo stacca anche da un disegno rosso */
+.ill .cv>.lo~.o::before{content:'';position:absolute;inset:3px 4px 3px 0;z-index:-1;background:var(--rd);clip-path:inherit}
+.ill .gi:not(.mo) .ev{gap:34px}.ill .gi:not(.mo) .cv{grid-template-columns:minmax(0,1fr);gap:5px}.ill .gi:not(.mo) .cv>*{grid-column:1}
+.ill .gi:not(.mo) .cv>.lo{grid-area:1/1;aspect-ratio:3/2;align-self:stretch;align-items:center;justify-content:center;overflow:hidden;background:var(--f)}
+.ill .gi:not(.mo) .lo img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}.ill .gi:not(.mo) .lo.alta{aspect-ratio:1}.ill .gi:not(.mo) .lo.alta img,.ill .gi:not(.mo) .lo.bassa img{object-fit:contain}.ill .gi:not(.mo) .lo.bassa{aspect-ratio:auto}.ill .gi:not(.mo) .lo.bassa img{height:auto}.riga+.ca .t4{top:4px;height:80px}
+.ill .gi:not(.mo) .dis svg{aspect-ratio:auto}
+.ill .gi:not(.mo) .cv .o{font-size:32px;padding:10px 26px 7px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.ill .gi:not(.mo) .cv strong{font-size:33px;line-height:.95}.ill .gi:not(.mo) .cv em,.ill .gi:not(.mo) .cv small{font-size:19px}
+.lo i{left:auto;right:0;padding:6px 8px 5px 14px;font-size:13px;clip-path:polygon(7px 0,100% 0,100% 100%,0 100%)}}
 </style></head><body>
 <h1 class="solo">Torino</h1>
 <div id="barra"><div id="quando" role="group" aria-label="Quando"></div><button type="button" id="lente" aria-label="Cerca" aria-expanded="false" aria-controls="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg></button><label class="ricerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="3.6"/><path d="m15 15 7 7" stroke="currentColor" stroke-width="4.4"/></svg><span class="solo">Cerca un titolo, un locale o un artista</span><input type="search" id="cerca" placeholder="Titolo, locale, artista" autocomplete="off" enterkeyhint="search"></label><div id="mesi" role="group" aria-label="Scegli la data" hidden></div></div>
@@ -350,7 +363,7 @@ const GRUPPI=['Grandi musei','Altri musei e spazi','Gallerie d’arte'];
 const TRIS=[[CR,NV,RD],[NV,CR,RD],[RD,CR,NV],[BL,CR,NV],[CR,RD,NV],[RD,NV,CR],[BL,CR,RD],[NV,RD,CR],[CR,RD,BL],[RD,CR,BL],[CR,BL,RD]];let fascia=CR;
 const seme=t=>{let h=0;for(const q of String(t))h=h*33+q.charCodeAt(0)>>>0;return h};
 const disegno=v=>{const g=TRIS.filter(q=>q[0]!==fascia&&q[2]!==fascia);return DISEGNI(ORD[v.i],v.sg,v.id,g[seme(v.id+v.d)%g.length])};
-const quadro=v=>{if(!figure)return'';const m=IMM[v.img];return`<span class="lo ${m?m.t:'dis'}">${m?`<img src="${esc(m.f)}" width="${m.w}" height="${m.h}" alt="" loading="lazy" decoding="async">${m.t==='luogo'?'<i>Il luogo</i>':''}`:disegno(v)}</span>`};
+const quadro=v=>{if(!figure)return'';const m=IMM[v.img];return`<span class="lo ${m?m.t+(m.w<m.h*1.15?' alta':m.w>m.h*2.1?' bassa':''):'dis'}">${m?`<img src="${esc(m.f)}" width="${m.w}" height="${m.h}" alt="" loading="lazy" decoding="async">${m.t==='luogo'?'<i>Il luogo</i>':''}`:disegno(v)}</span>`};
 const NOMI={locandina:'Locandina',foto:'Immagine ufficiale',luogo:'Foto del luogo, non dell’evento'};
 const figura2=e=>{const m=figure&&IMM[e.img];if(!m)return'';const da=m.src?`<a href="${esc(m.src)}" target="_blank" rel="noopener">${esc(m.da)}</a>`:esc(m.da);return`<figure><img src="${esc(m.f)}" width="${m.w}" height="${m.h}" alt="${esc(NOMI[m.t].split(',')[0]+': '+(m.t==='luogo'?e.venue.split(' · ')[0]:e.title))}"><figcaption>${NOMI[m.t]}, da ${da}${m.cr?'. Autore: '+esc(m.cr):''}${m.lic?', '+esc(m.lic):''}</figcaption></figure>`};
 const scheda1=v=>link(v,'cv',`${quadro(v)}<b class="o">${esc(v.mostra?`fino al ${v.n} ${v.m}${v.d>'2027-12-31'?' '+v.d.slice(0,4):''}`:v.h||'orario sul sito')}</b><strong>${esc(v.t)}</strong><em>${esc(v.l)}</em><small>${[v.out?'Esaurito':v.pr,v.altre].filter(Boolean).map(esc).join(' · ')}</small>`);
