@@ -1,4 +1,65 @@
 {
-"ora": "2026-12-23 13:28",
-"notizie": []
+"ora": "2026-12-23 14:28",
+"notizie": [
+{
+"t": "La Camera USA approva all'unanimità la stretta sull'export dei chip: la legge va a Trump",
+"u": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+"sito": true,
+"grossa": true,
+"primo": "2026-12-23 09:57",
+"n2": 4,
+"n6": 5,
+"ar": [
+[
+"CNBC",
+"Trump leaves open whether he’ll sign AI chip export control bill",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVNYQnc4eU5ILWJMU3FiMThETDVXSmRjd0RRdFJYeTI4TDl5VmU2YW5mLXZCV1U0My1RSV9hXzZtUkpGZnNtUkRvV0VWNUhlWEJXbllrZnF4QU15VU9VNERhRWxMdF84WFlRdTJWV1FGZkx6LU4wQ2dtdzB6RkZWU29DSV9UanNqVGV5aDlRWXIzSzh4R2dUZi1lZUtXX0tSV012aVNGY2FWdw?oc=5",
+true,
+"2026-12-23 14:22"
+],
+[
+"PBS",
+"China warns of countermeasures if U.S. proceeds with AI export controls",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ25ORy1reVFuSFdOTnQzczJvV0pWd3ZTX1dpQkphWS1kdnF6VWpxVkRneFQwV0dkTmtpWXB3MHItZWkzQVVkSmtCakhQZXRnYkV1OHpHVl9tVEx2d2ZxNDBtX3ZOdlhmUXhtZERCWGVNekc5YzR5ZkpyVUpkcmZZZ0dnQVhFMk42OWdpZ083eVdwVHplYTJfMHRaRDZtQWdHaGZEMDJaMTM",
+false,
+"2026-12-23 14:00"
+],
+[
+"Wall Street Journal",
+"Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+"https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?mod=rss_Technology",
+false,
+"2026-12-23 12:58"
+],
+[
+"Axios",
+"Trump warns China chip curbs could force trade war, hinting at veto",
+"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+true,
+"2026-12-23 12:34"
+],
+[
+"CNBC",
+"AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjJPLU51d3JfTFRWa1J3STRhNFVDelFwdENJcXBSbjljVHAzRXRXV2F2UEFoR2NmU1ZIeVd5bkNFWEVpcUw4blZFdTA4TWlWVGthQkJNMm81RlAySjNKdmhTVUE0enVPZ0tmRHR4cm1jT1lRbmN4ck0tMmNGMnlGdGxXT1U3eDTSAYwBQVVfeXFMUEs5TkNfb3JYNEh4TmxzTjhDWDhuV2l3Yi1zLTRJSVlUVkJrc0VwZjVYS2RXVFJzOFNyVGVORFNlZEpKQ2NnN0lReFpNLVkxQ29YVmsyNlI1NU9ZaWFJREpaR2tVZWxRc1drX1NscVpyQllTNUNSdll5SHpGdm9zOEZ3SjF2ckJtTDdsMjc?oc=5",
+true,
+"2026-12-23 11:12"
+],
+[
+"Reuters",
+"Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+false,
+"2026-12-23 10:10"
+],
+[
+"CNBC",
+"Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+"https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+true,
+"2026-12-23 09:57"
+]
+]
+}
+]
 }
