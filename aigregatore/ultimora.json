@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-24 22:00",
+"ora": "2026-12-24 23:00",
 "notizie": [
 {
 "t": "Trump dice che firmerà la stretta sull'export dei chip AI",
@@ -11,11 +11,18 @@
 "n6": 5,
 "ar": [
 [
-"The Guardian",
-"Trump says he will approve crackdown on Chinese access to advanced AI chips",
-"https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-true,
-"2026-12-24 21:41"
+"Financial Times",
+"Trump set to impose export controls on AI chips to China",
+"https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+false,
+"2026-12-24 22:09"
+],
+[
+"Reuters",
+"Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+false,
+"2026-12-24 21:50"
 ],
 [
 "AP News",
@@ -23,13 +30,6 @@ true,
 "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
 true,
 "2026-12-24 21:12"
-],
-[
-"Reuters",
-"Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
-"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-false,
-"2026-12-24 20:29"
 ],
 [
 "Reuters",
