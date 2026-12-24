@@ -1,9 +1,9 @@
 {
-"ora": "2026-12-24 19:00",
+"ora": "2026-12-24 20:00",
 "notizie": [
 {
-"t": "La Camera USA approva all'unanimità la stretta sull'export dei chip: la legge va a Trump",
-"u": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+"t": "Trump dice che firmerà la stretta sull'export dei chip AI",
+"u": "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
 "sito": true,
 "grossa": false,
 "primo": "2026-12-24 18:07",
@@ -11,18 +11,18 @@
 "n6": 3,
 "ar": [
 [
+"Reuters",
+"Trump to sign China AI chip crackdown bill despite retaliation threat",
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+false,
+"2026-12-24 19:32"
+],
+[
 "Axios",
 "Trump says he will sign bill cracking down on chip exports",
 "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
 true,
-"2026-12-24 18:30"
-],
-[
-"Reuters",
-"Trump says he will sign law restricting China's access to US AI chips, NBC News reports",
-"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-false,
-"2026-12-24 18:23"
+"2026-12-24 18:31"
 ],
 [
 "The Information",
