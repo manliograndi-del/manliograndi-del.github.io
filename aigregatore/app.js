@@ -220,6 +220,32 @@
      b. la cima segue la vista: tutte in Home, solo quelle delle ultime 24 ore in «24 ore», nascosta con gli altri filtri;
      c. un clic apre sul posto il resto del riassunto e gli articoli: non porta mai a un articolo a caso.
      Ogni notizia della cima porta: data-u il link della notizia, data-h i minuti dell'articolo più recente, data-ill se ha un disegno vero. */
+  /* (Manlio 24/12) mamma e figli: il collegamento alla notizia mamma, e gli sviluppi divisi in novità e commenti */
+  function mamma(x) {
+    if (!x || !x.mm) return '';
+    return '<p class="mam">Fa parte di: <a href="' + (x.mm[1] ? 'tutte.html?apri=' + encodeURIComponent(x.mm[1]) : 'cerca.html?q=' + encodeURIComponent(x.mm[0])) + '" data-mamma="' + esc(x.mm[1]) + '">' + esc(x.mm[0]) + '</a></p>';
+  }
+  function figli(x, giorno) {   // i figli della mamma: si vedono già a notizia chiusa, un tocco apre il figlio
+    if (!x || !x.fg) return '';
+    function lista(L) { return '<ul>' + L.map(function (r) { return '<li><a href="tutte.html?apri=' + encodeURIComponent(r[1]) + '" data-mamma="' + esc(r[1]) + '">' + esc(r[0]) + '</a> <small>' + giorno(r[2]) + (r[3] > 1 ? ' · ' + r[3] + ' testate' : '') + '</small></li>'; }).join('') + '</ul>'; }
+    return '<div class="figli"><p>' + (x.fg.length === 1 ? 'La sua notizia figlia' : 'Le sue ' + x.fg.length + ' notizie figlie') + '</p>' + lista(x.fg.slice(0, 3)) +
+      (x.fg.length > 3 ? '<details><summary>' + (x.fg.length === 4 ? 'Un’altra' : 'Altre ' + (x.fg.length - 3)) + '</summary>' + lista(x.fg.slice(3)) + '</details>' : '') + '</div>';
+  }
+  function vicenda(x, giorno) {
+    if (!x || !x.sv || !x.sv.length) return '';
+    function voce(r) {
+      return '<li><a href="' + esc(r[1]) + '" target="_blank" rel="noopener"><span class="at">' + esc(r[0]) + '</span><span class="ad">' + giorno(r[2]) +
+        (r[3] > 1 ? ' · ' + r[3] + ' testate' : '') + (r[4] ? ' <span class="gr">gratis</span>' : '') + '</span></a></li>';
+    }
+    function lista(L) { return '<ol>' + L.map(voce).join('') + '</ol>'; }
+    if (!x.sv.some(function (r) { return r[5]; })) return '<div class="svil"><p class="svl">Sviluppi</p>' + lista(x.sv) + '</div>';
+    var suoi = (x.fg || []).map(function (r) { return r[1]; });   // i figli sono già elencati sopra
+    var nov = x.sv.filter(function (r) { return r[5] !== 'c' && suoi.indexOf(r[1]) < 0; }), com = x.sv.filter(function (r) { return r[5] === 'c'; }), h = '';
+    if (nov.length) h += '<p class="svl">' + (suoi.length ? 'Altre novità' : 'Novità') + '</p>' + lista(nov.slice(0, 4)) + (nov.length > 4 ? '<details><summary>Altre ' + (nov.length - 4) + ' novità</summary>' + lista(nov.slice(4)) + '</details>' : '');
+    if (com.length) h += '<details' + (nov.length ? '' : ' open') + '><summary>Prove e commenti (' + com.length + ')</summary>' + lista(com) + '</details>';
+    return h ? '<div class="svil">' + h + '</div>' : '';
+  }
+
   cima = (function () {
     var gn = document.getElementById('gn'); if (!gn || !filtrabile) return null;
     var TUTTE = tutti('article', gn), ORA = +gn.getAttribute('data-ora') || 0;
@@ -305,8 +331,10 @@
         if (!fin || t.indexOf(f1) !== 0 || i < 0) p.textContent = t;   // il riassunto è cambiato dopo che la pagina è stata scritta: si mostra intero
         else resto = t.slice(i + fin.length).trim();
         if (resto) h += '<p class="gn-r">' + esc(resto) + '</p>';
+        h += mamma(x);
         h += '<p class="gn-l">Riassunto AI da ' + esc(r.n) + ' fonti' + (r.q ? ', scritto il ' + esc(r.q) : '') + (r.l && r.l.length ? ' · i testi letti per scriverlo sono segnati con ✓' : '') + '</p>';
       }
+      h += figli(x, function (k) { return d.D.wd[k] + ' ' + d.D.dn[k]; }) + vicenda(x, function (k) { return d.D.wd[k] + ' ' + d.D.dn[k]; });
       var ar = x.ar || [], orig = {}, letti = {};
       ((r && r.o) || []).forEach(function (q) { orig[q[2]] = 1; });
       ((r && r.l) || []).forEach(function (q) { letti[q[1]] = 1; letti[q[0]] = letti[q[0]] || 0; });
@@ -380,6 +408,7 @@
   function sottoIlTasto(nuvola) {   // il riassunto va subito sotto il tasto «Apri»
     var r = nuvola.querySelector('.rias'), tasto = nuvola.querySelector('button.more');
     if (r && tasto && tasto.nextSibling !== r) tasto.parentNode.insertBefore(r, tasto.nextSibling);
+    var mm = nuvola.querySelector('.mam'); if (r && mm && r.nextSibling !== mm) r.insertAdjacentElement('afterend', mm);
   }
   /* mette i riassunti nelle notizie di un pezzo di pagina; lo chiama prepara() (parte 5a) ogni volta che scrive delle notizie */
   function riassumi(dove) {
@@ -399,6 +428,7 @@
         e.preventDefault(); e.stopPropagation();
         var aperto = posto.querySelector(':scope > .rias.rr');
         if (aperto) posto.removeChild(aperto); else posto.appendChild(riassunto(r, 'rr'));
+        var mm = posto.querySelector(':scope > .mam'); if (mm && !aperto) posto.querySelector(':scope > .rias.rr').insertAdjacentElement('afterend', mm);   // la mamma sta in fondo alla descrizione
         b.setAttribute('aria-expanded', String(!aperto));
       });
       (sotto || posto).appendChild(b);
@@ -449,11 +479,7 @@
       return (x.ar.length ? x.ar.length + ' articoli di ' + x.n + ' testate' : '') + (sv ? (x.ar.length ? ' e ' : '') + sv + (sv === 1 ? ' sviluppo' : ' sviluppi') : '');
     }
     function sviluppi(x) {
-      if (!x.sv || !x.sv.length) return '';
-      return '<div class="svil"><p class="svl">Sviluppi</p><ol>' + x.sv.map(function (r) {
-        return '<li><a href="' + esc(r[1]) + '" target="_blank" rel="noopener"><span class="at">' + esc(r[0]) + '</span><span class="ad">' + giornoCorto(r[2]) +
-          (r[3] > 1 ? ' · ' + r[3] + ' testate' : '') + (r[4] ? ' <span class="gr">gratis</span>' : '') + '</span></a></li>';
-      }).join('') + '</ol></div>';
+      return vicenda(x, giornoCorto);
     }
     function articoli(x) {
       return sviluppi(x) + '<ol class="arts">' + x.ar.map(function (r) {
@@ -482,6 +508,12 @@
           b.textContent = 'Apri i ' + quanti(x); (nuvola.querySelector('.src') || l.parentNode).insertAdjacentElement('afterend', b);
         }
       });
+      tutti('a[data-p]:not([data-nv])', dove).forEach(function (l) {   // (Manlio 24/12) la riga della novità e il collegamento alla mamma
+        l.setAttribute('data-nv', '1');
+        var x = perPosizione[l.getAttribute('data-p')]; if (!x || !(x.nv || x.mm || x.fg)) return;
+        var c = l.closest('.card,.mcard') || l.parentNode, sotto = c.querySelector(':scope > .src') || l.parentNode;
+        sotto.insertAdjacentHTML('afterend', (x.nv && !(x.fg || []).some(function (r) { return r[0] === x.nv[0]; }) ? '<p class="nov"><b>Novità, ' + giornoCorto(x.nv[1]) + '</b> ' + esc(x.nv[0]) + '</p>' : '') + mamma(x) + figli(x, giornoCorto));
+      });
       riassumi(dove);   // i riassunti AI delle notizie appena preparate (parte 4)
     }
     function apriChiudi(p, da) {
@@ -491,7 +523,7 @@
       tutti('.arts,.svil', posto).forEach(function (o) { o.parentNode.removeChild(o); });
       if (aperta) {
         // nelle nuvolette con il riassunto AI la lista degli articoli va dopo il riassunto (Manlio, 29/11)
-        var dopo = nuvola ? (nuvola.querySelector('.rias') || nuvola.querySelector('.more') || nuvola.lastElementChild) : (posto.querySelector('div') || posto);
+        var dopo = nuvola ? (nuvola.querySelector('.rias') || nuvola.querySelector('.more') || nuvola.lastElementChild) : (posto.querySelector('div:not(.figli)') || posto);
         dopo.insertAdjacentHTML(nuvola ? 'afterend' : 'beforeend', articoli(x));
       }
       var tasto = posto.querySelector('.more'); if (tasto) tasto.textContent = aperta ? '× chiudi' : 'Apri i ' + quanti(x);
@@ -533,6 +565,24 @@
       var r = o.getBoundingClientRect(); window.scrollTo(0, r.top + window.pageYOffset - 90); presto();
     });
     prepara(document);
+    /* (Manlio 24/12) «Fa parte di»: apre la mamma sul posto se è in questa pagina, se no nell'elenco di tutte (tutte.html?apri=…) */
+    function vaiAllaMamma(u, liscio) {
+      var a = tutti('#gn article').filter(function (q) { return q.getAttribute('data-u') === u && q.offsetParent; })[0];
+      if (a) { if (!a.classList.contains('aperto')) a.querySelector('.gn-b').click(); setTimeout(function () { a.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 350); return true; }
+      var l = tutti('a[data-p]').filter(function (q) { return q.getAttribute('href') === u; }), li = l[0] && l[0].closest('.day li');
+      if (li) li.hidden = false;
+      l = l.filter(function (q) { return q.offsetParent; })[0]; if (!l) return false;
+      var o = l.closest('.card,.mcard,li'); if (l.classList.contains('multi') && !o.classList.contains('open')) apriChiudi(l.getAttribute('data-p'), l);
+      setTimeout(function () { o.scrollIntoView({ behavior: 'smooth', block: 'center' }); if (o.offsetHeight > window.innerHeight) o.scrollIntoView({ block: 'start' }); }, 150);
+      return true;
+    }
+    document.addEventListener('click', function (e) {
+      var m = e.target.closest && e.target.closest('a[data-mamma]'); if (!m) return;
+      e.stopPropagation();
+      if (m.getAttribute('data-mamma') && vaiAllaMamma(m.getAttribute('data-mamma'))) e.preventDefault();
+    }, true);
+    var daAprire = (/[?&]apri=([^&]*)/.exec(location.search) || [])[1];
+    if (daAprire) setTimeout(function () { vaiAllaMamma(decodeURIComponent(daAprire)); }, 400);
 
     /* il tasto indietro (Manlio, 29/11): ogni passo fatto dentro la pagina (Modelli +, Temi +, un modello o un tema, Tutte | Oggi,
        una notizia aperta, una testata) diventa un passo della cronologia; «indietro» del telefono o del browser lo disfa invece di uscire */

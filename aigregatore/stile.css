@@ -890,3 +890,28 @@ a.pdf.pdf:hover{background:var(--ink,#15120E);color:#fff}
   html:root .gn-lead:not(.aperto) .gn-box>img,html:root .gn-lead:not(.aperto) .gn-box>video{object-fit:contain}
   html:root .gn-lead:not(.aperto) .gn-box>svg:not(.gnsopra){width:100%;height:100%}
 }
+
+/* (Manlio 24/12) mamma e figli */
+.nov{margin:8px 0 4px;padding:6px 10px;border-left:4px solid var(--ink);background:color-mix(in srgb,var(--lime) 55%,transparent);color:var(--ink);font-family:var(--sans);font-size:14.5px;line-height:1.35;position:relative;z-index:1}
+.nov b{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;margin-right:4px}
+.mam{margin:8px 0 4px;font-family:var(--sans);font-size:14.5px;line-height:1.35;position:relative;z-index:1}
+.mam a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline}
+.svil details{border-top:1.5px solid rgba(21,18,14,.35);margin-top:4px}
+.svil summary{cursor:pointer;padding:10px 0;font-family:var(--sans);font-size:14.5px;font-weight:700}
+.gn-more .svil{margin:14px 0}
+
+.svil ol{columns:1!important}
+.nov{background:none;border-left:0;padding:0;margin:8px 0 4px}
+.nov b{background:var(--ink);color:var(--paper);padding:2px 7px;margin-right:6px;white-space:nowrap}
+.ar .mam a,.rows .mam a,.mam a{font:700 14.5px/1.35 var(--sans)}
+
+.figli{margin:10px 0 6px;padding:2px 0 2px 12px;border-left:3px solid var(--ink);font-family:var(--sans);font-size:14.5px;line-height:1.35;position:relative;z-index:1}
+.figli p{margin:0 0 4px;font-size:14.5px;font-weight:700}
+.figli ul,.days .day .figli ul{list-style:none;margin:0;padding:0;columns:1;display:block}
+.figli li,.days .day .figli li{margin:0;padding:5px 0;border:0;display:block}
+.figli li a,.days .day .figli li a{display:inline;font:400 15px/1.35 var(--sans);text-decoration:underline;text-underline-offset:3px;color:inherit}
+.figli small{white-space:nowrap;opacity:.7;font-size:12.5px}
+.figli summary{cursor:pointer;padding:6px 0;font-weight:700}
+/* la notizia aperta della cima: mamma, figli e sviluppi stanno dopo il riassunto, prima di «Chiudi»; la riga «Novità» serve solo da chiusa */
+html:root .gn article.aperto .nov{display:none}
+html:root .gn article.aperto :is(.mam,.figli,.svil){order:6}
