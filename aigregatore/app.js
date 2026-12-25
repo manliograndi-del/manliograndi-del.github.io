@@ -625,7 +625,8 @@
     document.addEventListener('click', function () { y0 = window.pageYOffset; }, true);
     document.addEventListener('click', function () { setTimeout(ricorda, 0); });
     window.addEventListener('popstate', function (e) {
-      var s = e.state && e.state.aig ? e.state : { aig: 1, m: '', f: location.hash, a: '', t: '', y: 0 };
+      var segno = document.getElementById(location.hash.slice(1)),   // un link #… a un punto della pagina: si va lì, non in cima
+        s = e.state && e.state.aig ? e.state : { aig: 1, m: '', f: location.hash, a: '', t: '', y: segno ? segno.getBoundingClientRect().top + window.pageYOffset - 70 : 0 };
       rimetti(s);
     });
     setTimeout(function () {   // all'apertura: se la pagina torna con un passo già in cronologia (ricaricata), lo rimette; se no segna dove si è
