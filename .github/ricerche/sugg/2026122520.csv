@@ -15,7 +15,7 @@ US,openai,3,openai skydive,512.650.433.131
 US,openai,4,openai chat gpt,512
 US,openai,5,openai stock,512.433
 US,openai,6,openai careers,512.433
-US,openai,7,openai api,512.433
+US,openai,7,openai api,512.433.131
 US,openai,8,openai wedding photos,3
 US,openai,9,openai login,512.433.131
 US,openai,10,openai dots,512
@@ -42,8 +42,8 @@ US,anthropic,10,anthropic claude,512.433
 US,gemini,1,gemini,512.433.457
 US,gemini,2,gemini ai,512.433.131
 US,gemini,3,gemini google,512.433.131
-US,gemini,4,gemini washington,512.650.402
-US,gemini,5,gemini virginia,512.650.402
+US,gemini,4,gemini portland,512.650.402
+US,gemini,5,gemini seattle,512.650.402
 US,gemini,6,gemini notebook,512.433
 US,gemini,7,gemini horoscope,512.433.131
 US,gemini,8,gemini dates,512.433
@@ -60,7 +60,7 @@ US,google ai,8,google air,512.433.131
 US,google ai,9,google ai image generator,512
 US,google ai,10,google ai plus,512.433.131
 US,grok,1,grok,512.433.131
-US,grok,2,grok bot,512.433
+US,grok,2,grok bot,512.433.131
 US,grok,3,grok ai,512.433.131
 US,grok,4,grok imagine,512.433.131
 US,grok,5,grok 4.8,512.433.131
@@ -87,8 +87,8 @@ US,meta ai,5,meta ai assistant,512.433
 US,meta ai,6,meta ai muse,512.433
 US,meta ai,7,meta ai glasses price,512.433.131
 US,meta ai,8,meta ai vs muse,512.433.131
-US,meta ai,9,meta ai video generator,512.433.131
-US,meta ai,10,meta ai login,512.433.131
+US,meta ai,9,meta ai login,512.433.131
+US,meta ai,10,meta ai video generator,512.433.131
 US,nvidia,1,nvidia stock,512.433
 US,nvidia,2,nvidia,512.433
 US,nvidia,3,nvidia stock price,512.433.131
@@ -179,13 +179,13 @@ US,ai news,7,ai news 2026,512.650.433.131
 US,ai news,8,ai news reddit,512
 US,ai news,9,ai news december 25 2026,3
 US,ai news,10,ai news today live,512
-US,ai model,1,ai models,512.433
+US,ai model,1,ai models,512.433.131
 US,ai model,2,ai model rankings,512.433
 US,ai model,3,ai model comparison,512.433.131
 US,ai model,4,ai model wedding,3
-US,ai model,5,ai model benchmarks,512.433.131
-US,ai model,6,ai model generator,512.433.131
-US,ai model,7,ai model in qr code,3
+US,ai model,5,ai model benchmarks,512.433
+US,ai model,6,ai model in qr code,3
+US,ai model,7,ai model generator,512.433.131
 US,ai model,8,ai model news,512.433.131
 US,ai model,9,ai models getting married,3
 US,ai model,10,ai model leaderboard,512
