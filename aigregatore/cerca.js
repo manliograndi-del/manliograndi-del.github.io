@@ -128,7 +128,7 @@
 
   out.addEventListener('click', function (e) {
     var b = e.target.closest('button');
-    if (b && b.getAttribute('data-s')) { box.value = b.getAttribute('data-s'); cerca(box.value); return; }
+    if (b && b.getAttribute('data-s')) { box.value = b.getAttribute('data-s'); box.dispatchEvent(new Event('input')); return; }   // la sente anche app.js, che mostra gli strumenti
     if (b && b.classList.contains('cpiu')) { quante += PAGINA; disegna(); return; }
     if (b && b.classList.contains('cpiup')) { quantiPost += 10; disegna(); return; }
     var t = e.target.closest('a.cx'); if (!t) return;

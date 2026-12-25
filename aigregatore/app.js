@@ -4,14 +4,15 @@
 
    0. gli attrezzi comuni e le due tabelle da tenere aggiornate a mano (pagine ufficiali dei modelli, prodotti dei quattro grandi)
    1. sul telefono un articolo si apre nella stessa scheda
-   2. il menù in alto: Home · Modelli + · Temi + · Elenco e, a destra, Tutte | 24 ore
+   2. il menù in alto: Home · Strumenti · Impara · Modelli + · Temi + · Elenco e, a destra, Tutte | 24 ore
    3. la cima a rivista della prima pagina: i disegni, come segue la vista, come si apre una notizia
    4. i riassunti AI nelle nuvolette e nelle righe
    5. quello che ha bisogno dei dati: a. una notizia si apre sul posto (e il tasto indietro) · b. «per testata» · c. la vista filtrata
       (le notizie di un modello, di un prodotto, di un tema, delle ultime 24 ore o di un giorno, al posto della prima pagina)
    6. solo sulla prima pagina: la barra delle classifiche e la striscia Ultim'ora
    7. l'elenco giorno per giorno e il calendario delle pagine del giorno
-   8. all'apertura: che cosa parte, e in che ordine
+   8. gli strumenti e le guide: i filtri del catalogo, le schede trovate in cerca.html, il tasto «Copia»
+   9. all'apertura: che cosa parte, e in che ordine
 
    Come le parti si parlano: chi cambia la vista (parti 2 e 5c) chiama vistaCambiata(), e la cima si rimette a posto PRIMA che la pagina
    si sposti; chi scrive notizie nuove nella pagina chiama prepara(), che in fondo chiama riassumi(). Non ci sono «osservatori» della
@@ -401,6 +402,7 @@
   function riassunto(r, classe) {
     var d = el('div', 'rias' + (classe ? ' ' + classe : ''));
     d.innerHTML = '<p class="rl"><b>Riassunto AI</b> da ' + r.n + ' fonti' + (r.q ? ' · scritto il ' + esc(r.q) : '') + '</p><p>' + esc(r.t) + '</p>' +
+      (r.p ? '<p class="gn-p"><b>In pratica:</b> ' + esc(r.p) + '</p>' : '') +   // che cosa cambia per chi legge (Manlio 25/12)
       (r.o || []).map(function (x) { return '<p class="ro"><b>Fonte originale</b> · <a href="' + esc(x[2]) + '" target="_blank" rel="noopener">' + esc(x[0]) + ': ' + esc(x[1]) + '</a></p>'; }).join('') +   // Manlio 9/12
       (r.l && r.l.length ? '<p class="rf">Testi letti: ' + r.l.map(function (x) { return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join(' · ') + '</p>' : '');
     return d;
@@ -1033,7 +1035,59 @@
     });
   })();
 
-  /* ------------------------------------------------------------ 8. all'apertura */
+  /* ------------------------------------------------------------ 8. gli strumenti e le guide (Manlio 25/12)
+     Le schede sono già scritte nelle pagine (strumenti/strumenti.py). Qui: i filtri del catalogo, le schede trovate dalla ricerca, il tasto «Copia». */
+  function parole(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9.]+/).filter(Boolean); }
+  function tieni(dove, buona) {   // lascia in vista le schede buone e i gruppi che ne hanno almeno una; ritorna quante
+    var n = 0;
+    tutti('.st-c', dove).forEach(function (c) { var si = buona(c); c.hidden = !si; n += si; });
+    tutti('.st-gruppo', dove).concat(dove.matches && dove.matches('.st-gruppo') ? dove : []).forEach(function (g) { g.hidden = !g.querySelector('.st-c:not([hidden])'); });
+    return n;
+  }
+  function contiene(c, P) { var t = ' ' + parole(c.getAttribute('data-t')).join(' '); return P.every(function (p) { return t.indexOf(' ' + p) > -1; }); }
+  /* strumenti.html: i filtri stanno nell'indirizzo (#fare=video&gratis&italia&q=…), così «indietro» toglie l'ultimo e un link può portare già a un lavoro */
+  var catalogo = document.getElementById('strumenti');
+  if (catalogo) (function () {
+    var q = document.getElementById('st-q'), g = document.getElementById('st-g'), i = document.getElementById('st-i'), lavori = tutti('[data-fare]', catalogo), fare = '';
+    function mostra() {
+      var h = new URLSearchParams(location.hash.slice(1)); fare = h.get('fare') || ''; g.checked = h.has('gratis'); i.checked = h.has('italia');
+      if (document.activeElement !== q) q.value = h.get('q') || '';
+      var P = parole(q.value);
+      lavori.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-fare') === fare)); });
+      var n = tieni(catalogo, function (c) {
+        return (!fare || c.getAttribute('data-l').split(' ').indexOf(fare) > -1) && (!g.checked || /si|poco/.test(c.getAttribute('data-g'))) &&
+          (!i.checked || /si|parte/.test(c.getAttribute('data-i'))) && contiene(c, P);
+      });
+      document.getElementById('st-n').textContent = n === 1 ? '1 strumento' : n + ' strumenti';
+      document.getElementById('st-vuoto').hidden = n > 0;
+    }
+    function scrivi(scrivendo) {   // un tasto premuto è un passo in più per «indietro», una lettera scritta no
+      var h = [fare && 'fare=' + fare, g.checked && 'gratis', i.checked && 'italia', q.value.trim() && 'q=' + encodeURIComponent(q.value.trim())].filter(Boolean).join('&');
+      var dove = location.pathname + (h ? '#' + h : '');
+      if (scrivendo) history.replaceState(null, '', dove); else history.pushState(null, '', dove);
+      mostra();
+    }
+    lavori.forEach(function (b) { b.addEventListener('click', function () { fare = b.getAttribute('data-fare'); scrivi(); }); });
+    [g, i].forEach(function (c) { c.addEventListener('change', function () { scrivi(); }); });
+    q.addEventListener('input', function () { scrivi(true); });
+    q.form.addEventListener('submit', function (e) { e.preventDefault(); q.blur(); });
+    window.addEventListener('popstate', mostra); window.addEventListener('hashchange', mostra); mostra();
+  })();
+  /* cerca.html: sopra le notizie, gli strumenti che hanno le parole cercate */
+  var trovati = document.getElementById('trovati'), casella = document.getElementById('q');
+  if (trovati && casella) (function () {
+    function cerca() { var P = parole(casella.value); tieni(trovati, function (c) { return P.length > 0 && casella.value.trim().length > 1 && contiene(c, P); }); }
+    casella.addEventListener('input', cerca); window.addEventListener('popstate', cerca);
+    if (!casella.value) casella.value = new URLSearchParams(location.search).get('q') || '';
+    cerca();
+  })();
+  /* le guide: «Copia» mette il testo negli appunti */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.st-copia button'); if (!b || !navigator.clipboard) return;
+    navigator.clipboard.writeText(b.nextElementSibling.textContent).then(function () { b.textContent = 'Copiato'; setTimeout(function () { b.textContent = 'Copia'; }, 1800); }, function () {});
+  });
+
+  /* ------------------------------------------------------------ 9. all'apertura */
   /* l'indirizzo può già chiedere una pagina d'insieme: #mod e #tem (dall'elenco) la aprono; #a=… e #c=… aprono anche la loro tendina */
   var indirizzo = location.hash;
   // sulla pagina Sviluppo (Manlio 20/12) la riga dei Temi resta aperta, con Sviluppo acceso
