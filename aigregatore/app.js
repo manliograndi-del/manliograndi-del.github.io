@@ -4,7 +4,7 @@
 
    0. gli attrezzi comuni e le due tabelle da tenere aggiornate a mano (pagine ufficiali dei modelli, prodotti dei quattro grandi)
    1. sul telefono un articolo si apre nella stessa scheda
-   2. il menù in alto: Home · Strumenti · Impara · Modelli + · Temi + · Elenco e, a destra, Tutte | 24 ore
+   2. il menù in alto: Home · Strumenti · Modelli + · Temi + · Elenco e, a destra, Tutte | 24 ore
    3. la cima a rivista della prima pagina: i disegni, come segue la vista, come si apre una notizia
    4. i riassunti AI nelle nuvolette e nelle righe
    5. quello che ha bisogno dei dati: a. una notizia si apre sul posto (e il tasto indietro) · b. «per testata» · c. la vista filtrata
