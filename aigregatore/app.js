@@ -341,6 +341,7 @@
       ((r && r.l) || []).forEach(function (q) { letti[q[1]] = 1; letti[q[0]] = letti[q[0]] || 0; });
       ar = ar.filter(function (a) { return orig[a[2]]; }).concat(ar.filter(function (a) { return !orig[a[2]]; }));
       ((r && r.o) || []).forEach(function (q) { if (!ar.some(function (a) { return a[2] === q[2]; })) ar.unshift([q[0], q[1], q[2], 0]); });
+      if (!ar.length && x.u) ar = [[(x.f || [''])[0], x.t, x.u, x.d, x.g ? 'L' : '', '']];   // un articolo solo: il link è quello
       if (ar.length) {
         var giorno = function (k) { return d.D && d.D.wd && d.D.wd[k] ? d.D.wd[k] + ' ' + d.D.dn[k] : ''; };
         h += '<section class="gn-fonti"><h3>Le fonti <small>' + ar.length + (ar.length === 1 ? ' articolo' : ' articoli') + '</small></h3><ol>' +

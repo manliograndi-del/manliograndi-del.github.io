@@ -913,7 +913,6 @@ html:root .nastro .scorri a{text-transform:none}
 .gn-img svg,.gn-fig svg{--serif:var(--bodoni)}   /* i disegni con le scritte sono fatti sulle misure del Bodoni */
 /* la testata di una sezione */
 .st-sez{padding-top:44px}
-.gn-te{padding-top:46px}
 .st-te{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-top:3px solid var(--ink);padding-top:13px;margin-bottom:22px}
 .st-te h2{font-size:clamp(25px,2.6vw,33px);line-height:1.1;letter-spacing:-.018em;font-weight:800}
 .st-te p{color:var(--ink2);margin:4px 0 0}
@@ -1011,13 +1010,6 @@ html:root .nastro .scorri a{text-transform:none}
 .sk-g i[data-z]{height:2px;opacity:.35}
 .sk-d span+span::before{content:", "}
 :root:root .sk-g i{animation:cresce .9s cubic-bezier(.2,.7,.2,1) .5s both}
-/* dalla quarta fila in poi le storie sono più piccole, senza disegno e senza testo: si aprono come le altre */
-.gn-row:nth-of-type(n+4) .gn-card:not(.aperto) :is(.gn-img,.gn-d,.gn-p,.gn-b,.nov,.sk-g,.sk-d){display:none}
-html:root .gn-row:nth-of-type(n+4){padding:0;border-top:1px solid var(--line)}
-html:root .gn-row:nth-of-type(4){margin-top:20px;border-top:3px solid var(--ink)}
-html:root .gn-row:nth-of-type(n+4) .gn-card:not(.aperto){padding:16px 0 18px}
-html:root .gn-row:nth-of-type(n+4) .gn-card:not(.aperto) h2{font-size:18px;line-height:1.25;margin-bottom:0}
-html:root .gn-row:nth-of-type(n+4) .gn-card:not(.aperto) .sk{margin-top:6px}
 /* la storia aperta */
 html:root:root .gn article.aperto .sk{grid-column:1;grid-row:3 / span 3;align-self:start;flex-direction:column;align-items:flex-start;gap:10px;margin:6px 0 0}
 html:root:root .gn article.aperto .sk-n{font-size:16px;color:var(--ink)}
@@ -1036,9 +1028,14 @@ html:root .ed{background:none;padding:0;transform:none;color:var(--ink2);font-si
 html:root .ed:not(.ed2){color:var(--ink);font-weight:800;font-size:clamp(20px,2.4vw,28px)}
 html:root .giorni :is(a,span,label,div){box-shadow:none!important}
 @media (max-width:700px){html:root .eds{flex-wrap:wrap;gap:0 12px}html:root .ed2{font-size:13px}}
-/* quello che accompagna la prima pagina sparisce in Modelli, in Temi, in «24H» e con un filtro */
-body:is(.m-mod,.m-tem,:has(#home[hidden])) #apertura{display:none}
-body:is(.m-mod,.m-tem) :is(.gn-te,#home>.st-sez),.gn-te:has(+ .gn[hidden]){display:none}
+/* la prima pagina: solo le notizie, una dietro l'altra (Manlio 25/12). I temi e le pillole per testata li aprono i menù */
+.casa :is(#temi,#menu){display:none}
+body.m-tem .casa #temi{display:block}
+html:root .casa .gn{padding-top:30px}
+.gn-tutte{border-top:3px solid var(--ink);margin:26px 0 0;padding-top:18px;font-size:19px}
+.gn-tutte a{font-weight:700;color:var(--red);text-decoration:none}
+body:is(.m-mod,.m-tem) .gn-tutte{display:none}
+.solo-voce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}   /* il titolo della pagina per chi la ascolta */
 @media (max-width:1000px){.st-g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){
   .st-g3,.st-sch{grid-template-columns:minmax(0,1fr)}
@@ -1048,10 +1045,7 @@ body:is(.m-mod,.m-tem) :is(.gn-te,#home>.st-sez),.gn-te:has(+ .gn[hidden]){displ
 }
 @media (max-width:700px){
   html:root .gn-row{gap:30px;padding:15px 0}
-  html:root .gn-row:nth-of-type(n+4){gap:0}
-  html:root .gn-row:nth-of-type(n+4) .gn-card:not(.aperto)+.gn-card{border-top:1px solid var(--line)}
   .st-sez{padding-top:34px}
-  .gn-te{padding-top:34px}
   .st-hero{padding-top:20px}
   .st-hero>p{margin:10px 0 16px}
   #raccontate .mosaic{grid-template-columns:minmax(0,1fr)}
@@ -1060,7 +1054,6 @@ body:is(.m-mod,.m-tem) :is(.gn-te,#home>.st-sez),.gn-te:has(+ .gn[hidden]){displ
   .st-lav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
   .st-lav>*{flex:none}
   .st-g4{gap:26px 14px}
-  #apertura .st-c:nth-child(n+5){display:none}   /* sul telefono quattro novità, poi le notizie */
   html:root .gn-lead{gap:14px}
   html:root:root .gn article.aperto .sk{order:3;flex-direction:row;align-items:flex-end;margin:0 0 16px}
   html:root:root .gn article.aperto .sk-n{font-size:14px}
