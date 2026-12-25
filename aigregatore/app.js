@@ -1054,6 +1054,8 @@
       if (document.activeElement !== q) q.value = h.get('q') || '';
       var P = parole(q.value);
       lavori.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-fare') === fare)); });
+      var acceso = lavori.filter(function (b) { return b.getAttribute('data-fare') === fare; })[0];   // sul telefono la fila scorre: il lavoro scelto si deve vedere
+      if (acceso) acceso.parentNode.scrollLeft = acceso.offsetLeft - acceso.parentNode.offsetLeft - 16;
       var n = tieni(catalogo, function (c) {
         return (!fare || c.getAttribute('data-l').split(' ').indexOf(fare) > -1) && (!g.checked || /si|poco/.test(c.getAttribute('data-g'))) &&
           (!i.checked || /si|parte/.test(c.getAttribute('data-i'))) && contiene(c, P);
