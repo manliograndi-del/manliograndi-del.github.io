@@ -1050,34 +1050,21 @@
     return n;
   }
   function contiene(c, P) { var t = ' ' + parole(c.getAttribute('data-t')).join(' '); return P.every(function (p) { return t.indexOf(' ' + p) > -1; }); }
-  /* strumenti.html: i filtri stanno nell'indirizzo (#fare=video&gratis&italia&q=…), così «indietro» toglie l'ultimo e un link può portare già a un lavoro */
+  /* strumenti.html: il lavoro scelto sta nell'indirizzo (#fare=video), così «indietro» torna al precedente e un link può portare già a un lavoro */
   var catalogo = document.getElementById('strumenti');
   if (catalogo) (function () {
-    var q = document.getElementById('st-q'), g = document.getElementById('st-g'), i = document.getElementById('st-i'), lavori = tutti('[data-fare]', catalogo), fare = '';
+    var lavori = tutti('[data-fare]', catalogo);
     function mostra() {
-      var h = new URLSearchParams(location.hash.slice(1)); fare = h.get('fare') || ''; g.checked = h.has('gratis'); i.checked = h.has('italia');
-      if (document.activeElement !== q) q.value = h.get('q') || '';
-      var P = parole(q.value);
-      lavori.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-fare') === fare)); });
-      var acceso = lavori.filter(function (b) { return b.getAttribute('data-fare') === fare; })[0];   // sul telefono la fila scorre: il lavoro scelto si deve vedere
-      if (acceso) acceso.parentNode.scrollLeft = acceso.offsetLeft - acceso.parentNode.offsetLeft - 16;
-      var n = tieni(catalogo, function (c) {
-        return (!fare || c.getAttribute('data-l').split(' ').indexOf(fare) > -1) && (!g.checked || /si|poco/.test(c.getAttribute('data-g'))) &&
-          (!i.checked || /si|parte/.test(c.getAttribute('data-i'))) && contiene(c, P);
+      var fare = new URLSearchParams(location.hash.slice(1)).get('fare') || '';
+      lavori.forEach(function (b) {
+        var acceso = b.getAttribute('data-fare') === fare; b.setAttribute('aria-pressed', String(acceso));
+        if (acceso) b.parentNode.scrollLeft = b.offsetLeft - b.parentNode.offsetLeft - 16;   // sul telefono la fila scorre: il lavoro scelto si deve vedere
       });
-      document.getElementById('st-n').textContent = n === 1 ? '1 strumento' : n + ' strumenti';
-      document.getElementById('st-vuoto').hidden = n > 0;
+      tieni(catalogo, function (c) { return !fare || c.getAttribute('data-l').split(' ').indexOf(fare) > -1; });
     }
-    function scrivi(scrivendo) {   // un tasto premuto è un passo in più per «indietro», una lettera scritta no
-      var h = [fare && 'fare=' + fare, g.checked && 'gratis', i.checked && 'italia', q.value.trim() && 'q=' + encodeURIComponent(q.value.trim())].filter(Boolean).join('&');
-      var dove = location.pathname + (h ? '#' + h : '');
-      if (scrivendo) history.replaceState(null, '', dove); else history.pushState(null, '', dove);
-      mostra();
-    }
-    lavori.forEach(function (b) { b.addEventListener('click', function () { fare = b.getAttribute('data-fare'); scrivi(); }); });
-    [g, i].forEach(function (c) { c.addEventListener('change', function () { scrivi(); }); });
-    q.addEventListener('input', function () { scrivi(true); });
-    q.form.addEventListener('submit', function (e) { e.preventDefault(); q.blur(); });
+    lavori.forEach(function (b) { b.addEventListener('click', function () {
+      var fare = b.getAttribute('data-fare'); history.pushState(null, '', location.pathname + (fare ? '#fare=' + fare : '')); mostra();
+    }); });
     window.addEventListener('popstate', mostra); window.addEventListener('hashchange', mostra); mostra();
   })();
   /* cerca.html: sopra le notizie, gli strumenti che hanno le parole cercate */

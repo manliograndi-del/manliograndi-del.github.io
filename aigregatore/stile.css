@@ -919,24 +919,12 @@ html:root .nastro .scorri a{text-transform:none}
 .st-te>a{font-weight:700;color:var(--red);white-space:nowrap;text-decoration:none}
 .st-te>a:hover{text-decoration:underline}
 /* la promessa, la ricerca, che cosa vuoi fare */
-.st-hero{padding:40px 0 0}
-.st-hero h1{font-size:clamp(32px,4.7vw,56px);line-height:1.04;letter-spacing:-.022em;font-weight:800}
-.st-hero>p{font-size:clamp(17px,1.6vw,20px);line-height:1.45;color:var(--ink2);margin:14px 0 24px;max-width:42em}
-.st-cerca{display:flex;max-width:640px;border:2px solid var(--ink)}
-.st-cerca:focus-within{border-color:var(--red)}
-.st-cerca input{flex:1;min-width:0;border:0;border-radius:0;padding:13px 16px;font:400 17px/1.3 var(--sans);color:var(--ink);background:none;outline:0}
-.st-cerca button{border:0;border-radius:0;background:var(--ink);color:#fff;font:700 16px/1 var(--sans);padding:0 22px;cursor:pointer}
-.st-lav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.st-lav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
 .st-lav>*{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid #c6c9cf;border-radius:0;background:#fff;color:var(--ink);font:600 15.5px/1.2 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer}
 .st-lav>:hover{border-color:var(--ink)}
 .st-lav [aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .st-lav svg,.st-nome svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 .st-lav svg{width:19px;height:19px;stroke-width:2}
-.st-fil{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;margin:14px 0 22px}
-.st-fil label{display:flex;align-items:center;gap:9px;min-height:44px;font-weight:600;cursor:pointer}
-.st-fil input{width:20px;height:20px;accent-color:var(--red)}
-.st-fil output{margin-left:auto;color:var(--ink2)}
-.st-vuoto{padding:30px 0;font-size:18px}
 /* le schede piccole */
 .st-g4,.st-g3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}
 .st-g3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -1055,8 +1043,6 @@ body:is(.m-mod,.m-tem) .gn-tutte{display:none}
   html:root .gn-soli{gap:0;padding:0}
   html:root .gn-soli .gn-card:not(.aperto)+.gn-card{border-top:1px solid var(--line)}
   .st-sez{padding-top:34px}
-  .st-hero{padding-top:20px}
-  .st-hero>p{margin:10px 0 16px}
   #raccontate .mosaic{grid-template-columns:minmax(0,1fr)}
   .st-te{display:block}
   .st-te>a{display:inline-block;padding:8px 0 0}
@@ -1076,6 +1062,5 @@ body:is(.m-mod,.m-tem) .gn-tutte{display:none}
   .st-s{flex-direction:column;font-size:13px}
   .st-chi{font-size:13px}
   .st-nome{font-size:20px}
-  .st-cerca button{padding:0 16px}
 }
 @media (prefers-reduced-motion:reduce){.st-fig img{transition:none}}
