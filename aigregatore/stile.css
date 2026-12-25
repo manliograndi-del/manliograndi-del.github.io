@@ -1028,6 +1028,13 @@ html:root .ed{background:none;padding:0;transform:none;color:var(--ink2);font-si
 html:root .ed:not(.ed2){color:var(--ink);font-weight:800;font-size:clamp(20px,2.4vw,28px)}
 html:root .giorni :is(a,span,label,div){box-shadow:none!important}
 @media (max-width:700px){html:root .eds{flex-wrap:wrap;gap:0 12px}html:root .ed2{font-size:13px}}
+/* in fondo, le notizie senza un'immagine originale: solo il titolo; si aprono come le altre */
+.gn-soli .gn-card:not(.aperto) :is(.gn-img,.gn-d,.gn-p,.gn-b,.nov,.sk-g,.sk-d){display:none}
+html:root .gn-soli{padding:0;border-top:1px solid var(--line)}
+html:root .gn-row:not(.gn-soli)+.gn-soli{margin-top:20px;border-top:3px solid var(--ink)}
+html:root .gn-soli .gn-card:not(.aperto){padding:16px 0 18px}
+html:root .gn-soli .gn-card:not(.aperto) h2{font-size:18px;line-height:1.25;margin-bottom:0}
+html:root .gn-soli .gn-card:not(.aperto) .sk{margin-top:6px}
 /* la prima pagina: solo le notizie, una dietro l'altra (Manlio 25/12). I temi e le pillole per testata li aprono i menù */
 .casa :is(#temi,#menu){display:none}
 body.m-tem .casa #temi{display:block}
@@ -1045,6 +1052,8 @@ body:is(.m-mod,.m-tem) .gn-tutte{display:none}
 }
 @media (max-width:700px){
   html:root .gn-row{gap:30px;padding:15px 0}
+  html:root .gn-soli{gap:0;padding:0}
+  html:root .gn-soli .gn-card:not(.aperto)+.gn-card{border-top:1px solid var(--line)}
   .st-sez{padding-top:34px}
   .st-hero{padding-top:20px}
   .st-hero>p{margin:10px 0 16px}

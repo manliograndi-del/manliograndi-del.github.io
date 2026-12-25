@@ -273,12 +273,15 @@
     }
 
     /* ---------------------------------------------------------- 3b. la cima segue la vista */
-    function impagina(L) {   // la prima grande, le altre in file di tre
+    function impagina(L) {   // la prima grande, le altre in file di tre; dopo le prime dieci l'illustrazione resta a chi ha quella originale, gli altri solo il titolo (come cima() in pagine.py)
       gn.textContent = '';
+      var orig = function (a) { return a.hasAttribute('data-orig'); }, resto = L.slice(10),
+          con = resto.filter(orig), soli = resto.filter(function (a) { return !orig(a); });
+      L = L.slice(0, 10).concat(con, soli.splice(0, (3 - con.length % 3) % 3)); var illustrate = L.length; L = L.concat(soli);
       L.forEach(function (a, i) { a.classList.toggle('gn-lead', !i); a.classList.toggle('gn-card', !!i); });
       if (L.length) gn.appendChild(L[0]);
       for (var k = 1; k < L.length; k += 3) {
-        var fila = document.createElement('div'); fila.className = 'gn-row';
+        var fila = document.createElement('div'); fila.className = 'gn-row' + (k >= illustrate ? ' gn-soli' : '');
         L.slice(k, k + 3).forEach(function (a) { fila.appendChild(a); });
         gn.appendChild(fila);
       }
