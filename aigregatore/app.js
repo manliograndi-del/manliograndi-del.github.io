@@ -4,7 +4,7 @@
 
    0. gli attrezzi comuni
    1. sul telefono un articolo si apre nella stessa scheda
-   2. il menù in alto: Home · Strumenti · Modelli + · Temi + · Elenco e, a destra, Tutte | 24 ore
+   2. il menù in alto: Home · Da provare + · Temi + · Elenco e, a destra, Tutte | 24 ore
    3. la cima a rivista della prima pagina: i disegni, come segue la vista, come si apre una notizia
    4. i riassunti AI nelle nuvolette e nelle righe
    5. quello che ha bisogno dei dati: a. una notizia si apre sul posto (e il tasto indietro) · b. «per testata» · c. la vista filtrata
@@ -62,7 +62,7 @@
   var tasti = tutti('.nastro .apri[data-r]'), linkHome = document.querySelector('.nastro a[data-s]'), logo = document.querySelector('.nastro .logo');
   var MODO = null;   // 'tem' = la pagina dei temi, null = la prima pagina (i modelli hanno le loro pagine: parte 8)
   function tendina(tasto) { return document.getElementById('r-' + tasto.getAttribute('data-r')); }
-  function pillolaAccesa() { return document.querySelector('#r-tem [aria-pressed="true"]'); }
+  function pillolaAccesa() { return document.querySelector('[data-fk="c"][aria-pressed="true"]'); }   // anche un tema senza tasto nel menù (#c=mod da un vecchio indirizzo)
   function premi(pillola) { if (pillola && filtri) filtri.premi(pillola); }
 
   function modo(m) {
@@ -83,7 +83,7 @@
   function segnaGiorno() {
     var m = /(?:^|[#&])g=([a-z0-9-]+)/.exec(location.hash), g = m ? m[1] : '';
     tutti('.og [data-og]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-og') === '' ? !g : g === b.getAttribute('data-og'))); });
-    tutti('.nastro a[href*="modelli.html"],#r-mod a.lg').forEach(function (a) { a.hash = g === '24h' ? 'g=24h' : ''; });   // «24H» resta scelto passando ai modelli
+    tutti('.tendina a.lg[href*="model"]').forEach(function (a) { a.hash = g === '24h' ? 'g=24h' : ''; });   // «24H» resta scelto passando ai modelli
   }
 
   /* Temi +: apre la sua pagina d'insieme e la riga di pillole; un secondo clic richiude */
@@ -92,7 +92,7 @@
       e.preventDefault();
       var m = b.getAttribute('data-r');
       if (!filtrabile) { location.href = 'index.html#' + m; return; }
-      var scelta = tendina(b).querySelector('[aria-pressed="true"]');
+      var scelta = pillolaAccesa();
       if (MODO === m && !scelta) modo(null);
       else {
         modo(m);
@@ -341,7 +341,7 @@
     if (!R) return;
     tutti('li a[data-p]:not([data-rd]), .mcard h3 a:not([data-rd])', dove).forEach(function (a) {
       a.setAttribute('data-rd', '1');   // questa riga è già stata guardata
-      if (a.closest('.arts,.svil,.rias,.card')) return;
+      if (a.closest('.arts,.svil,.rias,.card,.rt')) return;
       var r = R[a.getAttribute('href')]; if (!r) return;
       var posto = a.closest('.mcard') || a.parentNode, sotto = posto.querySelector(':scope > .src');
       var b = el('button', 'rb', 'Riassunto AI'); b.type = 'button'; b.setAttribute('aria-expanded', 'false');
@@ -442,7 +442,9 @@
       var nuvola = da.closest('.card,.mcard'), posto = nuvola || da.closest('li') || da.parentNode;
       var aperta = posto.classList.toggle('open');
       tutti('.arts,.svil', posto).forEach(function (o) { o.parentNode.removeChild(o); });
+      var inRett = posto.closest('.rt'); if (inRett) tutti('.rias', posto).forEach(function (o) { o.remove(); });
       if (aperta) {
+        if (inRett && R && R[x.u]) posto.appendChild(riassunto(R[x.u], 'rr'));   // nei rettangoli il riassunto si apre insieme agli articoli
         // nelle nuvolette con il riassunto AI la lista degli articoli va dopo il riassunto (Manlio, 29/11)
         var dopo = nuvola ? (nuvola.querySelector('.rias') || nuvola.querySelector('.more') || nuvola.lastElementChild) : (posto.querySelector('div:not(.figli)') || posto);
         dopo.insertAdjacentHTML(nuvola ? 'afterend' : 'beforeend', articoli(x));
@@ -679,31 +681,11 @@
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
     }
-    /* Temi aperto senza pillola, con 24H (o un giorno) scelto: resta la sua pagina d'insieme, e in ogni riquadro
-       vanno le notizie di quelle ore (Manlio 14/12). Le righe scritte dalla pagina si mettono da parte e tornano con «Tutte». */
-    var daParte = [];
-    function rimettiRiquadri() {
-      daParte.forEach(function (z) { if (z[1].parentNode) z[1].parentNode.replaceChild(z[0], z[1]); });
-      daParte = [];
-      tutti('#temi .bub').forEach(function (b) { b.hidden = false; });
-    }
+    /* Temi aperto senza pillola: i rettangoli della settimana o, con 24H, quelli delle ultime 36 ore (Manlio 14/12 e 26/12). Li scrive tutti e due pagine.py */
+    function riquadri(ore) { var s = document.getElementById('rt-7'), o = document.getElementById('rt-24'); if (s && o) { s.hidden = ore; o.hidden = !ore; } }
+    function rimettiRiquadri() { riquadri(false); }
     function insieme(scorri) {
-      rimettiRiquadri();
-      tutti('#temi .bub').forEach(function (b) { b.hidden = true; });   // il numero della settimana non vale per 24H
-      var L = delGiorno();
-      tutti('#temi section.theme').forEach(function (r) {
-        var ol = r.querySelector('ol.rows'); if (!ol) return;
-        var sue = L.filter(function (x) { return x.c === r.id.slice(2); })
-          .sort(function (p, q) { return q.n - p.n || (q.h || 0) - (p.h || 0) || p.p - q.p; });
-        var quante = ol.children.length || 6, nuova = document.createElement('ol'); nuova.className = ol.className;
-        nuova.innerHTML = sue.length ? sue.slice(0, quante).map(function (x) {
-          var na = Math.max(1, x.ar.filter(nelG).length);
-          return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><b>' + na + (na === 1 ? ' articolo' : ' articoli') + '</b> · ' + esc(x.f[0]) +
-            (inOre(G) && x.h ? ' · <span class="ult">ultimo ' + oreFa(x.h) + '</span>' : '') + '</span></div></li>';
-        }).join('') : '<li class="vvuota">Nessuna notizia ' + (inOre(G) ? 'nelle ' + nomeGiorno(G) : nomeGiorno(G)) + '.</li>';
-        daParte.push([ol, nuova]); ol.parentNode.replaceChild(nuova, ol);
-        prepara(r);
-      });
+      riquadri(true);
       F = null; vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
       try { history.replaceState(history.state, '', '#g=' + (inOre(G) ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
@@ -931,15 +913,10 @@
     if (!casella.value) casella.value = new URLSearchParams(location.search).get('q') || '';
     cerca();
   })();
-  /* i modelli (Manlio 26/12): modelli.html (gli articoletti) e la pagina di un modello, già scritte per intero da modelli/modelli.py. Ogni scelta sta
+  /* i modelli (Manlio 26/12): modelli.html (un rettangolo per casa) e la pagina di un modello, già scritte per intero da modelli/modelli.py. Ogni scelta sta
      nell'indirizzo, così «indietro» la disfa: p il prodotto · g=24h le ultime 36 ore · s la notizia aperta (una alla volta) · altri la seconda fila di tasti ·
      t e i gli elenchi allungati. Con un prodotto o con «24H» restano solo le notizie giuste, e lo stile rimette in file piene quelle con l'immagine. */
-  var modelli = document.querySelector('.mo'), altreCase = document.querySelector('.mo-altri');
-  /* nel catalogo e nelle schede c'è la fila delle case ma non la pagina dei modelli: lì «Altri» apre e chiude la seconda fila sul posto */
-  if (altreCase && !modelli) altreCase.addEventListener('click', function () {
-    var su = altreCase.getAttribute('aria-expanded') !== 'true';
-    altreCase.setAttribute('aria-expanded', String(su)); document.getElementById('mo-altri').hidden = !su;
-  });
+  var modelli = document.querySelector('.mo');
   if (modelli) (function () {
     var griglia = modelli.querySelector('.mo-gn'), grandi = griglia ? tutti('.mo-n', griglia) : [], altre = tutti('.mo-l .mo-n'), tastoAltri = document.querySelector('.mo-altri');
     var barra = document.querySelector('.barra'), APERTI = tastoAltri.getAttribute('aria-expanded'), aperta = '';
@@ -963,6 +940,7 @@
       tastoAltri.setAttribute('aria-expanded', q.has('altri') ? String(q.get('altri') === '1') : APERTI);
       document.getElementById('mo-altri').hidden = tastoAltri.getAttribute('aria-expanded') !== 'true';
       if (!griglia) { document.getElementById('mo-mese').hidden = ore; document.getElementById('mo-ore').hidden = !ore; return; }
+      var breve = modelli.querySelector('.mo-m'); if (breve) breve.hidden = filtro;   // il mese in poche righe
       tutti('#sotto [data-p]').forEach(function (a) { a.setAttribute('aria-pressed', String(a.getAttribute('data-p') === p)); });
       tutti('#sotto [data-di]').forEach(function (l) { l.hidden = l.getAttribute('data-di') !== p; });
       var G = grandi.filter(buona); grandi.forEach(function (n) { if (G.indexOf(n) < 0) n.remove(); }); G.forEach(function (n) { griglia.appendChild(n); });
@@ -982,6 +960,10 @@
 
     modelli.addEventListener('click', function (e) {
       var piu = e.target.closest('.mo-piu'); if (piu) return vai(piu.getAttribute('data-piu'), '1', false);
+      var riga = e.target.closest('.mo-m a'); if (riga) {   // una riga del mese porta alla sua notizia, più sotto
+        e.preventDefault(); var kk = riga.hash.slice(3), sua = grandi.concat(altre).filter(function (n) { return n.getAttribute('data-s') === kk; })[0];
+        vai('s', kk); if (sua) porta(sua); return;
+      }
       var n = e.target.closest('.mo-n'), a = e.target.closest('a'); if (!n || e.target.closest('.mo-a, .impara, .im-giu') || (a && !/^#/.test(a.getAttribute('href')))) return;
       if (window.getSelection && String(window.getSelection())) return;   // sta copiando un pezzo di testo
       e.preventDefault();
@@ -1020,8 +1002,8 @@
   /* l'indirizzo può già chiedere la pagina d'insieme dei temi: #tem (dall'elenco) la apre, #c=… apre anche la sua tendina */
   var indirizzo = location.hash;
   if (/[#&](a=|p=[a-z]+-|mod$)/.test(indirizzo) && filtrabile) location.replace('modelli.html');   // indirizzi di prima del 26/12
-  // sulla pagina Sviluppo (Manlio 20/12) la riga dei Temi resta aperta, con Sviluppo acceso
-  modo(/(^|[#&])(c=|tem$)/.test(indirizzo) || document.querySelector('.svi-p[aria-current]') ? 'tem' : null);
+  // nelle pagine Sviluppo (Manlio 20/12) e Modelli (26/12) la riga dei Temi resta aperta, col suo tasto acceso
+  modo(/(^|[#&])(c=|tem$)/.test(indirizzo) || document.querySelector('#r-tem [aria-current]') ? 'tem' : null);
   if (indirizzo === '#tem') { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
   segnaGiorno(); window.addEventListener('hashchange', segnaGiorno);
   /* i dati e i riassunti si chiedono subito, insieme; ognuno fa la sua parte quando arriva */
