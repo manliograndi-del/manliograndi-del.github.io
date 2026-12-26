@@ -901,10 +901,11 @@
     return n;
   }
   function contiene(c, P) { var t = ' ' + parole(c.getAttribute('data-t')).join(' '); return P.every(function (p) { return t.indexOf(' ' + p) > -1; }); }
-  /* strumenti.html: il lavoro scelto sta nell'indirizzo (#fare=video), così «indietro» torna al precedente e un link può portare già a un lavoro */
+  /* strumenti.html: il lavoro scelto sta nell'indirizzo (#fare=video), così «indietro» torna al precedente e un link può portare già a un lavoro.
+     I tasti dei lavori stanno sotto il nastro (26/12): qui scelgono senza cambiare pagina, e un secondo tocco sullo stesso lo spegne. */
   var catalogo = document.getElementById('strumenti');
   if (catalogo) (function () {
-    var lavori = tutti('[data-fare]', catalogo);
+    var lavori = tutti('.st-lav [data-fare]');
     function mostra() {
       var fare = new URLSearchParams(location.hash.slice(1)).get('fare') || '';
       lavori.forEach(function (b) {
@@ -913,8 +914,10 @@
       });
       tieni(catalogo, function (c) { return !fare || c.getAttribute('data-l').split(' ').indexOf(fare) > -1; });
     }
-    lavori.forEach(function (b) { b.addEventListener('click', function () {
-      var fare = b.getAttribute('data-fare'); history.pushState(null, '', location.pathname + (fare ? '#fare=' + fare : '')); mostra();
+    lavori.forEach(function (b) { b.addEventListener('click', function (e) {
+      e.preventDefault();
+      var fare = b.getAttribute('aria-pressed') === 'true' ? '' : b.getAttribute('data-fare');
+      history.pushState(null, '', location.pathname + (fare ? '#fare=' + fare : '')); mostra(); window.scrollTo(0, 0);
     }); });
     window.addEventListener('popstate', mostra); window.addEventListener('hashchange', mostra); mostra();
   })();
@@ -929,7 +932,12 @@
   /* i modelli (Manlio 26/12): modelli.html (gli articoletti) e la pagina di un modello, già scritte per intero da modelli/modelli.py. Ogni scelta sta
      nell'indirizzo, così «indietro» la disfa: p il prodotto · g=24h le ultime 36 ore · s la notizia aperta (una alla volta) · altri la seconda fila di tasti ·
      t e i gli elenchi allungati. Con un prodotto o con «24H» restano solo le notizie giuste, e lo stile rimette in file piene quelle con l'immagine. */
-  var modelli = document.querySelector('.mo');
+  var modelli = document.querySelector('.mo'), altreCase = document.querySelector('.mo-altri');
+  /* nel catalogo e nelle schede c'è la fila delle case ma non la pagina dei modelli: lì «Altri» apre e chiude la seconda fila sul posto */
+  if (altreCase && !modelli) altreCase.addEventListener('click', function () {
+    var su = altreCase.getAttribute('aria-expanded') !== 'true';
+    altreCase.setAttribute('aria-expanded', String(su)); document.getElementById('mo-altri').hidden = !su;
+  });
   if (modelli) (function () {
     var griglia = modelli.querySelector('.mo-gn'), grandi = griglia ? tutti('.mo-n', griglia) : [], altre = tutti('.mo-l .mo-n'), tastoAltri = document.querySelector('.mo-altri');
     var barra = document.querySelector('.barra'), APERTI = tastoAltri.getAttribute('aria-expanded'), aperta = '';

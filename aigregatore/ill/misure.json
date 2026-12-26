@@ -1,206 +1,123 @@
 {
-"a-amazon-presenta-ergo-il-suo-mode-c604b.jpg": [
-2.0,
-"#0e1707"
-],
-"a-ibm-lancia-granite-docling-v2-mo-ba03c.jpg": [
-1.778,
-"#b7c4d9"
-],
-"a-black-forest-labs-lancia-flux-3-3648f.jpg": [
-1.5,
-"#757470"
-],
-"a-cohere-rilascia-transcribe-2-ric-45d50.jpg": [
-1.905,
-"#2a3a32"
-],
-"a-openai-porta-gli-agenti-dots-in-395b1.jpg": [
-1.778,
-"#cb94c6"
-],
-"a-openai-e-salesforce-portano-i-fl-054cf.jpg": [
-1.778,
-"#4698f8"
-],
-"a-openai-spiega-come-ha-costruito-2d39f.jpg": [
-1.778,
-"#c48e98"
-],
-"a-openai-presenta-gpt-6-2-astra-e-6ae06.jpg": [
-1.776,
-"#141c2d"
-],
-"a-google-lancia-gemini-4-live-voce-4715e.jpg": [
-1.778,
-"#cce5fe"
-],
-"a-google-ai-ultra-gemini-4-si-puo-a803e.jpg": [
-1.778,
-"#fbfdfe"
-],
-"a-google-synthid-detector-ora-legg-00724.jpg": [
-1.778,
-"#9fa39f"
-],
-"a-google-deepmind-lancia-gemini-de-11f6f.jpg": [
-1.781,
-"#bddaef"
-],
-"a-gemini-notebook-aggiunge-musica-c506c.jpg": [
-1.778,
-"#030912"
-],
-"a-google-finance-arriva-su-iphone-8cc1c.jpg": [
-1.778,
-"#fafdf9"
-],
-"a-google-lancia-embeddinggemma-per-d756f.jpg": [
-1.778,
-"#000000"
-],
-"a-claude-projects-in-prova-per-i-p-5e67e.jpg": [
-1.904,
-"#ebc9bd"
-],
-"a-intuit-porta-quickbooks-dentro-c-58389.jpg": [
-1.905,
-"#cac9dc"
-],
-"a-claude-il-nuovo-archivio-di-arti-99f63.jpg": [
-1.905,
-"#ebc9bd"
-],
-"a-anthropic-43-mila-agenti-ai-inte-469d8.jpg": [
-1.905,
-"#6b4950"
-],
-"a-anthropic-e-arm-lavorano-a-uno-s-725b2.jpg": [
-1.905,
-"#bd908a"
-],
-"a-arriva-l-sdk-rust-per-l-api-di-c-9b3ac.jpg": [
-1.905,
-"#e8cbb9"
-],
-"a-claude-ora-i-progetti-possono-sc-12f5d.jpg": [
-1.905,
-"#e8cbb9"
-],
-"a-mistral-lancia-clipstral-modello-69bc8.jpg": [
-1.778,
-"#b9e5ce"
-],
-"a-mistral-lancia-crashtral-ai-che-4f7d1.jpg": [
-1.667,
-"#b1d7fb"
-],
-"a-nvidia-annuncia-nemotron-4-nuovo-4b155.jpg": [
-1.781,
-"#737775"
-],
-"a-cursor-diventa-grok-build-spacex-2d0bf.jpg": [
-1.905,
-"#eff2ee"
-],
-"a-grok-bot-arriva-su-carplay-35f70.jpg": [
-1.905,
-"#939693"
-],
-"a-alibaba-rilascia-qwen4-35b-a3b-m-cf76e.jpg": [
-1.852,
-"#85756e"
-],
-"a-deepseek-aggiorna-v4-1-flash-uso-6dc69.jpg": [
-1.852,
-"#85756e"
-],
-"a-amazon-apre-il-suo-negozio-all-a-31024.jpg": [
-1.778,
-"#194479"
-],
-"a-anthropic-lancia-claude-opus-5-6-83e7f.jpg": [
-1.905,
-"#212e20"
-],
-"a-claude-3d-builds-descrivi-un-ogg-7ec40.jpg": [
-1.6,
-"#dedcd0"
-],
-"a-claude-ora-crea-widget-personali-684e6.jpg": [
-1.6,
-"#dfddd1"
-],
-"a-claude-si-usa-a-voce-compiti-ema-09787.jpg": [
-1.6,
-"#eac9b8"
-],
-"a-google-lancia-gemini-helium-piu-6ef2f.jpg": [
-1.778,
-"#380f20"
-],
-"a-google-lancia-gemini-live-1-e-li-68561.jpg": [
-1.778,
-"#22273f"
-],
-"a-google-lancia-gemini-titanium-mo-f4af7.jpg": [
-1.778,
-"#101422"
-],
-"a-google-lancia-lyria-4-musica-ai-27b0e.jpg": [
-1.6,
-"#afc99c"
-],
-"a-kimi-k3-2-flash-moonshot-lancia-7b570.jpg": [
-1.905,
-"#b4613c"
-],
-"a-meta-lancia-muse-network-gli-age-98a33.jpg": [
-1.778,
-"#ebebeb"
-],
-"a-meta-muse-glimmer-1-5-un-modello-5692a.jpg": [
-1.914,
-"#d9e5f3"
-],
-"a-meta-muse-ora-crea-immagini-e-vi-36517.jpg": [
-1.778,
-"#75624c"
-],
-"a-meta-porta-muse-in-india-9a607.jpg": [
-1.778,
-"#59392a"
-],
-"a-mistral-lancia-due-modelli-apert-b9232.jpg": [
-1.667,
-"#92c35f"
-],
-"a-openai-lancia-gpt-6-2-cyber-trov-b8a56.jpg": [
-1.778,
-"#18181a"
-],
-"a-openai-lancia-gpt-6-3-astra-capi-825ca.jpg": [
-1.6,
-"#021930"
-],
-"a-openai-lancia-gpt-live-1-2-chatg-f53e9.jpg": [
-1.778,
-"#292520"
-],
-"a-openai-lancia-skydive-chatgpt-us-cd0b0.jpg": [
-1.778,
-"#47c9fe"
-],
-"a-openai-presenta-gpt-ada-modello-b7ba0.jpg": [
-1.778,
-"#c4dee0"
-],
-"a-microsoft-porta-gpt-ada-astra-e-e9fb5.jpg": [
-1.778,
-"#100e40"
-],
-"a-la-cina-minaccia-misure-contro-l-2c1c2.jpg": [
-1.538,
-"#b0161c"
-]
+"a-alibaba-rilascia-qwen4-35b-a3b-m-cf76e.jpg": "3% 63%",
+"a-amazon-apre-il-suo-negozio-all-a-31024.jpg": "0% 46%",
+"a-amazon-presenta-ergo-il-suo-mode-c604b.jpg": "16% 37%",
+"a-anthropic-43-mila-agenti-ai-inte-469d8.jpg": "50% 50%",
+"a-anthropic-aggiorna-la-costituzio-d995e.jpg": "64% 48%",
+"a-anthropic-e-arm-lavorano-a-uno-s-725b2.jpg": "16% 82%",
+"a-anthropic-il-suo-scanner-ha-segn-6e269.jpg": "14% 59%",
+"a-anthropic-lancia-claude-opus-5-6-83e7f.jpg": "57% 42%",
+"a-anthropic-limita-claude-nella-ri-5dcee.jpg": "50% 34%",
+"a-anthropic-pubblica-centinaia-di-74267.jpg": "50% 49%",
+"a-arriva-l-sdk-rust-per-l-api-di-c-9b3ac.jpg": "48% 49%",
+"a-audi-e-cariad-provano-la-guida-a-959e0.jpg": "88% 68%",
+"a-black-forest-labs-lancia-flux-3-3648f.jpg": "50% 50%",
+"a-claude-3d-builds-descrivi-un-ogg-7ec40.jpg": "50% 50%",
+"a-claude-il-nuovo-archivio-di-arti-99f63.jpg": "51% 50%",
+"a-claude-ora-crea-widget-personali-684e6.jpg": "51% 68%",
+"a-claude-ora-i-progetti-possono-sc-12f5d.jpg": "46% 24%",
+"a-claude-projects-in-prova-per-i-p-5e67e.jpg": "46% 46%",
+"a-claude-si-usa-a-voce-compiti-ema-09787.jpg": "49% 50%",
+"a-cloudflare-a-dicembre-le-richies-2c903.jpg": "5% 46%",
+"a-cohere-rilascia-transcribe-2-ric-45d50.jpg": "50% 50%",
+"a-cursor-diventa-grok-build-spacex-2d0bf.jpg": "24% 55%",
+"a-deepseek-aggiorna-v4-1-flash-uso-6dc69.jpg": "0% 63%",
+"a-deutsche-telekom-vuole-costruire-7c9c5.jpg": "22% 9%",
+"a-figure-mette-400-umanoidi-in-un-00240.jpg": "7% 69%",
+"a-gemini-notebook-aggiunge-musica-c506c.jpg": "35% 33%",
+"a-google-ai-ultra-gemini-4-si-puo-a803e.jpg": "50% 49%",
+"a-google-deepmind-lancia-gemini-de-11f6f.jpg": "14% 53%",
+"a-google-finance-arriva-su-iphone-8cc1c.jpg": "13% 52%",
+"a-google-lancia-embeddinggemma-per-d756f.jpg": "50% 51%",
+"a-google-lancia-gemini-4-live-voce-4715e.jpg": "63% 16%",
+"a-google-lancia-gemini-helium-piu-6ef2f.jpg": "50% 50%",
+"a-google-lancia-gemini-live-1-e-li-68561.jpg": "50% 45%",
+"a-google-lancia-gemini-titanium-mo-f4af7.jpg": "52% 50%",
+"a-google-lancia-lyria-4-musica-ai-27b0e.jpg": "52% 51%",
+"a-google-paga-1-miliardo-alla-ftc-16283.jpg": "62% 53%",
+"a-google-rinnova-gemini-con-un-ag-0d3a3.jpg": "51% 62%",
+"a-google-synthid-detector-ora-legg-00724.jpg": "77% 86%",
+"a-grok-bot-arriva-su-carplay-35f70.jpg": "68% 37%",
+"a-ibm-lancia-granite-docling-v2-mo-ba03c.jpg": "50% 50%",
+"a-il-figlio-di-clark-gable-difende-89d8a.jpg": "50% 50%",
+"a-intuit-porta-quickbooks-dentro-c-58389.jpg": "50% 48%",
+"a-kimi-k3-2-flash-moonshot-lancia-7b570.jpg": "49% 48%",
+"a-la-cina-minaccia-misure-contro-l-2c1c2.jpg": "98% 22%",
+"a-meta-lancia-muse-network-gli-age-98a33.jpg": "50% 50%",
+"a-meta-muse-glimmer-1-5-un-modello-5692a.jpg": "50% 50%",
+"a-meta-muse-ora-crea-immagini-e-vi-36517.jpg": "50% 50%",
+"a-meta-porta-muse-in-india-9a607.jpg": "47% 48%",
+"a-metr-gli-agenti-ai-di-anthropic-0b8df.jpg": "50% 18%",
+"a-microsoft-accelera-le-difese-con-080a0.jpg": "37% 55%",
+"a-microsoft-l-ai-sta-sfuggendo-al-87126.jpg": "50% 51%",
+"a-microsoft-porta-gpt-ada-astra-e-e9fb5.jpg": "50% 50%",
+"a-mistral-lancia-clipstral-modello-69bc8.jpg": "4% 11%",
+"a-mistral-lancia-crashtral-ai-che-4f7d1.jpg": "50% 50%",
+"a-mistral-lancia-discovery-gruppo-d2648.jpg": "15% 34%",
+"a-mistral-lancia-due-modelli-apert-b9232.jpg": "69% 44%",
+"a-nadella-l-ai-favorisce-chi-attac-1b3ef.jpg": "50% 52%",
+"a-nvidia-annuncia-nemotron-4-nuovo-4b155.jpg": "60% 27%",
+"a-openai-e-salesforce-portano-i-fl-054cf.jpg": "52% 51%",
+"a-openai-ferma-un-modello-sperimen-2bad1.jpg": "49% 49%",
+"a-openai-impone-una-valutazione-di-0dff6.jpg": "50% 51%",
+"a-openai-lancia-gpt-6-2-cyber-trov-b8a56.jpg": "50% 51%",
+"a-openai-lancia-gpt-6-3-astra-capi-825ca.jpg": "51% 45%",
+"a-openai-lancia-gpt-live-1-2-chatg-f53e9.jpg": "52% 52%",
+"a-openai-lancia-skydive-chatgpt-us-cd0b0.jpg": "51% 51%",
+"a-openai-porta-gli-agenti-dots-in-395b1.jpg": "51% 31%",
+"a-openai-presenta-gpt-6-2-astra-e-6ae06.jpg": "64% 51%",
+"a-openai-presenta-gpt-ada-modello-b7ba0.jpg": "6% 95%",
+"a-openai-riprende-a-usare-al-suo-i-fb02f.jpg": "50% 50%",
+"a-openai-spiega-come-ha-costruito-2d39f.jpg": "50% 51%",
+"a-pew-nel-2026-gli-americani-piu-p-fd16a.jpg": "27% 34%",
+"a-pony-ai-verne-e-uber-preparano-i-aee3c.jpg": "50% 50%",
+"a-timothee-chalamet-al-saturday-ni-a15cc.jpg": "50% 50%",
+"a-un-astronomo-scopre-un-pianeta-n-368ad.jpg": "50% 50%",
+"a-xpeng-apre-al-pubblico-i-suoi-ro-37aa4.jpg": "50% 50%",
+"antigravity-telefono.jpg": "51% 59%",
+"canva-cora.jpg": "45% 28%",
+"chatgpt-immagini.jpg": "25% 34%",
+"chatgpt-orologio.jpg": "45% 43%",
+"chatgpt-space.jpg": "38% 44%",
+"chatgpt-voce.jpg": "52% 52%",
+"chatgpt.jpg": "55% 48%",
+"claude-3d-builds.jpg": "50% 50%",
+"claude-5-6.jpg": "57% 42%",
+"claude-app.jpg": "49% 40%",
+"claude-code.jpg": "52% 51%",
+"claude-duet.jpg": "56% 51%",
+"claude-voce.jpg": "49% 50%",
+"claude-widget.jpg": "51% 68%",
+"claude.jpg": "50% 51%",
+"codex.jpg": "49% 51%",
+"copilot.jpg": "31% 91%",
+"deepl.jpg": "65% 50%",
+"deepseek.jpg": "50% 51%",
+"dots.jpg": "52% 33%",
+"elevenlabs.jpg": "52% 52%",
+"flow.jpg": "31% 15%",
+"gamma.jpg": "54% 50%",
+"gemini-agente.jpg": "51% 62%",
+"gemini-helium.jpg": "50% 50%",
+"gemini-live.jpg": "50% 45%",
+"gemini.jpg": "58% 51%",
+"gpt-6-3-astra.jpg": "51% 45%",
+"grok.jpg": "41% 41%",
+"heygen.jpg": "50% 44%",
+"kling-4-5.jpg": "52% 50%",
+"lovable-app.jpg": "57% 50%",
+"lyria-4.jpg": "54% 51%",
+"midjourney-v9.jpg": "50% 50%",
+"mistral.jpg": "69% 44%",
+"muse-network.jpg": "50% 50%",
+"muse-video.jpg": "50% 50%",
+"muse.jpg": "86% 87%",
+"nano-banana.jpg": "17% 14%",
+"notebook-audio.jpg": "35% 33%",
+"notebook.jpg": "21% 30%",
+"pillowfort.jpg": "48% 35%",
+"runway.jpg": "48% 50%",
+"skydive.jpg": "51% 51%",
+"suno-spin.jpg": "12% 12%",
+"suno.jpg": "50% 49%"
 }

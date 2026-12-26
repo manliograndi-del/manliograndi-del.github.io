@@ -845,18 +845,8 @@ html:root .tc+.tc .theme{border-left:0}
 a.pdf.pdf{border-style:solid;color:var(--ink,#15120E);text-decoration:none}
 a.pdf.pdf:hover{background:var(--ink,#15120E);color:#fff}
 
-/* parte 21 · Manlio 16/12: la prima notizia (computer) ha il disegno alto quanto il testo ma sempre intero, mai tagliato;
-   lo spazio sopra e sotto lo riempie una copia sfocata dello stesso disegno (gn-fondo). gn-box altrove non conta (display:contents). */
-.gn-fondo{display:none}
-.gn-box{display:contents}
-@media (min-width:701px){
-  html:root .gn-lead:not(.aperto){align-items:stretch}
-  html:root .gn-lead:not(.aperto) .gn-img{aspect-ratio:auto;display:flex;align-items:center;min-height:100%;background:#2a2622;isolation:isolate}
-  html:root .gn-lead:not(.aperto) .gn-fondo{display:block;position:absolute;inset:-40px;background:#2a2622 center/cover no-repeat;filter:blur(26px) saturate(1.15) brightness(.85);z-index:0}
-  html:root .gn-lead:not(.aperto) .gn-box{display:block;position:relative;z-index:1;width:100%;aspect-ratio:8/5}
-  html:root .gn-lead:not(.aperto) .gn-box>img,html:root .gn-lead:not(.aperto) .gn-box>video{object-fit:contain}
-  html:root .gn-lead:not(.aperto) .gn-box>svg:not(.gnsopra){width:100%;height:100%}
-}
+/* parte 21 · la prima notizia (computer): l'immagine riempie il suo riquadro 8:5 come tutte le altre, senza fasce (Manlio 26/12) */
+@media (min-width:701px){html:root .gn-lead:not(.aperto){align-items:start}}
 
 /* (Manlio 24/12) mamma e figli */
 .nov{margin:8px 0 4px;padding:6px 10px;border-left:4px solid var(--ink);background:color-mix(in srgb,var(--lime) 55%,transparent);color:var(--ink);font-family:var(--sans);font-size:14.5px;line-height:1.35;position:relative;z-index:1}
@@ -914,10 +904,11 @@ html:root .nastro .scorri a{text-transform:none}
 .st-te>a{font-weight:700;color:var(--red);white-space:nowrap;text-decoration:none}
 .st-te>a:hover{text-decoration:underline}
 /* la promessa, la ricerca, che cosa vuoi fare */
-.st-lav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
-.st-lav>*{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid #c6c9cf;border-radius:0;background:#fff;color:var(--ink);font:600 15.5px/1.2 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer}
+.st-lav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}   /* la fila dei lavori, sotto il nastro insieme alle case (26/12) */
+.st-lav>*{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 12px;border:1px solid #c6c9cf;border-radius:0;background:#fff;color:var(--ink);font:600 14.5px/1.2 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer}
 .st-lav>:hover{border-color:var(--ink)}
 .st-lav [aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.st-lav [aria-pressed="true"]::after{content:"\00d7";font-weight:700;margin-left:2px}
 .st-lav svg,.st-nome svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 .st-lav svg{width:19px;height:19px;stroke-width:2}
 /* le schede piccole */
@@ -1041,8 +1032,8 @@ body.m-tem .gn-tutte{display:none}
   #raccontate .mosaic{grid-template-columns:minmax(0,1fr)}
   .st-te{display:block}
   .st-te>a{display:inline-block;padding:8px 0 0}
-  .st-lav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
-  .st-lav>*{flex:none}
+  .st-lav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:6px -16px 0 0;padding-right:16px}
+  .st-lav>*{flex:none;min-height:34px;padding:0 10px;font-size:13.5px}
   .st-g4{gap:26px 14px}
   html:root .gn-lead{gap:14px}
   html:root:root .gn article.aperto .sk{order:3;flex-direction:row;align-items:flex-end;margin:0 0 16px}
@@ -1067,9 +1058,10 @@ html:root .mo{padding-top:30px}
 #r-mod [hidden],.mo [hidden]{display:none!important}
 .mo-altri[aria-expanded="true"],#r-mod .lg[aria-current]{background:var(--tc,var(--ink));color:#fff}
 .nw{white-space:nowrap}
-/* l'immagine intera in un riquadro 16:9 dello stesso colore; --f è la sua forma vera, così la fascia aggiunta nel file non si vede */
+/* l'immagine riempie un riquadro 16:9; un disegno nostro (8:5) resta intero, e attorno continua il suo colore */
 .mo-f{position:relative;aspect-ratio:16/9;overflow:hidden;margin:0 0 14px}
-.mo-f :is(img,svg){position:absolute;inset:0;margin:auto;width:min(100%,calc(100% * var(--f) * 9 / 16));aspect-ratio:var(--f);object-fit:cover}
+.mo-f :is(img,svg){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mo-f svg{width:90%;margin:auto}
 .mo-nome{display:flex;align-items:center;justify-content:center;background:var(--tc);color:#fff;font-size:clamp(34px,4.4vw,56px);font-weight:800;letter-spacing:-.03em}
 .mo-t{margin:0 0 6px;font-size:14px;font-weight:700;color:var(--tc)}
 .mo h2 a,.mo h3 a{color:var(--ink);text-decoration:none}
