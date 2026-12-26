@@ -235,9 +235,9 @@
 
     /* ---------------------------------------------------------- 3c. un clic apre la notizia sul posto */
     function carica() {   // i riassunti e gli articoli: la pagina li ha già chiesti, qui si aspetta che ci siano
-      return Promise.all([leggi('riassunti.json'), leggi(FILE_DATI)]).then(function (v) {
+      return Promise.all([leggi('riassunti.json'), leggi(FILE_DATI), leggi('impara.json')]).then(function (v) {
         var N = {}; ((v[1] || {}).news || []).forEach(function (x) { N[x.u] = x; });
-        return { R: v[0] || {}, N: N, D: v[1] || {} };
+        return { R: v[0] || {}, N: N, D: v[1] || {}, I: v[2] || {} };
       });
     }
     function dentro(art, d) {   // il pezzo che si apre: resto del riassunto, fonte originale, articoli
@@ -268,7 +268,9 @@
               (giorno(a[3]) ? '<span class="dd">' + esc(giorno(a[3])) + '</span>' : '') + '</a></li>';
           }).join('') + '</ol>' + (ar.length > 30 ? '<p class="gn-l">e altri ' + (ar.length - 30) + ' articoli</p>' : '') + '</section>';
       }
-      var m = document.createElement('div'); m.className = 'gn-more'; m.hidden = true; m.innerHTML = h;
+      var m = document.createElement('div'); m.className = 'gn-more'; m.hidden = true;
+      var im = d.I[u]; if (im) h = im[0] + h + im[1];   // «Impara a usare le novità», sotto le fonti (impara/impara.py)
+      m.innerHTML = h; chiudiImpara(m);
       art.querySelector('.gn-txt').appendChild(m); return m;
     }
     function apriChiudi(art, m) {
@@ -980,7 +982,7 @@
 
     modelli.addEventListener('click', function (e) {
       var piu = e.target.closest('.mo-piu'); if (piu) return vai(piu.getAttribute('data-piu'), '1', false);
-      var n = e.target.closest('.mo-n'), a = e.target.closest('a'); if (!n || e.target.closest('.mo-a') || (a && !/^#/.test(a.getAttribute('href')))) return;
+      var n = e.target.closest('.mo-n'), a = e.target.closest('a'); if (!n || e.target.closest('.mo-a, .impara, .im-giu') || (a && !/^#/.test(a.getAttribute('href')))) return;
       if (window.getSelection && String(window.getSelection())) return;   // sta copiando un pezzo di testo
       e.preventDefault();
       var k = n.getAttribute('data-s'), y = dove(n); vai('s', k === aperta ? '' : k);
@@ -1000,6 +1002,14 @@
     var qui = aperta && grandi.concat(altre).filter(function (n) { return n.getAttribute('data-s') === aperta; })[0];
     if (y != null) scendi(y); else if (qui) porta(qui);
   })();
+  /* «Impara a usare le novità» (Manlio 26/12): il tasto rosso porta giù; sul telefono, se le novità sono più d'una, si vedono solo i nomi */
+  function chiudiImpara(dove) {
+    if (window.matchMedia('(max-width:700px)').matches) tutti('.impara', dove).forEach(function (s) { var L = tutti('.im-v', s); if (L.length > 1) L.forEach(function (v) { v.open = false; }); });
+  }
+  if (modelli) chiudiImpara(modelli);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.im-giu'); if (b) b.closest('article').querySelector('.impara').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
   /* le guide: «Copia» mette il testo negli appunti */
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.st-copia button'); if (!b || !navigator.clipboard) return;
