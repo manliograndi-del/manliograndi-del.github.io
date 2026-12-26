@@ -138,7 +138,7 @@
   }
   function figli(x, giorno) {   // i figli della mamma: si vedono già a notizia chiusa, un tocco apre il figlio
     if (!x || !x.fg) return '';
-    function lista(L) { return '<ul>' + L.map(function (r) { return '<li><a href="tutte.html?apri=' + encodeURIComponent(r[1]) + '" data-mamma="' + esc(r[1]) + '">' + esc(r[0]) + '</a> <small>' + giorno(r[2]) + (r[3] > 1 ? ' · ' + r[3] + ' testate' : '') + '</small></li>'; }).join('') + '</ul>'; }
+    function lista(L) { return '<ul>' + L.map(function (r) { return '<li><a href="tutte.html?apri=' + encodeURIComponent(r[1]) + '" data-mamma="' + esc(r[1]) + '">' + esc(r[0]) + '</a> <small>' + giorno(r[2]) + (r[3] > 1 ? ' · ' + r[3] + ' fonti' : '') + '</small></li>'; }).join('') + '</ul>'; }
     return '<div class="figli"><p>' + (x.fg.length === 1 ? 'La sua notizia figlia' : 'Le sue ' + x.fg.length + ' notizie figlie') + '</p>' + lista(x.fg.slice(0, 3)) +
       (x.fg.length > 3 ? '<details><summary>' + (x.fg.length === 4 ? 'Un’altra' : 'Altre ' + (x.fg.length - 3)) + '</summary>' + lista(x.fg.slice(3)) + '</details>' : '') + '</div>';
   }
@@ -146,7 +146,7 @@
     if (!x || !x.sv || !x.sv.length) return '';
     function voce(r) {
       return '<li><a href="' + esc(r[1]) + '" target="_blank" rel="noopener"><span class="at">' + esc(r[0]) + '</span><span class="ad">' + giorno(r[2]) +
-        (r[3] > 1 ? ' · ' + r[3] + ' testate' : '') + (r[4] ? ' <span class="gr">gratis</span>' : '') + '</span></a></li>';
+        (r[3] > 1 ? ' · ' + r[3] + ' fonti' : '') + (r[4] ? ' <span class="gr">gratis</span>' : '') + '</span></a></li>';
     }
     function lista(L) { return '<ol>' + L.map(voce).join('') + '</ol>'; }
     if (!x.sv.some(function (r) { return r[5]; })) return '<div class="svil"><p class="svl">Sviluppi</p>' + lista(x.sv) + '</div>';
@@ -397,7 +397,7 @@
     /* ---------------------------------------------------------- 5a. una notizia con più articoli si apre sul posto */
     function quanti(x) {
       var sv = (x.sv || []).length;
-      return (x.ar.length ? x.ar.length + ' articoli di ' + x.n + ' testate' : '') + (sv ? (x.ar.length ? ' e ' : '') + sv + (sv === 1 ? ' sviluppo' : ' sviluppi') : '');
+      return (x.ar.length ? x.ar.length + ' articoli da ' + x.n + ' fonti' : '') + (sv ? (x.ar.length ? ' e ' : '') + sv + (sv === 1 ? ' sviluppo' : ' sviluppi') : '');
     }
     function sviluppi(x) {
       return vicenda(x, giornoCorto);
@@ -573,9 +573,9 @@
         if (u) { try { sito = new URL(u).origin; } catch (e) {} } return !!sito;
       });
       var h = '<div class="fpanel"><div class="fhead"><h3>' + esc(nome) + '</h3><button type="button" class="fclose">× chiudi</button></div>' +
-        '<div class="fnums"><span><b>' + sue.length + '</b>' + (sue.length === 1 ? 'notizia' : 'notizie') + ' ' + PERIODO + '</span><span><b>' + insieme.length + '</b>date anche da altre testate</span><span><b>' + sole.length + '</b>date solo da lei</span></div>' +
+        '<div class="fnums"><span><b>' + sue.length + '</b>' + (sue.length === 1 ? 'notizia' : 'notizie') + ' ' + PERIODO + '</span><span><b>' + insieme.length + '</b>date anche da altre fonti</span><span><b>' + sole.length + '</b>date solo da lei</span></div>' +
         '<ol class="rows">' + mostra.map(function (x) {
-          return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src">' + (x.n > 1 ? '<b>' + x.n + ' testate</b> · ' : '') + TEMI[x.c] + '</span></div></li>';
+          return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src">' + (x.n > 1 ? '<b>' + x.n + ' fonti</b> · ' : '') + TEMI[x.c] + '</span></div></li>';
         }).join('') + '</ol>' +
         (sito ? '<a class="all fgo" href="' + esc(sito) + '" target="_blank" rel="noopener">Vai al sito di ' + esc(nome) + ' <i>→</i></a>' : '') + '</div>';
       nera.insertAdjacentHTML('beforeend', h); nera.classList.add('grown'); prepara(nera);
@@ -829,7 +829,7 @@
     testa.appendChild(el('span', 'et', 'Ultim\'ora'));
     testa.appendChild(el('span', 'tt', b.t));
     var n = b.n || ar.length;
-    if (n > 1) { var nn = el('span', 'nn', n); nn.appendChild(el('small', '', 'testate')); testa.appendChild(nn); }
+    if (n > 1) { var nn = el('span', 'nn', n); nn.appendChild(el('small', '', 'fonti')); testa.appendChild(nn); }
     var corpo = el('div', 'corpo'); corpo.hidden = true;
     if (b.r) { corpo.appendChild(el('p', 'lab', 'Riassunto AI da ' + n + ' fonti')); corpo.appendChild(el('p', 'rr', b.r)); }
     var ul = el('ul', 'lista');

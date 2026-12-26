@@ -57,8 +57,8 @@
     N.forEach(function (x) { x.k = piatto([x.t, x.r || '', (x.v || []).join(' · ')].concat(x.a.map(function (r) { return r[0] + ' ' + r[1]; })).join(' \u0001 ')); });
     POST = D.post || []; POST.forEach(function (p) { p.k = piatto(p[0] + ' \u0001 ' + p[1]); });
     var testate = {}; N.forEach(function (x) { x.a.forEach(function (r) { testate[r[0]] = 1; }); });
-    if (nota && N.length) nota.innerHTML = 'Cerca nei titoli, nelle testate e nei riassunti AI di tutte le <b>' + N.length.toLocaleString('it-IT') +
-      '</b> notizie uscite sul sito dal ' + lunga(N[N.length - 1].d) + ' a oggi, da ' + Object.keys(testate).length + ' testate, e nei post delle ' + (function(){var v={};POST.forEach(function(p){v[p[0]]=1;});return Object.keys(v).length;})() + ' persone dell\'AI che seguiamo.';
+    if (nota && N.length) nota.innerHTML = 'Cerca nei titoli, nei nomi delle fonti e nei riassunti AI di tutte le <b>' + N.length.toLocaleString('it-IT') +
+      '</b> notizie uscite sul sito dal ' + lunga(N[N.length - 1].d) + ' a oggi, da ' + Object.keys(testate).length + ' fonti, e nei post delle ' + (function(){var v={};POST.forEach(function(p){v[p[0]]=1;});return Object.keys(v).length;})() + ' persone dell\'AI che seguiamo.';
   }
 
   function riga(x, i, parole) {
