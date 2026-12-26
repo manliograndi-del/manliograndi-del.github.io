@@ -21,6 +21,7 @@
     18. la cima «a rivista» della prima pagina
     19. la versione «Quotidiano»  20. il menù sul telefono  21. la prima notizia intera  22. gli strumenti, «In pratica» e la prima pagina nuova
     23. i modelli: gli articoletti, il menù corto e la pagina di ognuno
+    24. i riassunti delle settimane e dei mesi, dentro Elenco
    La ricerca ha il suo file, cerca.css, che carica solo cerca.html.
 
    Attenzione all'ordine: a parità di «peso» vince la regola scritta dopo. Per questo la notizia aperta (10) sta
@@ -1156,3 +1157,38 @@ html:root .mo{padding-top:30px}
   #r-mod .pp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
   html:root #r-mod .lg{padding:9px 2px;text-align:center}
 }
+
+/* ---------- 24. i riassunti delle settimane e dei mesi, dentro Elenco (Manlio 26/12): periodi/periodi.py */
+.pe-r,.pe-t,.pe-1,.pe-l,.pe-m,.pe-p{font-family:var(--sans)}
+html:root .pe-r{display:flex;gap:6px 18px;align-items:baseline;flex-wrap:wrap;border-top:2px solid var(--ink);border-bottom:1px solid #cfcfcf;padding:15px 0;margin:34px 0 10px;text-decoration:none;font-size:18px;color:var(--ink)}
+.pe-r b{color:var(--red)}.pe-r span{flex:1 1 300px}.pe-r i{font-style:normal;color:var(--red)}
+.pe-r:hover span{text-decoration:underline}
+.pe-t{display:flex;width:fit-content;border:1px solid var(--ink);padding:3px;margin:28px 0 34px}
+html:root .pe-t a{padding:11px 20px;text-decoration:none;font-weight:700;font-size:16px;color:var(--ink)}
+html:root .pe-t a[aria-current]{background:var(--ink);color:#fff}
+.pe-q{color:var(--red);font-weight:700;font-size:15px;margin:0;display:block}
+html:root .pe-1{display:block;text-decoration:none;color:var(--ink);border-top:2px solid var(--ink);padding:20px 0 30px;max-width:900px}
+html:root .pe-1 h2{font:800 clamp(29px,4.2vw,46px)/1.08 var(--sans);letter-spacing:-.025em;margin:8px 0 12px}
+.pe-1 p{font-size:18px;line-height:1.5;margin:0 0 10px;max-width:42em}.pe-1 em{font-style:normal;font-weight:700;color:var(--red)}
+.pe-1:hover h2,.pe-l a:hover b,.pe-m a:hover h2{text-decoration:underline;text-decoration-thickness:2px}
+.pe-l,.pe-m{list-style:none;margin:0;padding:0}
+.pe-l{border-top:2px solid var(--ink)}
+html:root .pe-l a{display:grid;grid-template-columns:250px minmax(0,1fr);gap:4px 20px;align-items:baseline;padding:17px 0;border-bottom:1px solid #d9d9d9;text-decoration:none;color:var(--ink)}
+.pe-l b{font-size:20px;line-height:1.25;font-weight:700}
+.pe-m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+html:root .pe-m a{display:block;border-top:2px solid var(--ink);padding:14px 0 30px;text-decoration:none;color:var(--ink)}
+html:root .pe-m h2{font:700 34px/1.1 "Bodoni Moda",serif;letter-spacing:-.01em;margin:0;text-transform:capitalize}
+.pe-m small{color:var(--red);font-weight:700;font-size:14px}.pe-m p{margin:8px 0 0;font-size:16px;line-height:1.45;color:#444}
+.pe-p{max-width:720px;margin:0 auto}
+html:root .pe-p h1{font:800 clamp(32px,5vw,54px)/1.05 var(--sans);letter-spacing:-.03em;margin:10px 0 18px}
+.pe-p p,.pe-p li{font-size:18px;line-height:1.6;margin:0}
+.pe-p .pe-q{font-size:16px}
+.pe-p .pe-a{font-size:21px;line-height:1.5;padding-bottom:22px;border-bottom:1px solid #cfcfcf}
+html:root .pe-p h3{font:800 21px/1.25 var(--sans);letter-spacing:-.01em;margin:28px 0 5px}
+.pe-p ul{margin:6px 0 0;padding-left:20px}.pe-p li{margin-bottom:10px}
+.pe-f{display:block;font-size:15px;margin-top:3px}html:root .pe-f a{color:var(--red);text-underline-offset:3px}
+.pe-n{display:flex;justify-content:space-between;gap:20px;border-top:2px solid var(--ink);margin-top:44px;padding-top:16px;font-weight:700}
+html:root .pe-n a{color:var(--ink);text-decoration:none;padding:8px 0}
+@media(max-width:760px){.pe-m{grid-template-columns:minmax(0,1fr)}html:root .pe-l a{grid-template-columns:minmax(0,1fr)}.pe-t{width:auto}html:root .pe-t a{flex:1;text-align:center;padding:12px 6px}.pe-r{margin:26px 0}}
+.pe-p .pe-ai{margin-top:34px;font-size:14px;color:var(--ink2)}
+body.m-tem .pe-r{display:none!important}
