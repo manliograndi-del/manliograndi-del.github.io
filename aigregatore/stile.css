@@ -1101,13 +1101,6 @@ html:root .mo{padding-top:30px}
 .mo-a a{color:var(--ink);text-underline-offset:3px}
 .mo-vuota{font-size:19px;margin:20px 0 60px}
 .mo-h{border-top:3px solid var(--ink);padding-top:14px;margin:0 0 6px;font-size:26px;line-height:1.2;font-weight:800}
-.mo-i{margin:0 0 48px}
-.mo-i ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
-.mo-i li{border-bottom:1px solid var(--line);padding:12px 0 14px;line-height:1.4}
-.mo-i a{color:var(--ink);font-weight:600;text-decoration:none}
-.mo-i a:hover{text-decoration:underline;text-underline-offset:3px}
-.mo-i small{display:block;margin-top:3px;color:var(--ink2);font-size:14px}
-.mo-i .mo-piu{margin-top:14px}
 /* il resto del mese, giorno per giorno: il giorno a sinistra, i titoli in due colonne */
 .mo-g{display:grid;grid-template-columns:64px repeat(2,minmax(0,1fr));gap:0 28px;align-items:start;border-top:1px solid var(--line);padding:10px 0}
 .mo-h+.mo-g{border-top:0}
@@ -1124,11 +1117,10 @@ html:root .mo{padding-top:30px}
 @media (max-width:900px){
   .mo-gn .mo-n:not(.su,:first-child){grid-column:span 3}
   .mo-gn .mo-n:first-child:nth-last-child(even):not(:nth-last-child(2))~.mo-n:last-child{grid-column:1/-1}
-  .mo-i ul{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:700px){
   html:root .mo{padding-top:16px}
-  .mo-m,.mo-i ul{grid-template-columns:minmax(0,1fr)}
+  .mo-m{grid-template-columns:minmax(0,1fr)}
   .mo-m{margin-bottom:30px}
   .mo-gn{display:block}
   .mo-gn .mo-n,.mo-gn .mo-n:is(.su,:first-child:not(:nth-last-child(2))){display:block;margin-bottom:34px}
@@ -1174,21 +1166,29 @@ html:root .pe-n a{color:var(--ink);text-decoration:none;padding:8px 0}
 .pe-p .pe-ai{margin-top:34px;font-size:14px;color:var(--ink2)}
 body.m-tem .pe-r{display:none!important}
 
-/* ---------- 25. «Impara a usare le novità» in fondo alle notizie di lancio (Manlio 26/12; impara/impara.py) */
-.impara{margin-top:34px;padding-top:16px;border-top:3px solid var(--ink);cursor:auto;scroll-margin-top:120px}
-html:root .impara h3{font:800 26px/1.2 var(--sans);letter-spacing:-.01em;text-transform:none;margin:0 0 8px;color:var(--ink)}
-.impara h3 small{font-size:17px;font-weight:600;color:var(--ink2);margin-left:6px}
-.im-v{border-top:1px solid var(--line);padding:16px 0 18px}
-.im-v summary{font:700 19px/1.25 var(--sans);color:var(--ink);list-style:none;cursor:pointer}
-.im-v summary::-webkit-details-marker{display:none}
-.im-c p{font:400 15.5px/1.45 var(--sans);color:#3d4047;margin:6px 0 0;max-width:80ch}
-.im-c .im-p{font-size:14px;color:var(--ink2)}
-.im-v ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px}
-.im-v li{font:400 14.5px/1.4 var(--sans);color:#3d4047}
-.im-v a{color:var(--ink);font-weight:600;font-size:16px;text-decoration:none}
-.im-v a:hover{text-decoration:underline;text-underline-offset:3px}
-.im-v small{display:block;margin:3px 0 1px;color:var(--ink2);font-size:13.5px}
-.im-v .im-m{border-left:3px solid var(--red);padding-left:10px;align-self:start}
+/* ---------- 25. «Impara a usarlo» (impara/impara.py; rifatto con Manlio il 26/12): un fondo diverso dal resto, il primo consiglio grande con la sua immagine */
+.imp{background:#fff3d6;margin-top:44px;padding:24px 28px 14px;font-family:var(--sans);color:var(--ink);cursor:auto}
+html:root .imp :is(h2,h3){font:800 clamp(25px,2.6vw,32px)/1.1 var(--sans);letter-spacing:-.018em;text-transform:none;margin:0 0 18px;color:var(--ink)}
+.imp a{color:var(--ink);text-decoration:none}
+.imp .uno{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px;align-items:center;padding-bottom:18px}
+.imp .senza{grid-template-columns:minmax(0,1fr)}
+.imp img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.imp b{display:block;font-size:22px;line-height:1.25;font-weight:700}
+.imp small{display:block;margin-top:6px;font-size:14.5px;line-height:1.4;font-weight:400;color:#5a4d2e}
+.imp i{display:block;margin-bottom:4px;font-style:normal;font-size:14.5px;font-weight:600;color:var(--red)}
+.imp .altri a{display:block;padding:11px 0;border-top:1px solid #e6d3a3}.imp .altri b{font-size:16px;font-weight:600;line-height:1.35}
+.imp .altri small{margin-top:2px}
+.imp a:hover b{text-decoration:underline;text-underline-offset:3px}
+/* più novità insieme: tre colonne, l'immagine sopra il titolo */
+.im-g{display:grid;gap:24px}.im-3{grid-template-columns:repeat(3,minmax(0,1fr))}.im-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.imp :is(.im-2,.im-3) .uno{display:block}.imp :is(.im-2,.im-3) img{margin-bottom:12px}.imp .im-3 b{font-size:18px}
+.mo>.imp{margin:0 0 48px}
+/* in fondo a una notizia di lancio */
+.impara{scroll-margin-top:120px}
+.im-v+.im-v{margin-top:14px;padding-top:20px;border-top:3px solid var(--ink)}
+html:root .im-v h4{font:700 19px/1.25 var(--sans);letter-spacing:0;text-transform:none;margin:0;color:var(--ink)}
+.im-v p{font:400 15.5px/1.45 var(--sans);color:#3d4047;margin:4px 0 16px;max-width:80ch}
+.im-v p span{color:#5a4d2e}
 .im-giu{font:700 15.5px/1.3 var(--sans);color:var(--red);background:none;border:0;padding:8px 0;cursor:pointer;text-align:left}
 .im-giu:hover{text-decoration:underline;text-underline-offset:3px}
 html:root .gn article.aperto .im-giu{order:6;justify-self:start}
@@ -1196,10 +1196,7 @@ html:root .gn article.aperto .impara{order:9}
 html:root:root .gn article.aperto .impara{grid-column:1 / -1}
 .mo-n .impara{grid-column:1/-1}.mo-n:not(.su) :is(.impara,.im-giu),.mo-n:not(.su)>.impara{display:none}
 .mo-n .im-giu{display:block}.mo-n .impara{scroll-margin-top:190px}
-@media (max-width:900px){.im-v ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:700px){.im-v ul{grid-template-columns:minmax(0,1fr)}.im-v{padding:0}
- .im-v summary{padding:14px 28px 14px 0;position:relative;font-size:18px}.im-v summary::after{content:"+";position:absolute;right:4px;top:11px;font-weight:400;font-size:24px;color:var(--red)}
- .im-v[open] summary::after{content:"−"}.im-v[open]{padding-bottom:18px}.im-c p:first-child{margin-top:0}}
+@media (max-width:700px){.imp{padding:20px 16px 8px}.imp .uno,.im-3,.im-2{grid-template-columns:minmax(0,1fr)}.imp .uno{gap:12px;padding-bottom:16px}.imp .uno b,.imp .im-3 b{font-size:19px}.im-g{gap:10px}}
 
 /* ---------- 26. i rettangoli di «Temi» e di modelli.html (Manlio 26/12): uno per tema o per casa, la prima notizia grande e tre sotto (pagine.py, rettangolo) */
 .nastro .apri span{white-space:pre;word-spacing:normal}   /* «Da provare» sul telefono non diventa «Daprovare» */

@@ -269,8 +269,8 @@
           }).join('') + '</ol>' + (ar.length > 30 ? '<p class="gn-l">e altri ' + (ar.length - 30) + ' articoli</p>' : '') + '</section>';
       }
       var m = document.createElement('div'); m.className = 'gn-more'; m.hidden = true;
-      var im = d.I[u]; if (im) h = im[0] + h + im[1];   // «Impara a usare le novità», sotto le fonti (impara/impara.py)
-      m.innerHTML = h; chiudiImpara(m);
+      var im = d.I[u]; if (im) h = im[0] + h + im[1];   // «Impara a usarlo», sotto le fonti (impara/impara.py)
+      m.innerHTML = h;
       art.querySelector('.gn-txt').appendChild(m); return m;
     }
     function apriChiudi(art, m) {
@@ -947,9 +947,9 @@
       altre.forEach(function (n) { n.hidden = !buona(n); });
       var tutte = filtro || q.has('t') || altre.some(function (n) { return n.getAttribute('data-s') === s && n.closest('[data-dopo]'); });
       tutti('.mo-g').forEach(function (g) { g.hidden = !g.querySelector('.mo-n:not([hidden])') || (g.hasAttribute('data-dopo') && !tutte); });
-      var elenco = modelli.querySelector('.mo-l'), impara = modelli.querySelector('.mo-i'), restano = altre.some(buona);
+      var elenco = modelli.querySelector('.mo-l'), impara = modelli.querySelector('.mo>.imp'), restano = altre.some(buona);
       if (elenco) elenco.hidden = !restano;
-      if (impara) { impara.hidden = filtro; if (q.has('i')) tutti('li', impara).forEach(function (l) { l.hidden = false; }); }
+      if (impara) impara.hidden = filtro;
       tutti('.mo-piu').forEach(function (b) { b.hidden = q.has(b.getAttribute('data-piu')) || (b.getAttribute('data-piu') === 't' && tutte); });
       modelli.querySelector('.mo-vuota').hidden = G.length > 0 || restano;
       if (s !== aperta) { grandi.concat(altre).forEach(function (n) { var k = n.getAttribute('data-s'); if (k === s || k === aperta) apri(n, k === s); }); aperta = s; }
@@ -984,11 +984,7 @@
     var qui = aperta && grandi.concat(altre).filter(function (n) { return n.getAttribute('data-s') === aperta; })[0];
     if (y != null) scendi(y); else if (qui) porta(qui);
   })();
-  /* «Impara a usare le novità» (Manlio 26/12): il tasto rosso porta giù; sul telefono, se le novità sono più d'una, si vedono solo i nomi */
-  function chiudiImpara(dove) {
-    if (window.matchMedia('(max-width:700px)').matches) tutti('.impara', dove).forEach(function (s) { var L = tutti('.im-v', s); if (L.length > 1) L.forEach(function (v) { v.open = false; }); });
-  }
-  if (modelli) chiudiImpara(modelli);
+  /* «Impara a usarlo» in fondo a una notizia di lancio (Manlio 26/12): il tasto rosso porta giù */
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.im-giu'); if (b) b.closest('article').querySelector('.impara').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
