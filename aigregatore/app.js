@@ -2,16 +2,16 @@
    Questo file finisce nel sito così com'è (app.js) e lo caricano tutte le pagine. In più ci sono solo cerca.js (la ricerca,
    solo su cerca.html) e voti.js (i voti di Manlio, solo sul suo browser).
 
-   0. gli attrezzi comuni e le due tabelle da tenere aggiornate a mano (pagine ufficiali dei modelli, prodotti dei quattro grandi)
+   0. gli attrezzi comuni
    1. sul telefono un articolo si apre nella stessa scheda
    2. il menù in alto: Home · Strumenti · Modelli + · Temi + · Elenco e, a destra, Tutte | 24 ore
    3. la cima a rivista della prima pagina: i disegni, come segue la vista, come si apre una notizia
    4. i riassunti AI nelle nuvolette e nelle righe
    5. quello che ha bisogno dei dati: a. una notizia si apre sul posto (e il tasto indietro) · b. «per testata» · c. la vista filtrata
-      (le notizie di un modello, di un prodotto, di un tema, delle ultime 24 ore o di un giorno, al posto della prima pagina)
+      (le notizie di un tema, delle ultime 24 ore o di un giorno, al posto della prima pagina)
    6. solo sulla prima pagina: la barra delle classifiche e la striscia Ultim'ora
    7. l'elenco giorno per giorno e il calendario delle pagine del giorno
-   8. gli strumenti e le guide: i filtri del catalogo, le schede trovate in cerca.html, il tasto «Copia»
+   8. gli strumenti e le guide: i filtri del catalogo, le schede trovate in cerca.html, il tasto «Copia»; i modelli: i prodotti, «24H», una notizia si apre sul posto
    9. all'apertura: che cosa parte, e in che ordine
 
    Come le parti si parlano: chi cambia la vista (parti 2 e 5c) chiama vistaCambiata(), e la cima si rimette a posto PRIMA che la pagina
@@ -20,7 +20,7 @@
 
    I dati arrivano da dati.json (per la pagina di un giorno da giorno-AAAA-MM-GG.json), scritti da pagine.py. Ogni notizia ha:
    p posizione · t titolo · u link · g gratis (1/0) · d giorno di nascita · n quante testate · f le testate · s le loro sigle
-   c tema · a modelli · v vicenda · ar articoli [testata, titolo, link, giorno, accesso] · sv sviluppi [titolo, link, giorno, testate, gratis]
+   c tema · v vicenda · ar articoli [testata, titolo, link, giorno, accesso] · sv sviluppi [titolo, link, giorno, testate, gratis]
    I giorni sono numeri progressivi (come date.toordinal di Python); wd e dn dicono giorno della settimana e del mese.
 
    Le pagine dei giorni già chiusi restano con l'HTML di quando sono state scritte, ma caricano questo stesso file
@@ -46,92 +46,6 @@
      la pagina, così le misure per lo spostamento si prendono con la pagina già com'è alla fine */
   function vistaCambiata() { if (cima) cima.segui(); }
 
-  /* Le pagine ufficiali dei modelli (Manlio, 29/11): sigla -> [nome, dove si usa, il blog con le novità, le note di rilascio ('' se non ci sono)].
-     Scelto un modello in «Modelli +» compaiono «Usa ↗», «Blog ↗» e «Release ↗» (parte 5c). Elenco e controlli: aigregatore/pagine-ufficiali/pagine-ufficiali.csv */
-  var UFFICIALI = {
-    openai:     ['ChatGPT', 'https://chatgpt.com/', 'https://openai.com/news/',               'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'],
-    google:     ['Gemini', 'https://gemini.google.com/', 'https://blog.google/products/gemini/',   'https://gemini.google/release-notes/'],
-    anthropic:  ['Claude', 'https://claude.ai/', 'https://www.anthropic.com/news',         'https://support.claude.com/en/articles/12138966-release-notes'],
-    nvidia:     ['i modelli Nvidia', 'https://build.nvidia.com/', 'https://blogs.nvidia.com/',              ''],
-    amazon:     ['Amazon (Alexa+)', 'https://www.amazon.it/alexaplus', 'https://www.aboutamazon.com/news/innovation-at-amazon', 'https://aws.amazon.com/new/'],
-    meta:       ['Meta AI', 'https://www.meta.ai/', 'https://ai.meta.com/blog/',              ''],
-    microsoft:  ['Copilot', 'https://copilot.microsoft.com/', 'https://microsoft.ai/blog/',             ''],
-    apple:      ['Apple Intelligence', 'https://www.apple.com/it/apple-intelligence/', 'https://www.apple.com/it/newsroom/',     ''],
-    qwen:       ['Qwen', 'https://chat.qwen.ai/', 'https://qwen.ai/research',               ''],
-    perplexity: ['Perplexity', 'https://www.perplexity.ai/', 'https://www.perplexity.ai/hub',          'https://www.perplexity.ai/changelog'],
-    grok:       ['Grok', 'https://grok.com/', 'https://x.ai/news',                      'https://docs.x.ai/developers/release-notes'],
-    deepseek:   ['DeepSeek', 'https://chat.deepseek.com/', 'https://api-docs.deepseek.com/updates/', ''],
-    mistral:    ['Le Chat di Mistral', 'https://chat.mistral.ai/', 'https://mistral.ai/news/', 'https://docs.mistral.ai/resources/release-notes'],  // 21/12 (Manlio)
-    kimi:       ['Kimi', 'https://www.kimi.ai/', 'https://www.kimi.ai/blog/', ''],                                                              // 21/12 (Manlio)
-    bytedance:  ['Doubao di ByteDance', 'https://www.doubao.com/', 'https://seed.bytedance.com/en', '']                                         // 21/12 (Manlio): blog = laboratorio Seed
-  };
-  /* I prodotti dei quattro grandi, per il sottomenù (Manlio 11/12/2026): scelta la pillola Claude, ChatGPT, Gemini o Copilot in «Modelli +»,
-     sotto compare una fila di sottovoci, SOLO per i prodotti che hanno notizie in quel momento, col numero accanto.
-     Una sottovoce filtra le notizie del marchio a quel prodotto. Le parole si cercano nel titolo della notizia e nei titoli dei suoi articoli.
-     [chiave, nome sulla pillola, parole, pagina ufficiale, novità/changelog ('' se non c'è)]
-     Manlio 11/12 17:44: niente «Generali» e niente famiglie di modelli principali (Opus/Sonnet/Haiku, Mythos/Fable, GPT-6/5, Gemini 4, MAI): quelle sono il marchio stesso, stanno in «Tutto».
-     Mappa completa dei prodotti: aigregatore/prodotti-quattro-grandi/index.html */
-  var PRODOTTI = {
-    anthropic: [
-      ['anthropic-code', 'Claude Code', /claude code/i, 'https://claude.com/product/claude-code', 'https://code.claude.com/docs/en/changelog'],
-      ['anthropic-cowork', 'Cowork', /cowork/i, 'https://claude.com/product/cowork', ''],
-      ['anthropic-duet', 'Duet', /\bduet\b/i, 'https://claude.com/product/claude-duet', ''],
-      ['anthropic-design', 'Design', /claude design/i, 'https://claude.com/product/design', ''],
-      ['anthropic-science', 'Science', /claude science|claude (for|per) (life sciences|le scienze)/i, 'https://claude.com/product/claude-science', ''],
-      ['anthropic-chrome', 'Claude in Chrome', /claude (in|per|for) chrome/i, 'https://claude.com/claude-in-chrome', ''],
-      ['anthropic-tag', 'Tag (Slack)', /claude tag|@claude/i, 'https://claude.com/product/tag', ''],
-      ['anthropic-ship', 'Ship', /claude ship/i, 'https://claude.com/product/claude-ship', ''],
-      ['anthropic-security', 'Security', /claude security|code security/i, 'https://claude.com/product/claude-security', ''],
-      ['anthropic-mestieri', 'Per mestieri', /claude (for|per) (financ|finanz|legal|legge|health|sanit|educa|teach|insegnant|small business|piccole|nonprofit|government|creative)/i, 'https://claude.com/solutions/financial-services', ''],
-      ['anthropic-api', 'API e agenti', /managed agents|claude platform|claude api|\bapi\b/i, 'https://claude.com/platform/api', 'https://platform.claude.com/docs/en/release-notes/overview']
-    ],
-    openai: [
-      ['openai-codex', 'Codex', /codex/i, 'https://chatgpt.com/codex/', 'https://developers.openai.com/codex/changelog'],
-      ['openai-work', 'ChatGPT Work', /chatgpt work|modalità work|work mode/i, 'https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex', ''],
-      ['openai-dots', 'Dots', /\bdots\b/i, 'https://chatgpt.com/features/dots', ''],
-      ['openai-img', 'Immagini', /chatgpt images|gpt-?image|immagin/i, 'https://chatgpt.com/', ''],
-      ['openai-voce', 'Voce', /gpt-?live|realtime|\bvoice\b|vocal/i, 'https://chatgpt.com/?mode=voice', ''],
-      ['openai-health', 'Health', /chatgpt health|salute|sanità|medic|clinic/i, 'https://openai.com/index/introducing-chatgpt-health/', ''],
-      ['openai-scienza', 'Scienza (Rosalind, Prism)', /rosalind|\bprism\b|for science/i, 'https://openai.com/index/introducing-gpt-rosalind/', ''],
-      ['openai-shop', 'Shopping e pagamenti', /shopping|acquist|wallet|pagament|checkout/i, 'https://openai.com/products/release-notes/', ''],
-      ['openai-oss', 'Modelli aperti', /gpt-?oss|open.weight|pesi aperti/i, 'https://openai.com/index/introducing-gpt-oss/', ''],
-      ['openai-device', 'Dispositivo', /dispositiv|\bdevice\b|hardware|jony ive/i, 'https://openai.com/', ''],
-      ['openai-sora', 'Sora (chiuso)', /\bsora\b/i, 'https://openai.com/sora/', ''],
-      ['openai-atlas', 'Atlas (chiuso)', /\batlas\b/i, 'https://openai.com/products/release-notes/', '']
-    ],
-    google: [
-      ['google-nano', 'Nano Banana', /nano banana/i, 'https://deepmind.google/models/nano-banana/', ''],
-      ['google-veo', 'Veo e Omni', /\bveo\b|\bomni\b/i, 'https://deepmind.google/models/gemini-omni/', ''],
-      ['google-flow', 'Flow', /\bflow\b(?! music)/i, 'https://labs.google/flow/about', ''],
-      ['google-musica', 'Musica (Lyria)', /lyria|flow music|producerai/i, 'https://deepmind.google/models/lyria/', ''],
-      ['google-notebook', 'Gemini Notebook', /notebooklm|gemini notebook/i, 'https://notebook.google.com/', 'https://blog.google/innovation-and-ai/products/gemini-notebook/'],
-      ['google-antigravity', 'Antigravity', /antigravity/i, 'https://antigravity.google/', 'https://antigravity.google/changelog'],
-      ['google-jules', 'Jules (chiude)', /\bjules\b/i, 'https://jules.google.com/', 'https://jules.google/docs/changelog/'],
-      ['google-cli', 'Gemini CLI', /gemini cli/i, 'https://geminicli.com/', ''],
-      ['google-studio', 'AI Studio', /ai studio/i, 'https://aistudio.google.com/', 'https://ai.google.dev/gemini-api/docs/changelog'],
-      ['google-gemma', 'Gemma', /\bgemma\b/i, 'https://deepmind.google/models/gemma/', ''],
-      ['google-transcribe', 'Transcribe', /transcribe|trascri/i, 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/', ''],
-      ['google-spark', 'Spark', /gemini spark|\bspark\b/i, 'https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/', ''],
-      ['google-search', 'Ricerca (AI Mode)', /ai mode|modalità ai|ai overview|search live/i, 'https://www.google.com/search?udm=50', ''],
-      ['google-chrome', 'Gemini in Chrome', /chrome/i, 'https://www.google.com/chrome/ai-innovations/', ''],
-      ['google-genie', 'Genie (mondi)', /\bgenie\b/i, 'https://deepmind.google/models/genie/', ''],
-      ['google-robot', 'Robotica', /robot/i, 'https://deepmind.google/models/gemini-robotics/', ''],
-      ['google-scienza', 'Scienza (AlphaFold…)', /alphafold|alphagenome|alphaevolve|alphaearth|weathernext|co-scientist|isomorphic/i, 'https://deepmind.google/science/alphafold/', 'https://deepmind.google/blog/'],
-      ['google-labs', 'Labs (Stitch, Pomelli…)', /google labs|\bstitch\b|pomelli|\bopal\b|mixboard|whisk/i, 'https://labs.google/', 'https://blog.google/innovation-and-ai/models-and-research/google-labs/'],
-      ['google-tpu', 'Chip TPU', /\btpu\b|ironwood/i, 'https://cloud.google.com/tpu', '']
-    ],
-    microsoft: [
-      ['microsoft-m365', 'Office (365)', /microsoft 365|\bm365\b|\boffice\b|\bword\b|excel|powerpoint|outlook|\bteams\b/i, 'https://www.microsoft.com/en-us/microsoft-copilot', 'https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes'],
-      ['microsoft-cowork', 'Copilot Cowork', /cowork/i, 'https://www.microsoft.com/en-us/copilot/features/cowork', ''],
-      ['microsoft-github', 'GitHub Copilot', /github/i, 'https://github.com/features/copilot', 'https://github.blog/changelog/label/copilot/'],
-      ['microsoft-studio', 'Agenti e Copilot Studio', /copilot studio|agent builder|autopilot|\bagent/i, 'https://www.microsoft.com/en-us/copilot/products/copilot-studio', ''],
-      ['microsoft-windows', 'Windows', /windows/i, 'https://copilot.com/download', ''],
-      ['microsoft-foundry', 'Azure e Foundry', /azure|foundry/i, 'https://ai.azure.com/', ''],
-      ['microsoft-sicurezza', 'Security Copilot', /security copilot|sicurezza informatica|cyber/i, 'https://learn.microsoft.com/en-us/copilot/security/', ''],
-      ['microsoft-dragon', 'Dragon (sanità)', /dragon/i, 'https://learn.microsoft.com/en-us/industry/healthcare/dragon-copilot/', '']
-    ]
-  };
-
   /* ------------------------------------------------------------ 1. sul telefono un articolo si apre nella stessa scheda
      (Manlio, scelto il 5/12): così «indietro» riporta qui e non su un'altra finestra. Sul computer resta la scheda nuova.
      Vale per tutte le pagine, anche cerca.html. Niente mouse = telefono o tablet. */
@@ -145,15 +59,15 @@
   }, true);
 
   /* ------------------------------------------------------------ 2. il menù in alto */
-  var tasti = tutti('.nastro .apri'), linkHome = document.querySelector('.nastro a[data-s]'), logo = document.querySelector('.nastro .logo');
-  var MODO = null;   // 'mod' = la pagina con una nuvoletta per modello, 'tem' = quella dei temi, null = la prima pagina
+  var tasti = tutti('.nastro .apri[data-r]'), linkHome = document.querySelector('.nastro a[data-s]'), logo = document.querySelector('.nastro .logo');
+  var MODO = null;   // 'tem' = la pagina dei temi, null = la prima pagina (i modelli hanno le loro pagine: parte 8)
   function tendina(tasto) { return document.getElementById('r-' + tasto.getAttribute('data-r')); }
-  function pillolaAccesa() { return document.querySelector('#r-mod [aria-pressed="true"],#r-tem [aria-pressed="true"]'); }
+  function pillolaAccesa() { return document.querySelector('#r-tem [aria-pressed="true"]'); }
   function premi(pillola) { if (pillola && filtri) filtri.premi(pillola); }
 
   function modo(m) {
     MODO = m;
-    document.body.classList.toggle('m-mod', m === 'mod'); document.body.classList.toggle('m-tem', m === 'tem');
+    document.body.classList.toggle('m-tem', m === 'tem');
     tasti.forEach(function (b) {
       var acceso = b.getAttribute('data-r') === m, segno = b.querySelector('i'), riga = tendina(b);
       b.setAttribute('aria-expanded', String(acceso)); b.classList.toggle('qui', acceso);
@@ -161,7 +75,7 @@
       if (riga) riga.hidden = !acceso;
     });
     if (linkHome && filtrabile) linkHome.classList.toggle('qui', !m);
-    if (filtri && filtri.rifai) filtri.rifai();   // con 24H: Modelli e Temi aperti mostrano la loro pagina d'insieme con le sole notizie di quelle ore (Manlio 14/12)
+    if (filtri && filtri.rifai) filtri.rifai();   // con 24H: Temi aperto mostra la sua pagina d'insieme con le sole notizie di quelle ore (Manlio 14/12)
     vistaCambiata();
   }
 
@@ -169,9 +83,10 @@
   function segnaGiorno() {
     var m = /(?:^|[#&])g=([a-z0-9-]+)/.exec(location.hash), g = m ? m[1] : '';
     tutti('.og [data-og]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-og') === '' ? !g : g === b.getAttribute('data-og'))); });
+    tutti('.nastro a[href*="modelli.html"],#r-mod a.lg').forEach(function (a) { a.hash = g === '24h' ? 'g=24h' : ''; });   // «24H» resta scelto passando ai modelli
   }
 
-  /* Modelli + e Temi +: aprono la loro pagina d'insieme e la riga di pillole; un secondo clic richiude */
+  /* Temi +: apre la sua pagina d'insieme e la riga di pillole; un secondo clic richiude */
   tasti.forEach(function (b) {
     b.addEventListener('click', function (e) {
       e.preventDefault();
@@ -180,7 +95,6 @@
       var scelta = tendina(b).querySelector('[aria-pressed="true"]');
       if (MODO === m && !scelta) modo(null);
       else {
-        if (MODO && MODO !== m) premi(pillolaAccesa());   // si cambia tendina: il filtro dell'altra si spegne
         modo(m);
         if (!vista.hidden && scelta) premi(scelta);       // c'era una pillola accesa: si torna alla pagina d'insieme
       }
@@ -188,7 +102,7 @@
     });
   });
 
-  /* Home (la prima voce del menù) e il logo: via il filtro per modello o tema, si torna in cima alla prima pagina */
+  /* Home (la prima voce del menù) e il logo: via il filtro per tema, si torna in cima alla prima pagina */
   function aCasa(e) {
     if (!filtrabile) return;
     e.preventDefault();
@@ -197,10 +111,6 @@
   if (linkHome) linkHome.addEventListener('click', aCasa);
   if (logo && filtrabile) logo.addEventListener('click', aCasa);
 
-  /* «Tutte le notizie di … →» in fondo alla nuvoletta di un modello */
-  tutti('[data-vai]').forEach(function (l) {
-    l.addEventListener('click', function (e) { e.preventDefault(); premi(document.querySelector('#r-mod [data-fv="' + l.getAttribute('data-vai') + '"]')); });
-  });
   /* Tutte | 24 ore */
   tutti('.og [data-og]').forEach(function (b) { b.addEventListener('click', function () { if (filtri) filtri.giorno(b.getAttribute('data-og')); }); });
 
@@ -247,17 +157,20 @@
     return h ? '<div class="svil">' + h + '</div>' : '';
   }
 
+  /* un disegno SVG prende il posto del suo segnaposto (data-svg): dentro la pagina usa i caratteri e le animazioni del sito */
+  var testi = {}, K = 0;
+  function unico(t) { K++; return t.replace(/(id="|url\(#)([A-Za-z0-9]+)/g, '$1$2_' + K); }   // ogni copia ha i suoi id: una copia nascosta non spegne le altre
+  function testo(u) { return testi[u] || (testi[u] = fetch(u).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; })); }
+  function metti(e) { testo(e.getAttribute('data-svg')).then(function (t) { if (t && e.parentNode) e.outerHTML = unico(t); }); }
+
   cima = (function () {
     var gn = document.getElementById('gn'); if (!gn || !filtrabile) return null;
     var TUTTE = tutti('article', gn), ORA = +gn.getAttribute('data-ora') || 0;
-    var stato = 't', testi = {}, K = 0, ORE_CIMA = 3;
-    TUTTE.forEach(function (a) { a._fig = a.querySelector('.gn-img').innerHTML; });   // il disegno com'è scritto nella pagina: serve anche alle nuvolette di Modelli e Temi
-    function modoMenu() { var c = document.body.classList; return c.contains('m-mod') || c.contains('m-tem'); }
+    var stato = 't', ORE_CIMA = 3;
+    TUTTE.forEach(function (a) { a._fig = a.querySelector('.gn-img').innerHTML; });   // il disegno com'è scritto nella pagina: serve anche alle nuvolette dei Temi
+    function modoMenu() { var c = document.body.classList; return c.contains('m-tem'); }
 
     /* ---------------------------------------------------------- 3a. i disegni */
-    function unico(t) { K++; return t.replace(/(id="|url\(#)([A-Za-z0-9]+)/g, '$1$2_' + K); }   // ogni copia ha i suoi id: una copia nascosta non spegne le altre
-    function testo(u) { return testi[u] || (testi[u] = fetch(u).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; })); }
-    function metti(e) { testo(e.getAttribute('data-svg')).then(function (t) { if (t && e.parentNode) e.outerHTML = unico(t); }); }
     function avvia(v) { if (!v.getAttribute('src')) v.src = v.getAttribute('data-src'); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
     var occhio = 'IntersectionObserver' in window ? new IntersectionObserver(function (viste) {
       viste.forEach(function (x) {
@@ -287,7 +200,7 @@
       }
       gn.hidden = !L.length;
     }
-    function decora() {   // in Modelli e Temi le notizie con un'illustrazione la mostrano in cima alla nuvoletta (Manlio 12/12)
+    function decora() {   // nei Temi le notizie con un'illustrazione la mostrano in cima alla nuvoletta (Manlio 12/12)
       if (!modoMenu() || vista.hidden) return;
       var per = {}; TUTTE.forEach(function (a) { if (a.hasAttribute('data-ill')) per[a.getAttribute('data-u')] = a; });
       tutti('article.card', vista).forEach(function (c) {
@@ -590,7 +503,7 @@
     var daAprire = (/[?&]apri=([^&]*)/.exec(location.search) || [])[1];
     if (daAprire) setTimeout(function () { vaiAllaMamma(decodeURIComponent(daAprire)); }, 400);
 
-    /* il tasto indietro (Manlio, 29/11): ogni passo fatto dentro la pagina (Modelli +, Temi +, un modello o un tema, Tutte | Oggi,
+    /* il tasto indietro (Manlio, 29/11): ogni passo fatto dentro la pagina (Temi +, un tema, Tutte | Oggi,
        una notizia aperta, una testata) diventa un passo della cronologia; «indietro» del telefono o del browser lo disfa invece di uscire */
     var dentro = false, y0 = 0;
     function aperte() {
@@ -675,61 +588,12 @@
     });
 
     /* ---------------------------------------------------------- 5c. la vista filtrata
-       F = il modello o il tema scelto: ['a', sigla] o ['c', tema]; G = il giorno scelto (numero), oppure 'h' = le ultime 24 ore
+       F = il tema scelto: ['c', tema]; G = il giorno scelto (numero), oppure 'h' = le ultime 24 ore
        (Manlio 5/12: prima dell'ora dell'aggiornamento, D.ora, contando gli articoli usciti in quelle 24 ore), solo sulla prima pagina.
        I due filtri si sommano. Con un giorno scelto restano le notizie con almeno un articolo uscito quel giorno,
        contate con le sole testate di quel giorno. In cima le più raccontate, grandi; poi le medie; poi le righe. */
     if (!filtrabile) return;
-    var pillole = tutti('[data-fk="a"],[data-fk="c"]');
-    /* sottomenù dei prodotti (Manlio 11/12): la tabella PRODOTTI è in cima al file; filtro ['p', chiave] = notizie del marchio che parlano di quel prodotto */
-    var PR = PRODOTTI;
-    function prodotto(k) {
-      var m = String(k).split('-')[0], L = PR[m] || []; if (L.length && k === m + '-generali') return [k, 'Generali', /$^/, '', ''];
-      for (var i = 0; i < L.length; i++) if (L[i][0] === k) return L[i]; return null;
-    }
-    function testoDi(x) { if (!x._tx) x._tx = x.t + ' ' + x.ar.map(function (r) { return r[1]; }).join(' '); return x._tx; }
-    function generale(x, m) { return (PR[m] || []).every(function (p) { return !p[2].test(testoDi(x)); }); }   // del marchio ma di nessun prodotto
-    function delProdotto(x, k) {
-      var m = k.split('-')[0]; if (x.a.indexOf(m) < 0) return false;
-      if (k === m + '-generali') return generale(x, m);
-      var p = prodotto(k); return !!p && p[2].test(testoDi(x));
-    }
-    function sottomenu(tipo, chiave) {   // la fila delle sottovoci: solo i prodotti con notizie (nel giorno scelto), col numero
-      var v = document.getElementById('sotto'); if (v) v.parentNode.removeChild(v);
-      var marca = tipo === 'a' ? chiave : tipo === 'p' ? String(chiave).split('-')[0] : '', L = PR[marca];
-      var pill = marca && document.querySelector('#r-mod [data-fk="a"][data-fv="' + marca + '"]'); if (!L || !pill) return;
-      var base = delGiorno().filter(function (x) { return x.a.indexOf(marca) > -1; });
-      var conti = L.map(function (p) { return [p, base.filter(function (x) { return delProdotto(x, p[0]); }).length]; })
-        .filter(function (c) { return c[1] > 0 || (tipo === 'p' && c[0][0] === chiave); }).sort(function (p, q) { return q[1] - p[1]; });
-      if (!conti.length) return;
-      var scelto = tipo === 'p' ? prodotto(chiave) : null;
-      // i link ufficiali subito dopo la sottovoce scelta (Manlio 11/12): con «Tutto» Usa/Blog/Release del marchio (tabella UFFICIALI), con un prodotto la sua pagina e le sue novità
-      function li(u, t) { return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + t + ' <span aria-hidden="true">↗</span></a>' : ''; }
-      var U = UFFICIALI[marca], link = '';
-      if (tipo === 'a' && U) link = li(U[1], 'Usa') + li(U[2], 'Blog') + li(U[3], 'Release');
-      if (scelto) link = li(scelto[3], 'Pagina') + li(scelto[4], 'Novità');
-      link = link ? '<span class="pl">' + link + '</span>' : '';
-      var h = '<div id="sotto" class="sotto"><a class="sp tutto" href="#vista" role="button" data-pr="' + marca + '-tutto" aria-pressed="' + (tipo === 'a') + '">Tutto ' + esc(pill.textContent) + ' <b>' + base.length + '</b></a>' + (tipo === 'a' ? link : '') + conti.map(function (c) {
-        var su = !!scelto && scelto[0] === c[0][0];
-        return '<a class="sp" href="#vista" role="button" data-pr="' + c[0][0] + '" aria-pressed="' + su + '">' + esc(c[0][1]) + ' <b>' + c[1] + '</b></a>' + (su ? link : '');
-      }).join('') + '</div>';
-      pill.parentNode.parentNode.insertAdjacentHTML('beforeend', h);
-    }
-    /* i modelli senza sottomenù: scelto uno, in fondo alla fila delle pillole vanno «Usa ↗», «Blog ↗» e, dove c'è, «Release ↗»
-       (Manlio 29/11 e 2/12: sotto la fila, anche sul telefono dove la fila scorre; solo testo con la freccetta) */
-    function linkUfficiali() {
-      var menu = document.getElementById('r-mod'), c = menu && menu.querySelector('.uff'); if (c) c.parentNode.removeChild(c);
-      var p = menu && menu.querySelector('[data-fk="a"][aria-pressed="true"]'), x = p && UFFICIALI[p.getAttribute('data-fv')];
-      if (!x || document.getElementById('sotto')) return;   // col sottomenù i link stanno già nella sua fila
-      function a(href, testo, titolo) { return '<a title="' + titolo + '" href="' + href + '" target="_blank" rel="noopener">' + testo + ' <span aria-hidden="true">↗</span></a>'; }
-      p.parentNode.insertAdjacentHTML('afterend', '<span class="uff">' + a(x[1], 'Usa', 'Usa ' + x[0]) + a(x[2], 'Blog', 'Novità ufficiali di ' + x[0]) +
-        (x[3] ? a(x[3], 'Release', 'Note di rilascio di ' + x[0]) : '') + '</span>');
-    }
-    document.addEventListener('click', function (e) {
-      var p = e.target.closest && e.target.closest('[data-pr]'); if (!p) return; e.preventDefault();
-      var k = p.getAttribute('data-pr'), m = k.split('-')[0];
-      if (/-tutto$/.test(k) || p.getAttribute('aria-pressed') === 'true') mostra('a', m); else mostra('p', k);
-    });
+    var pillole = tutti('[data-fk="c"]');
     var F = null, G = null;
     var LARGHEZZE = { 1: ['s8'], 2: ['s7', 's5'], 3: ['s5', 's3', 's4'], 4: ['s7', 's5', 's5', 's7'], 5: ['s5', 's3', 's4', 's6', 's6'] };
     var FORME = ['', 'blob', 'ticket', 'tail', 'blob2'], ROTAZIONI = [-1.4, 2, 1.1, -1.2, 1.5], DISCESE = [0, 36, 8, 0, 28];
@@ -775,7 +639,7 @@
       var o = []; N.forEach(function (x) { var k = testateDelGiorno(x); if (k) { var y = {}; for (var q in x) y[q] = x[q]; y.n = k; o.push(y); } }); return o;
     }
     function scegliNotizie(tipo, chiave) {
-      var L = delGiorno().filter(function (x) { return !tipo ? true : tipo === 'c' ? x.c === chiave : tipo === 'p' ? delProdotto(x, chiave) : x.a.indexOf(chiave) > -1; });
+      var L = delGiorno().filter(function (x) { return !tipo || x.c === chiave; });
       if (inOre(G)) L.sort(function (p, q) { return q.n * fattoreEta(q) - p.n * fattoreEta(p) || q.d - p.d || p.p - q.p; });   // nelle 24/36 ore pesa anche l'età
       else L.sort(function (p, q) { return q.n - p.n || q.d - p.d || p.p - q.p; });
       var perVicenda = {};   // fra le grandi al massimo 2 della stessa vicenda
@@ -794,13 +658,11 @@
       if (S.medie.length) h += '<div class="vmid">' + S.medie.map(media).join('') + '</div>';
       if (S.righe.length) h += '<ol class="vrest">' + S.righe.map(riga).join('') + '</ol>';
       vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista);
-      var tp = tipo === 'p' ? 'a' : tipo, ch = tipo === 'p' ? String(chiave).split('-')[0] : chiave;
-      pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tp && p.getAttribute('data-fk') === tp && p.getAttribute('data-fv') === ch)); });
-      sottomenu(tipo, chiave); linkUfficiali();
+      pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tipo && p.getAttribute('data-fv') === chiave)); });
       var pezzi = []; if (G !== null) pezzi.push('g=' + (inOre(G) ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
       try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
       vistaCambiata();
-      if (scorri !== false) {   // solo un giorno o «24 ore», senza modello né tema: si riparte dall'inizio della pagina; con un filtro, dall'inizio delle sue notizie
+      if (scorri !== false) {   // solo un giorno o «24 ore», senza tema: si riparte dall'inizio della pagina; con un filtro, dall'inizio delle sue notizie
         if (!tipo) window.scrollTo(0, 0);
         else { var br = document.querySelector('.barra'); window.scrollTo(0, Math.max(0, vista.getBoundingClientRect().top + window.pageYOffset - (br ? br.getBoundingClientRect().bottom : 134) - 24)); }
       }
@@ -810,33 +672,26 @@
       rimettiRiquadri(); G = null; F = null;
       vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
-      sottomenu('', ''); linkUfficiali();
       try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
       vistaCambiata();
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
     }
-    /* Modelli o Temi aperti senza pillola, con 24H (o un giorno) scelto: resta la loro pagina d'insieme, e in ogni riquadro
-       vanno le notizie di quelle ore, col loro numero (Manlio 14/12). Le righe scritte dalla pagina si mettono da parte e tornano con «Tutte». */
+    /* Temi aperto senza pillola, con 24H (o un giorno) scelto: resta la sua pagina d'insieme, e in ogni riquadro
+       vanno le notizie di quelle ore (Manlio 14/12). Le righe scritte dalla pagina si mettono da parte e tornano con «Tutte». */
     var daParte = [];
-    function chiaveRiquadro(r) {
-      if (/^t-/.test(r.id)) return ['c', r.id.slice(2)];
-      var h = r.querySelector('h3'), t = h ? h.textContent.trim() : '';
-      var p = tutti('#r-mod [data-fk="a"]').filter(function (q) { return q.getAttribute('title') === t; })[0];
-      return p ? ['a', p.getAttribute('data-fv')] : null;
-    }
     function rimettiRiquadri() {
-      daParte.forEach(function (z) { if (z[1].parentNode) z[1].parentNode.replaceChild(z[0], z[1]); if (z[2]) z[2].textContent = z[3]; });
+      daParte.forEach(function (z) { if (z[1].parentNode) z[1].parentNode.replaceChild(z[0], z[1]); });
       daParte = [];
       tutti('#temi .bub').forEach(function (b) { b.hidden = false; });
     }
     function insieme(scorri) {
       rimettiRiquadri();
       tutti('#temi .bub').forEach(function (b) { b.hidden = true; });   // il numero della settimana non vale per 24H
-      var c = document.body.classList, dove = document.getElementById(c.contains('m-mod') ? 'modelli' : 'temi'), L = delGiorno();
-      tutti('section.theme', dove).forEach(function (r) {
-        var k = chiaveRiquadro(r), ol = r.querySelector('ol.rows'); if (!k || !ol) return;
-        var sue = L.filter(function (x) { return k[0] === 'c' ? x.c === k[1] : x.a.indexOf(k[1]) > -1; })
+      var L = delGiorno();
+      tutti('#temi section.theme').forEach(function (r) {
+        var ol = r.querySelector('ol.rows'); if (!ol) return;
+        var sue = L.filter(function (x) { return x.c === r.id.slice(2); })
           .sort(function (p, q) { return q.n - p.n || (q.h || 0) - (p.h || 0) || p.p - q.p; });
         var quante = ol.children.length || 6, nuova = document.createElement('ol'); nuova.className = ol.className;
         nuova.innerHTML = sue.length ? sue.slice(0, quante).map(function (x) {
@@ -844,27 +699,23 @@
           return '<li>' + foglietto(x.d, true) + '<div>' + titolo(x) + '<span class="src"><b>' + na + (na === 1 ? ' articolo' : ' articoli') + '</b> · ' + esc(x.f[0]) +
             (inOre(G) && x.h ? ' · <span class="ult">ultimo ' + oreFa(x.h) + '</span>' : '') + '</span></div></li>';
         }).join('') : '<li class="vvuota">Nessuna notizia ' + (inOre(G) ? 'nelle ' + nomeGiorno(G) : nomeGiorno(G)) + '.</li>';
-        var pill = r.querySelector('.lab .pill'), conta = k[0] === 'a' && pill;   // nei Temi il tondino è il numero del tema: resta
-        daParte.push([ol, nuova, conta ? pill : null, conta ? pill.textContent : '']);
-        ol.parentNode.replaceChild(nuova, ol); if (conta) pill.textContent = sue.length;
+        daParte.push([ol, nuova]); ol.parentNode.replaceChild(nuova, ol);
         prepara(r);
       });
       F = null; vista.hidden = true; vista.innerHTML = ''; casa.hidden = false;
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', 'false'); });
-      sottomenu('', ''); linkUfficiali();
       try { history.replaceState(history.state, '', '#g=' + (inOre(G) ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); } catch (e) {}
       vistaCambiata();
       if (scorri) window.scrollTo(0, 0);
       segnaGiorno();
     }
-    function inMenu() { var c = document.body.classList; return c.contains('m-mod') || c.contains('m-tem'); }
+    function inMenu() { var c = document.body.classList; return c.contains('m-tem'); }
     function ridisegna(scorri) {
       if (G !== null && !F && inMenu()) { insieme(scorri); return; }
       rimettiRiquadri();
       if (G === null && !F) tornaATutto(scorri); else mostra(F ? F[0] : '', F ? F[1] : '', scorri);
     }
-    function premiPillola(p) {   // una pillola di modello o di tema accende il suo filtro; se era già accesa lo spegne
-      if (p.getAttribute('aria-pressed') === 'true' && F && F[0] === 'p') { mostra('a', p.getAttribute('data-fv')); return; }   // col prodotto acceso, la pillola del marchio torna a tutto il marchio
+    function premiPillola(p) {   // la pillola di un tema accende il suo filtro; se era già accesa lo spegne
       if (p.getAttribute('aria-pressed') === 'true') { F = null; ridisegna(true); }
       else mostra(p.getAttribute('data-fk'), p.getAttribute('data-fv'));
     }
@@ -884,21 +735,21 @@
       valore: function (u) { var x = perU[u]; return x ? filtri.conta(u) * fattoreEta(x) : 0; },
       rifai: function () { if (G !== null && !F) ridisegna(false); },
       giorno: function (v) { if (DI_UN_GIORNO) return; var g = giornoDaTesto(v); if (g === undefined) return; G = g; ridisegna(true); },
-      applica: function (h) {   // rimette giorno e filtro scritti in un indirizzo (#g=oggi&a=openai): serve al tasto indietro
+      applica: function (h) {   // rimette giorno e filtro scritti in un indirizzo (#g=oggi&c=mod): serve al tasto indietro
         var g = null, f = null;
-        (h || '').slice(1).split('&').forEach(function (s) { var m = /^([gacp])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') g = m[2]; else f = [m[1], m[2]]; });
+        (h || '').slice(1).split('&').forEach(function (s) { var m = /^([gc])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') g = m[2]; else f = [m[1], m[2]]; });
         if (!DI_UN_GIORNO) { var g1 = g ? giornoDaTesto(g) : null; G = g1 === undefined ? null : g1; }
-        F = f && (f[0] === 'p' ? prodotto(f[1]) : document.querySelector('[data-fk="' + f[0] + '"][data-fv="' + f[1] + '"]')) ? f : null;
+        F = f && document.querySelector('[data-fk="c"][data-fv="' + f[1] + '"]') ? f : null;
         ridisegna(false);
       }
     };
 
-    /* all'apertura: l'indirizzo può già chiedere un giorno (#g=oggi), un modello (#a=openai) o un tema (#c=mod) */
+    /* all'apertura: l'indirizzo può già chiedere un giorno (#g=oggi) o un tema (#c=mod) */
     var chiesto = null, giornoChiesto = null;
-    (location.hash || '').slice(1).split('&').forEach(function (s) { var m = /^([gacp])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') giornoChiesto = m[2]; else chiesto = m; });
+    (location.hash || '').slice(1).split('&').forEach(function (s) { var m = /^([gc])=([a-z0-9-]+)$/.exec(s); if (!m) return; if (m[1] === 'g') giornoChiesto = m[2]; else chiesto = m; });
     if (giornoChiesto && !DI_UN_GIORNO) { var g0 = giornoDaTesto(giornoChiesto); if (g0 !== undefined) G = g0; }
     var pillola = chiesto && document.querySelector('[data-fk="' + chiesto[1] + '"][data-fv="' + chiesto[2] + '"]');
-    if (chiesto && chiesto[1] === 'p' && prodotto(chiesto[2])) mostra('p', chiesto[2]); else if (pillola) mostra(chiesto[1], chiesto[2]); else if (G !== null) ridisegna(true);
+    if (pillola) mostra(chiesto[1], chiesto[2]); else if (G !== null) ridisegna(true);
     else vistaCambiata();   // nessun filtro: la cima si regola sulla pagina com'è
   }
 
@@ -1075,6 +926,72 @@
     if (!casella.value) casella.value = new URLSearchParams(location.search).get('q') || '';
     cerca();
   })();
+  /* i modelli (Manlio 26/12): modelli.html (gli articoletti) e la pagina di un modello, già scritte per intero da modelli/modelli.py. Ogni scelta sta
+     nell'indirizzo, così «indietro» la disfa: p il prodotto · g=24h le ultime 36 ore · s la notizia aperta (una alla volta) · altri la seconda fila di tasti ·
+     t e i gli elenchi allungati. Con un prodotto o con «24H» restano solo le notizie giuste, e lo stile rimette in file piene quelle con l'immagine. */
+  var modelli = document.querySelector('.mo');
+  if (modelli) (function () {
+    var griglia = modelli.querySelector('.mo-gn'), grandi = griglia ? tutti('.mo-n', griglia) : [], altre = tutti('.mo-l .mo-n'), tastoAltri = document.querySelector('.mo-altri');
+    var barra = document.querySelector('.barra'), APERTI = tastoAltri.getAttribute('aria-expanded'), aperta = '';
+    tutti('i[data-svg]', modelli).forEach(metti);
+    function scelte() { return new URLSearchParams(location.hash.slice(1)); }
+    function vai(voce, valore, passo) {
+      var q = scelte(); if (valore) q.set(voce, valore); else q.delete(voce);
+      if (voce === 'p' || voce === 'g') q.delete('s');   // cambiando scelta si richiude la notizia
+      history.replaceState({ y: window.pageYOffset }, '');
+      history[passo === false ? 'replaceState' : 'pushState'](null, '', '#' + q);
+      mostra();
+    }
+    function apri(n, si) {
+      n.classList.toggle('su', si);
+      var b = n.querySelector('.mo-b'); if (b) { b.textContent = si ? 'Chiudi' : 'Leggi tutto'; b.setAttribute('aria-expanded', String(si)); }
+    }
+    function mostra() {
+      var q = scelte(), p = q.get('p') || '', ore = q.get('g') === '24h', s = q.get('s') || '', filtro = !!p || ore, da = +modelli.getAttribute('data-ora') - 2160;
+      function buona(n) { return (!p || (n.getAttribute('data-p') || '').split(' ').indexOf(p) > -1) && (!ore || +n.getAttribute('data-h') >= da); }
+      segnaGiorno();
+      tastoAltri.setAttribute('aria-expanded', q.has('altri') ? String(q.get('altri') === '1') : APERTI);
+      document.getElementById('mo-altri').hidden = tastoAltri.getAttribute('aria-expanded') !== 'true';
+      if (!griglia) { document.getElementById('mo-mese').hidden = ore; document.getElementById('mo-ore').hidden = !ore; return; }
+      tutti('#sotto [data-p]').forEach(function (a) { a.setAttribute('aria-pressed', String(a.getAttribute('data-p') === p)); });
+      tutti('#sotto [data-di]').forEach(function (l) { l.hidden = l.getAttribute('data-di') !== p; });
+      var G = grandi.filter(buona); grandi.forEach(function (n) { if (G.indexOf(n) < 0) n.remove(); }); G.forEach(function (n) { griglia.appendChild(n); });
+      altre.forEach(function (n) { n.hidden = !buona(n); });
+      var tutte = filtro || q.has('t') || altre.some(function (n) { return n.getAttribute('data-s') === s && n.closest('[data-dopo]'); });
+      tutti('.mo-g').forEach(function (g) { g.hidden = !g.querySelector('.mo-n:not([hidden])') || (g.hasAttribute('data-dopo') && !tutte); });
+      var elenco = modelli.querySelector('.mo-l'), impara = modelli.querySelector('.mo-i'), restano = altre.some(buona);
+      if (elenco) elenco.hidden = !restano;
+      if (impara) { impara.hidden = filtro; if (q.has('i')) tutti('li', impara).forEach(function (l) { l.hidden = false; }); }
+      tutti('.mo-piu').forEach(function (b) { b.hidden = q.has(b.getAttribute('data-piu')) || (b.getAttribute('data-piu') === 't' && tutte); });
+      modelli.querySelector('.mo-vuota').hidden = G.length > 0 || restano;
+      if (s !== aperta) { grandi.concat(altre).forEach(function (n) { var k = n.getAttribute('data-s'); if (k === s || k === aperta) apri(n, k === s); }); aperta = s; }
+    }
+    function dove(n) { return n.getBoundingClientRect().top; }
+    function scendi(y, liscio) { window.scrollTo({ top: Math.max(0, y), behavior: liscio ? 'smooth' : 'instant' }); }
+    function porta(n, liscio) { scendi(dove(n) + window.pageYOffset - (getComputedStyle(barra).position === 'sticky' ? barra.offsetHeight : 0) - 16, liscio); }
+
+    modelli.addEventListener('click', function (e) {
+      var piu = e.target.closest('.mo-piu'); if (piu) return vai(piu.getAttribute('data-piu'), '1', false);
+      var n = e.target.closest('.mo-n'), a = e.target.closest('a'); if (!n || e.target.closest('.mo-a') || (a && !/^#/.test(a.getAttribute('href')))) return;
+      if (window.getSelection && String(window.getSelection())) return;   // sta copiando un pezzo di testo
+      e.preventDefault();
+      var k = n.getAttribute('data-s'), y = dove(n); vai('s', k === aperta ? '' : k);
+      scendi(window.pageYOffset + dove(n) - y);   // se sopra se n'è chiusa un'altra, la pagina non salta
+      if (!SENZA_MOUSE && n.closest('.mo-gn') && aperta === k) porta(n, true);
+    });
+    barra.addEventListener('click', function (e) {
+      var p = e.target.closest('#sotto [data-p]'), g = e.target.closest('.og [data-og]');
+      if (p) { e.preventDefault(); var k = p.getAttribute('data-p'); vai('p', k === scelte().get('p') ? '' : k); scendi(0); }
+      else if (g) { vai('g', g.getAttribute('data-og')); scendi(0); }
+      else if (e.target.closest('.mo-altri')) vai('altri', tastoAltri.getAttribute('aria-expanded') === 'true' ? '0' : '1');
+    });
+    history.scrollRestoration = 'manual';
+    window.addEventListener('pagehide', function () { history.replaceState({ y: window.pageYOffset }, ''); });
+    window.addEventListener('popstate', function (e) { mostra(); scendi(e.state ? e.state.y : 0); });
+    var y = history.state && history.state.y; mostra();
+    var qui = aperta && grandi.concat(altre).filter(function (n) { return n.getAttribute('data-s') === aperta; })[0];
+    if (y != null) scendi(y); else if (qui) porta(qui);
+  })();
   /* le guide: «Copia» mette il testo negli appunti */
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.st-copia button'); if (!b || !navigator.clipboard) return;
@@ -1082,15 +999,16 @@
   });
 
   /* ------------------------------------------------------------ 9. all'apertura */
-  /* l'indirizzo può già chiedere una pagina d'insieme: #mod e #tem (dall'elenco) la aprono; #a=… e #c=… aprono anche la loro tendina */
+  /* l'indirizzo può già chiedere la pagina d'insieme dei temi: #tem (dall'elenco) la apre, #c=… apre anche la sua tendina */
   var indirizzo = location.hash;
+  if (/[#&](a=|p=[a-z]+-|mod$)/.test(indirizzo) && filtrabile) location.replace('modelli.html');   // indirizzi di prima del 26/12
   // sulla pagina Sviluppo (Manlio 20/12) la riga dei Temi resta aperta, con Sviluppo acceso
-  modo(/(^|[#&])(a=|mod$)/.test(indirizzo) ? 'mod' : /(^|[#&])(c=|tem$)/.test(indirizzo) || document.querySelector('.svi-p[aria-current]') ? 'tem' : null);
-  if (/^#(mod|tem)$/.test(indirizzo)) { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
+  modo(/(^|[#&])(c=|tem$)/.test(indirizzo) || document.querySelector('.svi-p[aria-current]') ? 'tem' : null);
+  if (indirizzo === '#tem') { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
   segnaGiorno(); window.addEventListener('hashchange', segnaGiorno);
   /* i dati e i riassunti si chiedono subito, insieme; ognuno fa la sua parte quando arriva */
-  leggi(FILE_DATI).then(function (D) { if (D) avvia(D); });
-  if (!document.body.classList.contains('pcerca')) leggi('riassunti.json').then(function (J) { if (J) { R = J; riassumi(document); } });
+  if (!modelli) leggi(FILE_DATI).then(function (D) { if (D) avvia(D); });   // le pagine dei modelli hanno già tutto scritto dentro
+  if (!modelli && !document.body.classList.contains('pcerca')) leggi('riassunti.json').then(function (J) { if (J) { R = J; riassumi(document); } });
   if (barraClassifiche) { classifiche(); ultimora(); }
   /* i voti di Manlio: voti.js si carica solo sul browser dove li ha accesi (aprendo una volta il sito con #voto-manlio) */
   try {
