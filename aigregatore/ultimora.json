@@ -1,4 +1,37 @@
 {
-"ora": "2026-12-27 19:34",
-"notizie": []
+"ora": "2026-12-27 20:34",
+"notizie": [
+{
+"t": "Google DeepMind: nuove protezioni perché Gemini non aiuti a violare la crittografia",
+"u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+"sito": true,
+"grossa": false,
+"primo": "2026-12-27 18:35",
+"n2": 3,
+"n6": 3,
+"ar": [
+[
+"Business Insider",
+"Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV",
+false,
+"2026-12-27 19:34"
+],
+[
+"TechCrunch",
+"Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+"https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+true,
+"2026-12-27 19:32"
+],
+[
+"The Decoder",
+"Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+"https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+false,
+"2026-12-27 18:35"
+]
+]
+}
+]
 }
