@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Torino</title>
-<meta name="description" content="Eventi per adulti a Torino e dintorni, giorno per giorno: concerti, teatro, feste, incontri, cinema, mostre, visite e mercatini, con luogo, ora e link all'organizzatore.">
+<meta name="description" content="Eventi a Torino e dintorni, giorno per giorno: concerti, teatro, feste, incontri, cinema, mostre, visite, mercatini e una sezione per i bambini, con luogo, ora e link all'organizzatore.">
 <link rel="canonical" href="https://manliograndi-del.github.io/torino/">
 <meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:title" content="Torino"><meta property="og:url" content="https://manliograndi-del.github.io/torino/">
-<meta property="og:description" content="Eventi per adulti a Torino e dintorni, giorno per giorno: concerti, teatro, feste, incontri, cinema, mostre, visite e mercatini, con luogo, ora e link all'organizzatore.">
-<meta name="claude:search" content="Calendario di eventi per adulti a Torino e dintorni: concerti, teatro, club, cinema, mostre, incontri, visite e mercati. In alto i generi scritti come parole giganti, tutte in vista; sotto i giorni, la ricerca e il tasto per accendere le foto; poi gli eventi da non perdere in un riquadro di colore e l'agenda giorno per giorno, con luogo, ora e link all'organizzatore.">
+<meta property="og:description" content="Eventi a Torino e dintorni, giorno per giorno: concerti, teatro, feste, incontri, cinema, mostre, visite, mercatini e una sezione per i bambini, con luogo, ora e link all'organizzatore.">
+<meta name="claude:search" content="Calendario di eventi a Torino e dintorni: concerti, teatro, club, cinema, mostre, incontri, visite, mercati e bambini. In alto i generi scritti come parole giganti, tutte in vista; sotto i giorni, la ricerca e il tasto per accendere le foto; poi gli eventi da non perdere in un riquadro di colore e l'agenda giorno per giorno, con luogo, ora e link all'organizzatore.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:,">
 <link rel="preload" href="f/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -50,6 +50,7 @@
 .t5 { --t: #f2b90f; --s: #0a0a0a; }   /* Incontri: giallo ocra */
 .t6 { --t: #135c3c; --s: #fff; }      /* Visite: verde bosco */
 .t7 { --t: #ff8a24; --s: #0a0a0a; }   /* Mercati: arancio */
+.t8 { --t: #1fb8d6; --s: #0a0a0a; }   /* Bambini: celeste */
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
@@ -92,7 +93,7 @@ a { color: inherit; }
 .parola.zero { opacity: .45; }
 @media (hover: hover) { .parola:hover { color: var(--nero); } }
 
-.parole.grandi { flex-wrap: wrap; gap: 0 .2em; padding: 0 var(--m); font-size: clamp(33px, 5.5vw, 92px); overflow: visible; }   /* tutte le parole in vista, su più righe: niente da scorrere */
+.parole.grandi { flex-wrap: wrap; gap: 0 .2em; padding: 0 var(--m); font-size: clamp(33px, 5.2vw, 92px); overflow: visible; }   /* tutte le parole in vista, su più righe: niente da scorrere */
 .scorre-c:has(> .grandi) .fr { display: none !important; }
 .grandi .parola { padding: .04em 0 .12em; font-size: 1em; line-height: .92; letter-spacing: -.055em; }
 .grandi .parola sup { font-size: clamp(10px, .17em, 15px); margin: .3em 0 0 .3em; padding: 2px 4px; }
@@ -489,8 +490,8 @@ html.aperta #scheda { transform: none; visibility: visible; transition: transfor
 <div id="fondo" data-chiudi></div>
 <aside id="scheda" role="dialog" aria-modal="true" aria-label="Scheda" inert></aside>
 
-<script>window.TV = '6993078843';</script>
-<script src="torino.js?v=6993078843"></script>
+<script>window.TV = '3f61733b04';</script>
+<script src="torino.js?v=3f61733b04"></script>
 <script>
 /* =====================================================================
    Disegno della pagina. I dati e i filtri vengono tutti da torino.js (T).
@@ -517,7 +518,8 @@ const SEGNI = [
   /* cornice */   '<path d="M50 5 34 19M50 5l16 14"/><rect x="10" y="19" width="80" height="68"/><rect x="21" y="30" width="58" height="46"/><path d="M21 66l15-15 10 9 13-15 20 22"/><circle cx="41" cy="41" r="4"/>',
   /* libro */     '<path d="M50 27C40 19 26 18 11 21v56c15-3 29-2 39 6 10-8 24-9 39-6V21c-15-3-29-2-39 6z"/><path d="M50 27v56"/><path d="M19 33c8-1 16 0 23 4M19 44c8-1 16 0 23 4M19 55c8-1 16 0 23 4M58 37c7-4 15-5 23-4M58 48c7-4 15-5 23-4M58 59c7-4 15-5 23-4"/>',
   /* scarpone */  '<path d="M28 10h27v30c9 8 21 10 30 17 5 4 7 10 7 18H21c0-8 5-13 6-22z"/><path d="M19 75h75v9H19z"/><path d="M31 84v-4M43 84v-4M55 84v-4M67 84v-4M79 84v-4"/><path d="M28 19h27"/><path d="M55 25l-11 3M55 33l-11 3M58 43l-10 4M66 49l-8 6"/>',
-  /* bancarella */'<path d="M12 18h76l8 22H4z"/><path d="M27 18l-5 22M42 18l-2 22M58 18l2 22M73 18l5 22"/><path d="M4 40a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0"/><path d="M11 48v44M89 48v44"/><path d="M7 68h86v8H7z"/><circle cx="27" cy="62" r="6"/><circle cx="40" cy="62" r="6"/><circle cx="33.5" cy="52" r="6"/><path d="M58 54h22v14H58z"/>'
+  /* bancarella */'<path d="M12 18h76l8 22H4z"/><path d="M27 18l-5 22M42 18l-2 22M58 18l2 22M73 18l5 22"/><path d="M4 40a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0a7.67 7.67 0 0 0 15.33 0"/><path d="M11 48v44M89 48v44"/><path d="M7 68h86v8H7z"/><circle cx="27" cy="62" r="6"/><circle cx="40" cy="62" r="6"/><circle cx="33.5" cy="52" r="6"/><path d="M58 54h22v14H58z"/>',
+  /* aquilone */  '<path d="M58 6 86 34 50 66 32 28z"/><path d="M58 6 50 66M32 28l54 6"/><path d="M50 66c-3 9-14 6-17 13s6 9 1 15"/><path d="M44 69l-7 1 5 7zM33 79l-8-1 4 7z"/>'
 ];
 const segno = g => `<svg class="segno" viewBox="0 0 100 100" aria-hidden="true">${SEGNI[g]}</svg>`;
 const FRECCIA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>';
@@ -552,6 +554,7 @@ function etichette(u) {
   if (v.c && v.c !== 'Torino' && v.k !== 'f') e.push(`<i class="e">${E(v.c)}</i>`);
   if (v.s && v.s !== S.s && v.k !== 'f') e.push(`<i class="e">${E(v.s)}</i>`);
   if (v.tp && (v.tp !== 'concerto' || v.g !== 0) && !(v.tp === 'tributo' && /tribut/i.test(v.s || ''))) e.push(`<i class="e">${T.TIPI[v.tp]}</i>`);
+  if (v.et && v.et.length < 25) e.push(`<i class="e">${E(v.et)}</i>`);
   if (v.gr) e.push('<i class="e tinto">Gratis</i>');
   if (u.es) e.push('<i class="e pieno">Esaurito</i>');
   return e.join('');
@@ -561,7 +564,7 @@ function etichette(u) {
    IL MENU: parole giganti, rettangolini, striscia dei giorni
    ===================================================================== */
 function tinta() {
-  for (let i = 0; i < 8; i++) radice.classList.toggle('t' + i, S.g === i);
+  for (let i = 0; i < T.generi.length; i++) radice.classList.toggle('t' + i, S.g === i);
   $('#p-parola').textContent = S.g == null ? 'Torino' : T.generi[S.g].c;
 }
 
@@ -659,7 +662,7 @@ function disegnaApertura(usc) {
   if (primi.length) mostraPrimo();
   else if (ripiego) {
     // nessun «da non perdere»: la campitura porta il nome del genere (o del sottogenere) e quante cose ci sono
-    for (let i = 0; i < 8; i++) ap.classList.toggle('t' + i, S.g === i);
+    for (let i = 0; i < T.generi.length; i++) ap.classList.toggle('t' + i, S.g === i);
     ap.classList.add('nuda');
     const q = T.una(usc).length;
     const quando = S.quando === 'tutti' ? 'Da oggi in poi' : S.quando === 'domani' ? 'Domani, ' + T.giorno(DOMANI()) : S.quando === 'weekend' ? 'Questo fine settimana' : S.quando === T.oggi ? 'Oggi, ' + T.giorno(T.oggi) : T.maiuscola(T.giorno(S.quando));
@@ -680,7 +683,7 @@ function disegnaApertura(usc) {
 
 function mostraPrimo() {
   const ap = $('#apertura'), u = primi[quale], v = u.v, src = T.foto() ? T.img(v) : null;
-  for (let i = 0; i < 8; i++) ap.classList.toggle('t' + i, v.g === i);
+  for (let i = 0; i < T.generi.length; i++) ap.classList.toggle('t' + i, v.g === i);
   ap.classList.toggle('nuda', !T.foto());
   const motivo = (v.mo || []).map(m => m[1]).filter(Boolean)[0];
   const dove = [v.l, v.c !== 'Torino' ? v.c : ''].filter(Boolean).join(', ');
@@ -720,6 +723,11 @@ function avviaGiro() {
    ===================================================================== */
 let coda = [], ib = 0, io = 0, dentro = null, sezioni = [];
 
+/* Chi cerca una parola in «Tutto» non vede gli eventi per bambini: si dice quanti ce ne sono di là */
+function traBambini() {
+  const n = S.g == null && S.q ? T.conta(filtro()).g[T.BAMBINI] : 0;
+  return n ? `<p><button class="g-vai" data-g="${T.BAMBINI}">${num(n)} in Bambini</button></p>` : '';
+}
 function componi(usc) {
   const ev = usc.filter(u => u.v.k === 'e'), film = usc.filter(u => u.v.k === 'f'), mo = usc.filter(u => u.v.k === 'm');
   const giorni = T.perGiorno(ev).map(([d, l]) => ({ tipo: 'giorno', d, l }));
@@ -733,7 +741,7 @@ function componi(usc) {
 
   const ag = $('#agenda');
   ag.innerHTML = '';
-  if (S.q && usc.length) ag.innerHTML = `<p class="somma">${num(T.una(usc).length)} ${T.una(usc).length === 1 ? 'risultato' : 'risultati'} <span>per «${E(S.q)}»</span></p>`;
+  if (S.q && usc.length) ag.innerHTML = `<p class="somma">${num(T.una(usc).length)} ${T.una(usc).length === 1 ? 'risultato' : 'risultati'} <span>per «${E(S.q)}»</span></p>${traBambini()}`;
   if (!coda.length) {
     // niente da mostrare: si dice chiaro e si offre di togliere una scelta
     const via = [];
@@ -743,7 +751,7 @@ function componi(usc) {
     if (S.quando !== 'tutti') via.push(r(eOggi() ? 'Oggi' : unGiorno() ? T.maiuscola(T.giorno(S.quando, 'corto')) : T.maiuscola(S.quando), 'data-q="tutti"'));
     if (S.torino) via.push(r('Solo a Torino', 'data-torino'));
     if (S.g != null) via.push(r(E(T.generi[S.g].c), 'data-g="tutto"'));
-    ag.innerHTML = `<div class="niente"><p class="n-grande">Niente in agenda con queste scelte.</p>${via.length ? `<p class="n-poi">Togline una:</p><div class="gruppo">${via.join('')}</div>` : ''}</div>`;
+    ag.innerHTML = `<div class="niente"><p class="n-grande">Niente in agenda con queste scelte.</p>${via.length ? `<p class="n-poi">Togline una:</p><div class="gruppo">${via.join('')}</div>` : ''}${traBambini()}</div>`;
     return;
   }
   avanti(); riempi();
@@ -831,7 +839,7 @@ let entrataDaQui = false, tornaA = null, filmGiorno = null;
 /* Che cosa si sente davvero: concerto, cover, dj set (come nella pagina di prima) */
 const cose = v => v.tp ? E((v.forse ? 'Da controllare. Probabilmente: ' : '') + ({ concerto: 'Concerto' + (v.chi ? ': suona ' + v.chi : ''), tributo: 'Cover o tributo' + (v.di ? ', musica di ' + v.di : '') + '. Non suonano gli originali', jam: 'Jam o palco aperto', djset: 'Dj set' + (v.di ? ', ' + v.di : '') + (v.chi ? '. Alla consolle: ' + v.chi : '') }[v.tp] || T.TIPI[v.tp] || '') + '.' + (v.sp ? ' ' + v.sp : '')) : '';
 /* Da dove viene l'immagine: sempre scritto sotto, con autore e licenza quando ci sono */
-const TIPO_IMM = { l: 'Locandina', f: 'Immagine ufficiale', u: 'Foto del luogo, non dell’evento' };
+const TIPO_IMM = { l: 'Locandina', f: 'Immagine ufficiale', u: 'Foto del luogo, non dell’evento', d: 'Illustrazione' };
 function didascalia(v) {
   const m = v.im; if (!m || !m[4]) return '';
   const da = m[5] ? `<a href="${E(m[5])}" target="_blank" rel="noopener">${E(m[4])}</a>` : E(m[4]);
@@ -844,6 +852,7 @@ function schedaHTML(v) {
   const et = [`<i class="e pieno">${E(T.generi[v.g].c)}</i>`];
   if (v.s && v.k !== 'f') et.push(`<i class="e">${E(v.s)}</i>`);
   if (v.tp && (v.tp !== 'concerto' || v.g !== 0)) et.push(`<i class="e">${T.TIPI[v.tp]}</i>`);
+  if (v.et && v.et.length < 25) et.push(`<i class="e">${E(v.et)}</i>`);
   if (v.gr) et.push('<i class="e">Gratis</i>');
   if ((v.pu || 0) >= 3) et.push('<i class="e">Da non perdere</i>');
 
@@ -857,6 +866,7 @@ function schedaHTML(v) {
     const chiuso = (v.ch || []).filter(d => d >= T.oggi).slice(0, 6).map(d => T.giorno(d, 'corto')).join(', ');
     riga('Quando', `<b>${T.maiuscola(T.quando(v))}</b>${v.or ? `<small>${E(v.or)}</small>` : ''}${chiuso ? `<small>Chiuso: ${chiuso}</small>` : ''}`);
   }
+  riga('Età', E(v.et));
   if (v.l || v.a || v.c) riga('Dove', `<b>${E(v.l || v.c)}</b><small>${E([v.a, v.c].filter(Boolean).join(', '))}</small>`);
   if (v.k !== 'f') riga('Prezzo', v.pr ? E(v.pr) : v.gr ? 'Gratis' : 'Non indicato nella pagina letta');
   riga('Prenotare', E(v.pn));
@@ -864,6 +874,7 @@ function schedaHTML(v) {
   if (v.fa) riga('Ascolti', `${T.ascolti(v.fa)} di ascoltatori al mese${v.nm ? `<small>${E(v.nm)}, su Spotify</small>` : ''}`);
   if (v.mo && v.mo.length) riga('Perché sì', `<ul class="motivi">${v.mo.map(m => `<li><i class="e">${E(m[0])}</i><span>${E(m[1])}</span></li>`).join('')}</ul>`);
   riga('Organizza', E(v.org));
+  if (v.g === T.BAMBINI) riga('Fonte', '<a href="../settimana-bambini/" target="_blank" rel="noopener">La settimana dei bambini</a>');
 
   // film: i giorni e gli orari cinema per cinema
   let film = '';

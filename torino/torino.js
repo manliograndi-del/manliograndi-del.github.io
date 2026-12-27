@@ -8,9 +8,9 @@
 
    DATI
      T.oggi              'AAAA-MM-GG' di oggi a Torino
-     T.generi            8 generi: [{i, n:'Teatro e comicità', c:'Teatro'}]   (n = nome lungo, c = nome corto)
+     T.generi            9 generi: [{i, n:'Teatro e comicità', c:'Teatro'}]   (n = nome lungo, c = nome corto)
      T.voci              tutte le voci. Campi di una voce v:
-        id, k ('e' evento, 'm' mostra, 'f' film), t titolo, g numero del genere 0-7, s sottogenere,
+        id, k ('e' evento, 'm' mostra, 'f' film), t titolo, g numero del genere 0-8 (8 = Bambini, T.BAMBINI: esce solo se si sceglie quel genere, mai in «Tutto»), s sottogenere,
         c comune, l luogo, a indirizzo, d descrizione (1-2 frasi), u link alla pagina di chi organizza, org organizzatore
         o   solo eventi: [[data, ora, esaurito?, fine?], ...] dalle date di oggi in poi; l'ora può essere '' o una parola («pomeriggio»); fine = ora in cui finisce
         fino, or, ch   solo mostre: ultimo giorno, orari a parole, giorni di chiusura
@@ -19,7 +19,8 @@
         fa ascoltatori mensili su Spotify (solo nomi famosi), nm nome dell'artista famoso
         pu punti «da non perdere» (da 3 in su è da non perdere), mo [[chi, motivo], ...]
         dt [[titolo, testo], ...] righe in più per la scheda; chi, di, sp, forse: chi suona, di chi è la musica, una spiegazione, tipo ancora da controllare
-        im  [file, larghezza, altezza, tipo, da, pagina, autore, licenza]  tipo: 'l' locandina, 'f' foto, 'u' foto del luogo. Manca se non c'è immagine.
+        et  solo bambini: l'età a parole
+        im  [file, larghezza, altezza, tipo, da, pagina, autore, licenza]  tipo: 'l' locandina, 'f' foto, 'u' foto del luogo, 'd' illustrazione di SettimanaBambini. Manca se non c'è immagine.
 
    FILTRI   f = {quando, g, s, q, torino}   tutti facoltativi
         quando: 'tutti' (da oggi in poi) | 'oggi' | 'domani' | 'weekend' | 'settimana' | 'AAAA-MM-GG' | ['AAAA-MM-GG','AAAA-MM-GG'] (dal, al)
@@ -47,7 +48,7 @@
      T.quando(v)   -> una riga sulle date di una voce: 'sab 26 dic, 21:00 e altre 3 date' | 'fino al 4 aprile' | 'in 12 cinema'
 */
 const T = (() => {
-  const T = { voci: [], generi: [], sale: [], spett: [] };
+  const T = { voci: [], generi: [], sale: [], spett: [], BAMBINI: 8 };
   const pad = n => String(n).padStart(2, '0');
   const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
   const D = s => new Date(s + 'T12:00:00');
@@ -100,7 +101,7 @@ const T = (() => {
   T.filtra = (f = {}) => {
     const gg = giorniDi(f.quando), p = piano(f.q).split(/\s+/).filter(Boolean), r = [];
     for (const v of T.voci) {
-      if (f.g != null && v.g !== f.g) continue;
+      if (f.g != null ? v.g !== f.g : v.g === T.BAMBINI) continue;
       if (f.s && v.s !== f.s) continue;
       if (!passa(v, f, p)) continue;
       for (const u of uscite(v, gg)) r.push(u);
@@ -112,7 +113,7 @@ const T = (() => {
     const gg = giorniDi(f.quando), p = piano(f.q).split(/\s+/).filter(Boolean), r = { tot: 0, g: T.generi.map(() => 0), s: {} };
     for (const v of T.voci) {
       if (!passa(v, f, p) || !uscite(v, gg).length) continue;
-      r.tot++; r.g[v.g]++; const k = v.g + '|' + v.s; r.s[k] = (r.s[k] || 0) + 1;
+      if (v.g !== T.BAMBINI) r.tot++; r.g[v.g]++; const k = v.g + '|' + v.s; r.s[k] = (r.s[k] || 0) + 1;
     }
     return r;
   };
@@ -166,7 +167,7 @@ const T = (() => {
       if (v.k === 'e') { v.o = v.o.filter(q => q[0] >= T.oggi); if (!v.o.length) return false }
       if (v.k === 'm' && (v.fino && v.fino < T.oggi || v.dal && v.dal > T.oggi)) return false;
       if (v.k === 'f') { v._d = [...(gf.get(v.fi) || [])].sort(); if (!v._d.length) return false; v._x = piano(v.t + ' cinema film ' + [...new Set(T.spett.filter(s => s[1] === v.fi).map(s => T.sale[s[2]].nome))].join(' ')) }
-      else v._x = piano([v.t, v.l, v.c, v.s, v.org, v.nm, T.generi[v.g].n, v.gr ? 'gratis' : ''].join(' '));
+      else v._x = piano([v.t, v.l, v.c, v.s, v.org, v.nm, T.generi[v.g].n, v.et, v.gr ? 'gratis' : ''].join(' '));
       return true;
     });
     return T;
