@@ -433,6 +433,65 @@ html.aperta #scheda { transform: none; visibility: visible; transition: transfor
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* =====================================================================
+   IL CALENDARIO SEMPRE IN VISTA E «IL MEGLIO» (27/12/2026, sì di Manlio alla proposta «Prima pagina»)
+   ===================================================================== */
+/* il calendario al posto della riga Tutti, Domani, Weekend, Data: «Tutti i giorni» e «Solo a Torino» fissi a sinistra */
+.str-c { display: flex; align-items: stretch; border-top: 0; }
+.str-c .striscia-g { flex: 1; min-width: 0; padding-left: 6px; }
+.cal-f { flex: none; display: grid; grid-template-rows: 1fr 1fr; gap: 4px; padding: 8px 4px 10px var(--m); }
+.cf { margin: 0; padding: 0 9px; border: 1.5px solid var(--nero); border-radius: 3px; background: none; color: var(--nero); font: inherit; font-size: 12.5px; font-weight: 500; line-height: 1; white-space: nowrap; transition: background .2s, color .2s; -webkit-tap-highlight-color: transparent; }
+.cf[aria-pressed=true] { background: var(--nero); color: #fff; }
+@media (hover: hover) { .cf:hover { background: var(--t); border-color: var(--t); color: var(--s); } }
+.str-c .fr.sx { left: calc(var(--m) + 112px); }
+.str-c .fr.dx { box-shadow: -18px 0 14px 4px #fff; }
+.rett:empty { display: none; }
+@media (min-width: 900px) { .cal-f { padding-right: 10px; } .cf { font-size: 13.5px; padding: 0 12px; } .str-c .fr.sx { left: calc(var(--m) + 130px); } }
+@media (max-width: 899px) { .rett .gruppo:first-child { flex-wrap: nowrap; overflow-x: auto; } }   /* i sottogeneri scorrono di lato */
+
+/* la fascia del meglio: una voce grande e le altre in colonna, come la prima pagina di un giornale. Niente riga di titolo (Manlio: «toglie solo spazio») */
+.mg { position: relative; margin-top: 6px; overflow: hidden; background: #fff; color: var(--nero); padding: 0 var(--m); border-top: 1px solid var(--filo); }
+.mg a { color: inherit; text-decoration: none; }
+.mg a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.mg .pe { font: italic 400 17px/1.22 var(--c); letter-spacing: 0; }
+.mg .qd { font-size: 14px; line-height: 1.3; }
+.mg .ti { font-weight: 600; letter-spacing: -.04em; text-wrap: balance; }
+.mg img { display: block; object-fit: cover; background: rgb(10 10 10 / .1); }
+.tf { --t: #fff; --s: #0a0a0a; }   /* un festival non ha un genere */
+.mg .gran { display: grid; margin: 10px 0 0; background: var(--t); color: var(--s); }
+.mg .gran .tx { display: grid; gap: 8px; padding: 16px 16px 18px; }
+.mg .gran .oc { font-size: 13px; font-weight: 600; }
+.mg .gran .ti { font-size: clamp(38px, 11.5vw, 50px); line-height: .95; letter-spacing: -.05em; }
+.mg .gran .pe { font-size: 21px; }
+.mg .gran img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-position: 50% 25%; }
+.mg .gran.tf { border: 1.5px solid var(--nero); }
+.mg .col { list-style: none; margin: 0; padding: 0; }
+.mg .col li { border-bottom: 1px solid var(--filo); }
+.mg .col a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; padding: 11px 0 12px; }
+.mg .col .tx { display: grid; gap: 3px; }
+.mg .col .oc { font-size: 12px; font-weight: 600; color: var(--scuro); }
+.mg .col .oc i { display: inline-block; width: 9px; height: 9px; margin-right: 6px; background: var(--t); border: 1px solid var(--nero); font-style: normal; }
+.mg .col .ti { font-size: 22px; line-height: 1.05; }
+.mg .col .pe { color: var(--scuro); }
+.mg .col img { width: 72px; height: 72px; }
+.mg .col li:nth-child(n+4) { display: none; }
+@media (hover: hover) { .mg a:hover .ti { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } }
+@media (min-width: 900px) {
+  .mg .corpo { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 0 34px; padding-top: 14px; }
+  .mg .gran { margin: 0; grid-template-columns: minmax(0, 1fr); align-content: stretch; min-height: clamp(360px, 48vh, 470px); }
+  .mg .gran.foto { grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); grid-template-rows: minmax(0, 1fr); }
+  .mg .gran .tx { display: flex; flex-direction: column; padding: 24px 26px 26px; gap: 12px; }
+  .mg .gran .ti { font-size: clamp(52px, 5.6vw, 92px); }
+  .mg .gran .pe { font-size: 27px; }
+  .mg .gran .qd { font-size: 16px; margin-top: auto; padding-top: 18px; }
+  .mg .gran img { height: 100%; aspect-ratio: auto; min-height: 0; }
+  .mg .col li:nth-child(n+4) { display: block; }
+  .mg .col li:nth-child(n+6) { display: none; }
+  .mg .col li:first-child a { padding-top: 0; }
+  .mg .col .ti { font-size: 25px; }
+}
+
 </style>
 </head>
 <body>
@@ -490,8 +549,8 @@ html.aperta #scheda { transform: none; visibility: visible; transition: transfor
 <div id="fondo" data-chiudi></div>
 <aside id="scheda" role="dialog" aria-modal="true" aria-label="Scheda" inert></aside>
 
-<script>window.TV = '242635f08a';</script>
-<script src="torino.js?v=242635f08a"></script>
+<script>window.TV = '61a2f1f87e';</script>
+<script src="torino.js?v=61a2f1f87e"></script>
 <script>
 /* =====================================================================
    Disegno della pagina. I dati e i filtri vengono tutti da torino.js (T).
@@ -601,17 +660,9 @@ function disegnaMenu(scivola) {
   // Il quando e il dove stanno in un solo rettangolo diviso da barrette (Manlio, 27/12/2026): si distinguono così dai tasti del tipo di evento
   const sg = (testo, attr, on, x) => `<button class="sg" ${attr} aria-pressed="${!!on}"><span>${testo}</span>${on && x ? '<b class="x" aria-hidden="true">×</b>' : ''}</button>`;
   const dataDetta = d => d === T.oggi ? 'Oggi' : `<i class="lg">${T.maiuscola(T.giorno(d, 'sett').slice(0, 3))} </i>${T.giorno(d, 'num')} ${T.giorno(d, 'mesec')}`;
-  const g1 = [`<div class="quando" role="group" aria-label="Quando e dove">${[
-    sg('Tutti', 'data-q="tutti"', S.quando === 'tutti'),
-    sg('Domani', 'data-q="domani"', S.quando === 'domani', 1),
-    sg('Weekend', 'data-q="weekend"', S.quando === 'weekend', 1),
-    unGiorno()
-      ? sg(dataDetta(S.quando), 'data-data', 1, 1)
-      : `<button class="sg" data-data aria-pressed="false" aria-expanded="${S.data}"><span>Data</span></button>`,
-    sg('Solo a Torino', 'data-torino', S.torino, 1)
-  ].join('')}</div>`];
+  const g1 = [];   // i giorni si scelgono nel calendario, sempre in vista (27/12/2026)
   if (S.q) g1.push(r('«' + E(S.q) + '»', 'data-xq', 1, 1));
-  let h = `<div class="gruppo">${g1.join('')}</div>`;
+  let h = g1.length ? `<div class="gruppo">${g1.join('')}</div>` : '';
   if (S.g != null) {
     const ss = T.sotto(S.g, filtro());
     if (S.s && !ss.some(x => x.n === S.s)) ss.unshift({ n: S.s, q: 0 });
@@ -621,8 +672,12 @@ function disegnaMenu(scivola) {
   $$('[data-rett]').forEach(el => { el.innerHTML = h; });
 
   // la striscia dei giorni
-  $$('[data-str-c]').forEach(el => { el.hidden = !S.data; });
-  if (S.data) {
+  $$('[data-str-c]').forEach(el => {
+    el.hidden = false;
+    let f = $('.cal-f', el); if (!f) { f = document.createElement('div'); f.className = 'cal-f'; el.prepend(f); }
+    f.innerHTML = `<button class="cf" data-q="tutti" aria-pressed="${S.quando === 'tutti'}">Tutti i giorni</button><button class="cf" data-torino aria-pressed="${S.torino}">Solo a Torino</button>`;
+  });
+  {
     const gg = T.giorni({ g: S.g, s: S.s, q: S.q, torino: S.torino }), m = new Map(gg.map(x => [x.d, x.q]));
     const fine = gg.length ? gg[gg.length - 1].d : T.piu(T.oggi, 13), scelti = S.quando === 'tutti' ? [] : T.giorniDi(S.quando);
     let sh = '', mese = '';
@@ -652,33 +707,64 @@ function frecce() {
    ===================================================================== */
 let primi = [], quale = 0, giroT = 0, toccato = false;
 
-function disegnaApertura(usc) {
-  const ap = $('#apertura');
-  primi = S.q ? [] : T.top(usc).slice(0, 7);
-  quale = 0;
-  const ripiego = !primi.length && S.g != null && !S.q && usc.length;
-  ap.hidden = !primi.length && !ripiego;
-  ap.classList.toggle('corta', !!ripiego);
-  if (primi.length) mostraPrimo();
-  else if (ripiego) {
-    // nessun «da non perdere»: la campitura porta il nome del genere (o del sottogenere) e quante cose ci sono
-    for (let i = 0; i < T.generi.length; i++) ap.classList.toggle('t' + i, S.g === i);
-    ap.classList.add('nuda');
-    const q = T.una(usc).length;
-    const quando = S.quando === 'tutti' ? 'Da oggi in poi' : S.quando === 'domani' ? 'Domani, ' + T.giorno(DOMANI()) : S.quando === 'weekend' ? 'Questo fine settimana' : S.quando === T.oggi ? 'Oggi, ' + T.giorno(T.oggi) : T.maiuscola(T.giorno(S.quando));
-    ap.innerHTML = `<div class="ap-testo"><div class="ap-apri">
-        <span class="ap-et"><i class="e pieno">${E(T.generi[S.g].c)}</i>${S.torino ? '<i class="e">Solo a Torino</i>' : ''}</span>
-        <span class="ap-ti">${E(S.s || T.generi[S.g].n)}</span>
-        <span class="ap-meta"><span>${num(q)} in agenda</span><span>${quando}</span></span>
-      </div></div>${segno(S.g)}`;
-  }
-  // i concerti dei nomi famosi
-  const fam = S.q ? [] : T.famosi(usc).slice(0, 14), box = $('#famosi');
-  box.hidden = !fam.length;
-  if (fam.length) box.innerHTML = `<h2 class="occhiello">Nomi famosi in concerto</h2><div class="fam-r scorre">${fam.map(u => {
+/* =====================================================================
+   IL MEGLIO (in linea dal 27/12/2026, proposta «Prima pagina» scelta da Manlio). La scelta la fa il thread
+   «Usa le riviste per scegliere gli eventi importanti» in il-meglio/il-meglio.json; monta.py la mette in dati.json (T.meglio).
+   Film, musica, teatro, mostre e visite hanno la loro lista; i festival si vedono solo in «Tutto».
+   Club, Incontri, Mercati e Bambini non hanno la fascia (Manlio: niente classifica), lì parte subito l'agenda.
+   ===================================================================== */
+const CAT = { 0: 'musica', 1: 'teatro', 3: 'film', 4: 'mostre', 6: 'visite' };            // genere della pagina -> categoria del file
+const CAT_NOME = { musica: 'Musica', teatro: 'Teatro', film: 'Film', mostre: 'Mostre', visite: 'Visite', festival: 'Festival' };
+const CAT_TITOLO = { musica: 'I concerti da non perdere', teatro: 'Il teatro di cui si parla', film: 'I film da vedere', mostre: 'Le mostre da vedere', visite: 'Visite rare', festival: 'I festival in arrivo' };
+
+/* Le voci migliori con le scelte di adesso: [{t, pe, qd, dove, href, fuori, g, cat, img}]. Chi è finito o non passa i filtri esce da solo. */
+function meglio(usc) {
+  const M = T.meglio && T.meglio.categorie;
+  if (!M || S.q || S.s) return { l: [], titolo: '' };
+  const visti = new Map(T.una(usc).map(u => [u.v.id, u]));
+  const voce = (m, cat) => {
+    if (!m.id) {     // un festival: non è un evento del sito, porta fuori
+      if (S.quando !== 'tutti' || S.torino && m.comune !== 'Torino' || !m.sito) return null;
+      return { t: m.titolo, pe: m.motivo || '', qd: T.maiuscola(m.quando || ''), dove: m.comune || '', href: m.sito, fuori: true, g: null, cat };
+    }
+    const u = visti.get(m.id) || visti.get('film-' + m.id);
+    if (!u) return null;
     const v = u.v;
-    return `<a class="fam t${v.g}" href="${legame(v)}"><b>${E(v.nm || v.t)}</b><small>${T.ascolti(v.fa)} di ascoltatori al mese</small><span>${T.maiuscola(T.giorno(u.d, 'corto'))}${u.h && u.h.length < 6 ? ', ' + u.h : ''} · ${E(v.l || v.c)}${v.c && v.c !== 'Torino' ? ', ' + E(v.c) : ''}</span></a>`;
-  }).join('')}</div>`;
+    return { t: m.titolo || v.t, pe: m.motivo || '', qd: quandoU(u), dove: [v.l, v.c && v.c !== 'Torino' ? v.c : ''].filter(Boolean).join(', '), href: legame(v), g: v.g, cat, img: T.foto() ? T.img(v) : null };
+  };
+  const lista = cat => ((M[cat] || {}).voci || []).map(m => voce(m, cat)).filter(Boolean);
+  if (S.g != null) {
+    const cat = CAT[S.g];
+    return cat ? { l: lista(cat), titolo: CAT_TITOLO[cat] } : { l: [], titolo: '' };
+  }
+  // «Tutto»: il primo di ogni categoria, poi il secondo, e così via (non è una classifica fra generi)
+  const cc = ['film', 'musica', 'teatro', 'mostre', 'visite', 'festival'].map(lista), l = [];
+  for (let i = 0; i < 3; i++) for (const c of cc) if (c[i]) l.push(c[i]);
+  return { l, titolo: 'Il meglio, un genere alla volta', misto: true };
+}
+
+function disegnaApertura(usc) {
+  const ap = $('#apertura'), m = meglio(usc);
+  primi = [];
+  $('#famosi').hidden = true;
+  ap.hidden = !m.l.length;
+  if (!m.l.length) return;
+  const tintaDi = x => x.g == null ? 'tf' : 't' + x.g;
+  const apri = x => `href="${E(x.href)}"${x.fuori ? ' target="_blank" rel="noopener"' : ''}`;
+  const quandoDove = x => [x.qd, x.dove].filter(Boolean).map(E).join(' · ');
+  const figura = (x, w) => x.img ? `<img src="${E(x.img)}" alt="" loading="lazy" decoding="async" width="${w}" height="${w}">` : '';
+  const oc = x => m.misto ? CAT_NOME[x.cat] : '';
+  const a = m.l[0];
+  ap.className = 'mg' + (m.misto ? ' misto' : '');
+  ap.setAttribute('aria-label', m.titolo);
+  ap.innerHTML = `<div class="corpo">
+      <a class="gran ${tintaDi(a)}${a.img ? ' foto' : ''}" ${apri(a)}>
+        <span class="tx">${oc(a) ? `<span class="oc">${oc(a)}</span>` : ''}<span class="ti">${E(a.t)}</span><span class="pe">${E(a.pe)}</span><span class="qd">${quandoDove(a)}</span></span>
+        ${figura(a, 600)}</a>
+      <ol class="col" start="2">${m.l.slice(1, 6).map(x => `<li class="${tintaDi(x)}"><a ${apri(x)}>
+        <span class="tx">${oc(x) ? `<span class="oc"><i></i>${oc(x)}</span>` : ''}<span class="ti">${E(x.t)}</span><span class="pe">${E(x.pe)}</span><span class="qd">${quandoDove(x)}</span></span>
+        ${figura(x, 72)}</a></li>`).join('')}</ol>
+    </div>`;
 }
 
 function mostraPrimo() {
@@ -974,7 +1060,7 @@ function cambia() {
   disegnaCorpo();
   if (!fermo) $('#corpo').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 380, easing: 'ease-out' });
   // se si era più giù dell'inizio dell'agenda, si torna lì
-  const su = (primi.length || !$('#famosi').hidden ? $('#agenda').getBoundingClientRect().top + scrollY - $('#bassa').offsetHeight : $('#testa').offsetHeight) - 4;
+  const su = (!$('#apertura').hidden ? $('#agenda').getBoundingClientRect().top + scrollY - $('#bassa').offsetHeight : $('#testa').offsetHeight) - 4;
   if (scrollY > su) scrollTo(0, Math.max(0, su));
 }
 
@@ -1058,6 +1144,7 @@ addEventListener('foto', () => { interruttori(); cambia(); });
 
 /* ---------- avvio ---------- */
 T.avvia(() => {
+  $$('[data-rett]').forEach(r => { const c = $('[data-str-c]', r.parentElement); if (c) c.after(r); });   // il calendario sta sopra i sottogeneri
   interruttori();
   tinta();
   disegnaMenu();

@@ -159,7 +159,7 @@ const T = (() => {
   const ver = window.TV ? '?v=' + window.TV : '';
   let fonti; T.fonti = () => fonti || (fonti = fetch('fonti.json' + ver).then(r => r.json()));
   T.pronto = fetch('dati.json' + ver).then(r => { if (!r.ok) throw new Error('dati ' + r.status); return r.json() }).then(j => {
-    T.fatto = j.fatto; T.generi = j.generi.map((g, i) => ({ i, ...g })); T.sale = j.sale.map(([nome, comune, ind, url]) => ({ nome, comune, ind, url }));
+    T.fatto = j.fatto; T.meglio = j.meglio; T.generi = j.generi.map((g, i) => ({ i, ...g })); T.sale = j.sale.map(([nome, comune, ind, url]) => ({ nome, comune, ind, url }));
     T.spett = j.spett.filter(s => s[0] >= T.oggi);
     const gf = new Map(); for (const s of T.spett) { if (!gf.has(s[1])) gf.set(s[1], new Set()); gf.get(s[1]).add(s[0]) }
     T.voci = j.voci.filter(v => {
