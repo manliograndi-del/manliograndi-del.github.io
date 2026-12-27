@@ -147,7 +147,7 @@ const T = (() => {
 
   /* ---------- immagini ---------- */
   T.img = v => v.im ? v.im[0] : null;
-  const CHIAVE = 'torino-immagini'; let foto = false; try { foto = localStorage.getItem(CHIAVE) === 'si' } catch (e) { }   // stessa chiave della grafica di prima: chi le aveva accese le ritrova accese
+  const CHIAVE = 'torino-foto-parole'; let foto = false; try { foto = localStorage.getItem(CHIAVE) === 'si' } catch (e) { }   // chiave nuova (Manlio, 27/12/2026): il sito parte senza immagini per tutti, anche per chi le aveva accese nella grafica di prima; poi la scelta resta salvata
   T.foto = x => { if (x === undefined) return foto; foto = !!x; try { localStorage.setItem(CHIAVE, foto ? 'si' : 'no') } catch (e) { } window.dispatchEvent(new Event('foto')); return foto };
 
   /* ---------- piccoli aiuti ---------- */

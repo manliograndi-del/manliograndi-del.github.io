@@ -114,6 +114,18 @@ a { color: inherit; }
 .r[aria-pressed=true] > span { background: var(--nero); border-color: var(--nero); color: #fff; }
 .r[aria-pressed=true] sup { color: #fff; }
 .r[aria-expanded=true] > span { border-color: var(--nero); box-shadow: inset 0 -3px 0 var(--nero); }
+/* Il rettangolo unico del quando e del dove: Tutti | Domani | Weekend | Data | Solo a Torino */
+.quando { flex: none; display: inline-flex; align-items: stretch; height: 32px; margin: 6px 0; border: 1.5px solid var(--nero); border-radius: 3px; max-width: 100%; }
+.sg { position: relative; display: inline-flex; align-items: center; gap: 5px; margin: 0; padding: 0 clamp(6px, 2vw, 12px); border: 0; background: none; color: var(--nero); font: inherit; font-size: 14px; font-weight: 500; white-space: nowrap; transition: background .2s, color .2s; -webkit-tap-highlight-color: transparent; }
+.sg::after { content: ''; position: absolute; inset: -7px 0; }   /* il dito ha 44 px anche se il rettangolo è basso */
+.sg + .sg { border-left: 1.5px solid var(--nero); }
+.sg i { font-style: normal; }
+.sg .x { font-weight: 400; font-size: 17px; line-height: 1; margin: -2px -3px 0 0; }
+.sg[aria-pressed=true] { background: var(--nero); color: #fff; }
+.sg[aria-pressed=true] + .sg[aria-pressed=true] { border-left-color: #fff; }
+.sg[aria-expanded=true] { box-shadow: inset 0 -4px 0 var(--nero); }
+@media (hover: hover) { .sg:hover { background: var(--t); color: var(--s); } }
+@media (max-width: 699px) { .sg { font-size: 13.5px; } .sg .x, .sg .lg { display: none; } }
 @media (hover: hover) {
   .r:hover > span { background: var(--t); border-color: var(--t); color: var(--s); }
   .r:hover sup { color: inherit; }
@@ -121,12 +133,7 @@ a { color: inherit; }
 @media (max-width: 899px) {
   .rett { display: block; padding: 0 0 6px; }
   .rett .gruppo { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 0 var(--m); }
-  .rett .gruppo:first-child { flex-wrap: wrap; overflow: visible; }   /* giorni e «Solo a Torino»: mai nascosti di lato */
-}
-@media (max-width: 699px) {   /* sul telefono Tutti, Oggi, Domani, Data e Solo a Torino stanno in una riga; «Weekend» c'è solo dove c'è posto */
-  .rett .gruppo:first-child { gap: 0 4px; }
-  .rett .gruppo:first-child .r > span { padding: 0 8px; }
-  .r[data-largo][aria-pressed=false] { display: none; }
+  .rett .gruppo:first-child { flex-wrap: wrap; overflow: visible; }   /* il rettangolo del quando: mai nascosto di lato */
   .rett .gruppo::-webkit-scrollbar { display: none; }
 }
 
@@ -482,8 +489,8 @@ html.aperta #scheda { transform: none; visibility: visible; transition: transfor
 <div id="fondo" data-chiudi></div>
 <aside id="scheda" role="dialog" aria-modal="true" aria-label="Scheda" inert></aside>
 
-<script>window.TV = '7423f60fd9';</script>
-<script src="torino.js?v=7423f60fd9"></script>
+<script>window.TV = '6696c93d2e';</script>
+<script src="torino.js?v=6696c93d2e"></script>
 <script>
 /* =====================================================================
    Disegno della pagina. I dati e i filtri vengono tutti da torino.js (T).
@@ -588,17 +595,19 @@ function disegnaMenu(scivola) {
 
   // i rettangolini: prima il quando, poi le altre scelte, poi i sottogeneri
   const r = (testo, attr, on, x, n) => `<button class="r" ${attr} aria-pressed="${!!on}"><span>${testo}${n != null ? `<sup>${num(n)}</sup>` : ''}${on && x ? '<b class="x" aria-hidden="true">×</b>' : ''}</span></button>`;
-  const g1 = [
-    r('Tutti', 'data-q="tutti"', S.quando === 'tutti'),
-    r('Oggi', 'data-q="oggi"', eOggi(), 1),
-    r('Domani', 'data-q="domani"', S.quando === 'domani', 1),
-    r('Weekend', 'data-q="weekend" data-largo', S.quando === 'weekend', 1),
-    unGiorno() && !eOggi()
-      ? r(T.maiuscola(T.giorno(S.quando, 'corto')), 'data-data', 1, 1)
-      : `<button class="r" data-data aria-expanded="${S.data}"><span>Data</span></button>`,
-    r('Solo a Torino', 'data-torino', S.torino, 1)
-  ];
-  if (S.q) g1.unshift(r('«' + E(S.q) + '»', 'data-xq', 1, 1));
+  // Il quando e il dove stanno in un solo rettangolo diviso da barrette (Manlio, 27/12/2026): si distinguono così dai tasti del tipo di evento
+  const sg = (testo, attr, on, x) => `<button class="sg" ${attr} aria-pressed="${!!on}"><span>${testo}</span>${on && x ? '<b class="x" aria-hidden="true">×</b>' : ''}</button>`;
+  const dataDetta = d => d === T.oggi ? 'Oggi' : `<i class="lg">${T.maiuscola(T.giorno(d, 'sett').slice(0, 3))} </i>${T.giorno(d, 'num')} ${T.giorno(d, 'mesec')}`;
+  const g1 = [`<div class="quando" role="group" aria-label="Quando e dove">${[
+    sg('Tutti', 'data-q="tutti"', S.quando === 'tutti'),
+    sg('Domani', 'data-q="domani"', S.quando === 'domani', 1),
+    sg('Weekend', 'data-q="weekend"', S.quando === 'weekend', 1),
+    unGiorno()
+      ? sg(dataDetta(S.quando), 'data-data', 1, 1)
+      : `<button class="sg" data-data aria-pressed="false" aria-expanded="${S.data}"><span>Data</span></button>`,
+    sg('Solo a Torino', 'data-torino', S.torino, 1)
+  ].join('')}</div>`];
+  if (S.q) g1.push(r('«' + E(S.q) + '»', 'data-xq', 1, 1));
   let h = `<div class="gruppo">${g1.join('')}</div>`;
   if (S.g != null) {
     const ss = T.sotto(S.g, filtro());
@@ -993,8 +1002,8 @@ document.addEventListener('click', e => {
   const d = b.dataset;
   if (b.matches('a[href^="#scheda-"], a[href="#fonti"]')) { entrataDaQui = true; return; }
   if ('g' in d) scegliGenere(d.g === 'tutto' ? null : +d.g);
-  else if ('q' in d) { S.quando = S.quando === d.q || d.q === 'oggi' && eOggi() ? 'tutti' : d.q; S.data = false; cambia(); }
-  else if ('data' in d) { if (unGiorno() && !eOggi()) { S.quando = 'tutti'; S.data = false; cambia(); } else { S.data = !S.data; disegnaMenu(); if (S.data && radice.classList.contains('giu')) radice.classList.add('su'); } }
+  else if ('q' in d) { S.quando = S.quando === d.q ? 'tutti' : d.q; S.data = false; cambia(); }
+  else if ('data' in d) { if (unGiorno()) { S.quando = 'tutti'; S.data = false; cambia(); } else { S.data = !S.data; disegnaMenu(); if (S.data && radice.classList.contains('giu')) radice.classList.add('su'); } }
   else if ('d' in d) { S.quando = S.quando === d.d ? 'tutti' : d.d; cambia(); }
   else if ('s' in d) { S.s = S.s === d.s ? null : d.s; cambia(); }
   else if ('torino' in d) { S.torino = !S.torino; cambia(); }
