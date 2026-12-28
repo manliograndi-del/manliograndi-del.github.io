@@ -1,59 +1,6 @@
 {
-"ora": "2026-12-27 23:34",
+"ora": "2026-12-28 00:34",
 "notizie": [
-{
-"t": "La Camera USA approva all'unanimità la stretta sull'export dei chip: la legge va a Trump",
-"u": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
-"sito": true,
-"grossa": true,
-"primo": "2026-12-27 20:42",
-"n2": 4,
-"n6": 5,
-"ar": [
-[
-"AP News",
-"Trump says he won’t sign chips export control bill but it will become law without him",
-"https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
-true,
-"2026-12-27 23:19"
-],
-[
-"Reuters",
-"Trump won't sign China AI chip bill but will let it become law",
-"https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-false,
-"2026-12-27 23:01"
-],
-[
-"TechCrunch",
-"Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-"https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-true,
-"2026-12-27 22:15"
-],
-[
-"Axios",
-"Trump says he'll let chip export bill \"move forward\" but won't sign it",
-"https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5",
-true,
-"2026-12-27 21:52"
-],
-[
-"Axios",
-"Exclusive: Trump warns chip bill could lead to World War III",
-"https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-true,
-"2026-12-27 21:32"
-],
-[
-"The Information",
-"Trump Won’t Veto Chip Export Bill but Refuses to Sign It",
-"https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
-false,
-"2026-12-27 20:42"
-]
-]
-},
 {
 "t": "Google DeepMind: nuove protezioni perché Gemini non aiuti a violare la crittografia",
 "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -61,8 +8,15 @@ false,
 "grossa": false,
 "primo": "2026-12-27 18:35",
 "n2": 0,
-"n6": 5,
+"n6": 6,
 "ar": [
+[
+"Reuters",
+"Google rolls out Gemini safeguards to curb cryptography risks",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+false,
+"2026-12-27 21:37"
+],
 [
 "The Information",
 "Google Bars Gemini From Helping Break Encryption",
