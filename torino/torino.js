@@ -16,7 +16,8 @@
         fino, or, ch   solo mostre: ultimo giorno, orari a parole, giorni di chiusura
         pr prezzo a parole, gr 1 se gratis, pn come prenotare, nt nota
         tp solo concerti: 'concerto' | 'tributo' | 'djset' | 'jam'   (T.TIPI ne dà l'etichetta)
-        fa ascoltatori mensili su Spotify (solo nomi famosi), nm nome dell'artista famoso
+        fa ascoltatori mensili veri su Spotify (solo se il numero è conosciuto: è l'unico da mostrare), nm nome dell'artista famoso
+        fo peso per mettere in ordine i concerti famosi: c'è anche per chi non ha il numero di Spotify, quindi NON va mostrato
         pu punti «da non perdere» (da 3 in su è da non perdere), mo [[chi, motivo], ...]
         dt [[titolo, testo], ...] righe in più per la scheda; chi, di, sp, forse: chi suona, di chi è la musica, una spiegazione, tipo ancora da controllare
         et  solo bambini: l'età a parole
@@ -97,7 +98,7 @@ const T = (() => {
     if (!dd.length) return [];
     const d = dd[0]; return [{ v, d, h: '', sale: new Set(T.spett.filter(s => s[1] === v.fi && s[0] === d).map(s => s[2])).size }];
   }
-  const ordine = (a, b) => (a.d === null) - (b.d === null) || (a.v.k === 'f') - (b.v.k === 'f') || (a.d < b.d ? -1 : a.d > b.d ? 1 : 0) || ((a.h || '99') < (b.h || '99') ? -1 : (a.h || '99') > (b.h || '99') ? 1 : 0) || (b.v.fa || 0) - (a.v.fa || 0) || (b.v.pu || 0) - (a.v.pu || 0) || a.v.t.localeCompare(b.v.t);
+  const ordine = (a, b) => (a.d === null) - (b.d === null) || (a.v.k === 'f') - (b.v.k === 'f') || (a.d < b.d ? -1 : a.d > b.d ? 1 : 0) || ((a.h || '99') < (b.h || '99') ? -1 : (a.h || '99') > (b.h || '99') ? 1 : 0) || (b.v.fo || 0) - (a.v.fo || 0) || (b.v.pu || 0) - (a.v.pu || 0) || a.v.t.localeCompare(b.v.t);
   T.filtra = (f = {}) => {
     const gg = giorniDi(f.quando), p = piano(f.q).split(/\s+/).filter(Boolean), r = [];
     for (const v of T.voci) {
@@ -137,7 +138,7 @@ const T = (() => {
   };
   const una = l => { const s = new Set(); return l.filter(u => !s.has(u.v.id) && s.add(u.v.id)) };
   T.una = una;   // tiene solo la prima uscita di ogni voce
-  T.famosi = l => una(l.filter(u => u.v.fa)).sort((a, b) => b.v.fa - a.v.fa);
+  T.famosi = l => una(l.filter(u => u.v.fo)).sort((a, b) => b.v.fo - a.v.fo);
   T.top = l => una(l.filter(u => (u.v.pu || 0) >= 3)).sort((a, b) => b.v.pu - a.v.pu || (a.d || '') .localeCompare(b.d || ''));
   T.quando = v => {
     if (v.k === 'm') return v.fino ? 'fino al ' + T.giorno(v.fino).replace(/^\S+ /, '') : 'mostra in corso';
