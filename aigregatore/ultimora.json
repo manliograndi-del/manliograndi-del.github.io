@@ -1,49 +1,70 @@
 {
-"ora": "2026-12-29 20:54",
+"ora": "2026-12-29 21:54",
 "notizie": [
 {
-"t": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
-"u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+"t": "Musk, Altman, Amodei, Zuckerberg e Pichai davanti al Congresso USA il 9 febbraio",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFJVWY5OGxNUGdDcU5lbWFOVHFTUUJYTktXY0J6emtOS0FSRDJ0aEZyNnpzb2ZfTDFKUy12Z2RDOWUtbVZtbjhzTnJNcGJXdlhuV05BT3doMkg4V3NjenJ1cXVocnZTTGd3UXR4NEh4X3NyeHVKd184UTZwRURiX0k3dVRVS0M3eDJkMWpPU2xneTJTUFVkN0FkU1FGbzRvM3NST2xuYTlveE0z?oc=5",
 "sito": true,
 "grossa": false,
-"primo": "2026-12-29 15:12",
-"n2": 1,
-"n6": 5,
+"primo": "2026-12-29 16:03",
+"n2": 2,
+"n6": 7,
 "ar": [
 [
-"Adnkronos",
-"Hacker attacca Google e ruba i codici dei modelli di intelligenza artificiale Gemini: è la prima volta per un gigante Ai",
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTJQWjRRNzI3ZjRTUkpOQktURjFyV1hGbm9fY21wNzJrSXQwbi15dVhBQU1YenFSLXFzWlc4QjhFWE1LZWhNOFljbTdpVHhRYUxFekdMLXFjd29HR3o2X2pZLUtNUlYyLW1kTHZDRGdpZGllcWFrY05JaW1qMlBRUzRJZDM5UEZ4eW5PbFVIQmtJby03UWc",
+"New York Times",
+"Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+"https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
 false,
-"2026-12-29 19:09"
+"2026-12-29 21:31"
 ],
 [
-"Il Messaggero",
-"Rubato il codice di due modelli di Gemini: è il primo caso noto per un gigante dell'intelligenza artificiale",
-"https://news.google.com/rss/articles/CBMixAFBVV95cUxNOTRXN1RNWUxKQWFjOWQxaExXeGV1M0JFQVJSXzBkbjdPaWJFeXNacFFLamVfY25ReGJGbW9VR1M5YThSQjViVndkeWlTeUowZEc4S01wVkFyNmthU2JHNEs1UUtWTm9ydnhnM0tLaWNaV3R3ZmwxQS1FUlFXTHI2Zl9oYUxaWFpzTWR1S0YwX1Y4cDJOUU4tcjVmbks2Q3oxM3l0SDVrTzJHX1NxS1VwNXVZaEtXendUWG5qS0hZazJYSkli0gHDAUFVX3lxTE11SnJ6d3NfMDJvWnJCR1BPSGYweEx0bnpsbDAxdllMNVEtaVQyUDFSZTFPSlczSnBZZEs5NThHX1lBLTBUS0FRbzdrenBNS1dxTURuMGJFQXFCcHpuZ2tESmJiMEE4VHg5UFQ4S3RWZnRtZGNsWjlOei1iWEROY0Z5TlM3TGxFc3dJb3hiVlNfZUNyNjNuTUpyRTVqc0lLdmVQUXh3Z1dQbXFERkYzRTFwRHdXUE1ZcThlUi1lVnFPSkg1MA",
+"The Information",
+"Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
+"https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing",
 false,
-"2026-12-29 18:51"
+"2026-12-29 20:02"
 ],
 [
-"HDblog",
-"Google, rubato il codice di due modelli Gemini 4: attacco a Natale",
-"https://www.hdblog.it/google/articoli/n681576/google-gemini-4-codice-rubato-attacco-hydrogen-carbon/",
+"Reuters",
+"Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+false,
+"2026-12-29 18:32"
+],
+[
+"Financial Times",
+"Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+"https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+false,
+"2026-12-29 18:15"
+],
+[
+"The Guardian",
+"Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+"https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
 true,
-"2026-12-29 16:15"
+"2026-12-29 18:11"
 ],
 [
-"Il Sole 24 Ore",
-"Gli hacker hanno rubato a Google il codice di due versioni di Gemini",
-"https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5YUTlmRFhDSUlKT0NXSEpJT3pESklCMV9zeENPa2JhR3AyeVU1cFFUQTB2enNsUmo1d0lKd0xieG41X0J6eEtOUEliX2tsQko1TEZ3bkRNZHdVWmJKa1ZBMFZCOVRGYTdYRnktVEN3WlFMUXJ0WERJYkhhU1B0X1B2VGRuYS0xVXY3RFVKVmxzMkttNmxNX0pVdVRnaGs",
+"Bloomberg",
+"Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU",
 false,
-"2026-12-29 15:28"
+"2026-12-29 16:34"
 ],
 [
-"DDay.it",
-"Hanno rubato il codice di Gemini 4 Hydrogen e Carbon. Google non dice se siano stati sottratti anche i pesi",
-"https://www.dday.it/redazione/60060/hanno-rubato-il-codice-di-gemini-4-hydrogen-e-carbon-google-non-dice-se-siano-stati-sottratti-anche-i-pesi",
+"CNBC",
+"House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
 true,
-"2026-12-29 15:12"
+"2026-12-29 16:12"
+],
+[
+"Bloomberg",
+"Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+"https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+false,
+"2026-12-29 16:03"
 ]
 ]
 }
