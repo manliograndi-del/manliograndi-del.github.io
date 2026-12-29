@@ -60,6 +60,7 @@
 
   /* ------------------------------------------------------------ 2. il menù in alto */
   var tasti = tutti('.nastro .apri[data-r]'), linkHome = document.querySelector('.nastro a[data-s]'), logo = document.querySelector('.nastro .logo');
+  var inCasa = !!linkHome && linkHome.getAttribute('href').charAt(0) === '#';   // la prima pagina; da quella di un giorno Home e il logo ci portano
   var MODO = null;   // 'tem' = la pagina dei temi, null = la prima pagina (i modelli hanno le loro pagine: parte 8)
   function tendina(tasto) { return document.getElementById('r-' + tasto.getAttribute('data-r')); }
   function pillolaAccesa() { return document.querySelector('[data-fk="c"][aria-pressed="true"]'); }   // anche un tema senza tasto nel menù (#c=mod da un vecchio indirizzo)
@@ -74,7 +75,7 @@
       if (segno) segno.textContent = acceso ? '−' : '+';
       if (riga) riga.hidden = !acceso;
     });
-    if (linkHome && filtrabile) linkHome.classList.toggle('qui', !m);
+    if (inCasa) linkHome.classList.toggle('qui', !m);
     if (filtri && filtri.rifai) filtri.rifai();   // con 24H: Temi aperto mostra la sua pagina d'insieme con le sole notizie di quelle ore (Manlio 14/12)
     vistaCambiata();
   }
@@ -83,7 +84,7 @@
   function segnaGiorno() {
     var m = /(?:^|[#&])g=([a-z0-9-]+)/.exec(location.hash), g = m ? m[1] : '';
     tutti('.og [data-og]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-og') === '' ? !g : g === b.getAttribute('data-og'))); });
-    tutti('.tendina a.lg[href*="model"]').forEach(function (a) { a.hash = g === '24h' ? 'g=24h' : ''; });   // «24H» resta scelto passando ai modelli
+    tutti('.fila a.lg[href*="model"]').forEach(function (a) { a.hash = g === '24h' ? 'g=24h' : ''; });   // «24H» resta scelto passando ai modelli
   }
 
   /* Temi +: apre la sua pagina d'insieme e la riga di pillole; un secondo clic richiude */
@@ -104,24 +105,27 @@
 
   /* Home (la prima voce del menù) e il logo: via il filtro per tema, si torna in cima alla prima pagina */
   function aCasa(e) {
-    if (!filtrabile) return;
     e.preventDefault();
     premi(pillolaAccesa()); modo(null); window.scrollTo(0, 0);
   }
-  if (linkHome) linkHome.addEventListener('click', aCasa);
-  if (logo && filtrabile) logo.addEventListener('click', aCasa);
+  if (inCasa) { linkHome.addEventListener('click', aCasa); if (logo) logo.addEventListener('click', aCasa); }
 
   /* Tutte | 24 ore */
   tutti('.og [data-og]').forEach(function (b) { b.addEventListener('click', function () { if (filtri) filtri.giorno(b.getAttribute('data-og')); }); });
 
-  /* La voce del menù «si accende» (classe on) quando la sua sezione passa a metà schermo. Con il menù di oggi c'è solo Home,
-     e lo stile tiene Home verde finché la prima pagina non si è vista (classe qui senza on): succede quando si arriva con un filtro. */
+  /* il movimento «Cassetto» (Manlio 29/12): la riga che un tocco apre scorre fuori da sotto la barra, quella che chiude rientra. Si misura prima del tocco
+     e subito dopo, prima che lo schermo si ridisegni. Da una pagina all'altra ci pensa lo stile (parte 27) */
   (function () {
-    var voci = tutti('.nastro a[data-s]'); if (!voci.length || !('IntersectionObserver' in window)) return;
-    var occhio = new IntersectionObserver(function (viste) {
-      viste.forEach(function (v) { if (v.isIntersecting) voci.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-s') === v.target.id); }); });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    voci.forEach(function (a) { var sezione = document.getElementById(a.getAttribute('data-s')); if (sezione) occhio.observe(sezione); });
+    var barra = document.querySelector('.barra'), moto = null;
+    if (!barra || !barra.animate || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    barra.addEventListener('click', function () {
+      var prima = barra.offsetHeight;
+      requestAnimationFrame(function () {
+        if (moto) moto.cancel();
+        var dopo = barra.offsetHeight; if (dopo === prima) return;
+        moto = barra.animate([{ height: prima + 'px', overflow: 'hidden' }, { height: dopo + 'px', overflow: 'hidden' }], { duration: 320, easing: 'cubic-bezier(.2,.7,.2,1)' });
+      });
+    }, true);
   })();
 
   /* ------------------------------------------------------------ 3. la cima «a rivista» (Manlio 12/12)
@@ -891,12 +895,12 @@
   if (catalogo) (function () {
     var lavori = tutti('.st-lav [data-fare]');
     function mostra() {
-      var fare = new URLSearchParams(location.hash.slice(1)).get('fare') || '';
-      lavori.forEach(function (b) {
-        var acceso = b.getAttribute('data-fare') === fare; b.setAttribute('aria-pressed', String(acceso));
-        if (acceso) b.parentNode.scrollLeft = b.offsetLeft - b.parentNode.offsetLeft - 16;   // sul telefono la fila scorre: il lavoro scelto si deve vedere
+      var fare = new URLSearchParams(location.hash.slice(1)).get('fare') || '', scelti = null;
+      lavori.forEach(function (b) {   // un tasto può raccogliere più lavori: «Testi» si accende anche con gli indirizzi di prima (#fare=tradurre)
+        var suoi = b.getAttribute('data-lavori').split(' '), acceso = !!fare && (b.getAttribute('data-fare') === fare || suoi.indexOf(fare) > -1);
+        b.setAttribute('aria-pressed', String(acceso)); if (acceso) scelti = suoi;
       });
-      tieni(catalogo, function (c) { return !fare || c.getAttribute('data-l').split(' ').indexOf(fare) > -1; });
+      tieni(catalogo, function (c) { return !scelti || c.getAttribute('data-l').split(' ').some(function (l) { return scelti.indexOf(l) > -1; }); });
     }
     lavori.forEach(function (b) { b.addEventListener('click', function (e) {
       e.preventDefault();
@@ -938,7 +942,7 @@
       function buona(n) { return (!p || (n.getAttribute('data-p') || '').split(' ').indexOf(p) > -1) && (!ore || +n.getAttribute('data-h') >= da); }
       segnaGiorno();
       tastoAltri.setAttribute('aria-expanded', q.has('altri') ? String(q.get('altri') === '1') : APERTI);
-      document.getElementById('mo-altri').hidden = tastoAltri.getAttribute('aria-expanded') !== 'true';
+      var chiusi = tastoAltri.getAttribute('aria-expanded') !== 'true'; document.getElementById('mo-altri').hidden = chiusi; tastoAltri.querySelector('i').textContent = chiusi ? '+' : '−';
       if (!griglia) { document.getElementById('mo-mese').hidden = ore; document.getElementById('mo-ore').hidden = !ore; return; }
       var breve = modelli.querySelector('.mo-m'); if (breve) breve.hidden = filtro;   // il mese in poche righe
       tutti('#sotto [data-p]').forEach(function (a) { a.setAttribute('aria-pressed', String(a.getAttribute('data-p') === p)); });

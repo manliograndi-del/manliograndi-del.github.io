@@ -3,7 +3,7 @@
    Le parti, nell'ordine:
      1. la base: colori, caratteri, pagina
      2. i colori dei temi
-     3. il menù in alto (il «nastro nero») e le righe di pillole che apre
+     3. (il menù sta nella parte 27)
      4. i pezzi comuni a tutte le notizie: foglietto del giorno, settimana a pallini, fonti, tema, «gratis»
      5. le nuvolette grandi in cima
      6. le nuvolette dei temi
@@ -13,15 +13,14 @@
     10. la notizia aperta: i suoi articoli e i suoi sviluppi
     11. le pagine del giorno
     12. gli schermi stretti
-    13. aggiunte: la lente nel menù, la fonte originale, i capitoli di una vicenda
+    13. aggiunte: la fonte originale, i capitoli di una vicenda
     14. il riassunto AI
-    15. il modello scelto: i link alle pagine ufficiali e la fila dei prodotti
     16. la striscia Ultim'ora
     17. le classifiche dei modelli: la barra e la finestra
     18. la cima «a rivista» della prima pagina
     19. la versione «Quotidiano»  20. il menù sul telefono  21. la prima notizia intera  22. gli strumenti, «In pratica» e la prima pagina nuova
     23. i modelli: gli articoletti, il menù corto e la pagina di ognuno
-    24. i riassunti delle settimane e dei mesi, dentro Elenco
+    24. i riassunti delle settimane e dei mesi, dentro Elenco  27. il menù a cartelle, tutti i livelli
    La ricerca ha il suo file, cerca.css, che carica solo cerca.html.
 
    Attenzione all'ordine: a parità di «peso» vince la regola scritta dopo. Per questo la notizia aperta (10) sta
@@ -65,37 +64,6 @@ h1 em,h2 em,h3 em{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;
 .c-reg{--bg:var(--sky);--fg:var(--ink);--i3:var(--yellow)}
 .c-aff{--bg:var(--ink);--fg:var(--cream);--stk:var(--lime);--stkfg:var(--ink)}
 .card.c-aff{--i1:var(--lime);--i2:var(--cream);--i3:var(--pink)}
-
-/* ---------- 3. il menù in alto: sempre visibile, su una riga; sotto, le righe di pillole (modelli, temi, giorni) che si aprono */
-.barra{position:sticky;top:0;z-index:60;background:var(--ink);color:var(--cream);padding:0 max(16px,calc(50vw - 664px))}
-.nastro{display:flex;align-items:center;gap:14px;height:56px;max-width:1360px;margin:0 auto}
-.logo{flex:none;display:inline-flex;align-items:center;gap:9px;color:var(--cream);text-decoration:none;font-family:var(--serif);font-weight:900;font-variation-settings:"SOFT" 100;font-size:19px;letter-spacing:0;line-height:1.2;border-radius:99px;cursor:pointer}
-.logo i{width:13px;height:13px;border-radius:50%;background:var(--lime)}
-.nastro .scorri{display:flex;align-items:center;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none;padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
-.nastro .scorri::-webkit-scrollbar{display:none}
-.nastro .scorri a{flex:none;white-space:nowrap;text-decoration:none;color:var(--cream);font-family:var(--mono);font-size:12px;letter-spacing:.07em;text-transform:uppercase;padding:8px 9px;border-radius:99px}
-/* la voce accesa è verde (qui, on); la tendina aperta è chiara; Home torna spenta quando la prima pagina è passata sotto gli occhi (on) */
-.nastro .scorri a:hover{background:#2c2822}
-.nastro .scorri a.on{background:var(--lime);color:var(--ink)}
-.nastro .scorri a.qui{background:var(--lime);color:var(--ink)}
-.nastro .scorri .apri[aria-expanded="true"]{background:var(--cream);color:var(--ink)}
-.nastro .scorri a[data-s].on{background:none;color:var(--cream)}
-.nastro .apri i{font-style:normal;display:inline-block;font-size:15px;font-weight:700;margin-left:4px;width:.7em;text-align:center}
-.nastro a:focus-visible,.tendina .lg:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
-/* Tutte | Oggi */
-.og{flex:none;margin-left:auto;display:inline-flex;border:2px solid var(--cream);border-radius:99px;padding:3px;gap:3px;background:#2c2822}
-.og button,.og a{cursor:pointer;font:700 12.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--cream);background:none;border:0;border-radius:99px;padding:8px 14px}
-.og button:hover,.og a:hover{background:#3a352d}
-.og [aria-pressed="true"]{background:var(--lime);color:var(--ink)}
-.og [aria-pressed="true"]:hover{background:var(--lime)}
-.og button:focus-visible,.og a:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
-/* le righe di pillole: vanno da bordo a bordo, sul telefono scorrono di lato */
-.tendina{background:var(--cream);margin:0 calc(-1 * max(16px,calc(50vw - 664px)));padding:10px max(16px,calc(50vw - 664px))}
-.tendina .tin{max-width:1360px;margin:0 auto;width:100%;min-width:0}
-.tendina .pp{display:flex;flex-wrap:wrap;gap:10px 8px;min-width:0;max-width:100%}
-.lg{background:var(--bg);color:var(--fg);text-decoration:none;font-family:var(--mono);font-size:13px;letter-spacing:.07em;text-transform:uppercase;padding:9px 15px;border-radius:99px;cursor:pointer}
-.tendina .lg[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
-.tendina .lg[aria-pressed="true"]::after{content:" \00d7";font-weight:700}
 
 /* ---------- 4. i pezzi comuni a tutte le notizie */
 /* il foglietto di calendario col giorno d'uscita */
@@ -338,17 +306,6 @@ a.multi{cursor:pointer}
 }
 /* fino a 700: telefono */
 @media (max-width:700px){
-  /* il menù: più basso, senza la scritta del logo, le voci più strette */
-  .nastro{height:50px;gap:8px}
-  .nastro .logo .w{display:none}
-  .nastro .scorri{gap:0;flex:1;-webkit-mask-image:none;mask-image:none;padding-right:0}
-  .nastro .scorri a{font-size:11px;padding:7px 5px;letter-spacing:.02em}
-  .nastro .apri i{margin-left:1px;font-size:13px}
-  .og{padding:2px;gap:2px}
-  .og button,.og a{font-size:11px;padding:7px 9px}
-  .tendina .pp{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);padding-right:24px}
-  .tendina .pp::-webkit-scrollbar{display:none}
-  .tendina .lg{font-size:12px;padding:8px 12px;flex:none;white-space:nowrap}
   /* le nuvolette: una per riga, meno storte */
   .blk{padding-top:68px}
   .g12{gap:30px 0}
@@ -392,19 +349,6 @@ a.multi{cursor:pointer}
 }
 
 /* ---------- 13. aggiunte */
-/* la lente nel menù, a destra (01/12, Manlio): porta a cerca.html */
-.nastro .lente{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--cream);text-decoration:none}
-.nastro .lente svg{width:21px;height:21px}
-.nastro .lente:hover{background:#2c2822}
-.nastro .lente.on{background:var(--lime);color:var(--ink)}
-@media (max-width:700px){
-  .nastro{gap:6px}
-  .nastro .lente{width:30px;height:30px;margin:0 -4px 0 -2px}
-  .nastro .lente svg{width:19px;height:19px}
-  .og button,.og a{padding:7px 6px;letter-spacing:.02em}
-  .nastro .scorri a{padding:7px 4px}
-}
-
 /* la fonte originale: per prima, sottolineata, col bollino (Manlio, 1/12) */
 .arts li.orig .at{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .arts .bo{display:inline-block;margin-right:8px;padding:1px 8px;border-radius:99px;background:currentColor;font-weight:700}
@@ -450,28 +394,6 @@ a.multi{cursor:pointer}
 .rias .ro{font-size:13.5px;margin-top:.5rem;padding:6px 10px;border:1.5px solid currentColor;border-radius:14px;max-width:62ch}
 .rias .ro b{font:500 10.5px/1 "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
 .rias .ro a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-
-/* ---------- 15. il modello scelto: i link alle pagine ufficiali e la fila dei prodotti */
-/* nella pagina di un modello, sotto il menù: i prodotti e i link ufficiali (modelli/modelli.py, Manlio 11/12) */
-.sotto{color:var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;margin:10px 0 2px}
-
-.sotto .sp{background:var(--paper);color:var(--ink);border:2px solid var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;cursor:pointer;white-space:nowrap}
-.sotto .sp b{display:inline-block;min-width:1.5em;margin-left:4px;padding:0 6px;border-radius:99px;background:var(--ink);color:var(--cream);font-size:12px;text-align:center}
-.sotto .sp[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
-.sotto .sp[aria-pressed="true"] b{background:var(--lime);color:var(--ink)}
-.sotto .sp[aria-pressed="true"]::after{content:" \00d7";font-weight:700}
-.sotto .sp:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
-.sotto .pl{display:inline-flex;gap:14px;margin-left:10px;font-size:14px;white-space:nowrap}
-.sotto .pl a{color:var(--ink);font-weight:600;text-decoration:none}
-.sotto .pl a:hover{opacity:.6}
-.sotto .pl:first-child{margin-left:0}
-.sotto .pl:not(:last-child){margin-right:10px}
-@media(max-width:700px){
-  .sotto{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
-  .sotto::-webkit-scrollbar{display:none}
-  .sotto .sp,.sotto .pl{flex:none}
-}
-.sotto .sp.tutto[aria-pressed="true"]::after{content:none}
 
 /* ---------- 16. la striscia Ultim'ora */
 /* AIgregatore · la striscia Breaking News (Manlio 9/12): compare solo quando Claude giudica che una notizia grossa
@@ -634,7 +556,7 @@ body:not(.m-tem) .gn-via{display:none!important}
 :root .week{display:none}
 :root [style*="--r"]{--r:0deg!important}
 :root .card{--y:0px!important;margin-top:0!important}
-:root .card,:root .theme,:root .mcard,:root .vstat,:root .bub,:root .all,:root .lg,:root .leaf,:root .card .n,:root .card .ill,:root .mp,:root .mg,:root .more,:root .fnums span,:root .fgo{transform:none!important}
+:root .card,:root .theme,:root .mcard,:root .vstat,:root .bub,:root .all,:root .leaf,:root .card .n,:root .card .ill,:root .mp,:root .mg,:root .more,:root .fnums span,:root .fgo{transform:none!important}
 :root .card:hover,:root .theme:hover,:root .mp:hover,:root .more:hover{transform:none!important}
 :root .card.ticket::before,:root .card.ticket::after,:root .theme.ticket::before,:root .theme.ticket::after,:root .card.tail::after,:root .theme.tail::after{display:none!important}
 :root .card,:root .card.blob,:root .card.blob2,:root .card.arch,:root .theme,:root .theme.blob,:root .theme.blob2,:root .theme.archw,:root .mg,:root .mg.dark,:root .mg.dark.grown,:root .mcard{border-radius:var(--rad)}
@@ -728,25 +650,11 @@ html:root .c-sic{--tc:#7E1D1D}
 html:root .c-ric{--tc:#284B9A}
 html:root .c-reg{--tc:#36495A}
 html:root .c-aff{--tc:#1E5C3A}
+html:root .c-svi{--tc:#6B2C91}   /* Sviluppo (Manlio 29/12): prima aveva il blu di Ricerca */
 html:root [class*="c-"]{--bg:color-mix(in srgb,var(--tc) 9%,#fff);--fg:var(--ink);--i1:var(--tc);--i2:#fff;--i3:color-mix(in srgb,var(--tc) 25%,#fff)}
 html:root body{background:var(--cream);font-family:var(--sans)}
 html:root h1,html:root h2,html:root h3{font-variation-settings:normal;letter-spacing:-.01em}
 html:root h1 em,html:root h2 em,html:root h3 em{font-variation-settings:normal;font-weight:inherit;font-style:normal}
-html:root .barra{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
-html:root .logo{color:var(--ink);font-family:var(--bodoni);font-size:24px;font-weight:800;letter-spacing:-.02em}
-html:root .logo i{background:var(--red);border-radius:0;width:10px;height:10px}
-html:root .nastro .scorri a{color:var(--ink);font-weight:600;font-size:12px;letter-spacing:.12em;border-radius:0;border-bottom:2px solid transparent}
-html:root .nastro .scorri a:hover{background:none;border-bottom-color:var(--ink)}
-html:root .nastro .scorri a.on,html:root .nastro .scorri a.qui{background:none;color:var(--red);border-bottom-color:var(--red)}
-html:root .nastro .scorri .apri[aria-expanded="true"]{background:none;border-bottom-color:var(--ink)}
-html:root .nastro .scorri a[data-s].on{color:var(--ink)}
-html:root .og{background:none;border:1px solid var(--ink);border-radius:0}
-html:root .og button,html:root .og a{color:var(--ink);font-family:var(--sans);border-radius:0}
-html:root .og button:hover,html:root .og a:hover{background:#eee}
-html:root .og [aria-pressed="true"],html:root .og [aria-pressed="true"]:hover{background:var(--ink);color:#fff}
-html:root .nastro svg{color:var(--ink)}
-html:root .tendina{background:var(--paper);border-bottom:1px solid var(--ink)}
-html:root .lg{background:none;color:var(--tc,var(--ink));border:1px solid currentColor;border-radius:0;font-family:var(--sans);font-weight:600;letter-spacing:.06em}
 html:root .clfb{background:var(--paper);border-bottom:1px solid var(--ink)}
 html:root .clfb .clf-et{background:var(--ink);color:#fff;border-right:0}
 html:root .clfb .clf-v b{background:none;color:var(--red);padding:0;border-radius:0}
@@ -802,28 +710,13 @@ html:root .tc+.tc .theme{border-left:0}
 }
 
 
-/* ---------------------------------------------------------- 20. barra e pillole sul telefono (Manlio 13/12, thread «Migliorare i menu del sito»)
-   niente quadratino del logo, «+» attaccato alla voce, voci distribuite su tutta la riga, pillole su più righe invece di scorrere di lato,
-   meno spazio vuoto fra il menù e le notizie. Il testo «24H» al posto di «24 ore» è in pagine.py (barra). */
+/* ---------------------------------------------------------- 20. sul telefono (Manlio 13/12, thread «Migliorare i menu del sito»)
+   meno spazio vuoto fra il menù e le notizie */
 @media (max-width:700px){
-  html:root .barra{top:-49px}   /* scorrendo resta in vista solo la riga delle voci */
-  html:root .nastro{gap:4px 10px;height:auto;flex-wrap:wrap;padding:5px 0 0}
-  html:root .nastro .logo{font-size:22px}
-  html:root .nastro .logo .w{display:inline}
-  html:root .nastro .scorri{order:9;flex:1 0 100%;justify-content:space-between;overflow:visible}
-  html:root .nastro .scorri a{letter-spacing:0;padding:7px 1px;font-size:14.5px}
-  html:root .nastro .apri{word-spacing:-.3em}
-  html:root .nastro .apri i{margin-left:0;width:auto}
-  html:root .og button,html:root .og a{padding:8px 9px;letter-spacing:0;font-size:12px}
-  html:root .tendina{padding-top:6px;padding-bottom:8px}
-  html:root .tendina .pp{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-right:0;gap:6px}
-  html:root .tendina .lg{font-size:11px;padding:6px 8px;letter-spacing:.02em}
   html:root #page{padding-top:4px}
   html:root #temi,html:root .blk.first{padding-top:6px}
   html:root #temi .theme{padding-top:10px!important}
 }
-/* 13/12 (Manlio): Home, Modelli, Temi, Elenco alla stessa altezza; il «+» più grande allungava le voci con sottomenù e abbassava la barretta */
-.nastro .apri i{line-height:1}
 /* Sviluppo (Manlio 16/12): la pagina delle novità tecniche, una lista per giorno */
 .svi h2{font-size:34px;margin-bottom:8px}
 .svi-i{max-width:62ch;margin:0 0 6px}
@@ -835,7 +728,6 @@ html:root .tc+.tc .theme{border-left:0}
 .svi-l a:hover{text-decoration:underline}
 .svi-l p{margin:3px 0 2px;max-width:70ch}
 .svi-l .src{font-size:13px;opacity:.75}
-.tendina .svi-p{border-style:dashed}
 @media (max-width:600px){.svi-l li{grid-template-columns:1fr}.svi h2{font-size:28px}}
 /* istituti di ricerca (16/12): «parte in causa», «da verificare» e il PDF originale accanto al titolo */
 .av,a.pdf.pdf{display:inline-block;width:auto;font:700 9px/1 var(--sans,sans-serif);letter-spacing:.1em;text-transform:uppercase;border:1px dashed currentColor;padding:3px 6px;margin:0 0 0 8px;vertical-align:middle;white-space:nowrap;color:#7a6a55;background:none}
@@ -877,10 +769,6 @@ html:root .gn article.aperto :is(.mam,.figli,.svil){order:6}
    si può, si può con dei limiti, non si può. */
 html:root{--ok:#0B7A4B;--poco:#8A5A00;--no:#A3161A}
 html:root .page{max-width:1272px;padding-top:0}
-html:root .barra{padding:0 max(16px,calc(50vw - 620px))}
-html:root .tendina{margin:0 calc(-1 * max(16px,calc(50vw - 620px)));padding-left:max(16px,calc(50vw - 620px));padding-right:max(16px,calc(50vw - 620px))}
-html:root .nastro .scorri a{text-transform:none}
-@media (min-width:701px){html:root .nastro .scorri a{font-size:16px;letter-spacing:0}}
 /* le notizie della prima pagina che non hanno ancora il riassunto: tre per riga, tutte uguali */
 #raccontate .mosaic{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
 #raccontate .card{grid-column:auto;padding:16px 0 20px}
@@ -903,13 +791,7 @@ html:root .nastro .scorri a{text-transform:none}
 .st-te>a{font-weight:700;color:var(--red);white-space:nowrap;text-decoration:none}
 .st-te>a:hover{text-decoration:underline}
 /* la promessa, la ricerca, che cosa vuoi fare */
-.st-lav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}   /* la fila dei lavori, sotto il nastro insieme alle case (26/12) */
-.st-lav>*{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 12px;border:1px solid #c6c9cf;border-radius:0;background:#fff;color:var(--ink);font:600 14.5px/1.2 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer}
-.st-lav>:hover{border-color:var(--ink)}
-.st-lav [aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.st-lav [aria-pressed="true"]::after{content:"\00d7";font-weight:700;margin-left:2px}
-.st-lav svg,.st-nome svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
-.st-lav svg{width:19px;height:19px;stroke-width:2}
+.st-nome svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 /* le schede piccole */
 .st-g4,.st-g3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}
 .st-g3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -1031,8 +913,6 @@ body.m-tem .gn-tutte{display:none}
   #raccontate .mosaic{grid-template-columns:minmax(0,1fr)}
   .st-te{display:block}
   .st-te>a{display:inline-block;padding:8px 0 0}
-  .st-lav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:6px -16px 0 0;padding-right:16px}
-  .st-lav>*{flex:none;min-height:34px;padding:0 10px;font-size:13.5px}
   .st-g4{gap:26px 14px}
   html:root .gn-lead{gap:14px}
   html:root:root .gn article.aperto .sk{order:3;flex-direction:row;align-items:flex-end;margin:0 0 16px}
@@ -1053,9 +933,7 @@ body.m-tem .gn-tutte{display:none}
 /* ---------------------------------------------------------- 23. i modelli (Manlio 26/12): modelli.html con gli articoletti e la pagina di ogni modello
    Le scrive modelli/modelli.py; tutti i nomi cominciano per «mo-». --tc è il colore del modello (parte 19). */
 html:root .mo{padding-top:30px}
-#r-mod .pp+.pp{margin-top:8px}
-#r-mod [hidden],.mo [hidden]{display:none!important}
-.mo-altri[aria-expanded="true"],.tendina .lg[aria-current]{background:var(--tc,var(--ink));color:#fff}
+.mo [hidden]{display:none!important}
 .nw{white-space:nowrap}
 /* l'immagine riempie un riquadro 16:9; un disegno nostro (8:5) resta intero, e attorno continua il suo colore */
 .mo-f{position:relative;aspect-ratio:16/9;overflow:hidden;margin:0 0 14px}
@@ -1112,7 +990,7 @@ html:root .mo{padding-top:30px}
 .mo-g .su h3{font-size:22px;line-height:1.2;font-weight:800;margin-bottom:10px}
 .mo-g small{display:block;margin-top:2px;color:var(--ink2);font-weight:400;font-size:14px;line-height:1.36}
 .mo-g .mo-d{max-width:46em}
-:is(.mo,#r-mod) button:focus-visible{outline:3px solid var(--tc,var(--ink));outline-offset:3px}
+.mo button:focus-visible{outline:3px solid var(--tc,var(--ink));outline-offset:3px}
 @media (min-width:901px){.mo-a{columns:2;column-gap:36px}}
 @media (max-width:900px){
   .mo-gn .mo-n:not(.su,:first-child){grid-column:span 3}
@@ -1127,18 +1005,13 @@ html:root .mo{padding-top:30px}
   .mo-gn h2{font-size:23px}
   .mo-gn .mo-n:is(.su,:first-child:not(:nth-last-child(2))) h2{font-size:27px}
   .mo-g{grid-template-columns:48px minmax(0,1fr);gap:0 14px}
-  #r-mod .pp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-  html:root #r-mod .lg{padding:9px 2px;text-align:center}
 }
 
 /* ---------- 24. i riassunti delle settimane e dei mesi, dentro Elenco (Manlio 26/12): periodi/periodi.py */
-.pe-r,.pe-t,.pe-1,.pe-l,.pe-m,.pe-p{font-family:var(--sans)}
+.pe-r,.pe-1,.pe-l,.pe-m,.pe-p{font-family:var(--sans)}
 html:root .pe-r{display:flex;gap:6px 18px;align-items:baseline;flex-wrap:wrap;border-top:2px solid var(--ink);border-bottom:1px solid #cfcfcf;padding:15px 0;margin:34px 0 10px;text-decoration:none;font-size:18px;color:var(--ink)}
 .pe-r b{color:var(--red)}.pe-r span{flex:1 1 300px}.pe-r i{font-style:normal;color:var(--red)}
 .pe-r:hover span{text-decoration:underline}
-.pe-t{display:flex;width:fit-content;border:1px solid var(--ink);padding:3px;margin:28px 0 34px}
-html:root .pe-t a{padding:11px 20px;text-decoration:none;font-weight:700;font-size:16px;color:var(--ink)}
-html:root .pe-t a[aria-current]{background:var(--ink);color:#fff}
 .pe-q{color:var(--red);font-weight:700;font-size:15px;margin:0;display:block}
 html:root .pe-1{display:block;text-decoration:none;color:var(--ink);border-top:2px solid var(--ink);padding:20px 0 30px;max-width:900px}
 html:root .pe-1 h2{font:800 clamp(29px,4.2vw,46px)/1.08 var(--sans);letter-spacing:-.025em;margin:8px 0 12px}
@@ -1162,7 +1035,7 @@ html:root .pe-p h3{font:800 21px/1.25 var(--sans);letter-spacing:-.01em;margin:2
 .pe-f{display:block;font-size:15px;margin-top:3px}html:root .pe-f a{color:var(--red);text-underline-offset:3px}
 .pe-n{display:flex;justify-content:space-between;gap:20px;border-top:2px solid var(--ink);margin-top:44px;padding-top:16px;font-weight:700}
 html:root .pe-n a{color:var(--ink);text-decoration:none;padding:8px 0}
-@media(max-width:760px){.pe-m{grid-template-columns:minmax(0,1fr)}html:root .pe-l a{grid-template-columns:minmax(0,1fr)}.pe-t{width:auto}html:root .pe-t a{flex:1;text-align:center;padding:12px 6px}.pe-r{margin:26px 0}}
+@media(max-width:760px){.pe-m{grid-template-columns:minmax(0,1fr)}html:root .pe-l a{grid-template-columns:minmax(0,1fr)}.pe-r{margin:26px 0}}
 .pe-p .pe-ai{margin-top:34px;font-size:14px;color:var(--ink2)}
 body.m-tem .pe-r{display:none!important}
 
@@ -1199,11 +1072,6 @@ html:root:root .gn article.aperto .impara{grid-column:1 / -1}
 @media (max-width:700px){.imp{padding:20px 16px 8px}.imp .uno,.im-3,.im-2{grid-template-columns:minmax(0,1fr)}.imp .uno{gap:12px;padding-bottom:16px}.imp .uno b,.imp .im-3 b{font-size:19px}.im-g{gap:10px}}
 
 /* ---------- 26. i rettangoli di «Temi» e di modelli.html (Manlio 26/12): uno per tema o per casa, la prima notizia grande e tre sotto (pagine.py, rettangolo) */
-.nastro .apri span{white-space:pre;word-spacing:normal}   /* «Da provare» sul telefono non diventa «Daprovare» */
-@media (min-width:1001px){html:root #r-tem .pp{gap:8px 6px}html:root #r-tem .lg{padding-left:12px;padding-right:12px;letter-spacing:.03em}}   /* otto tasti in una fila */
-#r-tem:not([hidden]):has(+#r-mod){border-bottom:0!important;padding-bottom:0}   /* i temi e, sotto, le case: un gruppo solo */
-#r-mod .st-lav:first-child{margin-top:0}
-@media (max-height:820px){.barra:has(#sotto) #r-tem{display:none}}   /* schermo basso, pagina di una casa con i suoi prodotti: il menù non deve mangiarsi la pagina */
 .rt{display:grid;gap:44px 28px}
 .rt[hidden]{display:none}
 .rt-4{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -1235,5 +1103,107 @@ html:root .rt .arts .at{font-size:14.5px}
 @media (max-width:1000px){.rt-4,.rt-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:700px){
   .rt-4,.rt-3{grid-template-columns:minmax(0,1fr);gap:34px}
-  .barra:has(#r-mod .mo-altri) #r-tem{display:none}   /* nelle pagine dei modelli bastano le case: ai temi si torna con «Temi −» */
+}
+
+/* ---------- 27. il menù a cartelle (Manlio 29/12): una sola grafica per tutti i livelli
+   Ogni voce è una linguetta; quella accesa ha il colore della riga che apre. .nastro è la barra, .fila una riga sotto: f2 i temi o i lavori, f3 le case,
+   f4 gli altri modelli e i prodotti. Il colore vuol dire solo il tema: --x è quello del tema acceso, --a la sua tinta chiara. Sopra i temi è tutto grigio.
+   Usa, Blog e Release portano fuori dal sito: testo grigio con la freccia, mai linguette. */
+.barra{--x:var(--ink);--a:color-mix(in srgb,var(--x) 16%,#fff);--g:#DDE0E4;--lato:max(16px,calc(50vw - 620px));position:sticky;top:0;z-index:60;background:#fff;color:var(--ink);font-family:var(--sans)}
+.barra:has(#r-tem .c-mod:is([aria-pressed="true"],[aria-current])){--x:#B3261E}
+.barra:has(#r-tem .c-app[aria-pressed="true"]){--x:#9A5B00}
+.barra:has(#r-tem .c-age[aria-pressed="true"]){--x:#6B2C91}
+.barra:has(#r-tem .c-rob[aria-pressed="true"]){--x:#0F6E5A}
+.barra:has(#r-tem .c-gui[aria-pressed="true"]){--x:#A2470F}
+.barra:has(#r-tem .c-sic[aria-pressed="true"]){--x:#7E1D1D}
+.barra:has(#r-tem .c-ric[aria-pressed="true"]){--x:#284B9A}
+.barra:has(#r-tem .c-reg[aria-pressed="true"]){--x:#36495A}
+.barra:has(#r-tem .c-aff[aria-pressed="true"]){--x:#1E5C3A}
+.barra:has(#r-tem .c-svi[aria-current]){--x:#6B2C91}
+.nastro{display:flex;align-items:stretch;gap:14px;padding:12px var(--lato) 0;border-bottom:3px solid var(--g)}
+.logo{flex:none;align-self:center;display:inline-flex;align-items:center;gap:9px;padding-bottom:10px;color:var(--ink);text-decoration:none;font:800 24px/1.2 var(--bodoni);letter-spacing:-.02em}
+.logo i{width:10px;height:10px;background:var(--red)}
+.scorri{display:flex;align-items:flex-end;gap:4px}
+.og,.lente{align-self:center;margin-bottom:10px}
+/* le linguette */
+.barra :where(.scorri a,.lg){flex:none;display:inline-flex;align-items:center;gap:5px;border:0;border-radius:0;color:inherit;font-family:var(--sans);font-weight:600;line-height:1.25;letter-spacing:0;text-transform:none;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .25s}
+.barra :where(.scorri a,.lg) i{font-style:normal;font-weight:700;line-height:1}
+.barra .scorri a{padding:12px 16px 14px;font-size:16.5px;font-weight:700}
+.barra .scorri a:hover{background:#F1F2F4}
+.barra .scorri :is(.qui,.on){background:var(--g);margin-bottom:-3px;padding-bottom:17px}
+/* nella pagina di un giorno è acceso Elenco, finché non si apre Temi */
+.barra .scorri:has(.qui) .on{background:none;margin-bottom:0;padding-bottom:14px}
+.fila{display:flex;flex-wrap:wrap;gap:4px;padding:9px var(--lato) 0;transition:background-color .25s}
+.fila[hidden],.fila [hidden]{display:none}
+.f2{align-items:flex-end;gap:3px;background:var(--g);border-bottom:7px solid var(--x);transition:border-color .25s}
+.f2 .lg{padding:9px 13px 11px;background:var(--tc);color:#fff;font-size:15.5px}
+.f2 .lg:is([aria-pressed="true"],[aria-current]){padding-top:15px;font-weight:700}
+.f2.st-lav .lg{background:#fff;color:var(--ink)}
+.f2.st-lav .lg[aria-pressed="true"]{background:var(--ink);color:#fff}
+.f3{padding-top:3px;background:var(--x);color:#fff}
+.f3 .lg{padding:8px 14px 10px;background:#ffffff26;font-size:15px}
+.f4{background:var(--a)}
+.f4 .lg{padding:7px 13px 9px;background:#ffffff90;font-size:14px}
+.f4 .lg b{font-size:12.5px;font-weight:600;opacity:.65}
+:is(.f3,.f4) .lg:is([aria-pressed="true"],[aria-current],[aria-expanded="true"]){background:#fff;color:var(--ink);font-weight:700}
+.f3 .lg:is([aria-expanded="true"],[aria-current]:has(i)){background:var(--a)}
+.lg:hover{text-decoration:underline;text-underline-offset:4px}
+.barra:has(#mo-altri:not([hidden]) [aria-current]) #sotto:not(.solo){padding-top:7px;background:color-mix(in srgb,var(--x) 7%,#fff)}   /* il quinto livello: i prodotti di una casa che sta in «Altri» */
+.barra:has(#r-mod [aria-current]):has(#mo-altri:not([hidden])) #sotto{display:none}   /* con «Altri» aperto la riga sotto è la sua */
+.barra:has(#r-mod [aria-current]):has(#mo-altri:not([hidden])) #r-mod [aria-current]{background:#fff}
+/* i link fuori dal sito */
+.pl{display:inline-flex;align-items:center;gap:14px;padding:0 0 4px 10px;font-size:14px}
+.barra .pl a{color:var(--ink2);text-decoration:none;white-space:nowrap}
+.barra .pl a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.f4.solo{min-height:42px;background:#fff;border-bottom:1px solid var(--line)}
+.f4.solo .pl{padding-left:0}
+/* chi sceglie fra poche viste delle stesse notizie: Tutte | 24H, Giorni | Settimane | Mesi */
+.og,.pe-t{display:flex;width:fit-content;padding:3px;background:#DDE0E4;font-family:var(--sans)}
+.og{margin-left:auto}
+.pe-t{margin:28px 0 34px}
+:is(.og,.pe-t) :is(a,button){padding:8px 14px;border:0;background:none;color:var(--ink);font:600 15px/1.25 var(--sans);text-decoration:none;cursor:pointer}
+:is(.og,.pe-t) :is(a,button):hover{background:#ECEEF0}
+:is(.og,.pe-t) :is([aria-pressed="true"],[aria-current]){background:#fff;font-weight:700}
+.lente{flex:none;display:grid;place-items:center;width:40px;height:40px;color:var(--ink)}
+.lente svg{width:21px;height:21px}
+.lente:hover{background:#F1F2F4}
+.lente.on{background:var(--g)}
+:is(.barra,.pe-t) :is(a,button):focus-visible{outline:3px solid var(--ink);outline-offset:-3px;box-shadow:inset 0 0 0 5px #fff}
+@media (max-width:860px){
+  .barra{top:-49px}   /* scorrendo resta in vista solo la riga delle voci */
+  .nastro{flex-wrap:wrap;gap:4px 10px;padding-top:5px}
+  .logo{font-size:22px;padding:0}
+  .og,.lente{margin-bottom:0}
+  .og :is(a,button){padding:7px 10px;font-size:13.5px}
+  .lente{height:36px;width:36px;margin-right:-6px}
+  .scorri{order:9;flex:1 0 100%;justify-content:space-between;gap:0}
+  .barra .scorri a{padding:10px 8px 11px;font-size:14.5px;gap:3px}
+  .barra .scorri :is(.qui,.on){padding-bottom:14px}
+  .barra .scorri:has(.qui) .on{padding-bottom:11px}
+  .fila{padding-top:7px}
+  .f2 .lg{padding-inline:10px;font-size:14.5px}
+  .f2.st-lav .lg{padding-inline:7px}
+  .f4{padding-bottom:7px}
+  .pe-t{width:auto}
+  .pe-t a{flex:1;text-align:center;padding:10px 6px}
+  .barra:has(.mo-altri) #r-tem{display:none}   /* nelle pagine dei modelli bastano le case: ai temi si torna con «Temi −», che prende il colore */
+  .barra:has(.mo-altri) .nastro{border-color:var(--x)}
+  .barra:has(.mo-altri) .scorri .qui{background:var(--x);color:#fff}
+  .barra:has(.mo-altri) .f3{padding-block:7px}
+}
+@media (max-width:374px){.barra .scorri a{padding-inline:5px;font-size:14px}}
+@media (min-width:861px) and (max-height:820px){   /* schermo basso, pagina di una casa: il menù non deve mangiarsi la pagina */
+  .barra:has(#sotto) #r-tem{display:none}
+  .barra:has(#sotto) .nastro{border-color:var(--x)}
+  .barra:has(#sotto) .scorri .qui{background:var(--x);color:#fff}
+  .barra:has(#sotto) .f3{padding-top:9px}
+}
+/* il movimento «Cassetto»: la riga nuova scorre fuori. Dentro la pagina lo fa app.js (parte 2); da una pagina all'altra il browser, dove sa farlo */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  .barra{view-transition-name:menu}
+  ::view-transition-group(menu){animation-duration:.32s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+  ::view-transition-old(menu),::view-transition-old(root){display:none}
+  ::view-transition-new(root){animation:none}
+  ::view-transition-new(menu){animation:none;height:100%;object-fit:none;object-position:0 0;overflow:clip}
 }
