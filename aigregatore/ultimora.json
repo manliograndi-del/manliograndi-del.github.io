@@ -1,37 +1,4 @@
 {
-"ora": "2026-12-29 10:23",
-"notizie": [
-{
-"t": "L'app di Claude per computer raccoglieva dati sul PC: Anthropic la ferma, «era un test»",
-"u": "https://x.com/addyosmani/status/2137276318526148657",
-"sito": true,
-"grossa": false,
-"primo": "2026-12-29 08:35",
-"n2": 3,
-"n6": 3,
-"ar": [
-[
-"Axios",
-"Claude users are canceling in fury over Anthropic's hidden tracking tool",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
-true,
-"2026-12-29 10:10"
-],
-[
-"DDay.it",
-"Anthropic ha spiato anche nei telefoni che usavano Claude",
-"https://www.dday.it/redazione/60044/anthropic-ha-spiato-anche-nei-telefoni-che-usavano-claude",
-true,
-"2026-12-29 08:37"
-],
-[
-"HDblog",
-"Claude raccoglieva dati anche su Android e iOS, lo conferma Anthropic",
-"https://www.hdblog.it/android/articoli/n681501/claude-android-ios-raccolta-dati-privacy-anthropic/",
-true,
-"2026-12-29 08:35"
-]
-]
-}
-]
+"ora": "2026-12-29 11:23",
+"notizie": []
 }
