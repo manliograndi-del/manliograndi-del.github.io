@@ -1,4 +1,51 @@
 {
-"ora": "2026-12-29 19:54",
-"notizie": []
+"ora": "2026-12-29 20:54",
+"notizie": [
+{
+"t": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
+"u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+"sito": true,
+"grossa": false,
+"primo": "2026-12-29 15:12",
+"n2": 1,
+"n6": 5,
+"ar": [
+[
+"Adnkronos",
+"Hacker attacca Google e ruba i codici dei modelli di intelligenza artificiale Gemini: è la prima volta per un gigante Ai",
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTJQWjRRNzI3ZjRTUkpOQktURjFyV1hGbm9fY21wNzJrSXQwbi15dVhBQU1YenFSLXFzWlc4QjhFWE1LZWhNOFljbTdpVHhRYUxFekdMLXFjd29HR3o2X2pZLUtNUlYyLW1kTHZDRGdpZGllcWFrY05JaW1qMlBRUzRJZDM5UEZ4eW5PbFVIQmtJby03UWc",
+false,
+"2026-12-29 19:09"
+],
+[
+"Il Messaggero",
+"Rubato il codice di due modelli di Gemini: è il primo caso noto per un gigante dell'intelligenza artificiale",
+"https://news.google.com/rss/articles/CBMixAFBVV95cUxNOTRXN1RNWUxKQWFjOWQxaExXeGV1M0JFQVJSXzBkbjdPaWJFeXNacFFLamVfY25ReGJGbW9VR1M5YThSQjViVndkeWlTeUowZEc4S01wVkFyNmthU2JHNEs1UUtWTm9ydnhnM0tLaWNaV3R3ZmwxQS1FUlFXTHI2Zl9oYUxaWFpzTWR1S0YwX1Y4cDJOUU4tcjVmbks2Q3oxM3l0SDVrTzJHX1NxS1VwNXVZaEtXendUWG5qS0hZazJYSkli0gHDAUFVX3lxTE11SnJ6d3NfMDJvWnJCR1BPSGYweEx0bnpsbDAxdllMNVEtaVQyUDFSZTFPSlczSnBZZEs5NThHX1lBLTBUS0FRbzdrenBNS1dxTURuMGJFQXFCcHpuZ2tESmJiMEE4VHg5UFQ4S3RWZnRtZGNsWjlOei1iWEROY0Z5TlM3TGxFc3dJb3hiVlNfZUNyNjNuTUpyRTVqc0lLdmVQUXh3Z1dQbXFERkYzRTFwRHdXUE1ZcThlUi1lVnFPSkg1MA",
+false,
+"2026-12-29 18:51"
+],
+[
+"HDblog",
+"Google, rubato il codice di due modelli Gemini 4: attacco a Natale",
+"https://www.hdblog.it/google/articoli/n681576/google-gemini-4-codice-rubato-attacco-hydrogen-carbon/",
+true,
+"2026-12-29 16:15"
+],
+[
+"Il Sole 24 Ore",
+"Gli hacker hanno rubato a Google il codice di due versioni di Gemini",
+"https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5YUTlmRFhDSUlKT0NXSEpJT3pESklCMV9zeENPa2JhR3AyeVU1cFFUQTB2enNsUmo1d0lKd0xieG41X0J6eEtOUEliX2tsQko1TEZ3bkRNZHdVWmJKa1ZBMFZCOVRGYTdYRnktVEN3WlFMUXJ0WERJYkhhU1B0X1B2VGRuYS0xVXY3RFVKVmxzMkttNmxNX0pVdVRnaGs",
+false,
+"2026-12-29 15:28"
+],
+[
+"DDay.it",
+"Hanno rubato il codice di Gemini 4 Hydrogen e Carbon. Google non dice se siano stati sottratti anche i pesi",
+"https://www.dday.it/redazione/60060/hanno-rubato-il-codice-di-gemini-4-hydrogen-e-carbon-google-non-dice-se-siano-stati-sottratti-anche-i-pesi",
+true,
+"2026-12-29 15:12"
+]
+]
+}
+]
 }
