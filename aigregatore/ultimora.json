@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-29 17:38",
+"ora": "2026-12-29 18:38",
 "notizie": [
 {
 "t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
@@ -7,9 +7,30 @@
 "sito": false,
 "grossa": true,
 "primo": "2026-12-29 15:57",
-"n2": 7,
-"n6": 7,
+"n2": 6,
+"n6": 10,
 "ar": [
+[
+"ABC News",
+"Leaders of top AI companies are set to testify before Congress in February as security fears grow - ABC News",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTTdZS1lUUllQbFk0aE52d21TbDlQNkoycG0ycThZRWFRZlA3Tnhzanp6Q1dmNktSRGY2STR4b1haTEQyckdBeTlyRWt0QmVmLUpiSk1rSDd3N2xwVWN2Wjl3c0lfTm93MUU3d2ttNG90d2l0aHk2bDFWTV9YbllRZl8xUUhjSU5MSkxicmVXYTduS2dGcDBSWTNvdjg1QVFuUmhkbzZURETSAa4BQVVfeXFMTW45NzhPMTBpVnpqRFJuQ3Zlalc5alc4eXZKSVZYbnFhanQ5d2ZnUUpFVEo3cmZ6RUhSQUxuamE3dzVlV2xudEszeDFlQjVXV3lwcWV3cktwNXkyd1I3X1RPTUU3djFxXzhPTzk0YWRrdFF5SjdTNFhLR00xOGRlN3hLa1NFY29XT0dwTlRwSzhNS21kWW9iZVE2OHkwbjBUVnBWZ0NNTkxfVUs0UzNn",
+false,
+"2026-12-29 18:14"
+],
+[
+"The Guardian",
+"Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+"https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+true,
+"2026-12-29 18:11"
+],
+[
+"Reuters",
+"Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+false,
+"2026-12-29 17:22"
+],
 [
 "Politico",
 "House Dems summon AI CEOs for hearing",
@@ -66,16 +87,37 @@ true,
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnlFTGdCN0gtaXhuR2YtYUtVUkk0WEtid3pCdmU4VUgxOWFSTzkyWkJ1VFJLSm1qVkZGN29wMGxhUjFTUGsySmkxdHRNaHcyNGIwMDhyYld2bHlhZkVXR0dhRmpscm9uYVNMc2ZaQkVsNmZPMnRxaHMxbGFRQjV2OUlPcWJDUDNhRzh1SmVJenFST1BsenRyVlNidEFpU1k?oc=5",
 "sito": false,
 "grossa": true,
-"primo": "2026-12-29 14:52",
-"n2": 6,
-"n6": 7,
+"primo": "2026-12-29 14:26",
+"n2": 5,
+"n6": 8,
 "ar": [
+[
+"Wall Street Journal",
+"Google Says Hackers Stole Code From Two Gemini Models",
+"https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?mod=rss_Technology",
+false,
+"2026-12-29 18:11"
+],
+[
+"New York Times",
+"Google Says Attacker Stole Code From Two Gemini A.I. Models",
+"https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+false,
+"2026-12-29 18:04"
+],
 [
 "The Decoder",
 "Hacker steals code from two of Google's Gemini AI models",
 "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
 false,
 "2026-12-29 17:35"
+],
+[
+"Reuters",
+"Google says hacker stole code of two Gemini AI models in data breach",
+"https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+false,
+"2026-12-29 17:09"
 ],
 [
 "Nikkei Asia",
@@ -92,25 +134,11 @@ false,
 "2026-12-29 16:15"
 ],
 [
-"The Guardian",
-"Google says hackers stole code linked to Gemini AI models over Christmas",
-"https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-true,
-"2026-12-29 16:12"
-],
-[
 "CNBC",
 "Google says attacker stole code of Gemini AI models in cyber breach",
 "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
 true,
 "2026-12-29 16:11"
-],
-[
-"Reuters",
-"Google says attacker stole code of two Gemini AI models in data breach",
-"https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-false,
-"2026-12-29 15:58"
 ],
 [
 "Bloomberg",
@@ -124,7 +152,7 @@ false,
 "Google says attacker stole code of two Gemini AI models",
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnlFTGdCN0gtaXhuR2YtYUtVUkk0WEtid3pCdmU4VUgxOWFSTzkyWkJ1VFJLSm1qVkZGN29wMGxhUjFTUGsySmkxdHRNaHcyNGIwMDhyYld2bHlhZkVXR0dhRmpscm9uYVNMc2ZaQkVsNmZPMnRxaHMxbGFRQjV2OUlPcWJDUDNhRzh1SmVJenFST1BsenRyVlNidEFpU1k?oc=5",
 true,
-"2026-12-29 14:52"
+"2026-12-29 14:26"
 ]
 ]
 }
