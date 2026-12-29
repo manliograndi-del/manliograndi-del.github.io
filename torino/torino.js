@@ -46,6 +46,9 @@
      T.giorno(d, 'lungo') 'sabato 26 dicembre' | 'corto' 'sab 26 dic' | 'sett' 'sabato' | 'num' '26' | 'mese' 'dicembre' | 'mesec' 'dic'
      T.rel(d)      -> 'Oggi' | 'Domani' | 'sabato 2 gennaio'
      T.piu(d, n)   -> la data n giorni dopo
+     T.arrivo(v)   -> true se è una mostra non ancora aperta (campo dal = giorno di apertura)
+     T.chiude(v)   -> 'Ultimo giorno' | 'Domani ultimo giorno' | 'Ultimi giorni' se a una mostra restano al massimo 7 giorni, contati fino all'ultimo in cui apre; altrimenti ''
+     T.CHIUDE e T.ARRIVO sono due finti sottogeneri di Mostre (f.s): si ricavano dalle date, non stanno nei dati (Manlio, 29/12/2026)
      T.quando(v)   -> una riga sulle date di una voce: 'sab 26 dic, 21:00 e altre 3 date' | 'fino al 4 aprile' | 'in 12 cinema'
 */
 const T = (() => {
@@ -84,8 +87,18 @@ const T = (() => {
   const piano = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   T.piano = piano;
 
+  /* ---------- mostre che chiudono e mostre in arrivo ---------- */
+  T.CHIUDE = 'Stanno per chiudere'; T.ARRIVO = 'In arrivo';
+  T.arrivo = v => v.k === 'm' && !!v.dal && v.dal > T.oggi;
+  T.chiude = v => {
+    if (v.k !== 'm' || !v.fino || T.arrivo(v) || v.fino > T.piu(T.oggi, 20)) return '';
+    let u = v.fino; while (u >= T.oggi && (v.ch || []).includes(u)) u = T.piu(u, -1);   // l'ultimo giorno in cui si entra davvero
+    return u < T.oggi || u > T.piu(T.oggi, 6) ? '' : u === T.oggi ? 'Ultimo giorno' : u === T.piu(T.oggi, 1) ? 'Domani ultimo giorno' : 'Ultimi giorni';
+  };
+  const delSotto = (v, s) => s === T.CHIUDE ? !!T.chiude(v) : s === T.ARRIVO ? T.arrivo(v) : v.s === s;
+
   /* ---------- filtri ---------- */
-  const apertaIl = (v, d) => (!v.fino || v.fino >= d) && !(v.ch || []).includes(d);
+  const apertaIl = (v, d) => (!v.dal || v.dal <= d) && (!v.fino || v.fino >= d) && !(v.ch || []).includes(d);
   function passa(v, f, parole) {
     if (f.torino && v.k !== 'f' && v.c !== 'Torino') return false;
     return parole.every(w => v._x.includes(w));
@@ -103,18 +116,21 @@ const T = (() => {
     const gg = giorniDi(f.quando), p = piano(f.q).split(/\s+/).filter(Boolean), r = [];
     for (const v of T.voci) {
       if (f.g != null ? v.g !== f.g : v.g === T.BAMBINI) continue;
-      if (f.s && v.s !== f.s) continue;
+      if (f.s && !delSotto(v, f.s)) continue;
       if (!passa(v, f, p)) continue;
       for (const u of uscite(v, gg)) r.push(u);
     }
-    return r.sort(ordine);
+    r.sort(ordine);
+    if (f.s === T.CHIUDE) r.sort((a, b) => a.v.fino.localeCompare(b.v.fino) || (b.v.s === 'Grandi musei') - (a.v.s === 'Grandi musei'));
+    if (f.s === T.ARRIVO) r.sort((a, b) => a.v.dal.localeCompare(b.v.dal));
+    return r;
   };
   T.perGiorno = l => { const m = new Map(); for (const u of l) if (u.d) { if (!m.has(u.d)) m.set(u.d, []); m.get(u.d).push(u) } return [...m].sort((a, b) => a[0] < b[0] ? -1 : 1) };
   T.conta = (f = {}) => {
     const gg = giorniDi(f.quando), p = piano(f.q).split(/\s+/).filter(Boolean), r = { tot: 0, g: T.generi.map(() => 0), s: {} };
     for (const v of T.voci) {
       if (!passa(v, f, p) || !uscite(v, gg).length) continue;
-      if (v.g !== T.BAMBINI) r.tot++; r.g[v.g]++; const k = v.g + '|' + v.s; r.s[k] = (r.s[k] || 0) + 1;
+      if (v.g !== T.BAMBINI) r.tot++; r.g[v.g]++; for (const s of [v.s, v.g === 4 && T.chiude(v) && T.CHIUDE, v.g === 4 && T.arrivo(v) && T.ARRIVO]) if (s || s === v.s) { const k = v.g + '|' + s; r.s[k] = (r.s[k] || 0) + 1 }
     }
     return r;
   };
@@ -122,7 +138,8 @@ const T = (() => {
     const c = T.conta(f), r = [];
     for (const k in c.s) if (+k.split('|')[0] === g) r.push({ n: k.slice(k.indexOf('|') + 1), q: c.s[k] });
     const ultimo = n => /^(Genere da precisare|Altri concerti|Altre rassegne e serate)$/.test(n);
-    return r.sort((a, b) => ultimo(a.n) - ultimo(b.n) || b.q - a.q);
+    const primo = n => n === T.CHIUDE ? 2 : n === T.ARRIVO ? 1 : 0;
+    return r.sort((a, b) => primo(b.n) - primo(a.n) || ultimo(a.n) - ultimo(b.n) || b.q - a.q);
   };
   T.giorni = (f = {}) => {
     const m = new Map();
@@ -141,6 +158,7 @@ const T = (() => {
   T.famosi = l => una(l.filter(u => u.v.fo)).sort((a, b) => b.v.fo - a.v.fo);
   T.top = l => una(l.filter(u => (u.v.pu || 0) >= 3)).sort((a, b) => b.v.pu - a.v.pu || (a.d || '') .localeCompare(b.d || ''));
   T.quando = v => {
+    if (T.arrivo(v)) { const g = d => T.giorno(d).replace(/^\S+ /, ''); return 'dal ' + g(v.dal) + (v.fino ? ' al ' + g(v.fino) : '') }
     if (v.k === 'm') return v.fino ? 'fino al ' + T.giorno(v.fino).replace(/^\S+ /, '') : 'mostra in corso';
     if (v.k === 'f') { const n = new Set(T.spett.filter(s => s[1] === v.fi).map(s => s[2])).size; return 'in ' + n + ' cinema' }
     const o = v.o[0], n = v.o.length - 1;
@@ -166,7 +184,7 @@ const T = (() => {
     T.voci = j.voci.filter(v => {
       if (v.im != null) v.im = (j.imm || [])[v.im] || undefined;
       if (v.k === 'e') { v.o = v.o.filter(q => q[0] >= T.oggi); if (!v.o.length) return false }
-      if (v.k === 'm' && (v.fino && v.fino < T.oggi || v.dal && v.dal > T.oggi)) return false;
+      if (v.k === 'm' && v.fino && v.fino < T.oggi) return false;
       if (v.k === 'f') { v._d = [...(gf.get(v.fi) || [])].sort(); if (!v._d.length) return false; v._x = piano(v.t + ' cinema film ' + [...new Set(T.spett.filter(s => s[1] === v.fi).map(s => T.sale[s[2]].nome))].join(' ')) }
       else v._x = piano([v.t, v.l, v.c, v.s, v.org, v.nm, T.generi[v.g].n, v.et, v.gr ? 'gratis' : ''].join(' '));
       return true;

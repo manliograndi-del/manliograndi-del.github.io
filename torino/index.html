@@ -549,8 +549,8 @@ html.aperta #scheda { transform: none; visibility: visible; transition: transfor
 <div id="fondo" data-chiudi></div>
 <aside id="scheda" role="dialog" aria-modal="true" aria-label="Scheda" inert></aside>
 
-<script>window.TV = '5e98918947';</script>
-<script src="torino.js?v=5e98918947"></script>
+<script>window.TV = '577564a27a';</script>
+<script src="torino.js?v=577564a27a"></script>
 <script>
 /* =====================================================================
    Disegno della pagina. I dati e i filtri vengono tutti da torino.js (T).
@@ -601,6 +601,7 @@ function quandoU(u) {
 /* L'ora (o «fino al», o «in N cinema») per la forma colorata */
 function ora(u, classe) {
   const v = u.v;
+  if (T.arrivo(v)) return `<span class="${classe} due"><small>dal</small>${breve(v.dal)}</span>`;
   if (v.k === 'm') return v.fino ? `<span class="${classe} due"><small>fino al</small>${breve(v.fino)}</span>` : `<span class="${classe} detto">in corso</span>`;
   if (v.k === 'f') { const n = u.sale || 1; return `<span class="${classe} due"><small>in</small>${n}<small>cinema</small></span>`; }
   if (/^\d\d:\d\d$/.test(u.h)) return `<span class="${classe}">${u.h}</span>`;
@@ -616,6 +617,7 @@ function etichette(u) {
   if (v.et && v.et.length < 25) e.push(`<i class="e">${E(v.et)}</i>`);
   if (v.gr) e.push('<i class="e tinto">Gratis</i>');
   if (u.es) e.push('<i class="e pieno">Esaurito</i>');
+  if (T.chiude(v)) e.push(`<i class="e pieno">${T.chiude(v)}</i>`);
   return e.join('');
 }
 
@@ -815,13 +817,13 @@ function traBambini() {
   return n ? `<p><button class="g-vai" data-g="${T.BAMBINI}">${num(n)} in Bambini</button></p>` : '';
 }
 function componi(usc) {
-  const ev = usc.filter(u => u.v.k === 'e'), film = usc.filter(u => u.v.k === 'f'), mo = usc.filter(u => u.v.k === 'm');
+  const ev = usc.filter(u => u.v.k === 'e'), film = usc.filter(u => u.v.k === 'f'), ma = S.quando === 'tutti' ? usc.filter(u => T.arrivo(u.v)).sort((a, b) => a.v.dal.localeCompare(b.v.dal)) : [], mo = usc.filter(u => u.v.k === 'm' && !ma.includes(u));   // ma = mostre in arrivo; se si sceglie un giorno contano come aperte quel giorno
   const giorni = T.perGiorno(ev).map(([d, l]) => ({ tipo: 'giorno', d, l }));
-  const bf = film.length ? { tipo: 'film', l: film } : null, bm = mo.length ? { tipo: 'mostre', l: mo } : null;
+  const bf = film.length ? { tipo: 'film', l: film } : null, bm = mo.length ? { tipo: 'mostre', l: mo } : null, ba = ma.length ? { tipo: 'mostre', l: ma, arrivo: true } : null;
   let bl;
   if (S.g === 3) bl = [bf, bm, ...giorni];
-  else if (S.g === 4) bl = [bm, bf, ...giorni];
-  else if (S.g != null || S.q) bl = [...giorni, bf, bm];
+  else if (S.g === 4) bl = [bm, ba, bf, ...giorni];
+  else if (S.g != null || S.q) bl = [...giorni, bf, bm, ba];
   else bl = [giorni[0], bf && { ...bf, fila: true }, bm && { ...bm, fila: true }, ...giorni.slice(1)];   // «Tutto»: film e mostre in due strisce dopo il primo giorno
   coda = bl.filter(Boolean); ib = 0; io = 0; dentro = null; sezioni = [];
 
@@ -858,7 +860,7 @@ function apriBlocco(b) {
     if (b.fila) destra = '<button class="g-vai" data-g="3">Tutti i film</button>';
     sec.classList.add('t3');
   } else {
-    n = b.l.length; a = b.l.length === 1 ? 'mostra' : 'mostre'; bb = 'in corso';
+    n = b.l.length; a = b.l.length === 1 ? 'mostra' : 'mostre'; bb = b.arrivo ? 'in arrivo' : S.s === T.CHIUDE ? 'in chiusura' : 'in corso';
     if (b.fila) destra = '<button class="g-vai" data-g="4">Tutte le mostre</button>';
     sec.classList.add('t4');
   }
@@ -941,6 +943,7 @@ function schedaHTML(v) {
   if (v.et && v.et.length < 25) et.push(`<i class="e">${E(v.et)}</i>`);
   if (v.gr) et.push('<i class="e">Gratis</i>');
   if ((v.pu || 0) >= 3) et.push('<i class="e">Da non perdere</i>');
+  if (T.chiude(v) || T.arrivo(v)) et.push(`<i class="e">${T.chiude(v) || T.ARRIVO}</i>`);
 
   for (const [c, t] of v.dt || []) riga(E(c), E(t));
   riga('Che cos’è', cose(v));
