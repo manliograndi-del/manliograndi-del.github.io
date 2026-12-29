@@ -1,15 +1,89 @@
 {
-"ora": "2026-12-29 16:38",
+"ora": "2026-12-29 17:38",
 "notizie": [
+{
+"t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjAxUTdadldUZ2x5dnhubU01VmxxLThiSU5XV012VklNa19ud280eEpwWUowWHdMWUowV1pCcFNjVHFtOXU4ZWdLRWxBdDR2RWtLcXcxNWJCOTVvM3ZpNWlWVU1KOXpMTEpoVW9xYUdSaEF6NFNnbURRS09wdTVsRlVVTQ?oc=5",
+"sito": false,
+"grossa": true,
+"primo": "2026-12-29 15:57",
+"n2": 7,
+"n6": 7,
+"ar": [
+[
+"Politico",
+"House Dems summon AI CEOs for hearing",
+"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGlSRDQ5X2Nxd2JiY2NrZkxpQzRWOVhiNEx3UThPR3hqR3VUV1FyVjZxSEZoZ1hhSEhJU0hJc1RaNmhRT3dOVU1jMzg4WjlSa0lTdFJ3UXI5dW9aWFJtNlFvWklFTjBXN1RNT2ZIQl9JMlIxVlZIclp1OTcxZ293cWRWaUpYb3FU",
+false,
+"2026-12-29 17:00"
+],
+[
+"NBC News",
+"Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ",
+false,
+"2026-12-29 16:50"
+],
+[
+"CBS News",
+"AI CEOs to testify before Congress in February",
+"https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmFCU25jeXZ4UmFOM1Nmb2tsZEVFcjlXT0pwaFdMcExEMWxnWkZLLTFnWm5CRk9mR1N6ZnpQbFQ3RUc4UjJkenZ4SVo5a0k1NXVJcEZpVWNYXzljSjd0NE5jaW1nd1VEOVI1Q2U5ZDlldkJUX2pBT3pFVXhKVmllVVJR",
+false,
+"2026-12-29 16:40"
+],
+[
+"New York Times",
+"Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+"https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+false,
+"2026-12-29 16:27"
+],
+[
+"CNBC",
+"House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
+true,
+"2026-12-29 16:12"
+],
+[
+"Bloomberg",
+"Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+"https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+false,
+"2026-12-29 16:03"
+],
+[
+"Axios",
+"Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+"https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjAxUTdadldUZ2x5dnhubU01VmxxLThiSU5XV012VklNa19ud280eEpwWUowWHdMWUowV1pCcFNjVHFtOXU4ZWdLRWxBdDR2RWtLcXcxNWJCOTVvM3ZpNWlWVU1KOXpMTEpoVW9xYUdSaEF6NFNnbURRS09wdTVsRlVVTQ?oc=5",
+true,
+"2026-12-29 15:57"
+]
+]
+},
 {
 "t": "Google says attacker stole code of two Gemini AI models",
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnlFTGdCN0gtaXhuR2YtYUtVUkk0WEtid3pCdmU4VUgxOWFSTzkyWkJ1VFJLSm1qVkZGN29wMGxhUjFTUGsySmkxdHRNaHcyNGIwMDhyYld2bHlhZkVXR0dhRmpscm9uYVNMc2ZaQkVsNmZPMnRxaHMxbGFRQjV2OUlPcWJDUDNhRzh1SmVJenFST1BsenRyVlNidEFpU1k?oc=5",
 "sito": false,
 "grossa": true,
 "primo": "2026-12-29 14:52",
-"n2": 5,
-"n6": 5,
+"n2": 6,
+"n6": 7,
 "ar": [
+[
+"The Decoder",
+"Hacker steals code from two of Google's Gemini AI models",
+"https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+false,
+"2026-12-29 17:35"
+],
+[
+"Nikkei Asia",
+"Google says hacker stole code of two Gemini AI models in data breach",
+"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc",
+false,
+"2026-12-29 16:55"
+],
 [
 "CBS News",
 "Hacker stole code from two of Google's Gemini AI models",
@@ -51,52 +125,6 @@ false,
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnlFTGdCN0gtaXhuR2YtYUtVUkk0WEtid3pCdmU4VUgxOWFSTzkyWkJ1VFJLSm1qVkZGN29wMGxhUjFTUGsySmkxdHRNaHcyNGIwMDhyYld2bHlhZkVXR0dhRmpscm9uYVNMc2ZaQkVsNmZPMnRxaHMxbGFRQjV2OUlPcWJDUDNhRzh1SmVJenFST1BsenRyVlNidEFpU1k?oc=5",
 true,
 "2026-12-29 14:52"
-]
-]
-},
-{
-"t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjAxUTdadldUZ2x5dnhubU01VmxxLThiSU5XV012VklNa19ud280eEpwWUowWHdMWUowV1pCcFNjVHFtOXU4ZWdLRWxBdDR2RWtLcXcxNWJCOTVvM3ZpNWlWVU1KOXpMTEpoVW9xYUdSaEF6NFNnbURRS09wdTVsRlVVTQ?oc=5",
-"sito": false,
-"grossa": true,
-"primo": "2026-12-29 15:57",
-"n2": 5,
-"n6": 5,
-"ar": [
-[
-"New York Times",
-"Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-"https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-false,
-"2026-12-29 16:27"
-],
-[
-"Reuters",
-"US House panel sets February hearing with leading AI executives",
-"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y",
-false,
-"2026-12-29 16:17"
-],
-[
-"CNBC",
-"House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
-true,
-"2026-12-29 16:12"
-],
-[
-"Bloomberg",
-"Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
-"https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-false,
-"2026-12-29 16:03"
-],
-[
-"Axios",
-"Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-"https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjAxUTdadldUZ2x5dnhubU01VmxxLThiSU5XV012VklNa19ud280eEpwWUowWHdMWUowV1pCcFNjVHFtOXU4ZWdLRWxBdDR2RWtLcXcxNWJCOTVvM3ZpNWlWVU1KOXpMTEpoVW9xYUdSaEF6NFNnbURRS09wdTVsRlVVTQ?oc=5",
-true,
-"2026-12-29 15:57"
 ]
 ]
 }
