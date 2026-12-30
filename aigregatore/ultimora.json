@@ -1,21 +1,28 @@
 {
-"ora": "2026-12-30 02:09",
+"ora": "2026-12-30 03:09",
 "notizie": [
 {
 "t": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
 "u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
 "sito": true,
 "grossa": false,
-"primo": "2026-12-29 21:01",
-"n2": 1,
-"n6": 6,
+"primo": "2026-12-29 21:16",
+"n2": 2,
+"n6": 5,
 "ar": [
 [
 "BBC News",
 "Google says cutting-edge AI code stolen in Christmas hack",
 "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
 true,
-"2026-12-30 02:07"
+"2026-12-30 03:05"
+],
+[
+"Bloomberg",
+"Google System Breached by Hacker Who Stole Gemini AI Model Code",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE",
+false,
+"2026-12-30 01:32"
 ],
 [
 "Reuters",
@@ -44,13 +51,6 @@ false,
 "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5YUTlmRFhDSUlKT0NXSEpJT3pESklCMV9zeENPa2JhR3AyeVU1cFFUQTB2enNsUmo1d0lKd0xieG41X0J6eEtOUEliX2tsQko1TEZ3bkRNZHdVWmJKa1ZBMFZCOVRGYTdYRnktVEN3WlFMUXJ0WERJYkhhU1B0X1B2VGRuYS0xVXY3RFVKVmxzMkttNmxNX0pVdVRnaGs",
 false,
 "2026-12-29 21:16"
-],
-[
-"AI4Business",
-"Furto del codice di Gemini, a rischio il valore dei modelli AI",
-"https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkZDQWMyS0RSbC1TN2xiRFpUN2d2R3JOYWJMUjU5aG5DNUtwbnN1YmZfX0x4MjlxTElmLVBEX0NrZjJTcV9CLWJ5RF9OamRvTTZWbFVTT2FDWU95R3g2cXpaUkJIcW5MX3BzUWZfcnROdUEyWjBMQndtay15dW94NmxaX0RmUVZpWE1iMnVRNkNUN1pwNE9ycEV4YnF6WkQ0eFRtb2JvY2Y3OEwwbThYWncwSS0",
-true,
-"2026-12-29 21:02"
 ]
 ]
 }
