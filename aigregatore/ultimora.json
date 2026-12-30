@@ -1,4 +1,58 @@
 {
-"ora": "2026-12-30 09:24",
-"notizie": []
+"ora": "2026-12-30 10:24",
+"notizie": [
+{
+"t": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
+"u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+"sito": true,
+"grossa": false,
+"primo": "2026-12-30 07:05",
+"n2": 3,
+"n6": 6,
+"ar": [
+[
+"Milano Finanza",
+"Google, hacker rubano il codice di Gemini: i rischi per l’intelligenza artificiale. Fbi apre un’indagine",
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU51RDMwdXVRSHVFRE9zclBBWFVRWktFQ2c5cjhDYlR2ekx3dkVlYVo5cDh4ZTExbkxxaDQ3YWJ0R3locVd3cUg3SjV2cTQxeXk5TlREWDJZTU9MZGF3ZENVV3JXazRWQ1p4NWFpRkFEYm5YM2IzQnk2dmljNGlEWHBYQlpDb1ZtblVneGw3LVZybDdjYzl0eUxYc3BiZFFzTmczQWVQbGlsdS01X0VwdWphQUEwMnd4a0luaGVHeC03U0F4dHZKLQ",
+false,
+"2026-12-30 10:09"
+],
+[
+"The Decoder",
+"Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+"https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+false,
+"2026-12-30 10:08"
+],
+[
+"The Neuron",
+"😺 Someone stole Gemini code for Christmas",
+"https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
+true,
+"2026-12-30 10:00"
+],
+[
+"ABC News",
+"Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - ABC News",
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc",
+false,
+"2026-12-30 08:14"
+],
+[
+"AP News",
+"Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+true,
+"2026-12-30 07:59"
+],
+[
+"HDblog",
+"Gemini potrebbe funzionare anche senza Internet: Google lavora alla chat offline",
+"https://www.hdblog.it/google/articoli/n681605/gemini-chat-offline-android-gemma-4-come-quando/",
+true,
+"2026-12-30 07:05"
+]
+]
+}
+]
 }
