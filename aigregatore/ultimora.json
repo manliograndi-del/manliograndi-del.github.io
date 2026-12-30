@@ -1,59 +1,6 @@
 {
-"ora": "2026-12-30 15:40",
+"ora": "2026-12-30 15:55",
 "notizie": [
-{
-"t": "Il capo dell'AI di Meta: «Gli umani sono stupidi», l'AI li supererà. Poi si scusa",
-"u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-"sito": true,
-"grossa": false,
-"primo": "2026-12-30 09:51",
-"n2": 2,
-"n6": 6,
-"ar": [
-[
-"Milano Finanza",
-"Il capo dell’AI di Microsoft chiede di vietare gli agenti di intelligenza artificiale autosufficienti in grado di gestire aziende",
-"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFFIQWdxYXp1WTBKNXpQbXN5eGNXT29QckFIODNnYmJZTmIxcUJ5RHhKanFqUUl1X2tJRV9LcHdoVDRXbkN0SGg1MGpYZGdCem5FWWdSOEVjaU0zX2VXY2h6dXpRZ09KenFzUXlTUEYxNTE3TWVlVnhJbTRpSUZBeU91eEdRVno0UjY4dy1LVmljR3hrUlVuNkZMLWJVRzFsejQ1MEw3QldUTlVDeXF5MFQtbGtFVjdBUVN1SmduX3ZDeTl6Rm9zbHJ4WHl3R3JjLW1QVFM2alE0RlpvelBESFh5Vm80Wkc4R0E",
-false,
-"2026-12-30 15:30"
-],
-[
-"ANSA",
-"'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
-"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
-true,
-"2026-12-30 14:38"
-],
-[
-"la Repubblica",
-"Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
-"https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-false,
-"2026-12-30 13:02"
-],
-[
-"La Stampa",
-"“Gli umani? Ritardati. L’intelligenza artificiale spolperà il mondo”, le frasi choc del 29enne a capo dell’AI di Meta",
-"https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0VvZDg4bDlETU9HbUV6NTA3SnRiRWNqNk1ibnFWTENfU3dPVXJGYUUtZ3pyaFViSEFVcTJCRHBYdHF4NV9TWTh5TXBYYzdnbUFIMmdmTDRhRldGLWNxQ0FxZWc0NzNNVzdqRjhqdERLbUVBQ2U5Nm03c1NwMG5Veklwek9iV2VLOVhWNUJfcTk0SDB5UjhPbmNxNzZ0Q1RJLWl3VUoyX1VsNHVjMS02TQ",
-false,
-"2026-12-30 12:45"
-],
-[
-"Corriere della Sera",
-"«L'intelligenza artificiale spolperà il mondo come un osso. Gli umani? Ritardati»: cosa ha detto il giovane genio a capo dell'AI di Meta",
-"https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMmtIR3dnakdDTDlYZGliU3ZQQ2daR2lTWm5CUFo3bUJQWUQxM0ozNXhqOG1sZ2U5aldLV1pfbDdzMEJJQ1RWd0NNc2xadkhwcS13WlZQbHhEMnN4bjNRWVVYdDlTSmw4OXdVbVJYcHJ2V0kzb1FtNG1rcXlIa0V0LW5fSTZZRV81VEJNc2swVktNZGYyUC1CMC1ScXZMNU5kZk1hMDR3VDBfckt5NXluQkF0Tm04Y1NkMG9fN0t1NHZJOTQyMnRjQnRaUTcxaFRhWTFIX3pVQWhsQzF6R0Z1dG05aG92OUIxMG5XdDNRY3FHVXZOVFVGd3pJTzJoV282M3pCZk00VWpuMHVIUGlDZTNoTFlWM1lNcFdvRTV2T2VFc1hZX19FMmUtV3NWNFNlTTNZb3otdjJiUHMtUDRZctIBxgJBVV95cUxQSUFSYXRaQ1A1ckhCT2NYUTdxOUJWdk5DNF8zMDVyY1h6Z3BIaUNTemthU1k2ZUw4eXk3MzRKU1ZHNnV2eXRVV2Q0NzZsVFZ4d3JHZkQtMUdzQ0Q4TjVFV2lXWERRMEowb1BHd0JYbjR2aGFIVDFZYVZvYnBKOGYxQUlGVGtweGJKOVN2WmFFb0VUbGN3d0VfSW5WV1ZFU2lGZFhVeFFvam0yd2lFaEZiTnE3bkoxYW1JamtSR0FiOURuTHRzeDcxd1VDQ1Q5WFRMTUEtX19vRlpZS0NMUDkyVFkxaXNaQ2MyT3BGWnNZbHd6bHdJakZ5aEIzVXF0U3FPbjVHWmdaeV9PaG40dGQ2eUIxSWRKaHNEa29JcEpMQzdicEM5eUczUzdFVTBpaVZLd0dBdXVhdFVjblFkNnFoMl96MUVaQQ?oc=5",
-false,
-"2026-12-30 12:17"
-],
-[
-"DDay.it",
-"Il capo dell’IA di Meta ha definito gli esseri umani “ritardati”. Ma dice di essere stato frainteso",
-"https://www.dday.it/redazione/60067/il-capo-dellia-di-meta-ha-definito-gli-esseri-umani-ritardati-ma-dice-di-essere-stato-frainteso",
-true,
-"2026-12-30 09:51"
-]
-]
-},
 {
 "t": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
 "u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
@@ -97,6 +44,52 @@ false,
 "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU51RDMwdXVRSHVFRE9zclBBWFVRWktFQ2c5cjhDYlR2ekx3dkVlYVo5cDh4ZTExbkxxaDQ3YWJ0R3locVd3cUg3SjV2cTQxeXk5TlREWDJZTU9MZGF3ZENVV3JXazRWQ1p4NWFpRkFEYm5YM2IzQnk2dmljNGlEWHBYQlpDb1ZtblVneGw3LVZybDdjYzl0eUxYc3BiZFFzTmczQWVQbGlsdS01X0VwdWphQUEwMnd4a0luaGVHeC03U0F4dHZKLQ",
 false,
 "2026-12-30 10:09"
+]
+]
+},
+{
+"t": "Il capo dell'AI di Meta: «Gli umani sono stupidi», l'AI li supererà. Poi si scusa",
+"u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+"sito": true,
+"grossa": false,
+"primo": "2026-12-30 12:17",
+"n2": 2,
+"n6": 5,
+"ar": [
+[
+"Milano Finanza",
+"Il capo dell’AI di Microsoft chiede di vietare gli agenti di intelligenza artificiale autosufficienti in grado di gestire aziende",
+"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFFIQWdxYXp1WTBKNXpQbXN5eGNXT29QckFIODNnYmJZTmIxcUJ5RHhKanFqUUl1X2tJRV9LcHdoVDRXbkN0SGg1MGpYZGdCem5FWWdSOEVjaU0zX2VXY2h6dXpRZ09KenFzUXlTUEYxNTE3TWVlVnhJbTRpSUZBeU91eEdRVno0UjY4dy1LVmljR3hrUlVuNkZMLWJVRzFsejQ1MEw3QldUTlVDeXF5MFQtbGtFVjdBUVN1SmduX3ZDeTl6Rm9zbHJ4WHl3R3JjLW1QVFM2alE0RlpvelBESFh5Vm80Wkc4R0E",
+false,
+"2026-12-30 15:30"
+],
+[
+"ANSA",
+"'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
+"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
+true,
+"2026-12-30 14:38"
+],
+[
+"la Repubblica",
+"Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
+"https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
+false,
+"2026-12-30 13:02"
+],
+[
+"La Stampa",
+"“Gli umani? Ritardati. L’intelligenza artificiale spolperà il mondo”, le frasi choc del 29enne a capo dell’AI di Meta",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0VvZDg4bDlETU9HbUV6NTA3SnRiRWNqNk1ibnFWTENfU3dPVXJGYUUtZ3pyaFViSEFVcTJCRHBYdHF4NV9TWTh5TXBYYzdnbUFIMmdmTDRhRldGLWNxQ0FxZWc0NzNNVzdqRjhqdERLbUVBQ2U5Nm03c1NwMG5Veklwek9iV2VLOVhWNUJfcTk0SDB5UjhPbmNxNzZ0Q1RJLWl3VUoyX1VsNHVjMS02TQ",
+false,
+"2026-12-30 12:45"
+],
+[
+"Corriere della Sera",
+"«L'intelligenza artificiale spolperà il mondo come un osso. Gli umani? Ritardati»: cosa ha detto il giovane genio a capo dell'AI di Meta",
+"https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMmtIR3dnakdDTDlYZGliU3ZQQ2daR2lTWm5CUFo3bUJQWUQxM0ozNXhqOG1sZ2U5aldLV1pfbDdzMEJJQ1RWd0NNc2xadkhwcS13WlZQbHhEMnN4bjNRWVVYdDlTSmw4OXdVbVJYcHJ2V0kzb1FtNG1rcXlIa0V0LW5fSTZZRV81VEJNc2swVktNZGYyUC1CMC1ScXZMNU5kZk1hMDR3VDBfckt5NXluQkF0Tm04Y1NkMG9fN0t1NHZJOTQyMnRjQnRaUTcxaFRhWTFIX3pVQWhsQzF6R0Z1dG05aG92OUIxMG5XdDNRY3FHVXZOVFVGd3pJTzJoV282M3pCZk00VWpuMHVIUGlDZTNoTFlWM1lNcFdvRTV2T2VFc1hZX19FMmUtV3NWNFNlTTNZb3otdjJiUHMtUDRZctIBxgJBVV95cUxQSUFSYXRaQ1A1ckhCT2NYUTdxOUJWdk5DNF8zMDVyY1h6Z3BIaUNTemthU1k2ZUw4eXk3MzRKU1ZHNnV2eXRVV2Q0NzZsVFZ4d3JHZkQtMUdzQ0Q4TjVFV2lXWERRMEowb1BHd0JYbjR2aGFIVDFZYVZvYnBKOGYxQUlGVGtweGJKOVN2WmFFb0VUbGN3d0VfSW5WV1ZFU2lGZFhVeFFvam0yd2lFaEZiTnE3bkoxYW1JamtSR0FiOURuTHRzeDcxd1VDQ1Q5WFRMTUEtX19vRlpZS0NMUDkyVFkxaXNaQ2MyT3BGWnNZbHd6bHdJakZ5aEIzVXF0U3FPbjVHWmdaeV9PaG40dGQ2eUIxSWRKaHNEa29JcEpMQzdicEM5eUczUzdFVTBpaVZLd0dBdXVhdFVjblFkNnFoMl96MUVaQQ?oc=5",
+false,
+"2026-12-30 12:17"
 ]
 ]
 }
