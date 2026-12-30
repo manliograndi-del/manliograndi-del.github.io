@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-30 14:40",
+"ora": "2026-12-30 15:40",
 "notizie": [
 {
 "t": "Il capo dell'AI di Meta: «Gli umani sono stupidi», l'AI li supererà. Poi si scusa",
@@ -7,9 +7,16 @@
 "sito": true,
 "grossa": false,
 "primo": "2026-12-30 09:51",
-"n2": 3,
-"n6": 5,
+"n2": 2,
+"n6": 6,
 "ar": [
+[
+"Milano Finanza",
+"Il capo dell’AI di Microsoft chiede di vietare gli agenti di intelligenza artificiale autosufficienti in grado di gestire aziende",
+"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFFIQWdxYXp1WTBKNXpQbXN5eGNXT29QckFIODNnYmJZTmIxcUJ5RHhKanFqUUl1X2tJRV9LcHdoVDRXbkN0SGg1MGpYZGdCem5FWWdSOEVjaU0zX2VXY2h6dXpRZ09KenFzUXlTUEYxNTE3TWVlVnhJbTRpSUZBeU91eEdRVno0UjY4dy1LVmljR3hrUlVuNkZMLWJVRzFsejQ1MEw3QldUTlVDeXF5MFQtbGtFVjdBUVN1SmduX3ZDeTl6Rm9zbHJ4WHl3R3JjLW1QVFM2alE0RlpvelBESFh5Vm80Wkc4R0E",
+false,
+"2026-12-30 15:30"
+],
 [
 "ANSA",
 "'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
