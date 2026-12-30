@@ -1,5 +1,5 @@
 {
-"ora": "2026-12-30 13:40",
+"ora": "2026-12-30 14:40",
 "notizie": [
 {
 "t": "Il capo dell'AI di Meta: «Gli umani sono stupidi», l'AI li supererà. Poi si scusa",
@@ -8,14 +8,28 @@
 "grossa": false,
 "primo": "2026-12-30 09:51",
 "n2": 3,
-"n6": 4,
+"n6": 5,
 "ar": [
+[
+"ANSA",
+"'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
+"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
+true,
+"2026-12-30 14:38"
+],
 [
 "la Repubblica",
 "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
 "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
 false,
 "2026-12-30 13:02"
+],
+[
+"La Stampa",
+"“Gli umani? Ritardati. L’intelligenza artificiale spolperà il mondo”, le frasi choc del 29enne a capo dell’AI di Meta",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0VvZDg4bDlETU9HbUV6NTA3SnRiRWNqNk1ibnFWTENfU3dPVXJGYUUtZ3pyaFViSEFVcTJCRHBYdHF4NV9TWTh5TXBYYzdnbUFIMmdmTDRhRldGLWNxQ0FxZWc0NzNNVzdqRjhqdERLbUVBQ2U5Nm03c1NwMG5Veklwek9iV2VLOVhWNUJfcTk0SDB5UjhPbmNxNzZ0Q1RJLWl3VUoyX1VsNHVjMS02TQ",
+false,
+"2026-12-30 12:45"
 ],
 [
 "Corriere della Sera",
@@ -25,18 +39,57 @@ false,
 "2026-12-30 12:17"
 ],
 [
-"ANSA",
-"'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
-"https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
-true,
-"2026-12-30 11:49"
-],
-[
 "DDay.it",
 "Il capo dell’IA di Meta ha definito gli esseri umani “ritardati”. Ma dice di essere stato frainteso",
 "https://www.dday.it/redazione/60067/il-capo-dellia-di-meta-ha-definito-gli-esseri-umani-ritardati-ma-dice-di-essere-stato-frainteso",
 true,
 "2026-12-30 09:51"
+]
+]
+},
+{
+"t": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
+"u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+"sito": true,
+"grossa": false,
+"primo": "2026-12-30 10:09",
+"n2": 2,
+"n6": 5,
+"ar": [
+[
+"The Verge",
+"Google’s Gemini AI code breach is being investigated by the FBI",
+"https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+false,
+"2026-12-30 14:28"
+],
+[
+"PBS",
+"Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc",
+false,
+"2026-12-30 14:00"
+],
+[
+"la Repubblica",
+"Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi",
+"https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
+false,
+"2026-12-30 11:13"
+],
+[
+"Corriere della Sera",
+"Google, rubato a Natale il codice di due modelli dell'intelligenza artificiale Gemini: indaga l'Fbi",
+"https://news.google.com/rss/articles/CBMimgJBVV95cUxQR2NXcHJhYzJ0MUhfWEVzOXBhMVNHalNQaWRjc1J0MTVVS2JLQXhNRzd6dUZ3aVhNVThvY0VyZXFvMm5mdlNFVFpWQmtwRF9HYlJJN1ZUWnRXak9feTRiczhwRWlEUU5XMEJUbzRUUG1sc0RCbmNoM3ltVXVlcXFWel9SUUwyU0p2eDNuTmxyT3p6YlVVSWJRTXMzQ3RuZl9ZdDZzX3JDMkpaR0I5MDEwV21CQlpaNENqWk15V19ISzdlYUVzN3lMLWVSaXJjTGZSN2JtaTU4Tlh2UlNSTXA5SjJJNHZ1WVctNWdVcVNYaUZWd3pWZC1kVXNGN2Nabl9LU1EyeTRSd1JKTGNMR2dESUxDUzNscGFMZmfSAZ8CQVVfeXFMTzFhMlJadTk4eEpqZUdVM3pwRjJkRkxESDNzX0RfY2VOVGN1MENwWWU0TWt0NVdmRnlqb1FSb0VSbkQ2Ym9WbkVrQVJKUlM0M0RlUFY1YWZrdVFYZGZXc0RmNk5lZDNQaWR2czA5Ym8zVF9La3l0c3ZkOFZBaFpLcWdfeGctWUdHOTlKUnIxOUI5Wk5KRXZUbG9mNEtNSFZuR19ST0N3dFFRd3NmX1I1RmZfWnFWeHZUTHdsODI5dzlmaExRZVBzdENfYlljTENlOC1xUldjZmFubTNDa3FoTHQ4V044R3JuWmhQVFNpaTNWSFRmekNiLVo0dkhtckhoalk0X2M1TXVDVy01S24xNGYxdmo3aTBNMzF0dlFFTE0?oc=5",
+false,
+"2026-12-30 10:41"
+],
+[
+"Milano Finanza",
+"Google, hacker rubano il codice di Gemini: i rischi per l’intelligenza artificiale. Fbi apre un’indagine",
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxObU51RDMwdXVRSHVFRE9zclBBWFVRWktFQ2c5cjhDYlR2ekx3dkVlYVo5cDh4ZTExbkxxaDQ3YWJ0R3locVd3cUg3SjV2cTQxeXk5TlREWDJZTU9MZGF3ZENVV3JXazRWQ1p4NWFpRkFEYm5YM2IzQnk2dmljNGlEWHBYQlpDb1ZtblVneGw3LVZybDdjYzl0eUxYc3BiZFFzTmczQWVQbGlsdS01X0VwdWphQUEwMnd4a0luaGVHeC03U0F4dHZKLQ",
+false,
+"2026-12-30 10:09"
 ]
 ]
 }
