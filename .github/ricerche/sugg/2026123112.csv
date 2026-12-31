@@ -39,16 +39,16 @@ US,anthropic,7,anthropic spyware,3
 US,anthropic,8,anthropic careers,512.433
 US,anthropic,9,anthropic news,512.433.131
 US,anthropic,10,anthropic stock price today,512.433.131
-US,gemini,1,gemini,512.433
+US,gemini,1,gemini,512.433.457
 US,gemini,2,gemini ai,512.433.131
 US,gemini,3,gemini google,512.433.131
-US,gemini,4,gemini notebook,512.433
-US,gemini,5,gemini horoscope,512.433.131
-US,gemini,6,gemini hacked,512.650.433.131
-US,gemini,7,gemini dates,512.433.131
-US,gemini,8,gemini zodiac sign,512.433.131
-US,gemini,9,gemini sign,512.433.131
-US,gemini,10,gemini app,512.433.131
+US,gemini,4,gemini portland,512.650.402
+US,gemini,5,gemini seattle,512.650.402
+US,gemini,6,gemini notebook,512.433
+US,gemini,7,gemini horoscope,512.433.131
+US,gemini,8,gemini hacked,512.650.433.131
+US,gemini,9,gemini dates,512.433.131
+US,gemini,10,gemini sign,512.433.131
 US,google ai,1,google ai,512.433.131
 US,google ai,2,google ai studio,512.433.131
 US,google ai,3,google ai mode,512.433.131
@@ -186,9 +186,9 @@ US,ai model,4,ai model comparison,512.433.131
 US,ai model,5,ai model weights,512.433.131
 US,ai model,6,ai model generator,512.433.131
 US,ai model,7,ai model news,512.433.131
-US,ai model,8,ai model leaderboard,512
-US,ai model,9,ai model maker,512
-US,ai model,10,ai model collapse,512
+US,ai model,8,ai model collapse,512.433.131
+US,ai model,9,ai model leaderboard,512
+US,ai model,10,ai model maker,512
 US,gpt,1,gpt,512.433.131
 US,gpt,2,gptzero,512.433
 US,gpt,3,gpt chat,512.433.131
@@ -206,9 +206,9 @@ IT,chatgpt,4,chatgpt italiano,512.433.131
 IT,chatgpt,5,chatgpt download,512.433.131
 IT,chatgpt,6,chatgpt app italiano,512.433.131
 IT,chatgpt,7,chatgpt online,512.433.131
-IT,chatgpt,8,chatgpt online italiano,512.433
-IT,chatgpt,9,chatgpt app,512.433
-IT,chatgpt,10,chatgpt italiano gratis,512.433.131
+IT,chatgpt,8,chatgpt italiano gratis,512.433.131
+IT,chatgpt,9,chatgpt online italiano,512.433
+IT,chatgpt,10,chatgpt app,512.433
 IT,openai,1,openai,512.433
 IT,openai,2,openai chatgpt,512.433
 IT,openai,3,openai azioni,512.433.131
@@ -224,7 +224,7 @@ IT,claude,2,claude ai,512.433.131
 IT,claude,3,claude code,512.433
 IT,claude,4,claude desktop,512.433.131
 IT,claude,5,claude lelouch,512.433.131
-IT,claude,6,claude download,512.433.131
+IT,claude,6,claude download,512.433
 IT,claude,7,claude 3d builds,512.650.433.131
 IT,claude,8,claude monet,512.433
 IT,claude,9,claude anthropic,512.433.131
@@ -240,13 +240,13 @@ IT,gemini,8,gemini pro,512.433
 IT,gemini,9,gemini chat,512.433.131
 IT,gemini,10,gemini studenti,512.433
 IT,intelligenza artificiale,1,intelligenza artificiale,512.433.131
-IT,intelligenza artificiale,2,intelligenza artificiale gratis,512.433.131
-IT,intelligenza artificiale,3,intelligenza artificiale gpt,512.433.131
+IT,intelligenza artificiale,2,intelligenza artificiale gpt,512.433.131
+IT,intelligenza artificiale,3,intelligenza artificiale gratis,512.433.131
 IT,intelligenza artificiale,4,intelligenza artificiale google,512.433
 IT,intelligenza artificiale,5,intelligenza artificiale gemini,512.433.131
 IT,intelligenza artificiale,6,intelligenza artificiale claude,512
 IT,intelligenza artificiale,7,intelligenza artificiale gratis chatgpt,512
-IT,intelligenza artificiale,8,intelligenza artificiale siti,512
+IT,intelligenza artificiale,8,intelligenza artificiale gratuita,512.433.131
 IT,intelligenza artificiale,9,intelligenza artificiale gratis online,512
 IT,intelligenza artificiale,10,intelligenza artificiale foto,512
 IT,ia,1,ia,512.433.131
@@ -255,8 +255,8 @@ IT,ia,3,ian mckellen,512.433.131
 IT,ia,4,iannibelli concetta,3
 IT,ia,5,iacopini davide,512
 IT,ia,6,iannibelli lagonegro,3
-IT,ia,7,ian somerhalder,512.433.131
-IT,ia,8,ia gemini,512.433.131
+IT,ia,7,ia gemini,512.433.131
+IT,ia,8,ian somerhalder,512.433.131
 IT,ia,9,ialoclean,512.433.131
 IT,ia,10,ai mode,512.650.433.131.10
 IT,grok,1,grok,512.433.131
@@ -275,8 +275,8 @@ IT,copilot,3,copilot 365,512.433
 IT,copilot,4,copilot chat,512.433
 IT,copilot,5,copilot microsoft,512.433.131
 IT,copilot,6,copilot gratis,512.433
-IT,copilot,7,copilot studio,512.433
-IT,copilot,8,copilot cos'è,512.433
+IT,copilot,7,copilot cos'è,512.433
+IT,copilot,8,copilot studio,512.433
 IT,copilot,9,copilot italiano,512
 IT,copilot,10,copilot login,512.433
 IT,deepseek,1,deepseek,512.433.131
@@ -287,8 +287,8 @@ IT,deepseek,5,deepseek v4 1 flash,512.650.433.131
 IT,deepseek,6,deepseek download,512.433.131
 IT,deepseek,7,deepseek chat,512.433.131
 IT,deepseek,8,deepseek platform,512.433.131
-IT,deepseek,9,deepseek v4 1 flash 1214,512.650.433.131
-IT,deepseek,10,deepseek api key,512.433.131
+IT,deepseek,9,deepseek api key,512.433.131
+IT,deepseek,10,deepseek apk,512.433.131
 IT,nvidia,1,nvidia,512.433
 IT,nvidia,2,nvidia azioni,512.433.131
 IT,nvidia,3,nvidia stock,512.433.131
