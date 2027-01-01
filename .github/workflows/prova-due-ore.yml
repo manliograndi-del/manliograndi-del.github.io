@@ -1,0 +1,46 @@
+name: Prova ultime due ore (fuori dal sito)
+# Prova chiesta da Manlio il 1/1/2027: ogni ora, per tre giorni, le due ricerche di Google News limitate alle ultime 2 ore,
+# confrontate con il controllo «Ultim'ora». Vive solo su questo ramo: non tocca main né il sito. Nessuna IA, nessun token.
+# Un lavoro dura al massimo 6 ore: qui ce ne sono 14 in fila, e si fermano da soli alla data FINE.
+on:
+  push:
+    branches: [claude/project-thread-wa9fkg]
+    paths: [.github/workflows/prova-due-ore.yml]
+permissions:
+  contents: write
+concurrency:
+  group: prova-due-ore
+  cancel-in-progress: true
+env:
+  RAMO: claude/project-thread-wa9fkg
+  FINE: "2027-01-04T20:30:00Z"
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        turno: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-wa9fkg
+      - name: Una lettura ogni ora
+        run: |
+          git config user.name manliograndi-del
+          git config user.email manliograndi-del@users.noreply.github.com
+          fine=$(date -d "$FINE" +%s); turno=$(( $(date +%s) + 5*3600 + 20*60 )); [ $turno -lt $fine ] && fine=$turno
+          while [ $(date +%s) -lt $fine ]; do
+            inizio=$(date +%s)
+            git pull -q --rebase origin "$RAMO" || git rebase --abort || true
+            git fetch -q --depth 1 origin main && git show FETCH_HEAD:aigregatore/dati.json > /tmp/dati.json || true
+            timeout 600 python3 -B .github/prova-due-ore/prova.py /tmp/dati.json || true
+            git add .github/prova-due-ore
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Prova ultime due ore: lettura delle $(date -u +%H:%M) UTC"
+              for i in 1 2 3 4; do git push -q origin HEAD:"$RAMO" && break; sleep $((i*5)); git pull -q --rebase origin "$RAMO"; done
+            fi
+            resto=$(( 3600 - ($(date +%s) - inizio) )); fra=$(( fine - $(date +%s) )); [ $fra -lt $resto ] && resto=$fra; [ $resto -gt 0 ] && sleep $resto || true
+          done
