@@ -61,6 +61,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;
 .c-gui{--bg:var(--apricot);--fg:var(--ink);--i3:var(--sky)}
 .c-sic{--bg:var(--tomato);--fg:var(--ink);--i3:var(--yellow)}
 .c-ric{--bg:var(--lilac);--fg:var(--ink);--i3:var(--lime)}
+.c-soc{--bg:#E3A9C8;--fg:var(--ink);--i3:var(--yellow)}
 .c-reg{--bg:var(--sky);--fg:var(--ink);--i3:var(--yellow)}
 .c-aff{--bg:var(--ink);--fg:var(--cream);--stk:var(--lime);--stkfg:var(--ink)}
 .card.c-aff{--i1:var(--lime);--i2:var(--cream);--i3:var(--pink)}
@@ -648,6 +649,7 @@ html:root .c-rob{--tc:#0F6E5A}
 html:root .c-gui{--tc:#A2470F}
 html:root .c-sic{--tc:#7E1D1D}
 html:root .c-ric{--tc:#284B9A}
+html:root .c-soc{--tc:#8A2F62}   /* Società (Manlio 1/1/2027) */
 html:root .c-reg{--tc:#36495A}
 html:root .c-aff{--tc:#1E5C3A}
 html:root .c-svi{--tc:#6B2C91}   /* Sviluppo (Manlio 29/12): prima aveva il blu di Ricerca */
@@ -1117,6 +1119,7 @@ html:root .rt .arts .at{font-size:14.5px}
 .barra:has(#r-tem .c-gui[aria-pressed="true"]){--x:#A2470F}
 .barra:has(#r-tem .c-sic[aria-pressed="true"]){--x:#7E1D1D}
 .barra:has(#r-tem .c-ric[aria-pressed="true"]){--x:#284B9A}
+.barra:has(#r-tem .c-soc[aria-pressed="true"]){--x:#8A2F62}
 .barra:has(#r-tem .c-reg[aria-pressed="true"]){--x:#36495A}
 .barra:has(#r-tem .c-aff[aria-pressed="true"]){--x:#1E5C3A}
 .barra:has(#r-tem .c-svi[aria-current]){--x:#6B2C91}
@@ -1183,6 +1186,7 @@ html:root .rt .arts .at{font-size:14.5px}
   .fila{padding-top:7px}
   .f2 .lg{padding-inline:10px;font-size:14.5px}
   .f2.st-lav .lg{padding-inline:7px}
+  #r-tem .lg{padding-inline:7px}   /* con Società i temi restano su due righe (1/1/2027) */
   .f4{padding-bottom:7px}
   .pe-t{width:auto}
   .pe-t a{flex:1;text-align:center;padding:10px 6px}

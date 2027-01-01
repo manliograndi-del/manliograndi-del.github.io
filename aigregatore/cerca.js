@@ -9,7 +9,7 @@
 (function () {
   var box = document.getElementById('q'), out = document.getElementById('trovate'), nota = document.getElementById('cnota');
   if (!box || !out) return;
-  var TEMI = { mod: 'Modelli nuovi', app: 'Da provare', age: 'Agenti', rob: 'Robotica', gui: 'Guida autonoma', sic: 'Sicurezza e privacy', ric: 'Ricerca e scienza', reg: 'Regole e tribunali', aff: 'Affari e Borsa' };   // come CAT in pagine.py
+  var TEMI = { mod: 'Modelli nuovi', app: 'Da provare', age: 'Agenti', rob: 'Robotica', gui: 'Guida autonoma', sic: 'Sicurezza e privacy', ric: 'Ricerca e scienza', soc: 'Società', reg: 'Regole e tribunali', aff: 'Affari e Borsa' };   // come CAT in pagine.py
   var GS = ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'], MS = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
   var MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
   var SUGG = ['Claude', 'ChatGPT', 'Gemini', 'Nvidia', 'robot', 'Europa', 'Italia', 'Waymo'];
