@@ -40,6 +40,7 @@
   var FILE_DATI = document.body.getAttribute('data-dati') || 'dati.json';
   var vista = document.getElementById('vista'), casa = document.getElementById('home');
   var filtrabile = !!(vista && casa);   // la prima pagina e le pagine del giorno; l'elenco (tutte.html) no
+  var filtriFrasi = null;               // riempie le frasi di «La settimana in 5 notizie» quando arrivano i riassunti (parte 5c)
   var filtri = null;                    // i comandi della vista filtrata (parte 5c): ci sono quando sono arrivati i dati
   var cima = null;                      // la cima a rivista (parte 3): c'è solo sulla prima pagina
   /* la vista è cambiata (un'altra tendina, un filtro, il ritorno a Home): la cima si rimette a posto. Va chiamata PRIMA di spostare
@@ -657,6 +658,26 @@
       return { tutte: L, grandi: grandi, medie: resto.filter(function (x) { return x.n >= 2; }), righe: resto.filter(function (x) { return x.n < 2; }).sort(function (p, q) { return q.d - p.d || p.p - q.p; }) };
     }
 
+    /* «La settimana in 5 notizie» (Manlio 1/1/2027), in cima a un tema del menù, sulla settimana intera: le più riprese con almeno due fonti, il numero delle fonti
+       e la prima frase del riassunto quando c'è. Sotto le altre, giorno per giorno. Con meno di due notizie così, o con «24H», resta la vista di prima. */
+    var NUMERI = { 2: 'due', 3: 'tre', 4: 'quattro', 5: 'cinque' };
+    function prima(x) { var r = R && R[x.u], m = r && /^.{40,}?[.!?](?=\s+[A-ZÈÀ«]|\s*$)/.exec(r.t); return m ? m[0] : r ? r.t : ''; }
+    function frasi() { tutti('.t5 [data-fr]').forEach(function (p) { var x = perPosizione[p.getAttribute('data-fr')], t = x && prima(x); if (t) { p.textContent = t; p.removeAttribute('data-fr'); } }); }
+    function cinque(chiave) {
+      if (G !== null || DI_UN_GIORNO || !document.querySelector('#r-tem .c-' + chiave)) return '';
+      var L = scegliNotizie('c', chiave).tutte, C = L.filter(function (x) { return x.n > 1; }).slice(0, 5); if (C.length < 2) return '';
+      function voce(x) { return '<li><b>' + x.n + '</b><div><h3>' + titolo(x) + '</h3><p data-fr="' + x.p + '"></p><span class="src">' + giornoCorto(x.d) + ' ' + MESI[new Date((x.d - 719163) * 864e5).getUTCMonth()] + '. ' + esc(fonti(x.f, 3)) + '</span></div></li>'; }
+      var giorni = {}, h = '<section class="t5 c-' + chiave + '"><header><h2>' + esc(document.querySelector('#r-tem .c-' + chiave).textContent) + ': la settimana in ' + NUMERI[C.length] + ' notizie</h2><p>Il numero dice quante fonti ne hanno parlato.</p></header>' +
+        '<div class="t5-g"><ol class="t5-1">' + voce(C[0]) + '</ol><ol>' + C.slice(1).map(voce).join('') + '</ol></div></section>';
+      L.forEach(function (x) { if (C.indexOf(x) < 0) (giorni[x.d] = giorni[x.d] || []).push(x); });
+      h += '<section class="t5-a c-' + chiave + '"><h2>Le altre, giorno per giorno</h2>' + Object.keys(giorni).sort(function (a, b) { return b - a; }).map(function (g) {
+        return '<h3>' + giornoCorto(g) + ' ' + MESI[new Date((g - 719163) * 864e5).getUTCMonth()] + '</h3><ul>' + giorni[g].map(function (x) { return '<li><div>' + titolo(x) + '<span class="src">' + esc(fonti(x.f, 3)) + '</span></div></li>'; }).join('') + '</ul>';
+      }).join('') + '</section>';
+      return h;
+    }
+    var MESI = 'gen feb mar apr mag giu lug ago set ott nov dic'.split(' ');
+    filtriFrasi = frasi;
+
     function mostra(tipo, chiave, scorri) {
       F = tipo ? [tipo, chiave] : null;
       var S = scegliNotizie(tipo, chiave), k = S.grandi.length, h = '';
@@ -665,7 +686,8 @@
         (k === 1 ? '<div class="vstat" style="--r:5deg"><b>' + S.tutte.length + '</b><span>' + (S.tutte.length === 1 ? 'notizia' : 'notizie') + '<br>' + (G === null ? PERIODO : nomeGiorno(G)) + '</span></div>' : '') + '</div>';
       if (S.medie.length) h += '<div class="vmid">' + S.medie.map(media).join('') + '</div>';
       if (S.righe.length) h += '<ol class="vrest">' + S.righe.map(riga).join('') + '</ol>';
-      vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista);
+      if (tipo === 'c') h = cinque(chiave) || h;
+      vista.innerHTML = h; vista.hidden = false; casa.hidden = true; prepara(vista); frasi();
       pillole.forEach(function (p) { p.setAttribute('aria-pressed', String(!!tipo && p.getAttribute('data-fv') === chiave)); });
       var pezzi = []; if (G !== null) pezzi.push('g=' + (inOre(G) ? '24h' : G === OGGI ? 'oggi' : dataScritta(G))); if (F) pezzi.push(tipo + '=' + chiave);
       try { history.replaceState(history.state, '', '#' + pezzi.join('&')); } catch (e) {}
@@ -900,6 +922,7 @@
         var suoi = b.getAttribute('data-lavori').split(' '), acceso = !!fare && (b.getAttribute('data-fare') === fare || suoi.indexOf(fare) > -1);
         b.setAttribute('aria-pressed', String(acceso)); if (acceso) scelti = suoi;
       });
+      var altra = catalogo.querySelector('.pe-t a:not([aria-current])'); if (altra) altra.hash = fare ? 'fare=' + fare : '';
       tieni(catalogo, function (c) { return !scelti || c.getAttribute('data-l').split(' ').some(function (l) { return scelti.indexOf(l) > -1; }); });
     }
     lavori.forEach(function (b) { b.addEventListener('click', function (e) {
@@ -959,8 +982,11 @@
       if (s !== aperta) { grandi.concat(altre).forEach(function (n) { var k = n.getAttribute('data-s'); if (k === s || k === aperta) apri(n, k === s); }); aperta = s; }
     }
     function dove(n) { return n.getBoundingClientRect().top; }
+    function ferma() {   // quanto è alto il menù che resta in vista: la barra, la fascia gialla o, sul telefono, la sua riga
+      var f = document.getElementById('gial') || barra; return getComputedStyle(f).position === 'sticky' ? f.offsetHeight : f === barra ? 0 : 52;
+    }
     function scendi(y, liscio) { window.scrollTo({ top: Math.max(0, y), behavior: liscio ? 'smooth' : 'instant' }); }
-    function porta(n, liscio) { scendi(dove(n) + window.pageYOffset - (getComputedStyle(barra).position === 'sticky' ? barra.offsetHeight : 0) - 16, liscio); }
+    function porta(n, liscio) { scendi(dove(n) + window.pageYOffset - ferma() - 16, liscio); }
 
     modelli.addEventListener('click', function (e) {
       var piu = e.target.closest('.mo-piu'); if (piu) return vai(piu.getAttribute('data-piu'), '1', false);
@@ -975,18 +1001,61 @@
       scendi(window.pageYOffset + dove(n) - y);   // se sopra se n'è chiusa un'altra, la pagina non salta
       if (!SENZA_MOUSE && n.closest('.mo-gn') && aperta === k) porta(n, true);
     });
-    barra.addEventListener('click', function (e) {
+    [barra, document.querySelector('.bsub')].forEach(function (b) { if (b) b.addEventListener('click', function (e) {
       var p = e.target.closest('#sotto [data-p]'), g = e.target.closest('.og [data-og]');
       if (p) { e.preventDefault(); var k = p.getAttribute('data-p'); vai('p', k === scelte().get('p') ? '' : k); scendi(0); }
       else if (g) { vai('g', g.getAttribute('data-og')); scendi(0); }
       else if (e.target.closest('.mo-altri')) vai('altri', tastoAltri.getAttribute('aria-expanded') === 'true' ? '0' : '1');
-    });
+    }); });
     history.scrollRestoration = 'manual';
     window.addEventListener('pagehide', function () { history.replaceState({ y: window.pageYOffset }, ''); });
     window.addEventListener('popstate', function (e) { mostra(); scendi(e.state ? e.state.y : 0); });
     var y = history.state && history.state.y; mostra();
     var qui = aperta && grandi.concat(altre).filter(function (n) { return n.getAttribute('data-s') === aperta; })[0];
     if (y != null) scendi(y); else if (qui) porta(qui);
+  })();
+  /* le guide ai modelli (Manlio 1/1/2027; modelli/guide.py). La parte aperta sta nell'indirizzo (#capire). Sul telefono, scelta una casa, la fila delle case è chiusa
+     e la riapre «Cambia modello»; quando la fascia gialla esce dallo schermo resta una riga che dice dove sei */
+  var fascia = document.getElementById('gial'), guida = document.getElementById('guida');
+  if (fascia) (function () {
+    var mini = document.querySelector('.g-mini'), scritta = mini.querySelector('strong'), cambia = fascia.querySelector('.gt-c'), caselle = tutti('.gv a', fascia), fila = document.getElementById('r-mod');
+    cambia.addEventListener('click', function () { fila.classList.remove('chiusa'); cambia.setAttribute('aria-expanded', 'true'); window.scrollTo(0, 0); });
+    mini.querySelector('button').addEventListener('click', function () { window.scrollTo(0, fascia.getBoundingClientRect().top + window.pageYOffset); });
+    if (window.IntersectionObserver) new IntersectionObserver(function (v) { var e = v[v.length - 1]; mini.hidden = e.isIntersecting || e.boundingClientRect.top > 0; }).observe(fascia);
+    if (!guida) return;   // la pagina con tutte le notizie: le caselle sono link
+    tutti('i[data-svg]', guida).forEach(metti);
+    var parti = tutti('[data-v]', guida), altri = document.querySelector('.mo-altri'), dueFile = document.getElementById('mo-altri');
+    if (altri) altri.addEventListener('click', function () { var apre = dueFile.hidden; dueFile.hidden = !apre; altri.setAttribute('aria-expanded', String(apre)); altri.querySelector('i').textContent = apre ? '−' : '+'; });
+    function apri(su) {
+      var v = location.hash.slice(1); if (!parti.some(function (p) { return p.getAttribute('data-v') === v; })) v = 'notizie';
+      parti.forEach(function (p) { p.hidden = p.getAttribute('data-v') !== v; });
+      caselle.forEach(function (a) { if (a.getAttribute('data-g') === v) { a.setAttribute('aria-current', 'page'); scritta.textContent = scritta.getAttribute('data-nome') + ': ' + a.querySelector('b').textContent; } else a.removeAttribute('aria-current'); });
+      if (su) { var y = fascia.offsetTop; if (getComputedStyle(fascia).position === 'sticky') y = document.querySelector('.barra').offsetHeight; if (window.pageYOffset > y) window.scrollTo(0, y); }
+    }
+    caselle.forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); if (location.hash !== a.hash) history.pushState(null, '', a.hash); apri(true); }); });
+    window.addEventListener('popstate', function () { apri(false); }); window.addEventListener('hashchange', function () { apri(false); }); apri(false);
+  })();
+  /* le imprese (Manlio 1/1/2027): i tasti dei lavori scelgono qui come nel catalogo; «Copia la frase» */
+  var imprese = document.getElementById('imprese');
+  if (imprese) (function () {
+    var tastiFare = tutti('.st-lav [data-fare]');
+    function mostra() {
+      var fare = new URLSearchParams(location.hash.slice(1)).get('fare') || '';
+      tastiFare.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-fare') === fare)); });
+      tutti('[data-v]', imprese).forEach(function (n) { n.hidden = !!fare && n.getAttribute('data-v') !== fare; });
+      var altra = imprese.querySelector('.pe-t a:not([aria-current])'); if (altra) altra.hash = fare ? 'fare=' + fare : '';
+    }
+    tastiFare.forEach(function (b) { b.addEventListener('click', function (e) {
+      e.preventDefault(); var fare = b.getAttribute('aria-pressed') === 'true' ? '' : b.getAttribute('data-fare');
+      history.pushState(null, '', location.pathname + (fare ? '#fare=' + fare : '')); mostra(); window.scrollTo(0, 0);
+    }); });
+    imprese.addEventListener('click', function (e) {
+      var b = e.target.closest('details button'); if (!b) return; var p = b.previousElementSibling;
+      function torna(t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copia la frase'; }, 2500); }
+      function scegli() { var r = document.createRange(), s = getSelection(); r.selectNodeContents(p); s.removeAllRanges(); s.addRange(r); torna('Selezionata: ora copiala'); }
+      if (navigator.clipboard) navigator.clipboard.writeText(p.textContent).then(function () { torna('Copiata'); }, scegli); else scegli();
+    });
+    window.addEventListener('popstate', mostra); window.addEventListener('hashchange', mostra); mostra();
   })();
   /* «Impara a usarlo» in fondo a una notizia di lancio (Manlio 26/12): il tasto rosso porta giù */
   document.addEventListener('click', function (e) {
@@ -1008,7 +1077,7 @@
   segnaGiorno(); window.addEventListener('hashchange', segnaGiorno);
   /* i dati e i riassunti si chiedono subito, insieme; ognuno fa la sua parte quando arriva */
   if (!modelli) leggi(FILE_DATI).then(function (D) { if (D) avvia(D); });   // le pagine dei modelli hanno già tutto scritto dentro
-  if (!modelli && !document.body.classList.contains('pcerca')) leggi('riassunti.json').then(function (J) { if (J) { R = J; riassumi(document); } });
+  if (!modelli && !document.body.classList.contains('pcerca')) leggi('riassunti.json').then(function (J) { if (J) { R = J; riassumi(document); if (filtriFrasi) filtriFrasi(); } });
   if (barraClassifiche) { classifiche(); ultimora(); }
   /* i voti di Manlio: voti.js si carica solo sul browser dove li ha accesi (aprendo una volta il sito con #voto-manlio) */
   try {

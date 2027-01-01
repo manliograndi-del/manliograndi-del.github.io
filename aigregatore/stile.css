@@ -1112,7 +1112,7 @@ html:root .rt .arts .at{font-size:14.5px}
    f4 gli altri modelli e i prodotti. Il colore vuol dire solo il tema: --x è quello del tema acceso, --a la sua tinta chiara. Sopra i temi è tutto grigio.
    Usa, Blog e Release portano fuori dal sito: testo grigio con la freccia, mai linguette. */
 .barra{--x:var(--ink);--a:color-mix(in srgb,var(--x) 16%,#fff);--g:#DDE0E4;--lato:max(16px,calc(50vw - 620px));position:sticky;top:0;z-index:60;background:#fff;color:var(--ink);font-family:var(--sans)}
-.barra:has(#r-tem .c-mod:is([aria-pressed="true"],[aria-current])){--x:#B3261E}
+.barra:has(#r-tem .c-mod[aria-pressed="true"]){--x:#B3261E}
 .barra:has(#r-tem .c-app[aria-pressed="true"]){--x:#9A5B00}
 .barra:has(#r-tem .c-age[aria-pressed="true"]){--x:#6B2C91}
 .barra:has(#r-tem .c-rob[aria-pressed="true"]){--x:#0F6E5A}
@@ -1151,9 +1151,6 @@ html:root .rt .arts .at{font-size:14.5px}
 :is(.f3,.f4) .lg:is([aria-pressed="true"],[aria-current],[aria-expanded="true"]){background:#fff;color:var(--ink);font-weight:700}
 .f3 .lg:is([aria-expanded="true"],[aria-current]:has(i)){background:var(--a)}
 .lg:hover{text-decoration:underline;text-underline-offset:4px}
-.barra:has(#mo-altri:not([hidden]) [aria-current]) #sotto:not(.solo){padding-top:7px;background:color-mix(in srgb,var(--x) 7%,#fff)}   /* il quinto livello: i prodotti di una casa che sta in «Altri» */
-.barra:has(#r-mod [aria-current]):has(#mo-altri:not([hidden])) #sotto{display:none}   /* con «Altri» aperto la riga sotto è la sua */
-.barra:has(#r-mod [aria-current]):has(#mo-altri:not([hidden])) #r-mod [aria-current]{background:#fff}
 /* i link fuori dal sito */
 .pl{display:inline-flex;align-items:center;gap:14px;padding:0 0 4px 10px;font-size:14px}
 .barra .pl a{color:var(--ink2);text-decoration:none;white-space:nowrap}
@@ -1190,18 +1187,8 @@ html:root .rt .arts .at{font-size:14.5px}
   .f4{padding-bottom:7px}
   .pe-t{width:auto}
   .pe-t a{flex:1;text-align:center;padding:10px 6px}
-  .barra:has(.mo-altri) #r-tem{display:none}   /* nelle pagine dei modelli bastano le case: ai temi si torna con «Temi −», che prende il colore */
-  .barra:has(.mo-altri) .nastro{border-color:var(--x)}
-  .barra:has(.mo-altri) .scorri .qui{background:var(--x);color:#fff}
-  .barra:has(.mo-altri) .f3{padding-block:7px}
 }
 @media (max-width:374px){.barra .scorri a{padding-inline:5px;font-size:14px}}
-@media (min-width:861px) and (max-height:820px){   /* schermo basso, pagina di una casa: il menù non deve mangiarsi la pagina */
-  .barra:has(#sotto) #r-tem{display:none}
-  .barra:has(#sotto) .nastro{border-color:var(--x)}
-  .barra:has(#sotto) .scorri .qui{background:var(--x);color:#fff}
-  .barra:has(#sotto) .f3{padding-top:9px}
-}
 /* il movimento «Cassetto»: la riga nuova scorre fuori. Dentro la pagina lo fa app.js (parte 2); da una pagina all'altra il browser, dove sa farlo */
 @media (prefers-reduced-motion:no-preference){
   @view-transition{navigation:auto}
@@ -1211,3 +1198,197 @@ html:root .rt .arts .at{font-size:14.5px}
   ::view-transition-new(root){animation:none}
   ::view-transition-new(menu){animation:none;height:100%;object-fit:none;object-position:0 0;overflow:clip}
 }
+
+/* ---------- 28. le guide ai modelli (Manlio 1/1/2027): guida-NOME.html e la fascia gialla, che sta anche nella pagina con tutte le notizie di una casa.
+   Giallo vuol dire «sei dentro una guida», uguale per tutte. Il menù sopra qui scorre via; resta in vista la fascia (sul telefono una riga sola, .g-mini) */
+.barra:has(.mo-altri){--x:#B3261E}
+.barra:has(.mo-altri) .nastro{border-color:var(--x)}
+.barra:has(.mo-altri) .scorri .qui{background:var(--x);color:#fff}
+.barra:has(.mo-altri) .f3{padding-block:9px}
+.barra:has(.mo-altri) #mo-altri{padding-top:0}
+.barra:has(.mo-altri):has(+.guida){position:static}
+.barra:has(.mo-altri):has(+.guida) .f3{padding-bottom:0}
+.barra:has(.mo-altri):has(+.guida) :is(#r-mod:has(+#mo-altri:not([hidden])),#mo-altri){padding-bottom:5px}
+.barra:has(+.guida) .f3 .lg[aria-current]{background:#FFC93C;color:var(--ink)}
+.bsub{position:static;view-transition-name:none;--x:#B3261E}
+.guida,.g-mini,.gu{--gi:#FFC93C;--gi1:#FFF3D6;--lato:max(16px,calc(50vw - 620px));font-family:var(--sans)}
+.guida{position:sticky;top:0;z-index:50;background:var(--gi);padding:14px var(--lato) 0;color:var(--ink)}
+.guida.sola{padding-bottom:13px}
+.gt{display:flex;align-items:center;justify-content:space-between;gap:4px 16px}
+.gt strong{display:inline-flex;align-items:center;gap:10px;font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.gt svg{width:27px;height:27px}
+.gt-t{padding:6px 0;color:inherit;font-size:14.5px;font-weight:600;text-underline-offset:3px}
+.gv{display:flex;gap:4px;margin-top:11px}
+.gv a{flex:1 1 0;padding:9px 14px 11px;background:#ffffff73;color:inherit;text-decoration:none;line-height:1.25}
+.gv b{display:block;font-size:16px;font-weight:700}
+.gv small{font-size:13.5px;color:#4A3A10}
+.gv a:hover{background:#ffffffb0}
+.gv a[aria-current]{background:#fff}
+:is(.guida,.g-mini,.gu,.im) :is(a,button,summary):focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.gt-c,.g-mini{display:none}
+@media (max-width:860px){
+  #r-mod.chiusa,#r-mod.chiusa+#mo-altri{display:none}
+  .guida{position:static;padding:14px var(--lato)}
+  .gt strong{font-size:25px}
+  .gt svg,.gt-t{display:none}
+  .gt-c{display:block;flex:none;padding:9px 12px;background:none;border:1.5px solid var(--ink);color:inherit;font:600 14.5px/1.3 var(--sans);cursor:pointer}
+  .gt-c[aria-expanded="true"]{display:none}
+  .gv{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+  .gv a{padding:10px 12px 11px;background:#ffffff8c}
+  .gv b{font-size:17px}
+  .gv small{display:block;margin-top:1px;font-size:14px}
+  .gv a[aria-current],.gv a[aria-current] small{background:var(--ink);color:#fff}
+  .gv a:last-child:nth-child(odd){grid-column:1/-1}
+  .g-mini:not([hidden]){display:flex;position:fixed;inset:0 0 auto;z-index:60;align-items:center;justify-content:space-between;gap:12px;padding:8px var(--lato);background:var(--gi);box-shadow:0 1px 0 #0003}
+  .g-mini strong{font-size:16.5px;line-height:1.2}
+  .g-mini button{flex:none;padding:7px 11px;border:0;background:var(--ink);color:#fff;font:600 14px/1.3 var(--sans);cursor:pointer}
+}
+@media (max-width:374px){.gt strong{font-size:21px}.gv a{padding-inline:10px}.gv small{font-size:13.5px}}
+/* il testo di una guida */
+html:root #page>.gu{padding-top:30px;min-height:70vh;font-size:16.5px}
+.gu [hidden]{display:none}
+.gu :is(h1,h2,h3),.im :is(h1,h2){font-family:var(--sans);font-variation-settings:normal;letter-spacing:-.018em;line-height:1.12}
+.gu h1{font-size:clamp(30px,4vw,46px);font-weight:800}
+.gu h2{font-size:clamp(27px,3vw,36px);font-weight:800}
+.gu h3{font-size:20px;font-weight:700;margin:34px 0 10px;line-height:1.25}
+.gu a{color:inherit;text-underline-offset:3px}
+.gu .sub{max-width:40em;margin:10px 0 20px;font-size:17px;color:var(--ink2)}
+.gu .in{max-width:42em;margin:10px 0 18px}
+.gu .nota{max-width:46em;font-size:14.5px;color:var(--ink2)}
+.gu small{font-size:14.5px;color:var(--ink2);line-height:1.4}
+.gu .tutte{margin:24px 0 0;font-weight:600}
+.gu .due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.gu .due h2{font-size:23px}
+.gu .stacco{margin-top:48px;padding-top:24px;border-top:3px solid var(--ink)}
+.gu .scade{align-self:start;padding:18px 24px 12px;background:var(--gi1)}
+.gu .scade h3{margin:16px 0 0;font-size:16px}
+.gu .scade small{color:#4A3A10}
+.gu :is(ul.date,ul.righe,.g-imp){list-style:none;margin:0;padding:0}
+.gu .date li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.gu .date:not(.larga){margin-top:8px}
+.gu .date:not(.larga) li:first-child{border-top:0}
+.gu .scade .date li{border-color:#E6D3A3}
+.gu .date time{font-size:15px;font-weight:700;line-height:1.6;color:#B3261E}
+.gu .date small{display:block;margin-top:2px}
+.gu :is(.larga,.g-imp){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.gu .sotto{margin-top:26px}
+.gu :is(.date,.righe,.foto,.g-imp) a{text-decoration:none}
+.gu :is(.date,.righe,.foto,.g-imp) a:hover b{text-decoration:underline}
+.gu .tab{overflow-x:auto}
+.gu table{width:100%;border-collapse:collapse;text-align:left}
+.gu caption{padding:14px 0 8px;font-size:20px;font-weight:700;text-align:left}
+.gu thead th{padding:6px 18px 8px 0;font-size:14px;font-weight:600;color:var(--ink2);vertical-align:bottom}
+.gu tbody :is(td,th){padding:13px 18px 13px 0;border-top:1px solid var(--line);vertical-align:top}
+.gu tbody th{font-size:18px;font-weight:800}
+.gu .pz{font-weight:700;white-space:nowrap}
+.gu .nomi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;margin:0}
+.gu .nomi div{padding-top:8px;border-top:3px solid var(--gi)}
+.gu .nomi dt{font-size:20px;font-weight:800}
+.gu .nomi dd{margin:0}
+.gu .nomi small{display:block;margin-top:2px}
+.gu .due.box{margin-top:26px;padding:4px 24px 10px;background:var(--gi1);border:0;border-radius:0;box-shadow:none}
+.gu .box h3{margin-top:16px;font-size:18px}
+.gu .box p{margin:6px 0 12px}
+.gu .righe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.gu .righe.una{grid-template-columns:minmax(0,1fr)}
+.gu :is(.righe,.g-imp) li{padding:12px 0 15px;border-top:1px solid var(--line)}
+.gu :is(.righe,.foto) b{font-size:17.5px;line-height:1.3}
+.gu :is(.righe,.foto,.g-imp) p{margin:3px 0 4px;line-height:1.4}
+.gu .foto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 32px}
+.gu .foto>a>b{display:block}
+.gu .foto>a>img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:10px;background:var(--gi1)}
+.gu .foto .mo-f{margin-bottom:10px}
+.gu .num{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:20px 0 6px}
+.gu .num p{margin:0}
+.gu .num b{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.gu .g-imp b{font-size:19px;line-height:1.3}
+.gu .g-imp i{font-style:normal;font-weight:800;color:#B3261E}
+@media (max-width:860px){
+  html:root #page>.gu{padding-top:22px}
+  .gu :is(.righe,.foto,.nomi){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gu :is(.larga,.g-imp,.righe.una){grid-template-columns:minmax(0,1fr)}
+  .gu .due{grid-template-columns:minmax(0,1fr);gap:26px}
+  .gu .due.box{gap:0}
+}
+@media (max-width:600px){
+  .gu :is(.righe,.foto,.num){grid-template-columns:minmax(0,1fr)}
+  .gu thead{display:none}
+  .gu :is(table,tbody,caption,td,tbody th){display:block}
+  .gu tbody tr{display:grid;grid-template-columns:1fr auto;padding:12px 0;border-top:1px solid var(--line)}
+  .gu tbody :is(td,th){padding:0;border:0}
+  .gu tbody td:nth-child(n+3){grid-column:1/-1;margin-top:5px}
+  .gu td[data-l]{font-size:14.5px;color:var(--ink2)}
+  .gu td[data-l]::before{content:attr(data-l) ": "}
+}
+
+/* ---------- 29. «Le imprese che hanno stupito» (Manlio 1/1/2027), la prima pagina di «Da provare» */
+.im{font-size:17px;line-height:1.5}
+.im [hidden]{display:none!important}
+.im h1{font-size:clamp(36px,5vw,66px);font-weight:900;letter-spacing:-.03em;line-height:1.04}
+.im-t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.im-t p{max-width:30em;margin:18px 0 0;font-size:clamp(18px,1.6vw,21px);line-height:1.45}
+.im ol{list-style:none;margin:0;padding:0}
+.im ol a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 8px;align-items:baseline;padding:6px 0 7px;text-decoration:none}
+.im ol a:hover b{text-decoration:underline}
+.im ol span{font-size:20px;font-weight:900;font-variant-numeric:tabular-nums}
+.im ol b{line-height:1.25}
+.im ol i{grid-column:2;height:5px;margin-top:5px;width:max(5px,calc(var(--w)*100%));background:var(--ink)}
+.im-n{max-width:60em;margin:22px 0 0;font-size:15px;color:var(--ink2)}
+.im-c{display:grid;gap:clamp(44px,6vw,88px);padding:clamp(30px,4vw,54px) 0 20px}
+.im article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,60px);align-items:start;scroll-margin-top:150px}
+.im article img{display:block;width:100%;height:auto}
+.im h2{font-size:clamp(27px,3vw,41px);font-weight:900;letter-spacing:-.03em;line-height:1.06}
+.im article p{margin:12px 0 0}
+.im .im-r{margin-top:14px;font-size:18.5px}
+.im dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:20px 0 0;font-size:15.5px;line-height:1.4}
+.im dt{font-weight:800}
+.im dd{margin:2px 0 0}
+.im details{margin-top:20px;background:#DDE0E4}
+.im summary{min-height:46px;padding:12px 16px;font-weight:800;cursor:pointer}
+.im details p{margin:0;padding:2px 16px 12px}
+.im details button{min-height:44px;margin:0 16px 16px;padding:10px 16px;border:0;background:var(--ink);color:#fff;font:700 16px/1.3 var(--sans);cursor:pointer}
+.im .im-f{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;font-size:15.5px}
+.im-f a{text-underline-offset:3px}
+.im-f .im-m{padding:7px 12px;background:#FFC93C;color:var(--ink);font-weight:800;text-decoration:none}
+@media (max-width:860px){.im-t,.im article{grid-template-columns:minmax(0,1fr)}.im article{scroll-margin-top:120px}}
+@media (max-width:480px){.im dl{grid-template-columns:1fr}.im .im-r{font-size:17.5px}}
+
+/* ---------- 30. «La settimana in 5 notizie» (Manlio 1/1/2027): in cima a un tema, sul suo colore; sotto le altre, giorno per giorno (app.js, parte 5c) */
+html:has(.t5){overflow-x:clip}
+html:root .page:has(.t5){overflow:visible}
+html:root #vista.blk.first:has(.t5){padding-top:0}
+.t5{position:relative;margin:0 calc(50% - 50vw);padding:30px max(16px,calc(50vw - 620px)) 36px;background:var(--tc);color:#fff;font-family:var(--sans)}
+.t5>header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 30px}
+.t5 :is(h2,h3),.t5-a :is(h2,h3){font-family:var(--sans);font-variation-settings:normal}
+.t5 h2{font-size:clamp(29px,4.2vw,46px);font-weight:800;line-height:1.05}
+.t5>header p{margin:0;font-size:15px}
+.t5-g{display:grid;grid-template-columns:5fr 7fr;gap:0 52px;align-items:start;margin-top:26px}
+.t5-g ol{list-style:none;margin:0;padding:0}
+.t5-g>ol>li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:16px;padding:13px 0 16px;border-top:1px solid #ffffff80}
+.t5-g>ol>li:first-child{border-top:3px solid #fff}
+.t5-g>ol>li>b{font-size:42px;font-weight:800;line-height:1;letter-spacing:-.04em}
+.t5 .t5-1>li{display:block;padding-top:14px}
+.t5 .t5-1>li>b{display:block;font-size:clamp(70px,9vw,118px);line-height:.95;letter-spacing:-.05em}
+.t5 h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.t5 .t5-1 h3{margin:10px 0;font-size:clamp(25px,2.7vw,33px);font-weight:800;line-height:1.12}
+.t5 p{margin:4px 0;font-size:15.5px}
+.t5 .t5-1 p{margin:0 0 10px;font-size:17px}
+.t5 .src{display:block;font-family:var(--sans);font-size:14.5px;color:inherit;opacity:1}
+.t5 :is(h3 a,.src a,.nov,.mam,.mam a){color:inherit}
+.t5 h3 a{text-decoration:none}
+.t5 h3 a:hover{text-decoration:underline}
+.t5-a{margin-top:36px;font-family:var(--sans)}
+.t5-a h2{font-size:27px;font-weight:800}
+.t5-a h3{margin:28px 0 4px;font-size:17px;font-weight:700;color:var(--tc)}
+.t5-a ul{list-style:none;margin:0;padding:0;columns:2;column-gap:52px}
+.t5-a li{break-inside:avoid;padding:10px 0 12px;border-top:1px solid var(--line);line-height:1.35}
+.t5-a li>div>a{font-weight:600;color:var(--ink);text-decoration:none}
+.t5-a li>div>a:hover{text-decoration:underline}
+.t5-a .src{display:block;font-family:var(--sans);font-size:14.5px;color:var(--ink2)}
+@media (max-width:860px){.t5-g{grid-template-columns:minmax(0,1fr);gap:22px}.t5-g>ol>li{grid-template-columns:54px minmax(0,1fr)}.t5-g>ol>li>b{font-size:34px}.t5-a ul{columns:1}}
+html:root .t5 :is(.src,.src b,.gr,.av,.rb){color:#fff;opacity:1}
+html:root .t5 :is(.gr,.av,.rb){background:none;border-color:#ffffffb0}
+html:root .t5 .arts :is(.src,.gr){color:inherit}
+html:root #page:has(.t5){padding-top:0}
+html:root #page>#vista.blk.first:has(.t5){padding-top:0}
+.gu .st-c h3{margin:13px 0 0;line-height:1.18;font-weight:800}
