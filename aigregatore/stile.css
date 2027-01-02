@@ -1208,7 +1208,8 @@ html:root .rt .arts .at{font-size:14.5px}
 .barra:has(.mo-altri) #mo-altri{padding-top:0}
 .barra:has(.mo-altri):has(+.guida){position:static}
 .barra:has(.mo-altri):has(+.guida) .f3{padding-bottom:0}
-.barra:has(.mo-altri):has(+.guida) :is(#r-mod:has(+#mo-altri:not([hidden])),#mo-altri){padding-bottom:5px}
+/* i 5px stanno solo fra le due righe: sotto l'ultima niente, così la casella accesa tocca la fascia gialla (2/1/2027) */
+.barra:has(.mo-altri):has(+.guida) #r-mod:has(+#mo-altri:not([hidden])){padding-bottom:5px}
 .barra:has(+.guida) .f3 .lg[aria-current]{background:#FFC93C;color:var(--ink)}
 .bsub{position:static;view-transition-name:none;--x:#B3261E}
 .guida,.g-mini,.gu{--gi:#FFC93C;--gi1:#FFF3D6;--lato:max(16px,calc(50vw - 620px));font-family:var(--sans)}
